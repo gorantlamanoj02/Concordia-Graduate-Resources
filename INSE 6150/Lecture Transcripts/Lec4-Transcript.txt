@@ -1,0 +1,1227 @@
+# tactiq.io free youtube transcript
+# No title found
+# https://www.youtube.com/watch/r6tC7LcOPwQ
+
+00:00:09.760 Okay, we'll get started. All right, so today we're going to do an
+00:00:16.239 example of a cognitive walkthrough, which is something we talked about last class in theory, so you'll see how it works. We're going to do it on the tour
+00:00:23.439 browser. Uh, assignment two will concern a cognitive walkthrough. It won't be due for a long time. uh you have assignment
+00:00:30.160 one first but uh eventually you'll have to come back to this cognitive walkthrough and uh do it uh in one of
+00:00:36.719 your assignments. So at the end of the lecture I'll talk a bit about assignment two even though it's a little early to talk about it uh just so that you can
+00:00:43.840 see what you have to do. Is there any questions before we start on anything?
+00:00:50.800 Okay.
+00:00:55.840 Okay. So, uh, as I said, we'll do a cognitive walkthrough of tour. Remember,
+00:01:01.199 for a cognitive walkthrough, you want the person doing the walkthrough to be what's called a dual expert. A dual
+00:01:08.080 expert is someone that understands how tour works. They understand it, uh, but then they also understand how usability
+00:01:14.080 evaluation is done. Okay. So, since I can't assume any of you know anything about tour, uh, we're going to start
+00:01:21.200 there. uh we'll the first half of the lecture we'll just go through how it works and I'll try and make you sort of
+00:01:26.479 domain experts on that topic at least to the extent that I can in an hour and then uh we'll do the actual cognitive
+00:01:32.720 walkthrough itself. Okay. So tour is a tool for browsing the
+00:01:39.439 web anonymously. Has anyone used tour out of curiosity? Okay. A few one uh and
+00:01:46.560 what is this? What do you think this means? Before I I'll tell you exactly what it means, but just if I tell you,
+00:01:52.640 okay, here's this this thing and it lets you browse the internet anonymously, what what does that mean to you? What do
+00:01:58.960 you think it means? IP. Okay, so hides your IP address. Any
+00:02:04.719 other ideas? password.
+00:02:11.038 Okay. So, it could uh like control saved things like cookies, password, session
+00:02:16.400 IDs, things like that. Other ideas,
+00:02:23.200 sorry, the proxy. Okay. Yeah. Yeah. So, the the way it
+00:02:28.640 will hide your IP is with a server. So, yeah. Okay. Um
+00:02:35.360 Okay. So what it means is it actually only means hiding your IP address. Okay? So it's scoped to exactly that and it
+00:02:42.640 doesn't do anything else beyond it. You might think it does. You might think, oh, like if I log into my Gmail, it
+00:02:48.720 won't know who I am or if I have cookies set or something like that, like it's not going to be able to track me across
+00:02:54.000 sites and things like that. Uh, it will have some configurations that try and protect with JavaScript restrictions,
+00:03:01.920 cookie policies, at least resetting your policy every time you open your browser. Kind of like opening private browsing
+00:03:07.519 mode. Um, but basically it just it hides your IP address. That's the sort of guarantee that it gives you and it
+00:03:13.760 doesn't try to do anything else. So sometimes people misunderstand that, right? They think it does more than than
+00:03:19.200 it actually does. Okay. Now let's say you want to hide your IP address. Uh, so tour is an
+00:03:26.239 option. Is there anything else that you could use instead of tour? VPN.
+00:03:31.599 Okay. So, a VPN. Anything else? Okay. How what how does a VPN hide your
+00:03:38.799 IP address? It gives you another end point somewhere else. Okay. So, a VPN is basically like a
+00:03:45.040 proxy. It sits between you and the website. So instead of me connecting directly to the website, I connect to
+00:03:51.040 the VPN and then the VPN connects to the website on my behalf. And so from the
+00:03:56.400 website's view, it looks like the VPN is the user. The VPN's IP address is the
+00:04:01.599 user's IP address as opposed to the actual user. And there's no um there's
+00:04:07.280 no mention of of uh the user's IP address anywhere.
+00:04:13.519 Okay. Uh so proxy servers and VPNs are similar. They're slightly different. Uh
+00:04:18.560 we'll we'll talk about the differences, but it's the same idea, which is basically have a server that sits in the middle uh that goes back and forth uh
+00:04:26.240 between you and uh the website itself. Okay. Why is tour better than a proxy
+00:04:32.720 server or VPN? That's a question we'll answer by first considering how they work.
+00:04:38.240 Okay. So with a VPN and proxy be actually before introducing it uh if you
+00:04:43.520 go to a website uh remember you have to include your IP address because
+00:04:49.040 otherwise the website can't send data back to you. It doesn't know where to send it or it drops it on the wire and
+00:04:54.320 it never gets routed to you. Okay? So you strictly necessarily have to include
+00:05:00.000 your IP address. Uh it doesn't necessarily have to be yours but but some endpoint that is able to forward
+00:05:06.479 the traffic to you. that has to be included in the packet. Okay. Now, you can make it up. So, we talked about IP
+00:05:13.199 spoofing when we talked about DNS attacks. You can make up an IP address. There's no authentication. The packet
+00:05:19.680 will go through fine. No one will say, "Hey, that's the wrong IP address." No one checks it. Okay. The problem with it
+00:05:25.600 is when it hits the server and the server responds, it's going to respond somewhere else. It's not going to come
+00:05:31.199 to you. Okay? So you can't actually dialogue with the server because it's going to it's going to converse with
+00:05:37.680 someone else instead. And that person because they didn't originate that traffic as soon as they see this packet
+00:05:44.160 come sort of unsolicited, right? They're just going to drop it anyways. Okay? And uh the first round of
+00:05:51.280 communication before you even start asking for data is just you say hi and then the person says hi back. So
+00:05:56.560 basically all you would do is say hi Concordia.ca. you would spoof the IP address. Uh,
+00:06:02.479 Concordia would say hi back to whatever IP address you provided. That IP address would say, I never said hi in the first
+00:06:09.759 place. Why is this high backing me? And it will just drop it. Okay. Now, that happens all the time. If you go on the
+00:06:16.080 internet, there's this like sort of background radiation of like all this like unsolicited traffic uh that
+00:06:22.560 everyone just sort of ignores maybe because of misconfiguration or whatever. So there's lots of these like like
+00:06:28.240 spoofed packets that are just floating around but but it just generally gets ignored.
+00:06:33.520 Okay. So you have to include your IP address. Okay. Uh so you don't have a
+00:06:38.720 choice. If you want the traffic to come back to you, you have to include it. Okay. So what we want to do is hide it.
+00:06:44.960 The way we can hide it is put someone in the middle. Okay. So we'll call this a proxy or a VPN. And the idea is that
+00:06:52.240 we're going to p forward our package to the VPN in the middle. the VPN. We're not hiding our IP address from the VPN.
+00:06:58.720 So the VPN knows our IP address. Okay. But then what the middle person will do
+00:07:04.160 is they'll go to Concordia on our behalf and instead of writing our IP address in the reply to they'll write their own IP
+00:07:10.639 address in. Okay. So Concordia will see that someone from this middle IP address is requesting uh packets. It will send
+00:07:18.400 it to here. Okay. And the middle person needs some protocol or some way of
+00:07:25.199 keeping track of like who's asking for stuff because it might have a whole bunch of users that are connected to it at the same time. And it has to say,
+00:07:31.759 okay, I know that this when I went to Concordia.ca that that was I was doing it on behalf of Alice, right? And so,
+00:07:38.800 uh, now I'm going to forward it to Alice. And so it might use the port number. There's a couple different ways
+00:07:44.000 of of, uh, keeping track of of who's asking for what. But anyways, it will basically say I know who this traffic
+00:07:50.880 belongs to and it will forward the packet back to Alice. Does that make sense?
+00:07:56.800 Okay. So, the server does not see the IP address of Alice. It only sees it of the
+00:08:01.840 proxy. The server itself will have to keep some
+00:08:08.080 log of basically, you know, who who's asking for what and where's it going.
+00:08:14.080 Otherwise, it can't do its job because when the reply comes, it forgets who asked for that information. Okay. Now,
+00:08:20.080 these logs may be kept. They might not be kept. They might be kept long enough for the connection or the session and
+00:08:27.039 then they might get deleted. You don't really know. Okay? So, you're not really sure.
+00:08:34.159 Now, there's two different types of things that are in the middle. Um, so if
+00:08:39.360 it's a simple protocol that just operates over standard network traffic, we call it a proxy server. Uh, so proxy
+00:08:46.399 server just forwards it back and forth. Um, you also have VPN. VPN, the only
+00:08:52.240 difference between a proxy and a VPN is that VPN has its own protocol. So it has a custom crypto protocol uh
+00:09:00.640 that it that it handles. And the purpose of VPN is a little different. A proxy is explicitly meant to hide your IP
+00:09:08.000 address. That's why you use a proxy. A VPN was never designed to to hide your
+00:09:13.519 IP address. It was just something that happens when you use a VPN. When you use a VPN, you happen to end up hiding your
+00:09:20.240 IP address. And so people said, "Okay, let's repurpose VPNs to be a like sort
+00:09:26.160 of anonymity or privacy tool." But the original reason that you would use a VPN, the reason that for example
+00:09:31.440 Concordia uses one is what you want to do is you want to tunnel into say
+00:09:36.560 Concordia's internal network. So now you're on a Concordia server, right? And
+00:09:42.800 you're within Concordia's network, you have all the monitoring tools and all the security tools of Concordia. Then
+00:09:49.120 your traffic is going to and from the web. Okay? And so Concordia's network
+00:09:55.279 has a chance to inspect your packets. It has a chance to uh you know apply some
+00:10:02.160 policy say no you can't go to that website log whatever it wants to do in the middle. Uh it has that ability. Now
+00:10:08.720 it won't be able to inspect if you have endtoend security like HTTPS which we'll talk about in a couple lectures. It
+00:10:14.720 won't be able to inspect that but it will at least see it will see that that connection is happening. It just won't
+00:10:20.079 be able to read the contents of it. Um but but but anyways, we'll we'll circle
+00:10:25.279 back to that later. Okay, so a VPN is about getting you onto say a corporate network that's under
+00:10:31.519 control. You're now it's as if your computer's on that network uh and then all the traffic is going from that
+00:10:37.920 network in and out. Yeah. So that's that's what a VPN was was for. But
+00:10:43.200 because it happens to change your IP address in the middle, then people used it uh for for anonymity as well. Okay.
+00:10:51.279 All right. Now, if you have HTTPS, that's the standard protocol. It's where the lock shows up. Um, then, uh, the
+00:10:59.600 server in the middle doesn't know anything. They know the IP address of where you're going to, but they don't know what your request saying. They
+00:11:05.519 don't know what you're talking about. If you send passwords or credit cards or cookies or anything over that channel,
+00:11:10.880 uh, the server in the middle will see it encrypted, but it won't be able to decrypt it. Okay? So, it's an endto-end
+00:11:16.560 encryption from your client all the way to the server. That's the promise. We'll
+00:11:21.600 explore whether it reaches that promise next lecture. Starting next lecture.
+00:11:27.600 Okay. Why do you use a proxy or a VPN?
+00:11:32.720 Well, a VPN you would use for corporate reasons. But setting that aside, why would you want to hide your IP address?
+00:11:38.640 Privacy. Okay. So, privacy. What does that mean? Why why do you hide the search?
+00:11:45.120 Okay. So also access.
+00:11:50.800 Okay. So who's who would like to hide their IP address? People that are for example in
+00:11:55.920 dictatorship. Okay. So it could be for censorship evasion or well dictatorship could be
+00:12:01.839 one of two things. It could be that you're scared of the consequences of what you're searching for. Uh in that
+00:12:08.000 case you're sort of you're not a law-abiding citizen. Okay. So uh for
+00:12:13.519 those reasons you might want to access things you don't want government surveillance or surveillance from the
+00:12:18.800 telecom or surveillance from your company. Okay so in that case uh
+00:12:24.160 anything that's against policy of any of the people that can filter your traffic you can use it to evade it. Okay. And
+00:12:31.440 then the other reason that you might use it in dictatorship is you just can't access certain websites. So there's
+00:12:37.040 certain websites that aren't available. there's a firewall uh between you and so you could use a proxy that's outside of
+00:12:43.519 the country, right? And then you proxy and then they're able to relay the information into the country. So we call
+00:12:49.760 that like circumventing uh uh censorship or anti-censorship. So those are
+00:12:55.360 examples. So someone that's just wants access to information, maybe they're a whistleblower or something like that, a
+00:13:01.279 political dissident or something like that. Those are the kinds of people that might use IP hiding. Who else?
+00:13:16.320 Okay, so law enforcement and intelligence might use it. So, if they're researching, even like say you're an investigative journalist or
+00:13:22.000 something like that, say you're researching a company, uh, if I go into my company server and I see, oh, RCMP IP
+00:13:30.000 addresses from the RCMP are like going through my website, like with a fine tooth comb, that's going to alert me
+00:13:35.760 that maybe I'm a target of an investigation or it could be from the tax agency, it could be from an intelligence agency, whatever. Okay? So,
+00:13:43.279 anything that or even from press, right? Uh so anything those things could tip
+00:13:48.720 someone off if you keep server logs and you see the IP addresses. Okay. So anytime you might want to access a
+00:13:54.959 server and not leave a trace that's also when you would use IP uh hiding. Any
+00:14:00.639 other use cases?
+00:14:07.040 So there's two. So one is there's an argument that just everyone should use it. Why not? Even if you don't think you
+00:14:12.959 specifically have something to hide, why actually disclose your disclose your IP address if you don't have to, right? You
+00:14:19.600 might as well have that level of privacy. Uh, period. And we've seen it's
+00:14:25.680 sort of difficult to sort of turn it on by default because you need these servers that are in the middle and it,
+00:14:32.079 you know, there's a performance hit uh because you're routing your traffic through servers and someone has to pay for the servers and things like that,
+00:14:38.720 right? But we have seen, for example, I use a lot of Apple products. Apple will do things like it will spoof my MAC
+00:14:45.600 address when it talks to Wi-Fi routers. If I sign up with Apple ID, it will spoof an email address. So, it'll just
+00:14:51.600 make up an email address. It will forward. It's just like a proxy for email. So, the company sends stuff to
+00:14:58.160 the proxy email address. Apple grabs it and sends it to my real email address. Okay. So, it could start doing this for
+00:15:04.800 IP addresses as well. It's just that the performance would be a little heavier and there would be some latency
+00:15:09.920 involved. Uh, and so that's probably why it's not on by default. But some people would advocate that just everyone should
+00:15:16.560 use it all the time. Why not? Okay. Uh, there's one other use case I can think of. So, it's kind of related to the
+00:15:24.320 anti-ensorship, although not necessarily for censorship, but in general, you may want to appear
+00:15:30.560 that you're coming from a different country than you actually are. Okay? Okay. So we call this geo fence hopping.
+00:15:36.399 So a lot of websites are geofenced meaning that uh so examples would be like for example Netflix or sporting
+00:15:43.839 events or I don't know watching shows on BBC. If if you're in England you can
+00:15:49.600 watch them. If you're not in England you can't watch them right you might want to access the American Netflix right if you
+00:15:56.800 have an IP address that comes from the US then that works. you watch sports, maybe uh there's TV rights for the area
+00:16:04.320 that you're in, but there's other areas where those TV rights, you know, it's not on TV, and so it's shown on an
+00:16:10.480 online stream for free. So, if you can make your IP address look like that, that then you can you can watch it.
+00:16:16.079 Okay, so that's another reason why people hide their IP address. Okay, so law enforcement, dissident, uh
+00:16:23.279 getting around internet censorship, geoh hopping, uh also criminals use it as
+00:16:28.560 well. So that's the other main use case. Uh so anyone that's doing anything online, uh they don't want to get caught
+00:16:35.279 obviously. Uh and so they're going to hide their IP address, uh when they, you know, hack servers or breach servers or
+00:16:41.360 things like that. Okay? And so that makes toVPN proxies sort of
+00:16:46.399 controversial, right? Some people think that we shouldn't have that kind of technology because it enables crime and
+00:16:52.480 other people think that on balance the privacy uh benefits outweigh the criminal aspects itself. Okay. So it's a
+00:16:59.680 question of of ethics. Uh and you know I can't make you decide one way or another. Different people have different
+00:17:05.119 opinions about it. And like I say, you could just always
+00:17:11.119 use it. Uh there's no real harm in using it.
+00:17:16.720 Um, oh yeah, sorry, sorry. I should say, okay, I say I said there's no harm in always using there's no harm from a
+00:17:22.079 privacy perspective, but the harm is that uh that that you have lower latency because you're always bouncing your
+00:17:27.919 traffic off someone in the middle. Okay. Now, when we talk about internet speed,
+00:17:32.960 we usually talk about latency and we talk about bandwidth and they're slightly different and it's sort of
+00:17:39.440 important to understand here. Um, so latency is if I if I if a message goes
+00:17:46.960 from point A to point B, right? Latency is how long does it take to travel from
+00:17:52.400 A to B and how long does it take to go back from B to A. Okay, so that's latency, roundtrip time, ping time, that
+00:17:59.200 kind of thing. Okay, bandwidth is like how fast can you send information between A and B. Okay. Now, let's say
+00:18:07.039 that you're I don't know, let's say you're downloading a movie or a software
+00:18:12.240 through Bit Torrent and you it's it's a copyright violation. You don't want to get in trouble. So, you say, "I know I'm
+00:18:18.799 going to use a VPN or a proxy." Okay, but I'm downloading this huge file,
+00:18:25.120 right? Is that going to be a problem? The fact that you're in a private in a that you have a proxy in the middle, is
+00:18:31.520 that going to be a problem in terms of how fast you can download that file? depends
+00:18:36.640 okay depends on the proxy okay let's say the proxy has low it's
+00:18:42.000 high latency but high bandwidth so that's what these proxies are so they they introduce a latency delay but they
+00:18:48.080 don't necessarily limit bandwidth so is that yeah okay so what will happen is you'll
+00:18:54.000 ask for the file so in a normal situation you'll ask for the file you'll start downloading it right away and your
+00:18:59.760 download speed will be whatever it is 100 gigabytes a second Okay, if you
+00:19:05.039 introduce latency, then when you ask for the file, it's going to take 5 seconds
+00:19:10.400 before the download starts. So that's what latency means. But when the download starts, it's still going to be,
+00:19:17.280 you know, 500 gigabytes a second. Okay? So latency just it it starts
+00:19:23.679 later, but once it gets started, it comes in at the same rate because there's no problem with bandwidth. Okay?
+00:19:30.799 Conversely, if you had a bandwidth issue, then it would start right away, but your download speeds would be 5
+00:19:36.240 kilobytes a second or something like that. Okay? So, generally you care about bandwidth more than latency for things
+00:19:42.880 like downloading big files. Okay? Now, if you're going on a website and you're clicking and then you click on something
+00:19:48.799 else and you click on something else, you don't want to wait 5 seconds every time you click. Okay. The data coming
+00:19:54.320 down, it's web data, it's very small. So, you don't really have a bandwidth problem. You don't care about bandwidth,
+00:19:59.840 but you care a lot about latency. Okay? So tour, you're going to feel it when you browse the web because everything's
+00:20:06.080 going to be slow. Okay? But if you use it to, I don't know, download things or things like that, it's not going to be
+00:20:11.679 slow in that sense. Okay? So it's it's slow from a latency perspective, not from a bandwidth perspective.
+00:20:17.840 Does that make sense?
+00:20:26.720 Okay. Now uh let's talk about tour. Um first off maybe I should mention uh what
+00:20:33.039 what's the sort of deficiency of this model? So we talked about the benefits of doing it. It hides your IP address and things like that. Is there any sort
+00:20:39.919 of deficiency of that you can see in this model? Who owns the proxy? Okay. Who owns the proxy and why does it
+00:20:46.320 matter who owns it? Let's say you're in a country and you're and the government
+00:20:51.600 of that country owns the proxy. Okay. Okay, it doesn't do anything,
+00:20:57.280 right? Because they have server logs and so they actually can see what you're doing. Okay, so whoever controls the
+00:21:03.760 server or whoever can get access to the logs of the server will be able to break
+00:21:10.240 the anonymity of this. Okay, so your your proxy is a trusted party. Okay, so
+00:21:16.720 what tour does is it tries it is basically this model. Uh but what it's going to do instead is it's going to put
+00:21:22.960 multiple proxies between you and the site. It's going to try and locate those
+00:21:28.320 proxies in different countries or different jurisdictions, legal jurisdictions. So your traffic might
+00:21:33.840 bounce to Europe and then it might go to South America, then it goes to Asia and then it goes to the website. Okay. Um
+00:21:41.039 and uh and it's still the case that if you compromise all three of them, you will be able to trace it. But what we
+00:21:48.000 want is the property of as long as one of them can't be compromised then you have the full benefits of anonymity.
+00:21:54.640 Okay. So I'm going to put three in a row and as long as one of them can't be compromised then then that's good
+00:22:00.799 enough. It doesn't matter if they compromise two of the three. They have to compromise three of the three. And three is an arbitrary number. It's the
+00:22:06.640 default for tour. But you could have it five. You could have 10. You can do whatever you want. You can have one if
+00:22:12.480 you care more about performance. Okay. So, the way tour works is you uh
+00:22:20.559 you have the client installed on your computer. We'll talk about that. We'll do a walkthrough of of that actual
+00:22:26.320 client. I have an IP address. I want to go to concordia.ca. The first thing I'm going to do is I
+00:22:32.400 have to figure out where are all the tour nodes to connect to. So, where where are those proxies that are in the middle? Uh I want to pick three of them
+00:22:39.520 to route my traffic through, but I need to know where they are. So the tour client will come with some
+00:22:46.159 default proxies probably. Okay. And the other thing it will do is it will come
+00:22:51.360 with a a a directory. Okay. And the directory will have a list of all the
+00:22:57.200 different proxies uh that you can go. So what I can do is I can go to the directory ask for a list of proxies and
+00:23:02.640 then I'll see the network. So the directory will say okay there's all these IP addresses there's all these
+00:23:09.200 proxies all over the world. They're happy to forward your traffic for you. And what your client will then do is
+00:23:14.640 say, "Okay, I'm going to pick a path through three of them." So let's say I want to go through this
+00:23:19.919 one first, then I want to go through this one second, then I want to go through this one third, and then I'll go
+00:23:25.440 to Concordia.ca. Okay? Then what your client's going to do is it's going to do like a custom
+00:23:31.360 crypto protocol. It does use HTTPS, so it's not as simple as just httpsing to
+00:23:36.640 Concordia, which is what you normally do. What you're going to do is you're going to build a kind of onion, we'll
+00:23:42.159 call it, or kind of like tunnels inside of tunnels. I'll walk through it in the slide. Uh, but the tunnels are going to
+00:23:47.440 be standard HTTPS, but the fact that you're layering tunnels inside of tunnels inside of tunnels is custom to
+00:23:52.799 tour. So, it's best to think of it as a custom protocol. Okay? So, your computer is not going to be able to do this
+00:23:58.480 without the tour client. That's why you have the client installed on your computer. Even though you have a computer, it has a browser, it can do
+00:24:05.600 HTTPS, it can't do tour specifically. Okay. So what the tour client will do is
+00:24:11.440 it will first go to node one and node one is going to see the IP address of
+00:24:18.559 the client. Okay, so it's going to say here's a user and this user wants to use tour. Okay, they're a tour user at this
+00:24:26.080 point. We call this the entrance node. And in order for me to get the entrance
+00:24:32.159 node to forward the traffic to the next node, I have to tell it what the next
+00:24:37.520 node is. Otherwise, it can't possibly forward it. Okay. But what I do not have to tell it, what N1 does not have to
+00:24:44.400 know strictly is it doesn't have to know who node three is and it doesn't have to
+00:24:49.679 know who Concordia is. Okay? So what I want to do is I want to tell N1 about N2
+00:24:56.159 but I don't want to tell it about N3 or Concordia. All right. So the way I do it is I tell
+00:25:02.480 it who N2 is. Okay. And what it does is it helps me build a tunnel from myself
+00:25:11.679 all the way to N2. The traffic is flowing through N1. So N1 sees the
+00:25:16.799 outside of the tunnel, but anything that's put in that second inner tunnel, N1 can't read. It has no idea what that
+00:25:24.159 data is. Okay, so at this point, N1 knows that
+00:25:32.240 there's a user. They're using me as their entrance node, and I'm forwarding traffic to N2, but it doesn't know
+00:25:39.520 anything else. Okay. Then what the user does is it uses the inner tunnel to N2
+00:25:45.279 and it tells N2 who N3 is. So it says uh I want you to forward all my traffic to
+00:25:51.919 N3. N2 says okay I'm happy to do that. And then what the user does is it sets up a secure tunnel between it and N3.
+00:26:00.000 Okay. So the user has a endto-end tunnel from itself to N1. It has one from
+00:26:05.360 itself to N2. And now it has an endto-end tunnel to N3. Okay, even
+00:26:11.679 though this endto-end tunnel is flowing through node one, node one can't read
+00:26:17.200 it. It just sees the outside of the tunnel. Okay, and because it's inside this tunnel to N2, it doesn't even know
+00:26:25.360 that it's going to N3. Okay, all it knows is whatever I receive, I forward to N2. And all N2 knows is whatever I
+00:26:32.960 get, I'm getting it from N1 and I'm foring it to N3. Okay. Now, node two
+00:26:38.559 also doesn't know who the user is. Okay. All N2 knows is I'm getting traffic from
+00:26:44.799 N1. I'm forwarding to N3, but I have no clue who the user is. If I want to reach
+00:26:50.080 the user, I send my responses back to N1. And then N1 is going to figure out who the user is because that's N1's job.
+00:26:57.279 Okay? And then finally, you recurse all the way to Concordia. So, inside this
+00:27:02.320 inner traffic, I say, okay, I actually want to go to Concordia. that's the website that I want to go to. Okay. What
+00:27:08.159 does Concordia see? Concordia sees that N3 is accessing it. Okay. So N3 is kind
+00:27:14.480 of like the proxy as far as Concordia is concerned. Okay. So Concordia doesn't know who the user is. It hides the IP
+00:27:21.360 address of the user which is the property that we want. It just forwards returns traffic to N3 and
+00:27:28.880 then N3 drops it in the tunnel and sends it to N2. N2 drops it into the tunnel, sends it through N1, and then it comes
+00:27:35.760 out at the user. Okay, does that sort of make sense?
+00:27:45.039 Okay, so we call this kind of um telescoping
+00:27:50.159 tunnels. It's kind of like a telescope where there's like kind of like like cylinders inside of cylinders. Or if you
+00:27:56.000 were to slice it right here and look at it like as if it were tunnels, it would be like circles inside of circles, which
+00:28:01.679 kind of looks like an onion, which is uh so to use for the onion router with with
+00:28:07.200 a reference to that, but now it's just to mean anything.
+00:28:12.720 Okay. Now, if you want to uh now, okay, when N3 sends information back and forth
+00:28:19.919 through Concordia, this is just over the standard internet. Okay, so it's just as if N3 is the user. Is there encryption
+00:28:27.440 on this channel? Is there a secure tunnel from N3 to Concordia? Well, the the answer to that is whether
+00:28:34.320 or not the user put in HTTPS or if they put in HTTP. Okay, so if the user is just going to an
+00:28:41.120 HTTP website, then there's no encryption on this tunnel. Uh just like as if the
+00:28:46.480 user went directly to Concordia.ca. If they put HTTPS on, then the user is
+00:28:52.000 going to have an endto-end tunnel all the way from their client to Concordia.
+00:28:57.200 So whatever information is inside this final tunnel is only decryptable by
+00:29:02.320 Concordia. And whatever Concordia puts back in this tunnel is only decryptable by the client. Okay? So even though the
+00:29:09.279 traffic is flowing through three nodes, the three nodes don't know what the content of it is. Okay? They do know
+00:29:16.320 where it's going. That's the only thing. Okay? So, in order for packets, encrypted packets to move around on the
+00:29:22.000 internet, you have to write the address on the outside of the envelope. You can put everything else on the inside of the
+00:29:27.679 envelope, but the address has to be on the outside of the envelope. Otherwise, the envelope won't get delivered to the right party.
+00:29:36.799 Okay? So, we call this onion routing or telescoping because of sort of the way the channel's built. Now, whether you
+00:29:42.559 follow all these crypto details doesn't really matter. like the tunnels inside of tunnels. It's not really important.
+00:29:48.240 Uh the important thing though to understand is that um node by node
+00:29:53.600 entrance node one knows who Alice is because it's a tour node. It knows Alice
+00:29:59.440 is using to okay and it has to forward it to the next node in the circuit. So
+00:30:04.559 it's going to know who the middle node is. Okay. But it doesn't know the exit node and it doesn't know uh the website
+00:30:12.240 that Alice is visiting. The middle node knows the first node in tour that it's getting it from. It knows
+00:30:19.360 the tour node that it's sending it to, but it has no idea that it's Alice that's requesting this information. And
+00:30:25.120 it has no idea that she's visiting Concordia. And then node 3 knows some tour user is visiting Concordia. It
+00:30:32.640 doesn't know that it's Alice. It just knows it's some tour user. And it knows that that tour user is using the middle
+00:30:38.480 node N2. Okay. But it doesn't know Alice and it doesn't know the entrance node as
+00:30:44.720 well. I should should add that. But it doesn't know what N1 is either. Okay.
+00:30:51.200 Yeah.
+00:30:56.320 Yeah. It it it it lies in the fact that nobody has a complete picture of the path. So everyone sort of knows what's
+00:31:04.000 coming in and what's going out. And so if you wanted to break the anonymity, what would you have to do?
+00:31:10.240 So you would have to compromise N1. Then you would learn that this IP sending it
+00:31:15.360 to N2. Then you could go to N2 say give me your logs and then you know all the traffic from N1 goes to N3. Then you
+00:31:22.960 could go over to N3 and you could say okay traffic from N2 goes to Concordia. Now you've have a complete trace. Okay.
+00:31:29.679 So you can say it's this IP address that's sending information to Concordia. Okay. So you have to break all three of
+00:31:36.799 them. If you can only break two of the three, right, then you can't trace you
+00:31:42.320 you're missing a link, one of the links, depending on which one you can't compromise. Okay? And so if you're
+00:31:47.679 missing a link, then you can't you can't trace through. Okay? Now, there's one sort of exception in practice to that.
+00:31:55.440 Let's say you're able to compromise N1 and N3.
+00:32:00.559 Okay? And you don't even have to compromise N1 and N3 on tour itself. It
+00:32:05.679 would be sufficient that if you're just on the wire between Alice and N1 and
+00:32:10.720 you're on the wire between N3 and Concordia, okay, what can you do? So,
+00:32:17.200 you won't be able to do the full trace. Okay, you won't know that Alice is accessing tour, but there is some
+00:32:23.840 information that you'll know. You'll know that Alice is accessing tour. Okay.
+00:32:29.120 And every time tour forwards information to Concordia on the other side of the
+00:32:34.320 connection, you'll know that somebody is accessing Concordia from tour. So you
+00:32:39.440 know Alice is is going into tour and you know some tour user is accessing Concordia. But what you can't do is link
+00:32:45.840 them together. You can't say that's the same user. Okay? except if you look at
+00:32:51.039 packet size you'll see Alice sends 50 packets into tour and then almost
+00:32:57.120 instantly like maybe with a bit of delay exactly 50 packets go out to Concordia
+00:33:02.640 right and then there's silence for a while and Alice isn't sending anything in Concordia is not sending anything in
+00:33:09.120 then all of a sudden Concordia responds with 101 packets and then you look and see oh 101 packets come out to Alice
+00:33:17.519 okay so you you haven't proven that it's Alice, but I mean you've inferred it uh because you can fingerprint what the
+00:33:24.720 data looks like going into tour and then you can see that that same fingerprint comes out of tour. Okay, so what tour
+00:33:31.919 does is they say we're not doing anything about this case. We can't help you. Okay, if if you're in a case where
+00:33:37.360 the adversary is here and they're also here, right, then then that's it. We
+00:33:44.000 can't we can't do anything about it. Sorry. Um there are things they could do in principle like they could try to send
+00:33:49.600 dummy packets that get dropped so they kind of change the size of things but you can't drop information. So the only
+00:33:55.600 thing you can do is make traffic bigger but then that just increases problems with latency and performance and puts
+00:34:01.120 more burden on the servers and usually like there's some academic work that studies like whether you can put dummy
+00:34:07.919 packets in and usually you can break through break it anyways. You could also introduce delays so that the packets
+00:34:13.520 don't immediately come out the other end. So you can try and like do that type of stuff, but Tor doesn't do that.
+00:34:18.800 It just wants to be a lean fast protocol and it just says we don't prevent uh we don't protect from an adversary that's
+00:34:25.760 between you and the first node and between the last node and the server. Okay, so that's called a global
+00:34:31.359 adversary by the way. That's what how to phrases it. Now is a global adversary possible? How hard is it to get between
+00:34:39.440 Alice and the first node and between the third node in the website?
+00:34:48.079 What's the question? So, how hard would it be? I want to be a global adversary. So, I want to somehow
+00:34:53.280 get on this wire and I want to somehow get on this wire as well. So,
+00:34:58.640 okay. So, the ISP is one person that's on this wire already. Okay. If the ISP
+00:35:04.800 is also the ISP for Concordia.ca, then they're also on this wire as well.
+00:35:10.960 Okay. So partly it depends the the hardest wire to get on is probably this
+00:35:16.000 end, right? Uh here you could be who's all the people that could be here. So the ISP is one
+00:35:21.920 the router. The router. Yeah, the the Wi-Fi router. So if you can get on the router, then
+00:35:27.520 you can be it. If you're giving Wi-Fi to someone else, say you're actually Concordia. So right now I'm on
+00:35:33.440 Concordia's Wi-Fi. They're here, right? They're they're kind of like my ISP. They're giving me my IP address. They're
+00:35:39.599 the Wi-Fi. And because I'm accessing the website Concordia, they're also here. Okay. So tour is not going to give me
+00:35:46.000 any protection if I'm on Concordia's Wi-Fi accessing Concordia's website. Okay. But if I go access some other
+00:35:52.640 website, University of Waterlue instead, then I'm fine because Concordia isn't on
+00:35:57.920 this wire, right? They're just on the first wire. Okay? So you have to think a little bit about uh whether a global
+00:36:04.400 adversary would be present. And it would basically mean that whatever website you're visiting has some sort of
+00:36:11.119 relationship with who's giving you the internet, right? Who your ISP or your
+00:36:16.320 Wi-Fi router or whatever, whoever you're getting your internet from. If there are somehow in collusion with the server,
+00:36:21.839 then a global adversary is possible. If there's no collusion there, then then it's not possible. Okay? So, in most
+00:36:28.160 cases, tour works fine. There's no global adversary that we know about, but in certain cases, it does.
+00:36:37.359 Okay. So, a global adversary can see the the the traffic entering and exiting tour and just using fingerprinting, it
+00:36:44.400 can connect the two and say, "Okay, this is the user that's that's entering and exiting."
+00:36:50.720 Okay. Any questions about this?
+00:36:58.560 Okay. All right. The next thing I want to talk about is sort of a theoretical thing.
+00:37:06.720 What does anonymity actually mean? So if I say, oh, it hides your IP
+00:37:12.640 address, what is what does that mean? Don't really know where the traffic sent from. Okay, I don't know where the traffic's
+00:37:19.359 sent from. Okay. Um, now the way I like to think about anonymity that people encourage you to do is anonymity is kind
+00:37:26.880 of like the set of other people that it could have been. So like you observe an action, you don't know who did it, but
+00:37:32.720 there's always like a set of people that could have done it. Okay? So I don't know where it came from. I don't know
+00:37:37.920 the true IP address. That means it came from one of the IP addresses in the world. Okay? It obviously didn't come
+00:37:44.720 from a non-IP address, right? Or like it didn't come from an offline computer or it didn't come from someone talking. It
+00:37:51.200 is someone that's online that's connected to the internet, right? I just don't know their IP address. So I know
+00:37:57.119 they they have some IP address. I don't just don't know which one. And there's, you know, millions, billions, trillions
+00:38:03.200 of IP addresses. And so I have no idea. I really don't know much about them. Okay. But that idea is important of an
+00:38:09.359 anonymity set. So I'm anonymous. If I'm anonymous, it's always within a set of other people that could have done the
+00:38:15.760 same action. Okay? The bigger your anonymity set, the better your anonymity. Okay. Let's say that there's
+00:38:23.119 three people that could have accessed that website. That's still technically anonymous. I don't know who it is. I
+00:38:28.560 know it was one of three people. I don't know which one it was. That's anonymous, right? But it somehow feels less
+00:38:34.640 anonymous than if it could be anyone in the world, right? That's more anonymity.
+00:38:40.160 So, generally we like bigger anonymity sets. The more possible people it could be kind of the better or stronger
+00:38:45.680 anonymity is. If it's one of two or three people, it's still technically anonymous, but it's kind of less
+00:38:52.160 anonymous. And if the person can just rule out one or two people then you break anonymity. Okay. So that's why
+00:38:58.960 it's Yeah. So you you generally want uh the biggest anonymity set possible.
+00:39:08.480 Okay.
+00:39:13.680 So I'll give you an example. Um
+00:39:19.119 okay. So this is what happened. So, uh, it was exam time at Harvard University
+00:39:25.839 and, uh, somebody didn't want to write their exam. They probably didn't study. And so, what they did is they, uh, sent
+00:39:32.640 an email to the administration saying there's a bomb in the building, uh, where the exam was taking place. Okay.
+00:39:38.400 The school didn't know. It thought maybe it's a hoax. It gets these kinds of hoax all the time. But out of safety, it
+00:39:44.079 canceled the exam, closed down the building, sent the police, they inspected the building, they didn't find a bomb, and then it probably took a day
+00:39:50.800 for them to reopen it. And so the exam was cancelled. And so whoever sent it got, you know, an extra day to study or
+00:39:56.800 a couple extra days. Okay. Now, the person that did it was clever and they said, "I'm going to send it through
+00:40:02.560 tour, right? Because if I send it uh from my email address, they're going to
+00:40:07.599 know who it is and I'm going to get in trouble." Okay? So they sent the email through tour. Email is kind of a weird
+00:40:13.839 thing where if you send email like from say you have outlook installed on your
+00:40:19.760 computer or use Apple mail or whatever it will include your IP address in the email. If you use web mail like say you
+00:40:27.280 use Gmail uh generally Gmail will use its own IP address. So there is like an IP from field in email and sometimes I
+00:40:36.560 think it was like hotmail they would actually copy the user's real IP address and copy it into the email. So the
+00:40:42.000 webmail knows your real IP address and it also has its own mail servers and so depending on the webmail server itself.
+00:40:48.000 It may be configured to just substitute its own IP address or it may uh use the real IP address. Okay, in this case, the
+00:40:55.440 the user was using email that would have put their real email address in uh or sorry, their real IP address in and and
+00:41:01.920 a madeup email address as well. Uh and they sent it through tour. So, it was important that it went through tour
+00:41:07.440 because it hid their IP address. Okay. Now, they still got caught. So, knowing
+00:41:13.280 what you know about tour, can you guess how they got caught?
+00:41:20.640 Yeah. Did they send it from Wi-Fi? Yes. Okay. So, where did they send it from?
+00:41:27.839 They sent it Well, actually, this is what Harvard did is they said, "Okay, we have this email address. We have this email that came in. Do we know who the
+00:41:34.640 address is?" "No, we have no idea. We've never seen this email address. It's not registered to any of our students or staff or faculty." Okay. Then it said,
+00:41:41.440 "Oh, is there an IP address included?" It saw the IP address and it said, "Okay, great. There's an IP address
+00:41:47.520 here. Let's figure out whose IP address it is." It looked it up and it saw that it was a tour node. So now it knows that
+00:41:53.040 the email came through tour. Okay. Then they went over to it and they said, "Was
+00:41:58.880 any user on tour accessing tour like tour server sending traffic through tour
+00:42:04.880 at the time that we received this email plus or plus or minus 5 minutes." Okay.
+00:42:10.000 And it said uh actually there was one user in the whole university that was
+00:42:15.599 accessing tour at that particular time. Uh and so they didn't they can't prove
+00:42:21.599 necessarily that it was a student but it was strong circumstantial evidence and that students their anonymity set was
+00:42:27.839 one right technically tour puts you in an anonymity set of all other tour users
+00:42:33.680 right but because they were on Harvard's Wi-Fi network right and they were the
+00:42:39.599 only user that happened to be on the network at that time right they had an anonymity set of one so then the
+00:42:45.119 university pulled them in they questioned them and then the student admitted uh that it was was them uh that
+00:42:50.880 did it. Now, if they had crossed the street and went to Starbucks and sent the email from Starbucks Wi-Fi instead,
+00:42:58.480 would they have got caught? No, they wouldn't have. Okay. So, it was simply because they sent it from Harvard
+00:43:05.359 uh that they they got at least the suspicion on them. Technically, they could have went in and denied it and you
+00:43:10.640 couldn't prove it, but but anyways, it was enough for them to fold. Yeah.
+00:43:25.200 Okay. Yeah. Yeah. So, let me clarify. If they use Starbucks, Harvard might still go to Starbucks and say, "Hey, do you
+00:43:31.359 have any tour users?" Right. The problem is that Harvard doesn't know that the user was at Starbucks because they can't
+00:43:37.520 even see that, right? All they know is the user was not on Harvard's own
+00:43:42.720 network. They were on some other network. And so they can't go to every network around the world and say, "Give
+00:43:48.079 me your server logs." Yeah. And then Starbucks might not even do it anyways kind of thing. Does that make sense?
+00:43:53.440 Yeah. Okay. So if if they weren't on Harvard's network, the Yeah. You
+00:43:58.800 wouldn't know what where they were, what their ISP, you would have zero information at all. I bet it. Okay. So
+00:44:04.560 Harvard in this case was was was this global adversary because they they controlled they were the ISP and they
+00:44:11.520 were also the uh mail server receiving the email.
+00:44:22.400 Okay. Another side benefit of tour is that um
+00:44:30.160 is that okay when you uh start browsing the internet let's say you go to website A and then you go to website B and A and
+00:44:37.520 B have some relationship between them like they share an ad library or something like that can a website when
+00:44:43.599 you go to website B does do they know that you're the same user that was just at website A okay so the answer is yes
+00:44:50.079 it's possible to track users And the way we do it is with something called cookies. So we set a cookie value on
+00:44:56.079 website A and then we replay it when we go to website B. We're going to learn all about cookies eventually. Okay,
+00:45:02.400 there's going to be a couple lectures or at least one lecture on cookies and how they work in the web browsers and
+00:45:07.520 policies around cookies. So that's fine. Now let's say that you don't have cookies turned on. You turn them off for
+00:45:14.079 all websites or you always delete them, whatever it is. Uh then can the website
+00:45:19.359 track you? The answer is no. at least not using the cookie mechanism. Okay. And it's possible to turn off cookies.
+00:45:24.880 You break a lot of the functionality of websites because cookies are used for other purposes as well. You can also try
+00:45:30.240 to like just turn off cookies for websites that are known to track you.
+00:45:36.000 Okay? And so your assignment, assignment two, what we do today on tour, I'm going
+00:45:42.000 to ask you to do the exact same thing on a tool that does that. So what it does is it turns off cookies for websites
+00:45:48.480 that are known to track you. and it also gives you a lot of information about who's setting cookies and things like that. Okay. Uh so that's what the the
+00:45:55.359 assignment will concern. But anyways, another way that you could track users from uh A to B is
+00:46:03.359 uh let's say a user comes to me and I want to send them back a website. Okay, usually what I want to do is I want to
+00:46:09.680 send them a website that they can display. Okay, and now we have all these devices. For example, if they're on a
+00:46:16.079 phone and if they're on a laptop, the way I display my website will be different perhaps, right? If I'm
+00:46:22.400 optimized. So, if they're on mobile, I want to send them the mobile version. And if they're on uh like desktop, I
+00:46:29.119 want to send them the desktop version. Okay. How does how does Google figure out whether you're on mobile or desktop?
+00:46:35.760 Okay. There's kind of like two ways it could work. One way is it might not it might send both. It might just say
+00:46:41.200 here's here's all the different versions of the website you choose. Okay, so that could be one way of doing
+00:46:46.880 it. The second way it could do do it that would be more efficient for it, the server anyways, is just ask, hey, what
+00:46:53.839 what what agent are you using uh to to access me? And then your phone will just say, oh, I'm an iPhone or your computer
+00:47:00.640 will say, I'm a MacBook, by the way, my screen resolution is this, and these are my like color profiles and blah blah
+00:47:07.280 blah blah, and I'm in Safari. I'm not in Chrome. you know, send me the Safari version because, you know, there's
+00:47:12.560 certain things that that are enabled in Chrome that aren't enabled in Safari. Oh, and by the way, I have this extension installed. And so, if I, you
+00:47:20.720 know, if you want to do something with that extension, then you can do that, too. And, uh, and then the website might
+00:47:26.880 say, "Okay, we have a really pretty version of our website that has all these cool fonts. Do you have that font installed?" Because if you do, I'll send
+00:47:33.280 it to you right away. If you don't, I'll I'll send the font down as well, so you can install the font and display it. and
+00:47:38.319 your browser will say, "Okay, here's all the fonts I have installed, right?" And they're going to be based on whatever
+00:47:43.920 websites you went to in the past and what fonts got installed as you were going around the web. Okay? And so your
+00:47:50.240 browser tends to be very chatty about all the configurations that it has. And
+00:47:55.760 a lot of those configurations are dependent on your history. Depending on which websites you went to, you will have a different set of fonts than
+00:48:01.839 someone else. Okay? And so the question is would could you actually like uniquely identify someone if you just
+00:48:08.720 ask for every tell me everything that I can ask about your browser then the
+00:48:14.000 person's browser sends you all the things then later you're at a different the user comes to a different website
+00:48:19.200 and you say the same thing tell me everything about your browser all the fonts you have installed and what version you are and what screen
+00:48:25.040 resolution things like that and then you say okay do I have any other user that has this exact same configuration so
+00:48:30.720 what this paper showed is that uh generally like across like 94 or 95% of
+00:48:36.960 browsers uh you could identify a single user because a single user's exact
+00:48:43.119 configuration will look different than every other user. Okay, there'll be enough like sort of
+00:48:48.400 custom things that kind of got picked up. All right, so we call those super cookies because you can't really go in
+00:48:54.079 and delete them. Okay, uh you could go in and delete all your custom fonts and things like that, but anyways, it's
+00:49:00.000 browsers don't give you an interface. You can clear your cookies, but you can't clear all this configuration data
+00:49:05.280 uh that that got picked up. So, one thing that tour does as well is it makes every user look exactly the same. So,
+00:49:12.400 when you get tour, what you do is you get like a fresh browser or a clean browser. It doesn't have any of this
+00:49:18.559 customization. It's just like a freshen browser that was just installed and had never browsed the internet before. And
+00:49:24.880 so, servers can still ask, "What does your browser look like?" and it's going to look like the tour browser of every
+00:49:30.480 other tour user. Every tour user is going to basically say the same thing about their browser. So, it also makes
+00:49:35.680 it hard to track across websites using these like super cookies uh which is what it's called when you track people
+00:49:41.680 based on this configuration data. Okay, so that's another added benefit uh
+00:49:47.520 that you get uh from it. While we're on this topic, I should have a slide about it, but uh you probably know that
+00:49:53.440 browsers have like a private mode incognito mode. What does that do? Does that hide your IP address? Is that
+00:50:00.960 another alternative to proxies or tour?
+00:50:07.040 Okay, so it does not hide your IP address, just to be clear. And that's true. So it doesn't do anything. It's not It's not a replacement for tour.
+00:50:14.480 Okay, it deletes stuff. What What does it do?
+00:50:23.839 Okay, so let's say I open private private browsing. I do whatever in private browsing I close it, right? Then
+00:50:30.400 that stuff's gone. Okay? Whereas if I do in my regular browser, my browser might keep history and track of things like
+00:50:36.480 that. Okay? So in the backward direction or sorry, in the forward direction, like
+00:50:41.760 everything I do after I open it, it's going to be temporary, ephemeral, and as soon as I close it, then that stuff is
+00:50:47.359 gone. Okay. Is there anything else that it does?
+00:50:55.760 Okay, there's one other thing that it does, which is when you open it, it starts with a browser that doesn't have
+00:51:02.400 any past history either. Meaning all the cookies that you've collected, the fonts you've been collected, and all of that
+00:51:08.559 stuff. It just pretends they don't exist. It pretends you got a brand new laptop and you turned it on for the very
+00:51:14.160 first time. Okay, when you turn on for the first time, there's no history, there's no cookies, there's nothing set.
+00:51:20.480 Okay. So, it gives you a fresh profile. All right. Uh, and so sometimes, this is
+00:51:26.240 just a tip. Uh, sometimes you your cookie settings get messed up or you can't access websites or you get in like
+00:51:32.319 a loop or sometimes extensions mess around with websites. So, like a great way to debug things if you ever get like
+00:51:38.559 stuck, you think you should be able to access a website, it's not it's a problem on your browser, it's not a problem on the website itself, then try
+00:51:45.520 private browsing mode because it gives you a fresh identity. And then if it works from private browsing mode, that
+00:51:51.200 like basically tells you it's some problem with the cookies uh that are are set with it. Okay, so private browsing
+00:51:56.640 mode also kind of helps with super cookies as well. Uh it kind of gives you kind of like a fresh identity. So all
+00:52:02.240 the users that just just opened a private browsing window will kind of look the same uh from from web servers.
+00:52:08.559 Okay. Now, as you browse with private browsing mode, it does pick up cookies. So whatever cookies get set during that
+00:52:15.359 session, it remembers in the private browsing mode. It doesn't copy them over
+00:52:20.559 to your normal browsing, but it does remember them. So if you log into a website, you can stay logged in as long
+00:52:26.720 as the private browsing windows open. But then as soon as you close it, then it deletes everything, history, cookies,
+00:52:31.760 all that type of stuff. All right. Now, the final thing I'll mention is
+00:52:38.160 that tour can kind of work in reverse. Uh so this also isn't that important but I I just included it for interest. Um so
+00:52:46.079 tour offers something called hidden services. So normally in the picture of tour we're talking about
+00:52:52.559 uh Alice hiding her IP address from Concordia.ca.
+00:52:58.079 Okay. What tour can do is the opposite which is Concordia could set up a
+00:53:03.599 website and it could hide its IP address from all the users.
+00:53:08.880 So users would go somehow to Concordia.ca. They would get packets back from
+00:53:14.960 Concordia.ca. Okay. But it would have no idea what the IP address of Concordia.ca is. Okay. So
+00:53:22.400 what what Concordia does is it basically sets up tour kind of backwards. So it picks an N3, then it picks an N2, then
+00:53:29.839 it picks an N1. All right. It tells N3 that you know any traffic that comes to
+00:53:35.520 me, this is my real IP address. So N3 knows the real IP address of Concordia.ca.
+00:53:41.520 Okay. Now the problem is how does Alice say, "Oh, I want to go to this particular hidden server." She doesn't
+00:53:47.440 know the IP address of it. There might be a hundred or a thousand hidden servers on tour. So she can't just say,
+00:53:53.440 "I want to go to Facebook's hidden server, right? So what's she going to do? How can she possibly get there?" She
+00:54:00.160 would have to somehow get to N1 and then N1 could fil like funnel her to N2 and
+00:54:05.520 N2 can go to N3. then she could get that path. Okay, so the only way she can do
+00:54:10.800 it is if she knows the path. Okay, so if Alice knows the path or at
+00:54:16.559 least the first hop in the path and it it can route information to it, then uh
+00:54:22.800 it can always reach uh the server to can forward it correctly. Okay, so what tour
+00:54:28.240 does is it gives you you can set this up. So you set up a server and instead
+00:54:34.640 of you being, you know, www.fas.com because that's going to get translated into an IP address and now everyone
+00:54:40.559 knows the IP address. What it will do is it'll have some weird name like facebook.
+00:54:50.000 It will have a dot onion. A dot onion will just say, "Hey, we want to go over tour." Okay. Uh your browser will say,
+00:54:56.000 "Okay, that's a tour thing." And encoded in this string is actually the path that
+00:55:01.280 you need to follow in order to reach that website. Okay. So when the user clicks on this tour says okay I know the
+00:55:09.119 path that I need to follow because it's like encoded or embedded into this string. It doesn't necessarily know the
+00:55:14.720 full path but it knows n1 and then n2 can find sorry n1 can find n2 n2 can
+00:55:20.160 find n3 and n3 can find the server. All right. Uh so people have it like for
+00:55:25.760 example this is an actual Facebook uh link. If you open it in Safari it's not going to work. Why? Because Safari
+00:55:32.319 doesn't know aboution addresses. But if you open it in tour aware browsers which
+00:55:37.760 we'll see shortly uh then it will work. Okay. CIA has one as well just uh for
+00:55:44.640 interest. Okay. So it's some like weird looking URL. you to it extent can choose
+00:55:50.240 what the string is but you actually the string is sort of randomly assigned but
+00:55:55.359 what you can do is you can kind of exhaustively search you can say I don't like that string give me another one I don't like that one give me another one
+00:56:01.119 and then eventually it may just happen to start with an f and you might be like okay I like that because I want to have
+00:56:06.240 Facebook at the start of the string and then and then you just keep giving like you keep asking for strings until it
+00:56:12.000 just randomly happens to give you one that starts with the word Facebook and then you're like okay that's good so that's how they got Facebook or CIA.gov
+00:56:19.680 at the start of the addresses. It was actually just by asking for a random address trillions of times until they
+00:56:26.400 found uh one that that happened to just randomly start with that with that word. So they didn't really choose it per se.
+00:56:32.799 But anyways, this is just a random string. It encodes the path and it lets you access it. So sometimes you hear
+00:56:39.200 people talk about the dark web. The dark web can mean different things. So sometimes people just mean like anything
+00:56:44.319 that's kind of criminal or illicit. That's the dark web. But sometimes people strictly mean hidden servers on
+00:56:51.280 tour. Okay. Uh so that that would be the dark web. Now the thing about these servers is if you put one of these up,
+00:56:58.559 right? Because nobody knows where it is and you would have to compromise to itself or at least all three nodes to
+00:57:05.200 figure out where it is. Then you could put a server up and even law enforcement can't shut it down.
+00:57:11.599 Yeah. And so hidden servers have a notorious reputation because people use it for illicit or illegal kinds of
+00:57:19.040 things. Okay. Um now we have seen in the past that despite the fact that people
+00:57:25.920 do put up illicit content uh on the dark web that somehow the FBI is able to get
+00:57:32.799 the content taken down or they're able to find where the server is. Okay. So, we think that there is some sort of
+00:57:39.040 vulnerability in the protocol. Whether it exists today or maybe it was there and then it got patched and then maybe
+00:57:44.960 they found something else. We're not really sure exactly how much law enforcement knows, but they do seem to
+00:57:50.160 be able to locate servers when they really want to uh even though it's um
+00:57:55.520 even though they're hidden servers. Okay. So, I would say this provides like a good level of anonymity, not but not
+00:58:01.040 like 100% bulletproof. The government would not I guess for the
+00:58:07.760 like they put their own knot and if you use any other that's connected to the
+00:58:13.280 knot so they know exactly uh what's your name where you going and even the next
+00:58:19.280 Yeah exactly so if the government is able to for example for example anyone can run these nodes so it's a volunteer
+00:58:25.520 network so the government themselves can be running nodes and if you happen to build a circuit through three government
+00:58:31.599 nodes then they're they can trace you okay And as we mentioned if even if you
+00:58:37.760 can get node one and three the entrance and exit then that's usually sufficient as well because you can fingerprint
+00:58:43.040 traffic in and out. Okay. Now in this case the user isn't choosing the circuit in hidden servers. The server themselves
+00:58:49.440 chose it. So Concordia chose which three nodes and which three nodes it is is hardcoded into this information. Whoops.
+00:58:58.400 Into the URL itself. So uh but anyways the point is that the server the person running the server would probably want
+00:59:05.200 to be very very careful about which three nodes they chose. They might choose nodes where they personally know
+00:59:10.960 the people running them right so often that's the case even tour themselves
+00:59:16.160 especially for the entrance node because the entrance node sees your IP address. Sometimes it's like bad enough just if
+00:59:22.079 people know that you're accessing tour. They don't know what you're using it for but they just know that you're accessing tour. Sometimes you don't even want
+00:59:27.440 that. And so uh tour is like pretty picky when it gives you uh node one. So
+00:59:34.000 like not all volunteers can be node one. Uh so they have a program where you can be they call it the entry guard program.
+00:59:41.280 Uh where you you you have to meet like certain criteria to be N1. And a lot of it in tour because it's like relatively
+00:59:47.680 small and it's a community is people actually know each other like they know people. For example, I went to
+00:59:53.359 University of Waterlue. We have a tour server at University of Waterlue. Okay, so like anyone knows that that's run by
+01:00:00.400 the university. You can talk to the person that sets it up or who has maintenance access. Now in this case,
+01:00:06.319 just for interest, they explicitly said we want to be N2. We don't want to be N1
+01:00:12.400 and we don't want to be N3. Yeah, we don't want to be N1. Why don't actually let's start with N3. Why don't
+01:00:18.559 why doesn't the university want to be N3? everything related to entry and they if
+01:00:25.599 if it's going to be like the law issues or something the government has to ask
+01:00:31.280 the university where where this IP went and they have to give it and for the the
+01:00:36.880 same things goes for the first one because they receive all the information about the person who tries to go for I
+01:00:44.960 don't know N2 or something okay okay yeah so roughly correct so yeah so N3 we don't like Because let's
+01:00:50.960 say this is a sting operation. So the law enforcement sets up uh like say a server for child pornography, right?
+01:00:57.920 Then they see, okay, who's all the IP addresses that are accessing it? Well, University of Waterl is going to be in
+01:01:03.440 there, right? Then they're going to come. Now, law enforcement know about tour now, so they probably wouldn't do
+01:01:08.960 it, but there are lots of examples like from 10 years ago of people getting their doors kicked down by law
+01:01:14.559 enforcement, getting all their servers seized uh because they were part of like their IP address showed up in subserver
+01:01:20.400 logs for illicit content. Okay, so university doesn't want the liability of being N3. They don't want have to deal
+01:01:26.240 with law enforcement. And then from N1, they uh have user IP addresses and
+01:01:31.280 that's sensitive information. There's privacy laws in Canada. You have to be careful about like do you record them,
+01:01:37.440 do you not record them, how long do you retain them, do you delete them, who has access to them and things like that. And
+01:01:42.880 so you rather just not have any private information period. Okay? If you're N2, all you know is the IP address of N1 and
+01:01:49.599 N3, but you already know that because it's in the tour directory. So it's not even private information, right? Uh so
+01:01:55.680 being N2, you don't you don't have to really deal with anything. It's not a headache. And so and you also are
+01:02:00.720 contributing to tour. you're giving bandwidth uh to the people that are trying to use it. Okay? So, there's a lot of people that are happy being N2s
+01:02:07.760 uh but they're not going to be happy being N1 or N3. And that's your choice. So, if you want to start a tour server, you can start it and you can set
+01:02:14.079 policies that say like never make me an entrance or an exit node.
+01:02:23.359 Okay. Other questions about tour itself? Yeah. Uh can people be not like LCP or
+01:02:32.000 Okay. So, the tour is a server client architecture, meaning the software that
+01:02:38.960 uh so it's sort of it used to be the case like like a long time ago that when you download the tour client, you could
+01:02:44.880 turn on server mode. So, you could be a server or you could be a client. So, it could be like a peer-to-peer kind of
+01:02:50.480 thing. But, uh these servers, I mean, they have to have like certain performance criteria and tour is now
+01:02:57.200 picky about it. So it'll go measure nodes and if they're not performing well enough, it will get them off the network. And so even if you could turn
+01:03:03.839 on uh being a tour server from your client, like say your laptop, a you're probably
+01:03:10.799 not going to get traffic routed to you because your ISP is going to block it because it's not going to allow incoming
+01:03:15.920 traffic and things like that. And so you'd have to set up a dedicated IP address and you'd have to do a bunch of stuff. It's not just going to work out
+01:03:22.240 of the box. and then uh and then tour is eventually going to kick you off because your bandwidth requirements won't won't
+01:03:28.240 be good enough. So the answer is is sort of roughly no. Now there are other
+01:03:33.680 anonymity clients that do try to do a peer-to-peer thing. So I2P and then
+01:03:38.720 there are some earlier ones as well. And so the idea there is if you're using it, you're also serving it. It's kind of
+01:03:45.039 like file sharing or something like that. If you're downloading the file, you're also uploading it to other people that are trying to download it at the
+01:03:51.200 same time. Sorry. Sorry. The Yeah. Yeah. Like Bit Torrent. Yeah.
+01:03:57.440 Yeah. Uh Bit Torrent or even it's even more like like older stuff pre- Bit
+01:04:02.559 Torrent like Kazah or like Napster like those kinds of peer-to-peer kinds of things. Yeah. Did you I don't know how
+01:04:10.400 to say did you seen the data for the other person to collect it
+01:04:16.319 for for you mean for a torrent for the person to person?
+01:04:22.000 So for person to person for anonymity you mean or for for file sharing? No for anonymity. For anonymity you just
+01:04:28.160 are like I'm a I'm an IP address. I'm sending my traffic through five other peers and other people are sending it
+01:04:34.240 through me. So you you just pick a b a user that's online at the same time. You're sending your traffic to them and
+01:04:40.799 then other users are sending their traffic to you kind of thing. Yeah. And all you do is forward it to the next you
+01:04:46.240 know where it's coming from who the next person is and that's all you do is just relay it back and forth and that's
+01:04:51.520 that's all. Yeah. Yeah. So peerto-peer could work. Uh then instead of having
+01:04:57.200 well it's a question of like do you want a thousand dedicated servers that are like hardcore server machines like
+01:05:03.920 running like hardcore server software with lots of bandwidth and things like that infrastructure and then try and run
+01:05:09.839 your whole anonymity network through those thousand servers or do you want to have 10,000 or 100,000 servers but
+01:05:17.119 they're just people's personal computers and phones, right? And they're not like they're not backbone internet like kind
+01:05:23.359 of level servers, right? And so which do you prefer and so both architectures work to some extent uh they there's
+01:05:30.400 trade-offs basically between them uh from file sharing and things like that you can see that that both work. So
+01:05:35.839 content distribution networks like what Netflix would use uh that works really well. You can watch Netflix shows
+01:05:41.280 usually without a lot of lag and that's sort of the model of like centralized hardened servers. And then things like
+01:05:48.400 Bit Torrent work pretty well too. You can also download a movie basically as fast as you can watch it on Bit Torrent.
+01:05:54.319 The problem is it comes out of order. Uh but uh you can you can download a 2hour
+01:05:59.920 movie in less than two hours. I'll put it that way. Uh and so that also works on a peer-to-peer level. And then that
+01:06:05.280 also is pretty fast, too. Okay. Uh other other questions or
+01:06:12.400 comments about tour. This is all I'm going to say about tour itself. So anything you have about tour?
+01:06:21.280 Okay, good. All right. So, what we're going to do is we're going to take a 10-minute break and then when we come
+01:06:26.880 back, we're going to install tour and use it and we're going to think about what the usability of tour means and how
+01:06:32.559 we do an actual cognitive walkthrough of tour itself. All right, so come back at at like five after.
+01:06:42.640 Okay, let's uh do this.
+01:06:48.079 Okay, now we're going to do a cognitive walkthrough. So just to recall, a cognitive walkthrough is a way of
+01:06:53.359 testing the usability of something. It's done by a person, an expert. So we're all going to be that expert for the
+01:06:58.720 purposes of this uh little class example. And in assignment two, you will
+01:07:05.280 be the expert yourselves. Okay? And in a cognitive walkthrough, uh what we do is
+01:07:11.680 two things before we get started. Uh the first thing we do is we try and come up with core tasks. So like tasks that we
+01:07:17.920 think the user would want to do with tour, okay? Or whatever you're studying.
+01:07:23.680 All right? And so remember heristic evaluation is sort of like you go through the user interface, you look at every like button and what does this
+01:07:29.680 button do? With a cognitive walkthrough, you have tasks that actual users would want to do and you're going to try and
+01:07:35.920 you're going to do them yourselves and you're going to just try and measure how usable it is. Okay. So the first step of
+01:07:41.280 any cognitive walkthrough is to come up with tasks. Okay. So uh when I was a
+01:07:47.039 master student like a lot of you some of you are maybe PhD uh one of my class
+01:07:52.160 projects I did a cognitive walkthrough of tour uh the you can read the paper it's on the uh mood uh but I I always
+01:07:59.760 like to do tour because it's kind of fun uh because it's changed so much since I wrote this paper uh which was in 2007 so
+01:08:07.440 that's like 20 years ago almost uh and so uh yeah anyways it um and it works
+01:08:15.680 completely different. I'll I'll talk a little bit as we go through like the things that have changed over time. But anyways, in this paper we had three core
+01:08:23.359 tasks and so we might as well just use the same three ones although I might turn I might add one uh to it. So the
+01:08:30.640 first core task will be to install and configure tour. Now configure what does that mean? It means sort of like get it
+01:08:36.960 working. All right. And it used to be like 20 years ago that configuration was the hardest part. Tour was like a manual
+01:08:44.560 thing. You had to like download it. Then you had to like change your browser settings so that it would look to tour.
+01:08:50.640 And then DNS lookups wouldn't go over tour. So then you had to like configure DNS so that it would send its lookups
+01:08:57.279 through tour as well. And it was like a real pain uh to to configure tour. Now
+01:09:03.439 what you do instead is you just download a browser. uh it's like a fork of Firefox and tour
+01:09:10.158 is automatically configured within the browser. So installing we'll talk about we'll do it uh but there's not much to
+01:09:16.238 configure anymore. So that's like one way that it kind of improved. Okay. Then we want to make sure we want to go to a
+01:09:22.399 website anonymously. We want to know that we're anonymous when we visit it, make sure it's working and all of that
+01:09:27.759 type of stuff. Okay. And then uh we want to turn off anonymous web browsing and and make sure that it's turned off and
+01:09:34.319 we go back to normal browsing. Okay. So these are three core tasks. I'll add a fourth one uh which is let's try and
+01:09:40.238 visit one of these hidden servers. Okay. See if we can access one of these websites that uh that go over tour.
+01:09:49.439 Okay. Now as we do these core tasks we want to say whether the software is
+01:09:55.040 usable or not. Okay. Well what does it mean to be usable? All right. So in
+01:10:00.400 order to help us with this job, we usually have a set of guidelines. And the guidelines say what usable software
+01:10:06.480 looks like. Okay. So again, in the paper, we didn't make them up. They were they've been around the usability
+01:10:12.480 circles for forever. Uh but but we use like eight standard heruristics or
+01:10:17.760 guidelines uh for for how software should behave. These guidelines are very general. You can use it for any security
+01:10:24.960 software period. You may even be able to use it for hardware or things outside of security. In assignment two, you can use
+01:10:31.440 these guidelines. You should use these guidelines. You don't have to make up your own guidelines for assignment two. For assignment two, you will make up
+01:10:37.600 your own core tasks, okay? Because you're not doing it on tour. The middle one especially is specific to tour. Uh
+01:10:43.920 so you're going to have your own core tasks, okay? But the guidelines will remain the same.
+01:10:49.360 And so uh the guidelines that we can use are as follows.
+01:10:55.600 Okay, so users should know what they want to do. Okay, they should know what's the step that I need to do in
+01:11:02.480 order to achieve my goal. My goal is to complete one of these tasks. Okay, so I
+01:11:07.920 want to make sure I'm or I want to visit a website anonymously. I should know what's the next step. All right.
+01:11:16.080 Uh once they know what the next step is, then they should be able to actually complete that next step. Okay? So they
+01:11:22.560 might get blocked because they don't know they don't even know what the next stop next step is. If that's the case
+01:11:28.080 then you would say okay there's a problem here with G1 right? If you think that users are going to know what they
+01:11:34.480 want to do but they just can't figure out how to do it like it's hidden in the software or like it's you have to do
+01:11:39.520 some crazy thing to do it then you'd say okay that's a problem with G2.
+01:11:45.199 And then this is sometimes overlooked but after you've done the step sometimes you don't even know that you did it.
+01:11:50.800 You're like, "Oh, I did something. Like, I changed the setting. I think that was the right setting, but I I'm actually
+01:11:56.080 not sure. Like, did I actually, you know, I'm on a website. Like, I loaded it. I'm looking at the website, but was
+01:12:02.800 it anonymous? Like, I'm not exactly sure. Maybe maybe my IP address was leaked, right?" Like, I I don't know,
+01:12:08.640 right? So, you should be aware that you actually were successful in completing the task.
+01:12:15.280 Okay. The next two are about errors. Uh, so basically, you shouldn't make mistakes or errors. And we kind of
+01:12:21.199 categorize errors into two levels. So there's errors that you can recover from. So like I made an error, but I
+01:12:28.320 somehow figure out that it was an error. I'll just go back. I'll fix it. And now I'll keep going forward. So it's still a
+01:12:34.239 problem. You shouldn't make the error in the first place, but it's a non-critical error because you can at least recover
+01:12:39.600 from it. And then there's some errors like say I think I'm browsing anonymously. I go to the website, but it
+01:12:46.000 turns out I wasn't anonymous. I can't undo that, right? Like my I went there,
+01:12:51.199 my IP address that the the server now knows my IP address. Okay, so I could go back and revisit anonymously, but I
+01:12:57.600 can't undo the fact that I gave my IP address to the server. Okay, so we call that a critical error. It's basically an
+01:13:03.600 error that you can't recover from. You really, really don't want critical errors in your software. Okay, you don't want users to make critical errors.
+01:13:12.800 Then in terms of the interface itself, what does the software look like? Is it friendly? Um, uh, what about the
+01:13:19.760 language that's used? So, a lot of times websites or software will use technical language, right? Like they'll say, oh,
+01:13:26.239 you know, you have to like set your socks proxy to like go to this server over this port. It's like a normal user
+01:13:32.400 is not going to know that, right? What that means. Okay. So, what about the the language that's used? And what about the
+01:13:39.199 actual interface itself? you know, if there's problems like there isn't a button for what you want, then you would
+01:13:44.800 say that that's a a G7 issue. Okay. And then the last thing is it sort of
+01:13:50.640 relates to G3, but you should kind of know the status of the application at all times. So like if it's on, I should
+01:13:57.120 know that it's on. If it's off, I should know that it's off. If I'm anonymous now, I should know that it's anonymous. Okay? So I should be able to know like
+01:14:03.760 kind of where I'm at in terms of its status uh at all times. Okay? So these
+01:14:09.679 are the guidelines that we'll use. We'll keep bouncing back and forth between them. Okay. And now what we do is we go
+01:14:16.480 back to the core task and we just start doing the core tasks. But as we do it, we think about we put ourselves in the
+01:14:22.560 shoes of the target user for tour. Okay. Who's the target user for tour?
+01:14:29.199 Are like is tour used by CIS admins that know a lot about networking and know lot about computers? Is it for everyday
+01:14:35.679 people? Who who's the sort of target user for tour? What do you think?
+01:14:42.800 So, it is software that's meant for everybody. Okay. It's meant for a whistleblower that's a reporter that
+01:14:48.000 doesn't know anything about computers. Okay. So, what tour wants is they want everyone to be able to use it. Okay. So,
+01:14:54.880 when I do the usability of tour, I need to put in the shoes of an everyday user. Okay. So, I may know things because you
+01:15:02.320 know I have computer engineering degree, right? but a normal user isn't going to know it. Okay. So, if there's something
+01:15:08.400 that I think will trip up a normal user, I need to report it. Okay. Then what is a cognitive walkthrough like kind of
+01:15:14.320 look like? What it looks like is basically you just say in words like, okay, I I started doing core task one.
+01:15:21.199 The first thing I thought to do was this and then this is what I saw and based on what I saw, I thought it was pretty good
+01:15:27.840 on all the usability things. I don't really have anything to report. But then I did this and I think there's a problem here because it uses some jargon that I
+01:15:34.800 don't think the user would understand. So that's like a violation of G7, right? And then you just go through. So it it
+01:15:40.560 the cognitive walkthrough is a written report. It just walks through the process of doing the task. And in every
+01:15:46.159 step it basically you don't have to say you don't have to talk about G1 to 8 at every task. Okay? If you don't say
+01:15:53.120 anything about them, I'm going to assume that it's good. Okay? So you only raise
+01:15:58.719 one of the guidelines when there's a problem. Or you can also do the opposite. If you think it's really good
+01:16:04.159 on something, you could also report that. You could say, "Wow, they spent a lot of time like making this easy to understand for everyday users. It's
+01:16:10.960 really great on G G6, which talks about like the language that's used." Okay? So
+01:16:16.159 in your report, you you can report on really good usability things. Uh but you can also but the main objective here is
+01:16:22.560 to report on any issues that you find. Okay? So an issue that you find should be reported at the time that you find it
+01:16:28.880 in the process of doing the core task and which of these guidelines it might
+01:16:34.080 violate more than one but which guidelines it violates. Okay, does that make sense?
+01:16:40.640 So, uh, just to show you the paper, this like 20-year-old paper,
+01:16:48.080 I'll just kind of like scroll to the middle. So, you can just sort of see like, you know, it talks about like
+01:16:54.159 there's a green onion uh that that's like a visual thing. And because it's green, it kind of follows like a traffic
+01:17:01.040 like colors, you know, so people know that like green means go, yellow means caution, red means stop. So, that's good
+01:17:07.040 on G3 or G8. it's, you know, users are going to be comfortable with that. So, it's good on G8 and, you know, or
+01:17:14.480 whatever. But then there's this other problem and this problem, you know, is with G3 or it makes there's an error
+01:17:21.040 that gets made. It's not dangerous, so it's not G5, but it does, you know, it it blocks the users. Not all users are
+01:17:27.040 going to be able to to um, you know, get past this error. And so, that violates
+01:17:32.159 G4. Okay. So, that's sort of what your report looks like. It's just sort of walking through the interface. You can
+01:17:37.280 include screenshots. Sometimes it's easier to like show uh what what you're looking at. Um and on the assignment,
+01:17:44.159 I'll talk about that at the end. There's some requirements. I don't want like tons and tons of screenshots, but uh you can use a couple uh if if you want if it
+01:17:51.840 really is easier to show it rather than to explain it.
+01:17:57.600 Okay. So, I'm just going to do it verbally. So, I'll I'll talk about the kinds of things that I would write down as we're doing this process. uh but I'm
+01:18:05.280 not going to write anything uh in terms of of the usability of it. Okay, is everyone good with what we're
+01:18:11.520 doing? Okay, so let's get started. So what do we do first?
+01:18:18.239 Okay, we want to download tour. Good. Okay, how do I download tour?
+01:18:27.120 Shout it out loud. Where do I download tour from?
+01:18:34.640 Okay. Where's the tour website? Open the browser. tour.com.
+01:18:42.480 Actually, shouldn't type in random URLs. I'm not responsible for anything that comes. Is this tour's website?
+01:18:47.840 No. Okay. No. So, it's not tour.com. That's fine. So, how do I how do I get tour?
+01:18:54.800 Sorry. Tour.org. Okay. So, we can just keep trying things. Again, I'm not
+01:19:01.440 responsible because I have no idea what's gonna show up here, but Torah Christensen, that's fine.
+01:19:07.600 Okay. Okay. So, search where. Okay. So, I can type it in here, which
+01:19:14.640 will redirect to Google. Okay. So, it's it sounds stupid, but you really have to break steps down. Okay. So, you have to
+01:19:20.800 talk about every little step. Okay. So, you can't just assume the user is going to the tour website. They have to find
+01:19:26.320 the tour website. How do they find it? Okay. So, that's the lesson there. So, we're going to break everything down.
+01:19:31.679 Now, I am going to I'm not going to assume a user is like a complete like I've never used the internet before. I
+01:19:37.040 don't know what a computer is. Okay. So, again, you have to like you need to tell the person in the cognitive walkthrough
+01:19:42.480 who the user is. So, I'm going to assume it's someone that uses the internet. They know how to use a search engine.
+01:19:47.920 They know how to install an application, you know, that like they have that like basic level, but they don't have like a
+01:19:54.000 degree in networking or cryptography or something like that. Okay. So that's the kind of user that that I'm targeting for
+01:20:00.400 this itself. And it's also okay by the way to fork where you might say here's a point where I think some users are going
+01:20:07.760 to have trouble with this and some users won't. Okay, that will happen a lot where you might say there might be a
+01:20:13.760 problem with users who really don't know a lot. They might not be able to get past this step, but then users who know a bit will be able to get past it no
+01:20:20.719 problem. Okay, so you don't have to maintain a consistent profile as you go through the walkthrough. you can just
+01:20:26.080 say that, you know, this is a point where some users aren't going to figure out the right thing to do and other users are are going to be able to figure
+01:20:31.679 it out. Okay, so I'm going to type in tour. I can put in download.
+01:20:39.679 I can spell download correct. Okay, so the first hit here is download to browser. That looks like we wanted what
+01:20:45.920 we want to do, right? Anyone disagree with it? Okay. Is there any case where the top
+01:20:52.960 result here wouldn't be actual tour browser itself?
+01:20:58.239 An ad. An ad. Okay. So, that's one thing where you might report that. You might say, okay, users, they might just assume that
+01:21:05.440 the first link is to tour. Um, but you know, someone maybe took out adwords.
+01:21:10.960 And this actually happened. It happened a lot where people would target specifically things like tour. they would take out ads and then there would
+01:21:17.199 be some like malware filled version of tour that you would download instead. Google said not anymore and so Google
+01:21:23.920 there are certain like keywords that you're not allowed to attach uh adwords to and so tour is one of them uh for
+01:21:30.800 that reason but that's just because tour is special. They have sort of special status and then uh Google's also like
+01:21:38.239 they don't like try and trick users as much as they used to with ads. like they used to put it in the top and it was
+01:21:43.280 like kind of subtle like to tell that it was an ad as opposed to a link. Now it's usually more clearly marked as an ad and
+01:21:48.880 and things like that. But that's one way that you could get tricked. Okay, so I'm going to click on this.
+01:22:00.239 Okay, so here it says download browser. So that's pretty clear. Protect yourself
+01:22:05.280 against tracking, surveillance, and censorship. That's pretty clear. I have download for Windows. I have download
+01:22:11.679 for Mac, download for Linux, download for Android. I'm going to assume my user
+01:22:16.719 knows that they're on a Mac and so they're going to want to download the Mac version of it. You can report that if you think that that's confusing in
+01:22:22.800 any way. Uh it's pretty clear that I'm going to click on this. So, I'm just going to go ahead and click on it. And
+01:22:29.199 uh the file starts downloading. It's going to take a while, but I uh I actually prepared this time and and
+01:22:35.360 pre-downloaded it. So, I'm going to not download it a second time. Um, oh yeah,
+01:22:40.960 and then it also says success here. So that's good. You're equipped to browse freely. Tour is the strongest tool for
+01:22:46.960 privacy and freedom. It's free open software maintained by the tour projects and volunteers worldwide. Blah blah blah
+01:22:52.639 blah. Okay. Now before we go and install tour Yeah.
+01:23:01.520 ass.
+01:23:12.400 Yep. Okay. Good. So, so if you're not clear like some users might do this, some users might, how do you what do you do in the report and how do you assume
+01:23:18.960 it? So, there's two answers to the question. The first is that a lot of it's going to depend on like the context
+01:23:24.719 in which you're doing the report. like you're not just going to do them for fun. Like you're writing them because like somebody like your boss asks you to
+01:23:31.440 do it or whatever. So then you're going to take that into account and say, "Well, what do they want to know?" Right? So you're you're going to be
+01:23:37.840 sensitive to like whoever is asking for it. In assignment two, I'm asking you for it, it's part of an assignment. So
+01:23:44.159 if you think it's like too dumb to put in an assignment, then then you won't. So you'll sort of gauge based on that.
+01:23:50.320 So that's the first question. The second thing is though there are still even with that in place there are still other
+01:23:56.000 things where you might think users do A and some users do B. In that case you want to work that into the report
+01:24:01.440 itself. So you want the report to be complete. So anything you can think of that might trip up users you're going to
+01:24:08.320 at least like document it. Okay. Now someone who reads the report is going to decide do we really want to change the
+01:24:15.120 website because of that. Is it significant? Is it actionable? That's up to them right? But you at least
+01:24:21.679 documented it and then maybe like five years down the line there's actually a problem with that then you can say well
+01:24:27.040 you know I this was documented you know you decide not to make it actionable that's fine type of thing. Does that
+01:24:32.320 make sense? Yeah. Yeah. So, what you're doing is you're raising every possible issue that's like that's there's a minimum bar of sensibility, but like
+01:24:39.040 anything that's sort of a sensible issue, you want to just document it anyways, but you don't necessarily and
+01:24:44.719 sometimes the person doing it might say which is actionable and which isn't or they might have like a kind of table
+01:24:50.400 where they're like, "These are the top 10 most actionable things that you should do." But for the assignment, you
+01:24:55.440 don't have to do that. You just have to to document it. So, okay. All right. Now, before we install it, is there any
+01:25:01.840 other possible way that you think a normal user might try and get tour other than going to Google, Googling for tour,
+01:25:08.159 and following the links? Asking someone.
+01:25:14.239 Okay. So, they might ask someone, what would you ask?
+01:25:19.280 Yeah. Yeah. But what like uh so I can think of two things. One might be like, what's so I could download it? Or it
+01:25:24.719 could be, can you give me the file? Right. So those are two things that that could happen. Is there a danger of just
+01:25:30.960 getting a random binary from your friend? Yes, obviously. Yeah. So I mean that's that's something else. Okay. What if you're
+01:25:38.000 like a an expert user? Okay. Is there any other way that you install things other than just going to
+01:25:43.840 the website and downloading it? So if you're on Linux or something like
+01:25:50.239 that, you might use AppGit. Uh if you're on uh Apple, you might use Brew or
+01:25:55.280 something like that. So you might do some sort of command line thing, right? It's open source, you get compile as well.
+01:26:00.560 Yeah, if it's open source, you can get the source, you can compile it. It is okay. So that's another thing. Most the novice user isn't going to do that. But
+01:26:07.360 that's something that you could mention anyways. Then you could go and see if that process is as easy to use. Uh but
+01:26:13.120 then you've you should change your configuration of user uh to to like a more expert user. Okay. What about
+01:26:20.159 someone who like knows even less about computers than an expert user? less
+01:26:25.280 about anyone in this room. Okay. Is there anything else that's targeted at them to in make you know
+01:26:32.639 installing apps easy? The Windows store.
+01:26:38.480 Exactly. Yeah. Okay. So, there is this app store as well. Right. Now, we probably tend not to use it because
+01:26:44.320 we're comfortable going to the website and downloading things, but there's people who like don't use the web. They
+01:26:49.679 use the app store and so they could also try and install it through the app store. Okay, so this is where in a
+01:26:55.920 report you could say, okay, some users are going to go to the website. Here's what that process looks like. There's no
+01:27:02.080 real usability catches, nothing like major to report there. Other users might try the app store, so I'm going to try
+01:27:07.920 that too. Okay, so your job as the evaluator is to try all the possible paths and report any usability issues on
+01:27:14.560 any possible path as well. Again, within reason. Okay, so the app store is is I
+01:27:20.400 think it's relevant enough especially for novice users that let's try that as well. So we're going to try and um
+01:27:26.639 install it through the app store in addition to installing it the way that we did. Okay, so now I'm at the app
+01:27:33.120 store. So how do I get tour through the app store? Okay, so I'm going to there's a search
+01:27:38.719 button. I'm going to put in tour. Okay, so here it is. The first link tour
+01:27:44.080 browser plusVPN plus ad blocker three out of 2.5 out of five stars. Uh,
+01:27:52.239 okay. So, what do I do? Inapp purchases.
+01:27:59.040 So, I would click get and it would download. Is this a good thing to do?
+01:28:09.280 First off, there there are there is uh there's other things here too, like there's tour connect. Which one's the
+01:28:15.520 real tour? Tour browser plusVPN plus ad blocker. Tour connect onion browser.
+01:28:23.840 It oxy. So, which was the tour project one?
+01:28:31.280 Yeah. Okay. It's I know it's small. I'll click on this. It says Brick Dust Technologies LLC. Does that sound like
+01:28:37.199 the tour project? Now it actually it just changed. Now it's onion private browser and orbot
+01:28:45.600 horrible ads. No multiple windows. Okay. So the answer here is that none of
+01:28:50.960 these are tour. Okay. So tour themselves do not distribute through the app store. Okay. Is it possible that a user might
+01:28:58.400 say that looks like the tour logo. It's called tour. It's in the app store. It seems to be doing what tour is. I'm
+01:29:04.960 going to get the malware version of tour. Install it. Yeah, it's absolutely possible. Okay, so that's something you can put in your
+01:29:11.199 report. Can the tour project do anything about this? Not really. I mean, they could put the real tour in and then hope
+01:29:17.440 that it's the top result, but they might have ideological differences with Apple, uh, and they might not want to put it in
+01:29:23.440 the app store cuz putting stuff in the app store requires a bunch of, you know, developer certificates from Apple and
+01:29:29.120 things like that. And so maybe there's nothing they can do about it, but you should at least report it. It's your job in a usability report again to report
+01:29:35.920 everything, not just the things that are actionable uh by the people making the software itself. Sound good? Okay.
+01:29:46.719 All right. So, let's go back to installing the real tour.
+01:29:54.480 All right. So, I I already downloaded the file and so I double clicked it. This is what I get. What do I do?
+01:30:02.719 Do I double click on this? I could double click on this, but it wouldn't do what I want to do. Okay, so
+01:30:08.880 I'm going to drag it. Why am I doing this dragging thing?
+01:30:14.480 Because it's a Mac, and that's how we install programs on Macs. Okay, so if you use Windows or something like that, it probably looks really weird. You're
+01:30:20.480 used to double clicking and answering like a thousand questions about things. Uh, but uh sometimes Apple stuff comes
+01:30:26.239 that way, but a lot of times it comes that way where you just drag it in. Now it's in the application. If I double
+01:30:32.080 click on this, it will open, but it's going to open up like a an image in this like virtual disc kind of thing. But
+01:30:38.239 anyways, all that is like stuff I wouldn't necessarily put in a report because it's completely out of tour's
+01:30:43.840 control. Like it has nothing to do with tour itself. It's just how Apple themselves choose to do things.
+01:30:52.639 Okay. All right. So now I can go find tour. I'm just going to do it like this
+01:30:58.639 and I'm going to open it. Okay, the first thing I get is a
+01:31:04.480 warning. Tour browser is an app downloaded from the internet. Are you sure you want to open it? Why why am I
+01:31:10.080 seeing this warning? The app store. Okay, so it's outside the app store. Who's showing me this warning?
+01:31:16.320 Apple. So, this is an Apple specific warning. Uh, again, it's it's just any any file that you download not through
+01:31:22.880 the App Store, you're going to get this warning, right? Most users who use a Mac have seen this warning before. It used
+01:31:28.480 to be harder to evade, like you couldn't actually just open it. You'd have to like right click on the file and click open instead of double clicking on it.
+01:31:35.040 Uh, but anyways, now you can just open it. Uh, there's some fine print here, but it doesn't really matter. Is there
+01:31:40.719 anything that Apple or sorry that tour could do so that users wouldn't have to look at this warning?
+01:31:46.800 So, they could put it in the app store so then they wouldn't have to. And they could also as part it sort of goes
+01:31:52.880 handinhand with going in the app store is they could get a certificate from Apple and then they could sign the
+01:31:58.159 software with that certificate. Then Apple would know who they are and then it wouldn't warn the user even if they
+01:32:03.360 didn't get through the app store as well. Okay. So the tour project if they want to get rid of this warning they could choose to uh but it would involve
+01:32:10.960 like registering with Apple development and getting a certificate.
+01:32:16.800 Okay. So anyways, if you think that it's pretty clear like what the user's next step is, they want to open it. What do I
+01:32:24.320 do? I click on the button, I open it. After I click on it, it's opening, right? So that's sort of, you know,
+01:32:32.159 that's uh that's sort of uh apparent. Okay.
+01:32:38.000 All right. So now what I looking at here is tour. Uh so tour is a web browser.
+01:32:44.239 Okay. So it's not software that sits in the background. It used to be like software that would sit up in your taskbar. It would kind of intercept
+01:32:50.080 traffic. But now it's just a browser window itself. Okay. And so my goal, my
+01:32:55.760 core task is well, first off, I want to like sort of install and configure it. I'm looking at it now. So I might
+01:33:01.440 decide, okay, that's over. That core task is now done. It's installed. It's configured. It's sitting there. It's
+01:33:07.600 happy. Okay. My next core task is I want to go to a website. I want to go to Concordia and hide my IP address. Okay.
+01:33:14.400 So I'm looking at this. What do I do? Okay, so let's first off, let's just
+01:33:20.639 read the dialogue itself. So it says connect to tour. Tour browser routes your traffic over the tour network run
+01:33:26.639 by thousands of volunteers around the world. Always connect automatically. I have configure connection. I have
+01:33:32.560 connect. What do I What do you think is the button that I need to press on? Connect.
+01:33:37.920 Is connect. Okay, so that's fine. So it's probably pretty obvious. What does connect mean? attempt the connection to
+01:33:45.120 the tour network. Okay, so I need to connect to the tour network. Yeah. Does the normal user know that?
+01:33:52.320 No, not necessarily. They just think I open up the browser and I go to Concordia, right? What if we try and do that? What
+01:33:58.960 if a user is like, I don't know what I'm connecting to, so I'm just going to go to Concordia. Is it possible that a user
+01:34:05.520 might try and do this? Yes. Absolutely. Yes. Right. Okay. Should what should happen if if I go here?
+01:34:13.600 You can access the server. Okay. So, I should be able to access the server. Will it know my IP address?
+01:34:20.320 It will, right? Okay. Is that a dangerous error? Yes. Yeah, that is a dangerous error because
+01:34:26.560 now my IP address is there. Okay. Now, let's see what actually happens. Okay.
+01:34:31.840 It doesn't go anywhere. So, tour anticipated that users would make this dangerous error and they stopped them.
+01:34:39.440 Okay. they just bounce them back and you can try and type in URLs. It will never connect any website until you connect to
+01:34:44.960 tour itself. Okay. Now, you might still say users don't know like they don't have a mental model of what tour is.
+01:34:51.360 They just know it's something that hides their IP address. They don't know it's a network that you have to connect to. You all know that because we just spent an
+01:34:57.360 hour talking about it, right? So, here the dialogue is meant to to to try and
+01:35:03.600 um try and settle that issue for users. Okay. So first off it says connect to
+01:35:09.040 tour. So it's putting that mental model for users that you have to connect to tour kind of like first, right? And then
+01:35:15.840 it says the tour browser routes your internet traffic over the tour network. So I'm connecting to the tour network
+01:35:22.080 and it's going to route my traffic for you. Okay. So what the what the tour project's doing is they're trying to
+01:35:27.280 guide the user. They're trying to explain. They're not like I'm going to sit back for five minutes and I'm going
+01:35:32.880 to tell you all about tour and how it works. Okay? They're just like the user needs to connect to tour. I'm gonna tell
+01:35:38.560 them enough to know so that they know that they have to connect and that's kind of like the next step. Okay, so
+01:35:44.639 this is actually an example of really good usability. Okay, because it's on G2,
+01:35:51.120 G1 and G2, it's G1 especially, it's making the user aware of the step that
+01:35:57.040 they have to do. Okay, it's a non-conventional step. Users aren't going to know automatically they have to connect to a network to use tour. And so
+01:36:04.639 the software is making that apparent to the user. It's doing it in a friendly way. It's not talking about socks
+01:36:11.760 proxies and IP addresses and things like that. Right? The language is pretty easy to understand. Right? So if I was
+01:36:19.120 writing the report, I would say, "Wow, it's this is really really good on G1." You know, the button is big and purple.
+01:36:26.159 It's good on G2. I know what I need to click even if I'm not really paying attention. And you know, it's really
+01:36:31.280 good on G6 as well. uh because I think they did a good job of trying to explain it in a simple way uh without using a
+01:36:38.239 lot of technical language kind of thing. Okay, the other thing I really really like about this what I'm looking at
+01:36:44.159 right here is actually in the top right. So in the top right it says not connected, right? So remember G8 says
+01:36:51.920 user should be aware of the application status at all times. If I look at this screen, is there any way I get confused
+01:36:57.199 and think oh maybe it's already connected? Pretty much no, right? A, it says explicitly it's not connected and
+01:37:03.920 here it's telling me to connect, right? So like there's no confusion that at this point I'm not connected kind of
+01:37:10.320 thing. Okay, so this is also really really good in terms of G8. Okay, so that's something else I would put in a
+01:37:16.880 report. Okay, now we're ready to connect, right?
+01:37:22.480 So we'll click the purple button. Okay, so now it says uh establishing a
+01:37:29.679 connection. Tour browser routes your traffic over the tour network run by thousands of volunteers across the world. So that's sort of the same
+01:37:35.520 language as before. Uh here it's switched from not connected to
+01:37:40.560 connecting. Yeah. And uh here it also says establishing connection. So what's
+01:37:45.679 the status of the program right now? Running. Running. Are we connected to tour?
+01:37:51.280 No. Okay. We're not connected to tour. Uh it's running. Uh so it's it's trying to
+01:37:57.040 establish the connection. We're not connected but we have done the action to connect. Okay. Now the question is
+01:38:04.239 what's the next action? So I know the next action. The next action is I want to get connected. I'm connecting now. I
+01:38:09.920 want to be connected. So what do I do to get connected? Wait.
+01:38:15.199 Okay. Why do you think wait?
+01:38:21.520 Okay. So we can try that. So I can again put in the Concordia.
+01:38:30.960 Okay. So it's just hanging. Uh the thing is there here though it does say establishing a connection. So it's
+01:38:36.480 reinforcing that idea that I need to connect. Now you said something. What did you say? You said we have to wait. I
+01:38:43.280 asked you why there is a loading bar. Okay. Where where's the loading bar?
+01:38:48.880 Top left. This thing here. Yeah. Okay. So uh so it suggested that this is
+01:38:54.320 a loading what's a loading bar like making the establishment to the network. Okay. So what what will happen when it's
+01:39:00.800 connected? It's going to work. Oh, it's going to go across. Okay. So we've all seen these loading bars, right? They go across. How do you know
+01:39:06.639 this is a loading bar? It appeared when connected. Okay. So you noticed when I clicked the
+01:39:11.840 button, it wasn't there and then it quickly appeared. What if I didn't notice that? Okay. Like I was looking I
+01:39:17.920 was looking over here and uh or I was looking away. Someone press the button. I just sit down at the computer. I look
+01:39:23.440 at this. Is that obvious that that's a loading bar? It's basic.
+01:39:31.199 Okay. Do you use Firefox? Yeah. Okay. Anyone not use Firefox?
+01:39:36.880 I use a lot of Yeah. Yeah. Okay. Okay. Is there anyone here that doesn't use Firefox on a
+01:39:41.920 regular basis? Okay. Would you know for a fact that this is a low bar if you just sat down
+01:39:47.440 and looked at this website? I would say no. Like it could just be
+01:39:52.480 graphical design, right? Like it's just a pretty thing that's on the website. Like that to me like isn't obviously a
+01:39:58.239 loading bar, right? It would there be a way to make it look more like a loading bar. Like it could say loading. It could
+01:40:05.520 say 5%, you know, and have like a bar or something like that, then it would look like a loading bar. Okay. So, this looks
+01:40:12.480 really nice. It's a lot cooler looking than a a standard lo loading bar. But from a usability perspective, if I get
+01:40:18.960 stuck here, I don't actually know that it's a loading bar, I would say. Okay. So, that's something I would report on.
+01:40:25.760 So, I would file that under G8. I like I'm not sure. I sort of Well,
+01:40:31.679 I know it's not connected, but I don't know that it's sort of like halfway through connecting. And uh the interface
+01:40:37.040 there's a problem under G7, which is it's trying to show me a loading bar, but I don't necessarily know that that's a loading bar. Okay. There's
+01:40:43.679 circumstances under which I wouldn't know that. I'm not a Firefox user. I'm not expecting a loading bar to look like
+01:40:48.719 that. And I missed it when it very quickly went to 5% from 0%. Which happened in an instant. Okay. All right.
+01:40:57.840 Now, let's go back to the next task. So, so the current status is uh I'm going to keep this actually not full screen so
+01:41:04.000 you can see the full interface. So, it's still connecting. Okay. I'm waiting because of that progress bar. Okay. Why
+01:41:10.400 is it taking so long? Tour slow. I warned you that tour is slow, right? How
+01:41:15.679 long is it going to take to connect, do you think?
+01:41:21.840 Half an hour. Who thinks faster or slower?
+01:41:26.880 What's normal for tour? How long does it normally take to connect? Five minutes max.
+01:41:32.719 Five minutes max. Okay. So, we're guessing does a does a user know how
+01:41:37.760 long it should take? They don't really have a gauge. Okay. And so what I would
+01:41:43.199 like for this to do is eventually time out if it's going to have a problem connecting. Okay. And so voila, you see
+01:41:51.360 uh the screen has just changed. Okay. And it says the tour browser could not connect to tour. Okay. So what was
+01:41:58.480 happening there was not the case that it was taking to a long time. I warned you
+01:42:03.600 that tour is slow. It is not that slow. It doesn't take 5 minutes to connect to tour, but you wouldn't know that, right?
+01:42:10.880 And so we just sat here and we waited because we didn't know any better. We didn't know it was weird that it was taking so long. We just thought that
+01:42:16.880 that's what tour was. Okay. So that might be a problem for some users. Some users might give up. They might think
+01:42:22.400 it's not working. Um what I would suggest here is that this it should have timed out a little bit faster. Like we
+01:42:29.199 waited a pretty long time, right? I don't know that users are necessarily going to wait that long. Uh I think it
+01:42:34.639 should have timed out faster, but it did at least time out. It did give you a dialogue. And so now we're going to look
+01:42:41.040 at this and we're going to see what we need to do next. Okay. So what do I want to do
+01:42:48.320 next? Okay. So I still want to connect. I want to connect to it. Okay. Am I not
+01:42:55.280 connected? I'm not connected. Here it even says potentially blocked. Okay. So I have to
+01:43:02.639 do something else. What's the something else that I have to do? Well, I'm going to read it and hopefully it's going to
+01:43:08.560 tell me what that something else is to do because I I don't know anything about tour. Okay, so I'm going to read it. It says the tour browser could not connect
+01:43:15.440 to tour. Uh if tour is blocked in your location, trying a bridge may help.
+01:43:20.719 What's a bridge? Okay. Okay. So, it sounds like something
+01:43:27.280 on a path. Does it Does a user know what a bridge is? Okay. Okay. So, we're guessing You're
+01:43:33.440 guessing because we spent an hour talking about tour. So, it's going to be like some node that gets you to the first node, right? But if you don't know
+01:43:40.239 anything about tour, you don't even know that you didn't know there was a network until it tried to start connecting, you're not going to know what a bridge
+01:43:45.600 is. Okay? So, this could be better, right? It could say you could try they
+01:43:51.440 could use a different word that's not jargon or they could define what a bridge is, right? So, that's something I
+01:43:57.520 would report and just say it's this is like pretty readable, but like people they're not going to know what a bridge is. Uh connection assist can help choose
+01:44:04.960 one for you using your location or you can configure your connection manually instead. Connecting to tour relay failed
+01:44:12.000 timeout. So this is kind of jargony but it's also you know it could display all
+01:44:17.280 this like log stuff right away which it chooses not to do. Okay. So this is
+01:44:22.480 doing pretty good in terms of being usable but you know it it could be a little bit better I think you know
+01:44:28.480 specifying what a bridge is and how it helps and things like that. Okay. Now I am happy about uh I know the status
+01:44:35.600 potentially blocked. So that's great. And I do know what the next action is, right? The next action is I can't
+01:44:42.080 connect. I'm going to try a bridge. There's a button here that says try a bridge. I don't know what a bridge is, but I know that I have to click that
+01:44:48.400 button. Okay. So I'm probably going to make the right decision anyways, even if
+01:44:53.600 I don't really know what's going on. And so it's doing good in that terms. It's trying to bring the user that doesn't
+01:44:59.119 have the right mental model to to to do the right action. Okay. Now, what is going on by the way? So, you guys are
+01:45:06.239 experts in tour. Why is this not working? So, say it louder.
+01:45:13.199 Uh, okay. But why? Security reason. Security of who?
+01:45:21.520 Maybe the university has this. Okay. So, that's exactly what's happening. The reason this is not
+01:45:27.440 working is because Concordia blocks tour. Okay, so tour doesn't allow us to use it. Uh, and so Concordia is seeing
+01:45:35.280 that we're trying to remember the first thing I have to do is get that tour to directory. Then I know all the nodes and I can try and connect to to tour. And so
+01:45:42.320 it's blocking it. I do have an encrypted channel to the directory. Okay, but it
+01:45:47.520 just knows the IP address of the directory. It says, okay, that's to traffic. Even though it's encrypted, I
+01:45:52.560 know the IP address of where that's going. I know it's tour. I'm going to block it anyways. Um, so it's it's being
+01:45:59.440 blocked uh by Concordia itself. Okay. Now, can we use tour from Concordia
+01:46:05.440 then? Yes. Yes. Okay. Why why do we think that? Because it works. Okay. Because it works, but it's not
+01:46:11.840 working yet. Can we bridge? Okay. So, we can use this bridge thing. So, hopefully that's going to work for
+01:46:18.000 us. Okay. The reason I think tour will so work from Concordia is remember one of its purposes is if you're in a
+01:46:24.480 country that blocks certain websites, you're supposed to use it. Do you think those countries block tour?
+01:46:30.560 Of course. Right. If you're going to block a whole bunch of websites, you're also going to block tour. Right. So the whole reason this bridge thing exists is
+01:46:38.400 to get around censorship, network level censorship. Okay. So right now Concordia
+01:46:43.679 is like the great firewall of Concordia. Okay. And it's blocking our access to it. And so sitting here at Concordia on
+01:46:50.239 their network is not that different than being in a country that doesn't let you that censors the internet. Okay. If tour
+01:46:56.239 works in those countries, which is its use case, then we should be able to get it to work here. Okay. So, what what
+01:47:02.480 would you do next? Okay. So, we're going to click the button and we're going to do this bridge thing. There is one other thing that I
+01:47:09.119 could do, although I I don't know if it would actually work here, is sometimes in past years, what I've done is I've tethered through my phone. Uh, and then
+01:47:15.920 I then my phone doesn't block it and so then I can get it going. Uh, but what we're going to do is we're going to
+01:47:21.360 actually try and get it going on Concordia's network. Also, cell reception down here because we're like in the basement of Valberg doesn't work
+01:47:27.600 that well. So, we're going to see if we can evade it. Okay. So, I'm going to click try to bridge.
+01:47:41.280 Okay. So, again, we're kind of stuck hanging. We still have the same usability problem. I don't really know
+01:47:46.400 like is this normal like when when the bridge works, does is it like a 3-second thing? Is it a five minute thing? You
+01:47:53.440 know, what like does how long does it take? So, one thing I'll tell you is that tour should connect within sec a second. Okay. So, if you're hanging more
+01:48:00.560 than a second, it's not working for whatever reason. Okay. Why can't I access this bridge? Again, you don't know what bridges are, but you sort of
+01:48:06.480 have a guess as to what they are. Why do you think I can't use this bridging technology?
+01:48:12.960 Yeah. So, Concordia is also blocking the bridges. Okay. I have to get a bridge from somewhere, right? So, I need to ask
+01:48:19.199 like a directory of bridges. And so, Concordia knows enough to block the directory of tour nodes. It also knows
+01:48:25.600 knows enough to block the directory of bridge nodes as well. Okay. So, it's not going to get a bridge. It's eventually
+01:48:31.520 going to time out. I don't I don't want to wait make you wait five minutes to see that that happen. So, I'm just going to hit cancel. Okay. Um
+01:48:39.520 can configure it and there is one that works. Okay. Okay. Yeah, we'll get there. Okay.
+01:48:46.000 There was an option before. I can't really get back to it. I think if I waited out the wait out thing, it would have an error message and it would say,
+01:48:52.960 "Okay, do you want to manually configure a bridge?" So, then I would click on it. Now, I think you're going to start
+01:48:58.000 losing normal users, unfortunately. So, that's something you could report, but we're going to we're going to try and
+01:49:04.159 see if we can get it. So, if I um if I click that button that existed before would exist again, it's going to take me
+01:49:10.320 to this. It's going to take me into the settings. It's going to take me into connection and then it's going to take
+01:49:16.639 me to this dialogue called bridges. Okay. Now, this dialogue is pretty good. I would have liked to see this language
+01:49:23.040 earlier when it first introduced the concept of a bridge, but it just says bridges help you securely access the
+01:49:28.800 tour network in places where tour is blocked. Okay, tour is blocked in Concordia. Okay, so this bridge is the
+01:49:35.360 thing that's going to help me do it. Okay, uh depending on where you are, one bridge might work better than another.
+01:49:41.760 So that's fine. Uh I can say where I am. So I can say Canada. I can click choose
+01:49:48.480 a bridge for me. And this is actually the same thing as clicking this. It already was defaulting to Canada and
+01:49:53.920 doing a bridge. I I'm not going to do it because again, it's just going to hang for five minutes and nothing's going to
+01:49:59.119 happen. Okay. All right. So, I can't get a bridge because Concordia is also blocking the bridges. Okay. So, how do
+01:50:05.600 you get a bridge? So, say again. Location. Change the location.
+01:50:11.520 I can change the location, but then it's going to just like I'll try this.
+01:50:19.119 It's just going to try and get a server in China instead of Canada, but Conqueror is still going to block it. Yeah.
+01:50:26.000 Oh, maybe it maybe it goes through.
+01:50:33.840 Okay. So, option A is I could I could fiddle around with choosing bridges and maybe maybe I'll find one that works. It
+01:50:41.040 did tell me that sometimes bridges work and sometimes they don't.
+01:50:46.080 Yeah, I'm not sure that this is going to work, although it seemed to make a bit of progress. Okay, what what's another way that I
+01:50:52.480 could get a bridge? So, let's say I'm in China, for example.
+01:50:59.360 This China is an example of a country that censors the internet. Uh, how do I get a bridge if I'm in
+01:51:06.080 China? So, this is Tor's idea. I don't expect you to know this. I'm just sort of opening the conversation. So Tor's idea
+01:51:12.480 is that actually you might do it personto person. So you might know journalists there or dissident and
+01:51:17.520 things like that. And so what tour people will do is they'll go in, they'll have a set of bridges. They're not going to put it online in an online directory.
+01:51:24.320 They're just going to like give them to you. And a bridge looks like a string. Like it's literally like a it kind of
+01:51:30.480 looks like a weird random string, but if you know that string, you can copy paste it into tour. And if you copy and paste
+01:51:36.719 it into tour, then then it will work as long as the government hasn't found out about that particular bridge. Okay, so
+01:51:43.040 that's one way that bridges are going to work. Okay, now I could try and call up someone, you know, and ask them for a
+01:51:49.280 bridge, right? So that might be one way that we could get online. We don't have time for that. Okay, the second way we
+01:51:56.159 can do it is we can try and offcate our traffic. What does offuscation means? It
+01:52:01.760 means that Concordia somehow they know enough because I'm just sending a simple request to something that they identify
+01:52:08.400 as an IP address belonging to the tour project, right? They know that that you
+01:52:14.159 know just based on the destination of that IP address, they know that uh I'm asking for something from tour and
+01:52:20.000 they're just blocking it. Okay, there's other things I could do instead. What if I opened up a cloud account and I had
+01:52:27.760 the cloud account go and ask to for a bridge and then I have the c the the cloud account forward it back to me.
+01:52:35.119 What does Concordia see? It just sees that I'm using Microsoft Azour. Is it going to block me from using Microsoft
+01:52:41.199 Azour? No, it's not. Okay. The only problem with that is someone has to pay for the server Microsoft Azour to go and
+01:52:48.239 do that. But people are going to use it so frequently and it's just like a one round trip small packet small data that
+01:52:55.119 you know tour could afford to pay for that kind of thing very very uh cheaply. Okay so that's one thing we can do. So
+01:53:01.760 you can see here uh let's see where they have it.
+01:53:08.080 So they have this thing where you can select a built-in bridge and so they have three ways of offuscating your
+01:53:14.080 traffic. So one of them is to kind of use a proxy before you get to tour. Uh
+01:53:19.760 one of them is to just kind of offuscate the traffic itself like use some custom cryptography. And then this one I like
+01:53:27.520 which is you just go to the cloud. They're running a cloud instance. The cloud instance knows the bridges and
+01:53:33.440 then uh Concordia just thinks we're accessing Microsoft Azour. Okay. Concordia loves Microsoft, right? We're
+01:53:39.920 all Microsoft stuff. So, everyone on Concordia is using Azour all the time for stuff. It's not going to look weird.
+01:53:46.239 This is going to work. Okay. So, I'm going to connect this way.
+01:53:55.760 I think it's still trying to uh do the old one.
+01:54:00.880 Okay. Okay.
+01:54:06.560 Okay. We're we're going to try it. So, I did try for my office the Azour one and the Azour one did work. Um,
+01:54:19.440 oh, you can also like email and ask for them and things like that. So, they have lots of different options
+01:54:26.000 itself. Um,
+01:54:38.880 Okay. So, I actually don't truly know what's going on. So, it might be the case that that's not working, but I did test it and it did work. So, I'm just
+01:54:45.599 going to try and quit it and try again and see if it's going to work.
+01:55:01.360 So you can see it is making progress. So this this is more obviously a progress bar now because it's going across.
+01:55:09.679 Okay. So now it did something. All right. Am I on tour now?
+01:55:16.320 How do I know that? Say it. Just say it louder. It was connected.
+01:55:22.159 Okay. Okay. Where where is it?
+01:55:27.199 Okay. Okay. So, if you were quick enough, you did notice that in the top right where it uh used to say like not
+01:55:32.960 connected, connecting, it did say connected, but then it disappears. I don't know why. They should, in my
+01:55:39.679 opinion, you know, G8, make the user aware of the status of all times. That should be persistent, but for whatever
+01:55:46.400 reason, they get rid of it. So, if you miss it, then you might not know that you're connected, but if you see it, then you would know it. Okay? So that's
+01:55:52.800 something I would write down in my report. Aside from the connected up here, let's say I miss it. How else do I
+01:55:58.800 know whether I'm connected or not? So the which search?
+01:56:04.080 Yeah. Okay. So search is appearing. So like I can type in
+01:56:29.040 Let's say I search here. There's this onionized thing. Does that mean
+01:56:36.239 does that mean that uh it's not uh it's not going over tour unless if I
+01:56:42.560 click this button or not? So that's maybe something that's confusing. So this in this case I would
+01:56:48.560 go to the hidden server of duck.go go which is a search engine and in this case I wouldn't so that's what that
+01:56:53.840 means there but anyways it's not actually working not sure why
+01:57:00.800 so maybe Concordia have updated their firewall and uh now they can see that it looks like to traffic even though we're
+01:57:07.440 going through a bridge okay okay uh anyways uh okay let me uh
+01:57:15.520 try I I want to show you what tour looks like so I'm going to actually let me
+01:57:21.199 just try and go through my phone. See if this if I can get enough of a signal down here.
+01:57:47.119 Okay, again this is unusually slow, but it could be also that the cell service down here I only have one bar.
+01:58:11.119 Just going to get rid of all the bridges. Try again.
+01:58:22.320 Okay, so that worked.
+01:58:37.679 Okay, while we wait for it to potentially go to Concordia or not, is there any other way that I would know that this is actually working? So
+01:58:43.840 remember the the goal was I want to go to Concordia. I don't want to leak my IP address. I can tell you it is working so
+01:58:49.119 it won't I'm not going to commit a dangerous error. My IP address wouldn't leak. But do I know that? Is there any
+01:58:55.199 way that the user could know that for sure that the um that it went over to that I
+01:59:03.280 didn't leak my IP address once I'm on Concordia before it wasn't working. So now it's
+01:59:08.880 working. So it should Okay. Okay. So if you know that Tor doesn't work when it's not connected. If
+01:59:15.280 I did that experiment of trying to go to Conor Concordia before it was connected then I might assume because it's working
+01:59:21.520 which is correct a correct assumption. But there might be users that never tried that. They didn't try to use it when it wasn't connected. So they might
+01:59:28.000 just assume that it it always goes to the website and whether it's connected or not is the difference between whether
+01:59:33.679 you're anonymous or not itself. Okay. So from a usability perspective, we're not
+01:59:39.760 causing users to make errors, right? We're only letting them get to the website when they are anonymous. Okay?
+01:59:46.159 But in terms of users being aware of the application status, we're failing on that. Okay? So it's a lot better to fail
+01:59:51.920 on G8 than to fail on G G5, right? So that's that's good, but not good enough,
+01:59:58.159 I would say.
+02:00:04.400 Okay. Okay. So I I have no idea actually why it's slow. It shouldn't be this slow. Uh now on the the cell network,
+02:00:10.239 Concordia is not doing anything in between. Yeah, it could be the port connection.
+02:00:15.280 It could be something there could be something wrong with tour itself.
+02:00:20.400 And uh what I wanted to show you is the actual there is a little user interface that that pops up, but it only pops up
+02:00:26.719 once you successfully go to the website. Once you go to the website uh then you can click on it. It will show you the
+02:00:33.599 circuit. So, you can actually see the three IP addresses that you're connected to. Now, I do think it probably is going
+02:00:39.360 to show it here as well. Uh, I'll see if I can
+02:00:44.719 show it to you.
+02:00:58.000 I don't see it here.
+02:01:27.840 Okay. Anyways, I'm going to kind of give up here. It's unfortunate. It's the first time in quite a few years of
+02:01:34.239 teaching this that I didn't it didn't actually work. But, uh, yeah. I'm not
+02:01:39.760 sure why. It's working. Yeah, it is. Okay, I I'll
+02:01:45.280 do one more thing. I'm just going to go back to Concordia and I'm going to try a different bridge.
+02:01:50.480 Which one did you try that worked?
+02:02:25.679 me. Uh, another thing I could do to debug is just try Safari too and see if it's a tour specific problem.
+02:02:32.639 So, everything's working fine. It's not like they saw me trying to access tour and then they like choked my bandwidth
+02:02:38.960 or something like that.
+02:02:56.000 It does work. Yeah. Okay. Okay. So, I don't know what's going on. There's something that doesn't like about my Wi-Fi or my configuration or my computer
+02:03:02.960 or something like that, but other people are able to do it. Um, okay. So, anyways, it doesn't look like magic.
+02:03:08.320 Basically, I would go to the website, it would load, that would be fine. Uh, there would be a dialogue. It's kind of
+02:03:13.920 buried to see like that I am connected to tour. It would show me the path through it. Uh, so I might criticize it
+02:03:19.920 a bit on like how easy it how hard it is to find that information. Uh, what else? Okay. Then let's say I
+02:03:27.760 want to get rid of it. So I don't want to use tour anymore. What do I do?
+02:03:33.840 Sorry. Yeah. Like if I don't want to use it though, like what do I like uninstall?
+02:03:41.760 You don't want to use the application anymore? Yeah. Okay. You uninstall it. But like I I
+02:03:46.880 want to use it tomorrow. I don't want to uninstall it. I close it. Okay. All right. So that's
+02:03:52.000 simple, right? But our users Now here's another thing. I'm now connected to tour, right? So I go to my music app and
+02:03:59.520 I'm listening to a song. Is that that's going over tour, right?
+02:04:04.639 because I'm connected to tour now. Okay. Okay. So only things that I do if
+02:04:09.760 I open my email up and I download it like is that going over tour if I do it from the mail app?
+02:04:15.199 No. No. Okay. Okay. So um
+02:04:25.840 h I wonder if this is actually a a certificate problem.
+02:04:45.360 Okay. So, the internet is now actually working slowly. So, tour is not usually this slow. It's usually quite slow, but
+02:04:51.840 not this seems extra slow. I think actually the reason I I think it was the bad thing was I was going to Concordia
+02:04:57.360 instead. I think what Concordia does is they have some um
+02:05:03.199 later we'll talk about HTTPS itself. It seems they have some configuration around it and it's breaking uh because
+02:05:09.920 of uh the browser itself. Um so I don't know what's what the issue is exactly
+02:05:15.360 but I think it's maybe not a tour issue per se. It looks like a pinning issue based on the error message that I saw.
+02:05:21.679 But anyways by the way if if I want to know the connections. So here you can see that. Oh, now it's working. So this
+02:05:28.960 is my browser. I'm bridging through Snowflake. I have two servers in Netherlands. So that's not great. I
+02:05:34.639 would rather like bounce my traffic around better than that. But oh, now it just switched. By the way, it switches
+02:05:40.320 every couple minutes. That's a configuration that you can set. So now I'm going through the US, then I go to
+02:05:46.239 Germany, and then I go to Concordia. So when Concordia looks in their server logs, they see this IP address as
+02:05:52.480 accessing the website. They don't see my IP address itself. Okay. Now, is a user
+02:05:57.520 going to be able to find this? Even if they found this, would they know what it means?
+02:06:02.639 Would they know it means they're connected to tour? Not necessarily, right? They don't know what a circuit is or things like that. So, this is more of
+02:06:08.639 a dialogue for for a an an expert user as opposed to a novice user. Okay. If I
+02:06:14.159 want to stop using tour, I exit or I just open up Safari or whatever. Now,
+02:06:20.239 I'm not anonymous. Anything that I'm not doing over in the tour app itself is not anonymous. So if I do anything else
+02:06:26.320 internet based on my computer, it's not anonymous. Um, okay. So that's good.
+02:06:32.560 Okay. Questions about this? Okay. So there's one thing before we go.
+02:06:37.760 I just want to talk about assignment two quick.
+02:06:43.360 Uh, you will uh do a use sorry. Yeah, you'll do a cognitive walkthrough for assignment two. Uh, because assignment
+02:06:49.760 one is due first. Uh this isn't due for a month, over a month, but just to show
+02:06:55.440 you uh what you're going to do is you're going to do a cognitive walkthrough and uh instead of doing it on tour, you're
+02:07:02.079 going to do it on I prefer if you do it on this thing called Ghost Street. Uh there's also EFF privacy badger. EFF
+02:07:09.199 make tour. Well, they kind of sponsor Tour now as well. So Tours uh but anyway, these these are also privacy
+02:07:15.119 software. It's similar to Tour, but this is about controlling cookies. That's about what these things do. Uh, EFF is
+02:07:22.639 like free open source software. Ghostry is like a commercial thing, but there's a free version of it. And so it has a
+02:07:29.679 lot more features. You probably have more interesting things to say if you do Ghostry, but if you object to using
+02:07:35.760 commercial software, uh, then you're free to do it on Privacy Badger as well. Um, so either of them are are fine. You
+02:07:42.639 don't do it on both to be clear. you pick one, tell us in the assignment which one you're doing and then just do it on the one that you're doing. Okay?
+02:07:49.920 And so what you're going to do is uh you're going to pick the core tasks.
+02:07:54.960 Okay? So I want seven of them and for each core task I want to know what it is
+02:08:00.560 uh and why it's a core task, why you think users would want to do this task,
+02:08:05.679 that kind of thing. Okay? And then you'll do the evaluation for three of the seven. Doesn't really matter which
+02:08:12.239 three you choose, but try and choose three that are substantial. Right? If it's some core task that's over in a
+02:08:17.679 second, you're not going to write a big assignment about it. Your assignment is going to be over. Okay? So, try and pick
+02:08:22.719 some of the tasks that actually involve multiple steps uh to use as your evaluation. Uh the guidelines you'll use
+02:08:31.040 uh can or should be the same as what we use for to close the slides, but the G1
+02:08:36.079 to G8, you use those. You don't have to invent those yourself. Okay? And more or
+02:08:41.440 less what you're going to do is you're just going to walk through and at every t step you're going to see you're going
+02:08:46.880 to say what you're seeing. Okay? And you're going to tell me whether you think a normal user again this is
+02:08:53.440 targeted at normal users. It's software meant for everyone. Um so if you think a
+02:08:59.760 normal user is going to have a problem if they have a problem which of the G's are they having a problem with? Okay. If
+02:09:06.079 you don't say anything about a particular guideline, like you don't mention G3 at all, the assumption is
+02:09:11.280 just that there's no problem with G3. So you don't have to explicitly say that at every step like there's no problem with
+02:09:16.800 G1 to8, there's no problem with G1 to8. It's just implicit. Okay? And again, if you see something you really like that
+02:09:22.239 you think is really good on usability, you can also praise it and say this is actually really good on G3 or G4. So it
+02:09:28.239 doesn't have to be all negative things. Uh but but you do want to find any negative things and and point it out.
+02:09:34.719 Okay. Uh you can use screenshots. Uh but I want the whole thing to fit
+02:09:41.679 within what do I say?
+02:09:50.320 I forget. There's there's a page limit somewhere here. Uh oh yeah, one page per ctor task. So three pages. And because
+02:09:56.800 screenshots could eat up an entire page, you can have kind of like an extra page of screenshots. They don't have to
+02:10:02.480 literally be on an extra page. they can be like sort of inside, but I want like three page pages worth of content like
+02:10:10.400 of written text and and I don't want like a hundred screenshots. Uh the TA is going to have to mark it and go through
+02:10:15.840 all of the stuff as well. So be selective. If if it's literally easier to show a screenshot, use a screenshot.
+02:10:21.679 If you can easily describe it in words or you have to describe in words anyway because you're criticizing it, then use words themselves. Okay? So you can sort
+02:10:29.119 of go back and forth uh between screenshots and words, but should be mostly words.
+02:10:34.400 And then uh all the same stuff applies. Do it individually. Uh the due date is here. Uh if you can either slip and be
+02:10:42.000 too late, two days late on assignment one or assignment two. It's your choice. You don't have to tell me you're
+02:10:47.040 slipping. Moodle will just accept it late and it will just make sure that if you uh are late on assignment one, you
+02:10:53.119 aren't late on assignment two or or vice versa. Uh if you hand in assignment one on time, you might as well slip on
+02:10:59.440 assignment two uh because there's only two assignments. And yeah, that's that's
+02:11:05.360 more or less the assignment. Any questions about it? Okay, it's a while away. I'll try and talk about it again
+02:11:11.199 when we get closer to it, just to remind you. Um but yeah, that's it.
+02:11:16.560 Okay. Uh that's all. We'll see you next week.

@@ -1,0 +1,986 @@
+# tactiq.io free youtube transcript
+# No title found
+# https://www.youtube.com/watch/bcPHmsgsW60
+
+00:00:00.800 Okay. So, welcome to those of you who made it to class and everyone else that's watching online. Is there any
+00:00:06.000 questions about anything before we start? I know the assignment's due in a week. It might be no. Okay.
+00:00:16.480 Okay. So, today we're going to talk about another highle methodology. This is called an attack tree. It's the last
+00:00:21.600 of the highle methodologies that we'll talk about. Um the difference between uh
+00:00:27.760 stride evaluation frameworks and attack trees you can think of as the follows. So evaluation framework it's sort of a
+00:00:34.480 comparison. So you're comparing multiple things different ways of doing passwords or whatever to each other. Stride you
+00:00:40.960 tend to look at one thing. Uh so you might look at like biometrics for example and then you think about what
+00:00:47.680 are the spoofing attacks what are the non-repudiation repudiation attacks intrusion or sorry uh information
+00:00:54.239 disclosure and all the different parts of stride and then for an attack tree what we're going to do is we're going to
+00:01:00.079 zoom in even further. So we're going to zoom into one system and one attack. So
+00:01:05.519 one attack on one system and then we're going to create a kind of like tree to
+00:01:10.720 to describe all the different ways of attacking that one system to achieve one goal.
+00:01:17.920 Okay. So uh we start with what's the adversar's goal. So the adversar's goal is whatever I want to break the system
+00:01:23.920 in this particular way. And then a tree is just meant to basically say what are all the possible ways the adversary
+00:01:30.560 might go about doing that. Uh sometimes we distinguish between the word attack
+00:01:35.759 and the word threat. An attack is something that like actually occurred. A threat is sort of like there's the
+00:01:42.400 potential that there could be an attack there, but maybe or maybe it hasn't been exploited. And so we don't care about
+00:01:47.920 that in this case. So you can think of an attack tree more like a threat tree. So you can include things in a threat
+00:01:54.399 tree that haven't actually happened yet that are plausible ways of attacking the system. Some people call it a threat
+00:02:00.560 tree, but attack tree is the more common terminology. And uh you can combine it with stride.
+00:02:07.680 So stride will help you like kind of brainstorm ideas of like what you could put into your attack tree as well. So
+00:02:14.000 they're not mutually exclusive. Attack trees. Even though it's a high
+00:02:20.160 level methodology, you can do attack tree of anything. It doesn't matter. It could be software, hardware, people, whatever.
+00:02:26.000 uh at the same time you can go into a lot of detail if you know a lot about the system and you know a lot of the
+00:02:31.520 different attacks you can go into a lot of detail. So to illustrate that we're going to do a tax tree across three
+00:02:36.720 lectures so that's quite a bit and our tax is going to be very big when we're done and uh we're going to do it on a
+00:02:43.360 protocol but I have to teach you about that protocol as well. So a lot of the lectures will be on on those details as
+00:02:48.640 well. Uh what does it look like when it's done? Um, so it's kind of like a tree
+00:02:55.599 where there's like or think of as a graph. There's a node in the middle which is the adversar's goal and then
+00:03:01.280 there's different ways of attacking it and they kind of branch out from the middle node. Uh, if you go all the way
+00:03:08.480 to the leaf of a tree, then there's an actual attack sitting there. Okay? And then the intermediate nodes are sort of
+00:03:14.400 like the more general ways of of doing that attack. like I want to attack the system in this broad sense and then this
+00:03:21.120 more specific sense and then the actual specific attack is at the end and you might have two attacks that are similar.
+00:03:27.680 Similar means they share some parent note. Okay. And so similar attacks will
+00:03:32.799 end up in the same part of the tree. This will make sense better in in a second when we actually do one. Uh if
+00:03:39.360 you start at the root and you walk along the leaf to the leaf of the tree, it should sort of tell a story of the
+00:03:44.560 attack. The adversary has this goal. That's the opening of the story. They want to attack this. They want to do it,
+00:03:50.720 but they can't do it because of this. So, they do this other thing instead. And then eventually you get all the way to the attack itself.
+00:04:00.560 Okay. And a tip uh is when you start with the root goal, when when you're looking at a node in the tree, you just
+00:04:06.959 ask yourself, why can't the adversary just do that? The adversary wants to do that, so why can't they do it? Usually because there's some defense mechanism.
+00:04:13.920 And then your next like kind of node would be like let's defeat that defense mechanism. Then you say well why can't I
+00:04:19.839 just defeat that defense mechanism? Well there's this thing that prevents it and then I want to defeat that thing that
+00:04:25.440 prevents it. And so you sort of go attack defense attack defense all the way down it. Okay. Uh again let's we'll
+00:04:32.800 keep these in mind when we do an example. Uh so we'll do a short example first and then we'll do a longer example
+00:04:38.479 later across like like I say across three lectures.
+00:04:44.240 Okay, so this is a parking lot. Uh, when I pull into the parking lot, I get a
+00:04:49.680 ticket and I put it on my dash or I carry it with me. Uh, when I leave the parking lot, I go to a pay machine, I
+00:04:57.280 pay, it does something to the ticket and then uh, as I'm driving out, I feed the
+00:05:03.199 ticket into a machine and then I get out of the parking lot. Okay, so that's like
+00:05:08.560 a sort of security mechanism. And the security mechanism is basically to stop people from parking and not paying.
+00:05:14.720 Okay. And there's actually a bunch of things that that are in service of that goal.
+00:05:21.600 So let's say I want to do an attack tree and my goal is to leave this parking lot
+00:05:26.639 without paying. Okay. So that can be the root node of an
+00:05:32.479 attack tree. So it's a specific goal on a specific uh system. There might be other things that this parking lot's
+00:05:38.720 trying to prevent you from doing. Uh but in our case, we're just focusing on the one attack, which is just I don't want
+00:05:44.240 to pay. I want to leave. Okay. All right. So, how can I do it? How can I
+00:05:50.800 leave if I if I don't want to pay?
+00:05:57.440 So, okay. So uh now let me put it in terms of the the tip here which is you start
+00:06:04.479 thinking about the defense and then how you break the defense. So the first thing I say is well why can't I just leave? I didn't pay. Why can't I just
+00:06:11.120 leave? And so the answer is there's this barrier right that's blocking me. Okay so that's the first thing. So I'll think
+00:06:17.199 okay um one attack would be to defeat the barrier. If I defeat the barrier
+00:06:22.720 right then I get out. How can I defeat the barrier? I could break it. I could just drive through it. Okay, so that's
+00:06:28.720 an attack. It wouldn't go directly from leave the parking lot without paying to
+00:06:33.919 break the barrier. It would probably go to uh leave the parking lot. The thing
+00:06:39.680 that prevents me is the barrier. So somehow circumvent the barrier. How do I circumvent the barrier? I break it.
+00:06:45.440 Okay, so there's that m middle or intermediate idea of of circumventing the barrier. Now the reason we put in a
+00:06:51.919 tree is you can ask yourself, is there another way to break the barrier other than physically breaking it?
+00:07:01.039 So, is there any other way? The barrier is what's stopping you, right, from leaving, right? You can drive through
+00:07:07.199 it. So, that's one option. Is there anything else that you could do with the barrier to get out of the parking lot
+00:07:12.319 without pain? Okay. So, if the arm is open, then you
+00:07:19.520 don't have to break it. You can just drive out, right? So, that might be another idea. It's like, okay, I want to circumvent the barrier. So, I'm going to
+00:07:26.240 wait till the arm is open, then I'm going to draw drive out. But the is the arm always open? It's never open. But
+00:07:32.160 what are some circumstances where it's open? Well, if someone is uh pulling out in front of you, right, and you drive
+00:07:39.599 tailgate them basically out, you could get out, right? Two cars tailgating each other don't really look that different
+00:07:45.759 than say a car with a trailer, right? They're both like two objects that go out or like a truck or something like
+00:07:51.199 that. So probably the gate wouldn't come down in the middle if you if you tailgated them enough. Okay. So that's
+00:07:57.520 another idea. It's related to the first attack because both of them have to do with circumventing the barrier. Okay.
+00:08:03.520 What are some other ideas whether it's with the barrier or anything?
+00:08:10.560 If you sorry say again the barrier. Okay. So uh is there any way to open it
+00:08:16.800 other than paying manually? Manually. Okay. So, is there a manual
+00:08:22.319 way to open it? Okay. So, you could push, you could try and pull. So, that that might be one
+00:08:28.400 thing, right? That might amount to breaking it. Uh, usually there's a key or a button or something like that,
+00:08:34.880 right? Uh, and so if you have that key or button, then it's going to open for you and that's fine. How do you What
+00:08:40.799 stops you from just pressing the button and opening it? Yeah, usually there's someone watching
+00:08:47.040 it or it's in a booth, it's locked, something like that. So then you can say, "Okay, well, how do I defeat that?
+00:08:53.279 How do I get into the booth?" Tell a story about Okay, so you could social engineer them,
+00:08:59.519 distract them, have someone sneak in, press it, press the button. Uh you could
+00:09:05.440 try and get the key itself. You could try and steal the key. You could take a picture of the key and 3D print that
+00:09:12.399 key, right? And then open it. Um, another thing is what happens if the
+00:09:17.839 power goes out? Yesterday I was teaching in hall. Power went out. Okay. So your car is sitting in this
+00:09:24.160 parking lot. The power is out. Does the arm open and close when the power's out? Maybe there's a generator. We'll assume
+00:09:29.600 there isn't. Yeah. So why is it open?
+00:09:35.680 Just it's sort of an obvious question, but it's meant to power.
+00:09:40.959 Okay. Okay. So you don't want to lock everyone in because it's not their fault that the power went out, right? So, you
+00:09:46.160 know, people want to leave in their car and so you're just going to accept the fact that uh you're going to lose money
+00:09:53.360 uh by keeping it open. Okay? So, you could trigger a power outage somehow. Uh
+00:09:58.560 then then it would be open and then you wouldn't have to pay. Okay? Um now, another terminology that we're going to
+00:10:04.720 see 10 times before this course is done is uh sometimes we think about failure
+00:10:10.320 mode. So, when a system fails, what do you do? So in this case, if the power fails, that's a failure mode. In this
+00:10:17.200 case, we say it fails open literally because it it opens up. So in the failure mode, it's permissive, right? It
+00:10:24.720 lets you do the thing that it's trying to prevent. Okay? So we call this a system of fail open system. And we're
+00:10:31.680 going to see that concept again. So we'll see it in protocols and things like that. Like when things are going wrong and nothing's working, do you fail
+00:10:38.800 in an open way that's permissive or you can fail closed? So fail close would be
+00:10:44.560 you could say in a power outage we're just not going to open the bar then we're not going to lose any money but
+00:10:49.839 then conversely people are going to be mad because they can't get their car out. Okay. So usually it it usually is
+00:10:55.040 like more secure to fail close but it's worse for usability to fail close and so
+00:11:00.160 people want to fail open system but anyways anytime there's a fail open you can try and exploit it uh as an
+00:11:06.320 attacker. Okay. Other ideas?
+00:11:12.320 Okay, so forget about the arm. The arm opens if you have a ticket, right? If you put the ticket in. So why don't you
+00:11:18.160 attack this the ticket system itself, right? So this is a t different branch
+00:11:23.279 from the tree, right? The the earlier branches were all about like the arm and how do you get around the arm? So they're all organized in one section of
+00:11:29.760 the tree. Now we can attack the ticket system. So what can we do with the ticket?
+00:11:35.200 Okay, so we could try and fake the ticket. We could fake the payment that goes in to buying the ticket. We could
+00:11:42.800 somehow like mess with the machine so that maybe an unpaid ticket it reads as being paid. Uh there's another attack.
+00:11:50.160 This I I discovered myself personally parking at Concordia inadvertently. Uh
+00:11:55.440 so it's a has to do with repudiation. So repudiation is kind of the weird one of stride that you don't often see. Uh so
+00:12:02.160 what happened is very simply I just parked. I got the ticket. It had like a barcode, not a QR code. Now they do, but
+00:12:07.839 it had like a mag strip barcode. I folded the ticket so I could put it in my phone case and then when I went back
+00:12:14.480 it wouldn't scan uh because the the barcode was was folded, right? So I just
+00:12:19.760 said, "Look, I folded it. I'm sorry." And they just open the door and let me out, right? Because it was easier than
+00:12:24.800 whatever the alternative was. Okay? So that's an attack in a sense. So you could do something to damage the ticket
+00:12:31.360 purposely hoping that they'll let you out for free. And just like any repudiation attacks, they're the kind of
+00:12:38.399 thing that usually work once or twice, right? But if you go every day and you park in the same parking lot, after
+00:12:45.200 three times of folding your ticket, they're not going to let you get away with that anymore, right? Um, so
+00:12:50.639 repudiation like tends to work. Yeah. A couple times, but then over time you get a reputation and then it doesn't work.
+00:12:57.519 Any other ideas about how to get out of this?
+00:13:05.120 Okay. So, I think we did pretty good. Um, so, uh, yeah. So, roughly speaking,
+00:13:12.160 again, this is just a quick example. There's probably a hundred attacks, but we'll just go through a couple rough ones. I had thought that maybe you could
+00:13:19.040 try and get around the robotic arm, or you could get around pain. Uh, if you want to get around the
+00:13:24.639 robotic arm, you could try to physically get around it, like drive, you could drive through it, break it. You could
+00:13:31.040 also maybe drive around it. Um, so it depends on on how it's structured. Uh, you could tailgate another car. You
+00:13:37.600 could trigger a power outage. It will fail open. Uh, the attendee usually has an override, so you could use social
+00:13:43.760 engineering or you could 3D print uh, the key. So, here's some pictures of
+00:13:49.839 just someone driving through, breaking it. Uh, here's probably the worst uh,
+00:13:55.839 parking gate ever. So, what's going on in this picture?
+00:14:01.040 Okay. Okay. So, there is this gate. It stops the road, but people literally just drive around it on the grass and
+00:14:06.240 then get around it. Uh, this just shows you that like if you can get a photograph of a key, you can more or
+00:14:11.440 less 3D print it. Um, so now it's like even if you have like keys on your belt and you're walking around and there's
+00:14:17.360 security cameras or surveillance cameras, you know, anyone can make a copy of your key. Um, so keep that in
+00:14:22.959 mind uh with your keys. And then on the payment side, uh you
+00:14:29.360 could counterfeit the money. You could claim to have paid even though you hadn't. Uh you could tamper with the
+00:14:34.880 ticket. You could ruin the ticket. That's was my thing. Um oh, here's another one. Uh you can um Okay, so
+00:14:43.920 normally when you pay, you uh you pay for how long you're in the parking lot,
+00:14:49.040 right? Let's say you go in the parking lot and you leave five minutes later. You drive around, there's no cars or there's sorry, it's full of cars.
+00:14:55.040 There's no empty spots. So, you just drive out, you're out in and out in 5 minutes, are you going to pay just for
+00:15:00.720 the luxury of driving around? No. So, most most things if you like leave within 10 minutes of getting the ticket,
+00:15:06.160 you're not going to pay anything. Okay. So, why don't you just walk up and get a new ticket? You're going to your car,
+00:15:11.440 you're about to leave, you're walking past it anyway, so just press the button, get a new ticket, and then when
+00:15:17.120 you leave, just use the new ticket and it looks like you've only been there for 5 minutes. Okay? So generally that doesn't work
+00:15:23.600 because the new tickets they won't give you a new ticket unless if there's a car
+00:15:28.880 sitting at the ticket booth itself. And the way that works is there's a weight sensor, right? So then what if you uh
+00:15:37.760 got a whole bunch of friends and you all stood, you know, by the ticket and then you pressed the button, right? Then it
+00:15:43.680 would probably give you a new ticket and you could leave, right? Or you could have a friend that has a car and they
+00:15:49.120 could pull up, get a new ticket, but then instead of going into the parking lot, they could like drive back out,
+00:15:55.040 like reverse out and give you the ticket and then you could not pay. Or you could even do an elaborate scheme, which is uh
+00:16:02.079 something we see there's an attack in voting called chain voting that's related to it. But uh what you could do
+00:16:08.480 is uh let's say I'm leaving and there's somebody that's coming in as I'm leaving. What I'll do is I'll say, "I'm
+00:16:15.040 going to switch tickets with you." Okay? So, I get their ticket, I get out for free. Now, they're stuck because they
+00:16:20.720 have not only all the time that I've been there, but all the time that they're going to be there as well, right? Okay? So, it's worse for them
+00:16:27.440 than just not switching. But have faith. What will happen is when they go to leave, someone else will be coming in
+00:16:33.759 and they'll do the same thing. They'll say, "I'll give you this ticket for your new ticket." So, then they end up getting out free. the person who takes
+00:16:40.320 this old ticket now has like two people's worth of time on it, right? So, it's it's it's getting to be a worse and
+00:16:46.399 worse ticket, right? But everyone else is getting out for free. As long as there's always someone else coming in
+00:16:51.600 when you're leaving, then you can do it forever in theory. And most uh parking
+00:16:56.720 lots have like a rule that let's say you lose your ticket, it happens, right? Then there's a set fee, right? It's
+00:17:03.680 like, okay, it's $25. It would be way more like in Montreal, but might be $100 or $200 or something like that. So
+00:17:09.439 eventually the ticket would be uh there would be more time on it than it is just to pay the maximum. And so then you
+00:17:15.919 would just rip it up and pay the maximum and say you lost it or something like that, right? So basically everybody in
+00:17:21.919 your chain could park for free for just one set price of whatever the maximum
+00:17:27.280 ticket is. So that's that's a very sophisticated attack. probably no one's going to pull it off, you know, for
+00:17:33.120 something that's like low value like parking and it would be a lot to like coordinate people coming in and out at
+00:17:38.240 the same time. But in theory, that's a kind of attack that the system doesn't uh protect against. Okay.
+00:17:45.840 Okay. So, this is like what an attack tree would look like, a simple example of it. And we can see that uh you know
+00:17:53.679 if if we we have the goal, right? It's sort of the root node. the leaves or
+00:18:00.000 leaves are like say this chain attack that's the actual attack itself and then if I follow the path it kind of tells
+00:18:06.799 the story of the attack right so I want to leave without parking I can't because I have to pay so I'm going to try and
+00:18:12.799 somehow get around paying whether I paid or not well that's determined about whether I have a good ticket or not and
+00:18:19.679 so uh to get a good ticket and not have to pay I'm going to get fresh ticket fresh ticket is great because it's it's
+00:18:25.520 real it's legitimate it's not fake but at the same time it doesn't cost anything to leave with a fresh ticket.
+00:18:31.440 The only problem now is how do I get a fresh ticket, right? Well, there's this weight sensor uh that pro protects me
+00:18:39.280 from like going up and just pressing the button, right? Otherwise, I would just press it and get it. So, instead, I'm
+00:18:44.559 going to do a chain attack or I'm going to get all my friends to stand on the weight sensor and then get a ticket. Okay? And so uh so again so story from
+00:18:53.200 route to leaf uh and then similar attacks like uh getting a ticket with
+00:18:59.520 another car and backing away or getting a lot of friends. These are very similar. They're a lot more similar than
+00:19:04.799 driving straight through the barrier, right? And so similar attacks are organized. They're sort of together in
+00:19:10.720 the tree. And then you can look at any sort of super node like say evade
+00:19:15.760 robotic arm and then you can try and think of okay are there other ways? I have four ways of evading it here, but
+00:19:21.120 are there other attacks, right? And so sometimes by sort of organizing them, you're able to brainstorm better what
+00:19:27.360 the attacks are uh because you can find different attacks that you haven't thought of. Okay? So this is why it's
+00:19:33.679 like sort of better uh than just having a list of attacks uh to actually organize them in some fashion.
+00:19:43.039 Okay, questions about attack trees, what they are, anything about it?
+00:19:51.200 Okay, good. All right. So, what we're going to do now is we're going to do a attack tree for something called HTTPS.
+00:19:58.000 Don't worry if you don't know what that is. I'll explain it. And uh yeah, it will be a bigger attack tree and uh
+00:20:03.919 we'll we'll take a couple lectures in order to do it. Okay. What is HTTPS? So,
+00:20:10.160 HTTPS is a network protocol. So it's a protocol or an algorithm and it
+00:20:16.160 basically has to do with how you access the internet and in particular if you're downloading websites you're going to use
+00:20:22.320 a protocol like this. Okay. So the protocol to fetch say a web page uh you
+00:20:28.559 go to a web server you say give me index.html and it sends it back to you uh is called HTTP. Okay, hypertext
+00:20:35.120 transfer protocol, right? So, it's for passing around not just HTML, you can pass around JavaScript, fonts, uh style
+00:20:43.200 files, uh flash, YouTube, whatever. Um, so there's lots of things, MP4 files,
+00:20:48.799 MP3 files. Um, and by default, HTTP has no encryption, okay? So, there's no
+00:20:55.520 security on it. It's just everything's in plain text. You never are connected literally directly to the website. like
+00:21:01.520 there's no wire that goes from Concordia to Google for example. You're going to route through a bunch of people in order
+00:21:07.520 to get to Google and if you don't have encryption then everyone can see uh what's happening over that channel.
+00:21:14.080 Okay. So HTTPS is uh the cryptography which is called
+00:21:19.840 SSL or TLS layered on top of HTTP and together we call it HTTPS for HTTP
+00:21:26.400 secure.
+00:21:32.159 Now this cryptography itself uh it sort of goes back to 95. So in this class
+00:21:38.480 we'll talk about three things that happen in 94 and 95. So this lecture we're going to talk about SSL. Uh later
+00:21:45.919 I think towards the end of the course uh we'll talk about uh origin same origin
+00:21:51.919 policy and we'll talk about cookies and cookie policies. All three of these were like introduced around 94.95. Why 94.95?
+00:22:01.840 Anyone want to guess? The first needs for security. Okay. The first need for security. First
+00:22:07.600 need for security where? For the web. For the web. Yeah. Okay. And even more
+00:22:12.799 than like the first need for security, it was actually the start of the web more or less of the web to more people. So more
+00:22:19.360 people were in danger of getting hacked or getting spied on. So they have more
+00:22:25.360 security. Sort of. Sort of. So yeah. So you're sort of painting a picture of there were a bunch of people on the web for a while
+00:22:30.559 and then at a certain point they realized we need security and that happened around 94.95. It's more that there weren't a lot of people on the web
+00:22:36.880 until '9495. So 94.95 is when Netscape Navigator came out and that was the
+00:22:42.720 first browser that you could just download, install. You didn't have to be like on a special university network or
+00:22:48.240 anything like that. It was just a general browser for browsing the internet. And then Internet Explorer came out in '95. Uh and that came with
+00:22:55.120 Microsoft. And so 9495 is more or less when the internet went from being like a
+00:23:01.760 special tool that like some people did to like okay everybody's going to use the internet and have it on their own
+00:23:07.039 home computers. Uh and so the reason and then you had to come up with all the policies about how the browser is going
+00:23:13.679 to behave and so that's why a lot of stuff happened in that that era. Um okay
+00:23:19.360 so SSL 1.0 was just internal. Uh it never got released. The first version is
+00:23:25.200 called 2.0. It came out in 95. Then uh it was 3.0. Then it sort of switched
+00:23:32.640 hands. So it started off as like kind of like a private like Netscape, IBM, uh
+00:23:38.000 those types of companies were sort of in charge of standardizing it. And uh
+00:23:43.600 eventually they said, "Okay, this internet stuff is too important to have companies involved. So we're going to
+00:23:49.440 set up an independent body uh called the IETF, Internet Engineering Task Force.
+00:23:54.480 And so to this day, they kind of govern uh the standards around all web stuff.
+00:24:00.400 Um so the IETF changed the name of it. They changed it from SSL to TLS. SSL
+00:24:06.320 stands for secure session layer. TLS stands for uh transport layer security.
+00:24:12.159 Uh if you know the OSI model of networking, if you don't, it doesn't matter. Um you'll recognize the terms
+00:24:17.520 transport and session. They're two of the layers in the OSI model. Uh TLS actually operates at the transport
+00:24:23.520 level, not at the session level. So it was kind of like not named very well in the first place. Uh so that might be one
+00:24:28.960 reason why they changed the name. Um but anyways, okay. So uh and then uh TLS 1.3 is the
+00:24:36.720 sort of latest version uh that kind of got standardized and finalized in 2018.
+00:24:42.400 Today people are working on TLS 1.4. What do we want to see? We want to see postquantum security and a bunch of
+00:24:47.919 stuff. And so eventually that will get standardized as well. There's a lot of attacks on like the earlier versions. So
+00:24:54.240 2.0, 3.0, even 1.0, uh they have uh different attacks that that are now kind
+00:25:00.400 of scrubbed out of the protocol. But we'll look at we'll look at all the different attacks on SSL even if whether
+00:25:06.320 they work today or they they worked on previous versions just to understand uh what they were.
+00:25:14.559 Okay, let's say I go to a website and I'm accessing the website over HTTPS as
+00:25:20.000 opposed to HTTP. How do I even know the difference? Okay, so this is now in
+00:25:25.840 danger of being out of date because browsers are just like this year changing making changes to this. Um, but
+00:25:31.679 traditionally what would happen is you would you would see a lock and the lock would indicate that you're over https
+00:25:38.400 and then the other thing you could do is you could explicitly type in a URL that started with https colon slash instead
+00:25:45.840 of http slash. Okay. And so that would force it to go over to SSL. Now these
+00:25:51.120 two things are not exactly equivalent as we'll learn. This means that you you did
+00:25:56.559 use HTTPS to fetch it, but there might have been a problem with the protocol.
+00:26:01.760 It's still going over HTTPS, but your browser might not be happy with it. So, when it displays the lock, it's it's a
+00:26:08.559 it's going over HTTPS, and we're really happy with the connection that was foreign. We think it's secure. There are
+00:26:14.320 some side cases where you could technically be doing HTTPS, but it's not secure, and then your browser might
+00:26:20.159 decide not to show you the lock, or it might show you some more complicated lock, and we'll we'll see some examples
+00:26:25.919 of that later. Uh, but in general, these are are more or less the same thing.
+00:26:33.360 Okay, how do you get to an HTTPS page? So, I I I don't like HTTP. I'm scared
+00:26:40.640 about like doing things that aren't encrypted. I want to use HTTPS. How do I make sure that I I get to HTTPS?
+00:26:47.919 You're right. Okay. So, one thing is I could type it in explicitly, right? There's also the red
+00:26:54.000 uh the the sett.
+00:27:02.240 Okay. Okay. All right. So, two ideas. One is I can type it in. Now, how many in the room type HTTPS in front of all
+00:27:07.840 your URLs? Probably not many. Okay. Second thing is uh if you go to a server
+00:27:13.279 and it's on HTTP then they'll redirect you to HTTPS. Now there is a problem
+00:27:19.120 with that. Uh actually I'll save it for later but anyways that that is one thing that you can do in theory. Uh how do you
+00:27:25.440 generally go to websites? Okay you Google it. You click on links.
+00:27:30.559 You follow links. Okay. When you're following links, how do you let's say
+00:27:35.679 you're going to end up on the HTTPS version of Wiki Wikipedia or the HTTP
+00:27:40.880 version of Wikipedia? How how do you end up on one instead of the other? Depending on the link.
+00:27:46.400 Okay. It depends on the link. Who controls the link? The person that put Okay. All right. So, if I for example
+00:27:52.720 Google something, it shows me a Wikipedia article. Whether I and I click on the link, whether I end up on HTTPS
+00:27:59.840 or HTTP has nothing to do with Wikipedia. It has nothing to do with me.
+00:28:05.120 It has to do with Google. Google is giving me that link. They're deciding, hey, I could redirect you to HTTPS or I
+00:28:12.159 could keep you on HTTP. Okay? And Google spends a lot of time uh they used to
+00:28:18.080 anyways. Now much of the web runs on HTTPS. It's more or less turned on everywhere. Um, but they used to spend a
+00:28:24.799 lot of time on cases like Wikipedia because Wikipedia themselves did offer both, but they tended to prefer HTTP.
+00:28:32.240 So, they would sort of by default like send you to HTTP. Uh, but if you typed
+00:28:37.679 in HTTPS, there was a live Wikipedia that was served over the internet. And so, uh, Google like kind of equivocated
+00:28:45.039 for a long time about whether they should send all Google users to HTTPS because there's encryption used. there's
+00:28:52.159 the thought that it's going to be more expensive. That's sort of the reason for why you might might not want to turn it
+00:28:58.320 off because you have to encrypt and decrypt all the data. Okay? So, there's a performance hit. Now, in reality,
+00:29:04.320 encryption is so fast, it's supported by hardware uh that that the change is
+00:29:09.440 basically there's no difference uh between it and so it's not really a a big concern. Uh so eventually uh Google
+00:29:16.799 switched to HTTPS after like some there was some uh a big espionage leak uh by
+00:29:23.120 someone named Edward Snowden. We saw his video actually in one of the lectures earlier. Uh he leaked a bunch of NSA
+00:29:29.840 documents. NSA is the US government. And one of the slides that they had was
+00:29:35.840 around HTTPS and the fact that they could break it at a certain point in HTTPS. And that spooked a lot of people
+00:29:41.919 in the community. And so they all decided uh to switch from HTTP to HTTPS. That was one incident. There was another
+00:29:48.799 incident about something called Fireheep. And then that was also something that uh got a lot of people uh
+00:29:55.200 interested in it. We'll talk about fire sheep in a few slides, maybe next week. I can't remember.
+00:30:02.399 Okay. So you can end up on an HTTPS website because you uh type in HTTPS
+00:30:07.760 explicitly. you clicked on a link and the website with the link decided to send you to HTTPS.
+00:30:14.640 Um, there's a couple other things. There's redirection. So, that was mentioned. And then sometimes your
+00:30:19.919 browser just knows that a website should be over HTTPS. For example, let's say you're using Google Chrome and you're
+00:30:26.960 going to Google search engine. Google makes Chrome and they control the search engine. They know that it's over HTTPS.
+00:30:34.159 So, Chrome will not let you go to HTTP. Now, if you want Chrome to do that for
+00:30:41.039 your website, you can try and do that. So, Chrome has a list and you can submit your website and say, you know, for my
+00:30:48.000 website, I'd like to be on this list of websites that only will get get served over HTTPS and then no Chrome user will
+00:30:54.960 like the the browser will fail if you try and go to it over HTTP regardless of whether you support it or not. Um,
+00:31:02.240 another thing you can do is as a website, you can set a flag that says,
+00:31:08.000 uh, only access me over HTTPS. Okay, so now the problem with the flag
+00:31:13.360 is the user doesn't know the flag's there until they go to you the first time. Okay, so the first time they go,
+00:31:18.399 they're going to go over HTTP, right? And then after they go over HTTP,
+00:31:23.840 they'll grab the flag. It will come down with the website. They'll flip it in their browser. So the browser will make
+00:31:29.679 it sticky. it will remember that it you should only go over HTTPS and then from that point forward it will only access
+00:31:35.679 you over HTTPS. Okay, but if there's an attacker that's going to attack that, they're going to attack it on that first
+00:31:42.159 that first instance where you ask for it. Uh and so we call that trust on first use. It's another security like
+00:31:49.279 kind of thing that you're going to see four or five times throughout this course. Okay, you have some interaction.
+00:31:55.120 uh you just trust that it goes well the first time and if it goes well for the first time then it's going to go well
+00:32:00.640 forever. You set some things up and then it's good. Uh we don't like trust on first use. We rather just have it work
+00:32:08.000 regardless of of first use but sometimes we settle for for trust on first use.
+00:32:17.279 Okay. So HTTBS kind of looks like a tunnel. This is the mental model you can think of. So here's Alice. Here's
+00:32:24.720 Concordia. There's a bunch of nodes in the middle. Uh we call them man in the middle. You can think of as person in
+00:32:31.039 the middle or something like that, but that's the standard terminology I'll use. Uh could be a woman though is the
+00:32:36.559 point. Um but anyways, uh so the man in the middle attack is basically someone that's intercepting the traffic uh along
+00:32:44.080 the along the line. And the idea of the tunnel is that the tunnel is going to protect your data from the man in the
+00:32:50.559 middle. Okay. All right. What do we want from HTTPS? So if you look at this
+00:32:56.159 picture, what's the security property that we want? Encryption. So encryption is how we get the security
+00:33:02.640 property. So yeah. So but what is encryption giving you? Privacy. Okay. So privacy. So basically I want to
+00:33:08.799 put a credit card number, a password, cookie, session ID or just any
+00:33:14.000 information at all. Right. And I want to put it in the into the tunnel so that the man in the middle can't read it.
+00:33:20.720 Okay. So, confidentiality or privacy or secrecy, that's the property that we
+00:33:26.080 want. Is there any other property we might want from this tunnel?
+00:33:32.720 The security of the packages. What does security mean? Like
+00:33:38.640 not be opened until it's reached. Okay. So, that sounds like the same thing, right? So, it's protecting it.
+00:33:44.000 So, secret integrity. Okay. And what does that mean? Integrity means like you send something
+00:33:50.720 and you have the same thing arrive. Okay. Okay. Perfect. There's no alteration. Okay. Good. Okay. So, the second property that HTTPS gives you is
+00:33:57.840 integrity message integrity. And this basically says that whatever packet Alice drops into the tunnel, that's the
+00:34:04.480 same packet that's going to come out the other end of the tunnel. If it's not if it differs even by a single bit, we
+00:34:10.560 can't really stop it. The man in the middle can change things. It's not like a tunnel where they can't reach in like it's an encrypted tunnel so they they
+00:34:17.280 can still scrambled up messages and things like that but what we want is a detection mechanism at this end. Okay.
+00:34:23.440 So uh the server can detect that it was tampered with and then the server can do what it wants. It can ask for it again
+00:34:30.000 or it can just drop the connection and same thing in the reverse direction. So whatever information the server puts in
+00:34:36.719 bit for bit that's the information that comes out the other end for Alice. Okay.
+00:34:42.079 So we have confidentiality uh we have integrity message integrity and there's one other property.
+00:34:49.520 It's hard to see but see if you can see it.
+00:34:58.560 The response is the same. Okay. So that's the same as integrity. Uh yeah.
+00:35:05.119 Uh so it's not Yeah, it's good guess but no.
+00:35:12.480 Okay. Why do I care about privacy? Just forget about the other property for a second. I I have a password. Why Why do
+00:35:19.119 I care about putting it in a tunnel? Sure. No one can
+00:35:25.119 use it. Okay. All right. So, we don't want someone to steal it or or use it or anything like that. Okay. Now, does does
+00:35:31.760 that mean nobody ever loses learns my password?
+00:35:36.960 Okay. So, who learns it? Yes. So, we don't want the attacker to learn it,
+00:35:42.240 but the browser, but the browser knows it, right, on this end because I type it into the browser.
+00:35:47.520 And let's say it's a credit card. It's maybe a little easier to see. So, I don't want the attacker in the middle to get the credit card, right? But the
+00:35:55.200 Amazon or whoever I'm buying from, they do need the credit card, right? So, that's why the tunnel ends, right?
+00:36:00.560 There's it it ends and then the it comes out in clear text, right? Same with my password. The tunnel ends. they have to
+00:36:06.640 take my password, hash it, and compare it to the password that they've registered. So, they need to see it.
+00:36:11.680 That type of thing. Okay. Same thing with integrity. If I download, let's say I download tour like we did, I get it
+00:36:18.000 from tourro.org because it's coming over HTTPS. I'm sure that there's no malware that that the
+00:36:24.320 man in the middle inserted, right? They didn't put any malware in the middle because I had the secure tunnel, right?
+00:36:30.000 That's message integrity. But that means that that the file I received is exactly the file that to set,
+00:36:38.240 right? Okay. All right. Any guesses? So the server knows the end.
+00:36:43.680 Okay, great. Perfect. So I need to know if I if I care about having a tunnel, I
+00:36:49.599 need to know where the tunnel ends, right? If it doesn't, let's say the tunnel ends at the adversary,
+00:36:56.320 right? Then you might as well not have a tunnel at all, right? you you're tunneling to the adversary and then the
+00:37:01.359 adversary is lifting your password out or they're lifting out uh the things. Okay, so we call that server
+00:37:06.640 authentication. You can think of it in two directions. Uh originally with HTTPS, people thought it would be useful
+00:37:13.119 for users to identify servers or websites and vice versa for websites to
+00:37:19.760 identify users. So you would have mutual authentication. But the way the the web evolved for
+00:37:25.280 whatever reason is we just ended up with one-way authentication. So we can
+00:37:30.320 identify the servers that we're connected to, but the servers don't authenticate us. All right? Uh instead,
+00:37:36.880 they authenticate us through usernames, passwords, cookies, that kind of thing. So they don't authenticate through
+00:37:42.320 HTTPS. You could do it in principle and this protocol supports it. Uh but the
+00:37:48.160 way you authenticate involves cryptographic keys and it's kind of complicated for reasons that that I
+00:37:53.599 think at some point we'll we'll talk about. Um but but anyway so yeah so we just have oneway authentication which is
+00:37:59.839 server authentication. Okay so in review confidentiality you
+00:38:05.119 can't read the data even if you're on the path integrity any modification that's made along the path you can
+00:38:12.000 detect. We can't stop it but we can we can't prevent it but we can detect it.
+00:38:18.079 And then server authentication we know where the tunnel ends. This is important
+00:38:23.119 because if we think we have a tunnel to Concordia, but in reality we just have a tunnel to the adversary and then the
+00:38:30.320 adversary can make their own tunnel to Concordia, then they're reading everything that's in between. Okay.
+00:38:39.920 Okay, perfect. So, put a pin in that thought and uh in next class I'm going
+00:38:46.240 to ask that question. How do we know it? and you're gonna say certificates and then we'll talk about whether that
+00:38:51.599 solves the problem or not. All right. Okay. But for now, we don't know where
+00:38:56.800 the tunnel ends. Okay. All right. So, let's go back to the attack tree. So, I want to do an attack
+00:39:03.280 tree. And my attack tree is I want to break HTTPS. Okay. Now, because attack trees are one
+00:39:10.160 attack on one system, I actually have to pick one attack. Like this would be a
+00:39:15.599 whole attack tree. attacking this would be a whole attack tree and attacking this would be a whole attack tree. Okay,
+00:39:21.359 so I'm going to choose just to attack the first property. So I'm going to choose to attack message
+00:39:26.960 confidentiality. But as we'll talk about, if I can break these other two, then I can maybe break end up breaking
+00:39:34.160 this by by virtue of breaking one of these two, it might allow me to break the first the first thing, but that will
+00:39:40.160 come later in the in the middle of the tree. Okay, so I'm going to define my root
+00:39:46.240 node to be observe traffic. So I'm breaking confidentiality sent over HTTPS
+00:39:52.800 and I'm going to assume I'm already a man in the middle on this connection. Okay, how do I become a man in the
+00:39:58.720 middle? That could be its own attack tree. Okay, so I'm just going to assume that I'm already there. I'm not going to
+00:40:04.640 concern myself with how that happens in real life. I could be your Wi-Fi router. I could be malware on your Wi-Fi router.
+00:40:10.960 I could be your employer. uh the network that you connected to. Uh I could be
+00:40:16.320 malware on your machine. Uh I could be the NSA with like you know spy like
+00:40:22.160 computers in the back end of the internet. I don't know. There's lots of ways of of doing it. Um I could be like
+00:40:27.920 in a van with like a fake cell tower and you're connected to my cell tower thinking that you're connected to to the
+00:40:34.240 cell network or Wi-Fi too. Yeah. Yeah. So you can poison the Wi-Fi router and and get
+00:40:39.760 everyone's traffic routing through you. We'll talk about that. uh in a bit, but okay. So, I'm gonna assume that's
+00:40:45.760 already there. And now I want to brainstorm what's every possible way we could break HTTPS.
+00:40:52.160 Okay, even though there's encryption and it's really strong, uh there might be ways that we can still break it.
+00:40:59.839 So, what I'm going to do is I'm going to split my attack strategies into three and we'll sort of do a lecture on each
+00:41:06.240 of them. Okay. So, the first thing I'm going to do is I'm just going to sit
+00:41:11.760 back and say I'm going to assume that the crypto is perfect. It's bulletproof. I'm not going to be able to break it,
+00:41:18.480 but I still am seeing stuff. I'm seeing scrambled up data going around. Maybe I can still learn something even though
+00:41:24.800 it's all scrambled up. Okay. So, I'm just going to inspect the the the traffic even though I'm outside of the
+00:41:30.160 tunnel. So, that will be the first kind of class of attack. Uh the second thing I'll do is I'll try to break into the
+00:41:36.160 tunnel. Okay? Okay. So, I want to break the encryption or whatever it involves in order to get into the the attack.
+00:41:42.319 There will be some crypto details, but I'm you're not going to I'm not going to quiz. It's not going to be a crypto course where there's going to be crypto
+00:41:48.240 questions on the exam or things like that. But what I'll do is I'll show you the highlevel principles of the attacks.
+00:41:55.040 And then the last thing I'm going to do is I'm going to try and get the tunnel pointed at me. So, if I can get the tunnel pointed at me, you think you're
+00:42:01.599 connected to Google and you have a tunnel all the way to Google, but in reality, you only have a tunnel to me, then I'm able to to read your traffic
+00:42:08.800 and do what I want. Okay. Uh so, uh so that will be the the the final thing.
+00:42:15.200 All right. Now, uh there's one thing that's just in
+00:42:20.880 my mind from earlier. I wanted to say this earlier, but I wanted to introduce message integrity first. Let me just go
+00:42:26.880 back to this slide for a second. We talked about redirection and I hinted that it wasn't secure. Uh, now that we
+00:42:33.280 know that HTTPS provides message integrity, HTTP, not only can you see
+00:42:38.800 the traffic, but you can change it. There's no there's no like nothing stopping you from changing it. Okay,
+00:42:45.280 let's say I'm in the middle. I see a user. They're connecting over HTTP. I know the server is going to throw a
+00:42:50.880 redirect and get them on HTTPS. Once they're on HTTPS, then I can't read the traffic anymore. What am I going to do?
+00:42:58.240 I'm just going to change that redirect. I'm going to stop the redirect from happening and I'm just going to let it
+00:43:04.240 continue as an HTTP uh connection. Okay, so redirects are kind of like the least preferred way of these because if there
+00:43:11.520 is an adversary in the middle, they can stop that redirect from happening. And uh let's see, pinning also relies on
+00:43:20.880 message integrity. This is why the trust on first use is important. I go to a website and it's going to say only
+00:43:27.280 access me over HTTPS. Okay. But if there's a man in the middle when I go to the website and the website
+00:43:33.760 sends back the packet, remember that I only want to do HTTPS, the adversary is
+00:43:38.800 just going to drop that packet. Okay? It's never going to reach me and so I'm never going to know that that PIN was
+00:43:43.839 set. That's why it's trust on first use. I need the adversary to not be on the connection the first time. then I get
+00:43:49.920 the PIN and once I have the PIN then the adversary can be on the connection every time going forward. Okay, so that's what
+00:43:56.160 TOFU means essentially is that you assume there's no adversary the first time you're able to set something up and
+00:44:01.760 then you're able to to bootstrap that into all future interactions and it's fine. But if the adversary is there the
+00:44:07.680 first time then you you have no security or no no protection. Okay. Um so yeah so the anyways
+00:44:21.280 okay so we're gonna start with the first uh which is inspect from outside the
+00:44:26.960 tunnel. So the sub goal here uh I where do I
+00:44:35.520 have it? I kind of reordered them. So I say recover partial data from external observation.
+00:44:41.200 Uh, so that's what we're going to call the node. And so basically, because HTTPS is secure and there's stuff going
+00:44:47.599 over the tunnel, I'm not going to be able to access what's going over the tunnel. If I'm able to break into the tunnel, then I'm going to put the attack
+00:44:53.760 in the second category of breaking into the tunnel. So for now, I'm just going to focus on what do I learn even if I
+00:45:00.880 never if I can't break uh the tunnel itself. Okay. So does HTTPS is it really like
+00:45:09.440 true complete comprehensive security or can you still learn things uh even
+00:45:15.040 without a tunnel destination? Okay, so that's good. So keep that in
+00:45:20.079 mind. Um so let's say I want to go to a destination Concordia.ca. How how do I
+00:45:26.400 do it? So I type concordia.ca in my browser. I hit the enter key on my
+00:45:31.440 browser. What does my computer do? How does my packet get to Concordia.ca?
+00:45:36.480 DNS like Google and DNS.
+00:45:43.040 Okay. So the first thing I'll do is talk to DNS. Okay. So what does DNS do exactly?
+00:45:48.560 Transforms a name. Okay. So computers are not identified by names. They're identified by numbers.
+00:45:55.680 Numbers are kind of like telephone numbers. There's a hierarchy. So every time you send a computer a number,
+00:46:02.240 they're like, if it's bigger than this number, I send it down the left wire, and if it's smaller than this number, I
+00:46:07.760 send it down the right wire. And then the next computer does the same thing, and eventually it gets to where it's
+00:46:12.800 supposed to get to. Okay? So that's more or less how routing works on the internet. Now, we Why don't we just
+00:46:18.560 remember numbers? So if DNS is going to translate google.com into whatever, and
+00:46:24.880 Google has some number, why don't I just type the number in? can be hundreds of numbers and you won't be able to
+00:46:31.119 remember any website. Okay, so it's basically just a usability thing. It's a lot easier to remember words than to remember numbers. So the
+00:46:38.480 user wants names, the internet wants numbers because you can't route a name. Uh and so what's the
+00:46:46.000 compromise? The compromise compromise is we have a translation service that turns names into numbers or vice versa if you
+00:46:52.079 want. Okay, so we call that translation service DNS. anytime you go to any
+00:46:57.359 website. Now, first off, you can literally type the IP address in. So, if you know it, you could put the IP
+00:47:02.800 address in https IP address slashindex whatever and it
+00:47:08.400 will work if that IP address is is correct. Another thing though is that uh sometimes Google will have multiple IP
+00:47:14.560 addresses because they're load balancing traffic from all over the world. sometimes they change their IP addresses
+00:47:20.720 and things like that and so you people will people whereas their their name they can keep forever. Uh and so it's
+00:47:27.440 more of a permanent uh naming strategy as well. Okay. All right. So I go to DNS and I say give
+00:47:34.240 me Concordia.ca and DNS sends me back some IP address that looks like this. All right. Now
+00:47:40.160 when I say I go to DNS, what does that mean? How do I how do I get to DNS?
+00:47:51.520 Okay. So those are guesses. Do you want to commit to one of the guesses? There is depends on the operation. It
+00:47:58.880 could be the computer. It would be the router. It could be the browser. Okay. Okay. How Okay. So my computer
+00:48:05.040 knows how to get to DNS somehow. Okay. So how does it how does it know how to get to DNS?
+00:48:12.960 if it's the the router has its own DNS service provider. Okay. All right. So, let's go through
+00:48:20.079 them one by one. Uh the browser could have a DNS probably won't happen because then everyone who uses Chrome will use
+00:48:26.400 the same DNS and it's probably far away kind of thing. The internet service provider, this is how it works by
+00:48:32.480 default. Okay. So, when you go and you you What does it mean to have like an internet service provider? What it means
+00:48:39.440 is really that they just give you an IP address and if you write that IP address
+00:48:45.119 on any packet when that packet comes back to that IP address they send it to you. Okay? It has the physical there's a
+00:48:52.319 physical wire between you and them right but basically they're just saying every packet we receive that's addressed to
+00:48:57.760 this IP address we're going to forward it to your computer or to your router and your router will figure it out. Okay? That's what internet service
+00:49:03.760 really means. So when you get internet for the first time, you get you
+00:49:08.960 basically say, "Give me an IP address." And they say, "Here's your IP address." Okay? Now, when they tell you what the
+00:49:14.160 IP address is, they also tell you what the DNS server is. Okay? You don't have to use that DNS server, but it's the one
+00:49:21.760 that they give you. Okay? So, there's a protocol called DHCP, I think. Uh, and
+00:49:27.280 so it's And sometimes if your internet's like flaky or something like that, you might say, "I want to reset my DHCP." So
+00:49:32.880 you basically say, "I forgot my IP address. Give me a new one." And then they give you a new IP address and a new DNS and all that stuff. And sometimes
+00:49:39.520 that fixes uh particular issues. Okay. So I get my DNS from the ISP. And then
+00:49:46.079 if I move from Concordia, so Concordia is giving me my DNS now, but when I go home or I'm on the cell phone or
+00:49:52.000 whatever, I'm getting a different DNS server. Hopefully it's closer to me because I have to like use it every
+00:49:58.400 single time I have a domain name and I need the IP address. you're using it a lot. So, you do want a DNS server that's
+00:50:04.960 local to you. Okay. Can you override it? You can. Uh there are companies,
+00:50:10.960 centralized companies like Google that offer free DNS services. Okay. So, Google has one that's uh 8.8.8.8
+00:50:18.640 or 4.4.8.8. And so, you can type that in and you can override it. So, you can tell your ISP,
+00:50:25.599 just give me the IP address. I got my own DNS. Doesn't matter. All right. Uh, so sometimes people do it. Uh, actually
+00:50:32.880 it's it's a good point that I'll make in in a few minutes later. Um, what else do I want to say about DNS?
+00:50:40.079 Uh, okay. That's probably good for now. Okay. Actually, okay, let's go there now. Uh, first off,
+00:50:48.240 uh, is your connection to and from DNS itself over HTTPS or is it connect? Is
+00:50:54.240 it an encrypted channel? Could be. It's not forced.
+00:50:59.520 Okay. Okay. So, what's the default? Default is not. Okay. So, that's correct. So, the default is that there's no encryption
+00:51:06.240 between you and the DNS server. Okay. Why? Mainly, it's kind of a speed issue.
+00:51:12.160 Uh, and it also has to do with these certificates that are coming later. They're big. It's a a lot of information. And so, uh, generally it's
+00:51:19.920 not encrypted. Okay. There are two movements toward adding either
+00:51:25.599 encryption. So that's called DNS over TLS. So you would actually do a TLS connection first. And then there's
+00:51:31.119 another thing that we talked about in the first lecture because it has been abused for denial service called DNS
+00:51:36.559 SEC. And DNS SEC brings you signed information. So it's not encrypted. It's
+00:51:41.760 still in plain text. Uh but what it does is it gives you a signature on the
+00:51:46.800 domain name and the IP address. So if the adversary is in the middle, you know they're not switching out the IP
+00:51:52.079 address. Okay, that is one thing the adversary can do. So an adversary over
+00:51:57.280 normal DNS, if they want to send you to their website, right, when they see the
+00:52:02.319 real DNS packet coming, they just switch the IP address to their own IP address. Now you're going to their server instead
+00:52:09.200 of going to the proper uh Concordia. Okay. Uh so that it's it's very simple.
+00:52:14.559 Now, sometimes this is done deliberately. Okay? So, let's say that you sit down at
+00:52:20.079 a cafe and they want you to pay for the internet. Okay, there's different ways of doing it. It's called a captive
+00:52:26.160 portal. And now they tend to be more secure. But in the early days, what they would do is they would actually give you
+00:52:31.280 an IP address because in order to pay it, you need an internet connection. You have to at least put your credit card
+00:52:36.559 number in. And so, you need some sort of connection. And so, they um would give
+00:52:42.079 you an IP address, but what they wouldn't give you is DNS. So, if you typed in google.com, it would just it
+00:52:47.200 wouldn't go anywhere because it couldn't translate it. Now, if you happen to know the IP of google.com, you could type it
+00:52:53.599 in and press enter and it would work. Okay? So, the internet is live. They're just not giving you a DNS service. Okay?
+00:53:00.079 Or if you know that Google offers free DNS, you could just say you could set your DNS to 8.8.8.8 and then all of a
+00:53:07.200 sudden the internet's working. It's free. Okay? So, that was like one way to get around the captive portals. But now
+00:53:12.480 they tend to be like smarter about about how they they do that. Another thing that happens is um sometimes there's
+00:53:20.559 blocking that happens at the DNS level. Okay. So the organization you wait work for uh if you have like parental control
+00:53:28.160 software or that kind of stuff. Uh what you could do is you could set your Wi-Fi router up uh with a DNS that gives you
+00:53:34.880 like a list and then you can say don't let anyone ever go to this domain or go to the top level domain likeXX. So that
+00:53:42.559 was like there was a move to push all pornography toxx uh so that it was easy to filter uh it
+00:53:50.480 uh based on you could just look at the top level domain and then and then filter uh traffic uh based on that
+00:53:55.839 itself. Um so anyway so there is some shaping that can be done traffic shaping
+00:54:00.960 uh just between you and your DNS server. Okay so DNS queries are not encrypted.
+00:54:07.440 So the adversary learns the domain that you're visiting. So right now they know Alice is going to go to Concordia.ca.
+00:54:14.240 All right. Then Alice does it and they go to Concordia.ca but now they have a
+00:54:20.319 secure tunnel between them and Concordia. Let's say the adversary wasn't able to intercept DNS. Say
+00:54:25.440 they're further away from the user, but they're in the middle here somewhere here. Do they know whether the user is
+00:54:32.079 going to Concordia.ca or not? If it's in the tunnel, I think yes. Okay, we think yes. Why?
+00:54:38.480 I think the packets has like both the IP and the post address.
+00:54:45.280 Okay. Okay. So, forget about whether uh they know Concordia.ca itself. Let's
+00:54:51.200 just ask do they know the IP address. You can always do reverse DNS. So you can go to DNS and say here's the IP
+00:54:56.800 address who owns this domain and that's that's sort of trivial to do. So is the IP address of Concordia
+00:55:03.520 uh is that something you can see from outside the tunnel or is that going to be something that's inside the tunnel?
+00:55:09.359 And why? Because not know where to go. Okay. Exactly. So we need to route the
+00:55:15.520 packet to where it's supposed to go. the packet has to end up at Concordia's server and the only way to route it is
+00:55:23.040 to have the IP address uh not in the tunnel. It can't it has to be in clear
+00:55:28.079 text. Okay. So, the mental model you can think of is like an envelope. Like say you're sending someone a message like a
+00:55:33.680 letter and you put it in an envelope and you seal it. Everything that's inside the envelope is sealed. The mailman or
+00:55:40.480 male person, male woman, they can't read it. Well, I mean, you can defeat an envelope pretty easily, but but anyways,
+00:55:46.319 it's protected. Okay? But the address still has to be on the outside of the uh envelope, otherwise it won't get to
+00:55:51.920 where it's going. Okay? And in internet, unlike mail, you usually send mail one way, but internet's back and forth. So,
+00:55:59.280 your IP address and the IP address of Concordia need to be on the envelope.
+00:56:04.559 Okay? So, both addresses are there. Unless if you're using tour or something like that, then it would be Tor's IP
+00:56:10.400 address, the exit nodes on it. But anyway, there's going to be a a a sender and a recipient IP address. It's in the
+00:56:17.520 clear text. Okay. So, domains themselves can be invasive
+00:56:24.640 in the sense of like from a privacy perspective, if someone's surveilling you and they want to know what domains
+00:56:30.960 or what websites you're visiting to, uh just seeing the domain name itself could
+00:56:36.400 leak information. Okay? It might be enough. like I don't know why you're going to Wikileaks, but I know that
+00:56:41.920 you're going to Wikileaks, right? Or whatever whatever the the domain is itself. Okay, so even though you have
+00:56:48.480 HTTPS, you have a secure tunnel, you have this lock, every person in the middle knows exactly what websites
+00:56:54.799 you're going to. All right, governments, you know, governments that have firewalls and things like that, they
+00:57:00.480 know the websites that you're going to even with this protection itself. Okay. So you can get information about what
+00:57:07.040 people are doing even with HTTPS. Yeah.
+00:57:14.640 Because of DNS, but if we use the VPN,
+00:57:20.400 all right. So if I use a VPN, what they're going to see is they're going to see it depends where the adversary is,
+00:57:25.680 but let's assume that they're between the VPN and the server, right? Then what they're going to do, they're going to
+00:57:31.359 see the same information going back and forth, but instead of Alice's IP address, it would be the VPN's IP
+00:57:36.559 address. Yeah. Yeah. Exactly. Yeah. On this side of the VPN, if they're between now, if they're
+00:57:43.520 on both cases, they can see Alice talking to a VPN. They know the IP address of the VPN. They can see the VPN
+00:57:50.319 talking to Concordia. Then they can infer that what she's doing kind of thing. Yeah. So that and to even tour
+00:57:57.200 doesn't protect against that if the adversary is on both both sides. Yeah.
+00:58:03.920 Okay. Now let's say that I go to Wikipedia. So here I am. I'm on Wikipedia and there's the lock. All
+00:58:11.359 right. So the lock says I'm on HTTPS. So that's fine.
+00:58:16.880 Just to reiterate, let's say Concordia is spying on me. Does Concordia know that I'm going to Wikipedia? Yes or no?
+00:58:23.839 Yes, they do. Okay, they have to because or at least they know the IP address. They can reverse the IP address. Okay,
+00:58:29.760 now I happen to be looking at this article about CF Montreal. Does Concordia know that I'm reading the
+00:58:36.640 CF Montreal article on Wikipedia? Okay, so we think not. Why?
+00:58:44.319 Why do you think I don't expect you to know the right answer, but what what do you think? I don't I don't remember if there is
+00:58:52.880 Okay. the visible packets. Okay, I think it is. Okay, so one thing is the path. So the
+00:58:58.880 path you can't see here in the screenshot, but let me just go to Wikipedia here first.
+00:59:05.119 I think the inside.
+00:59:14.400 Okay, so the URL I'm I This is probably a little small, but I'm going to end. Wikipedia.org.
+00:59:20.480 And then path the the term path means everything after. So slwiki slashcf
+00:59:25.920 Montreal. Okay. And the question is is that in the envelope or is that outside of the envelope? Okay. You had a point.
+00:59:32.880 Okay. Uh after the doain name is inside
+00:59:38.160 the envelope but Google can see the URL and APIs that connected to the site. For
+00:59:43.760 example, the PNG files or anything connected. Okay. Okay.
+00:59:50.240 Okay. Okay. So, I'm going to get there. Exactly. So, I have slides about that. So, we'll we'll talk about that itself.
+00:59:55.760 But when you download this website, it's not it's not like the entire website is sitting at that URL. You're pulling down
+01:00:02.400 images and other stuff and they may be coming from other URLs. Okay. So, that will complicate the picture as well.
+01:00:08.079 Okay. All right. So, the answer is that HTTPS would say that uh the path is
+01:00:14.319 inside the envelope. Okay. So Concordia should not know that I'm on CF Montreal.
+01:00:20.240 All Concordia knows is I'm doing something on Wikipedia. They don't know what exactly I'm doing itself. Okay. So
+01:00:26.160 that's the guarantee. So if we want to go through uh a website. So this is sort
+01:00:31.440 of what it would look like. So I would go to DNS. I'd say give me the IP address of Wikipedia and I get the IP
+01:00:37.760 address. Then I would put the IP address in my browser. My browser will do this automatically. And I'll say get me the
+01:00:43.280 file that's at this path. wiki cfmontreal. I'll send that to Wikipedia and then
+01:00:50.240 Wikipedia will say, "Okay, I have that as an HTML file. I'm going to send it back to you." Okay. Why can we put this
+01:00:56.960 in the envelope, but we can't put Wikipedia.org in the envelope? Because the path is needed for the
+01:01:03.359 server, but for the routing. Okay. So, we don't need it to route, right? We just want to get the packet to
+01:01:08.640 Wikipedia. Once Wikipedia takes possession of the packet, they're going to decrypt it. The tunnel ends at them.
+01:01:14.480 then they're going to pull the path out. They need to know the path, right? But nobody between me and Wikipedia need to
+01:01:20.160 know the path. Okay? So, it's something that only Wikipedia need to know. Just like if you send me send a letter to
+01:01:25.440 someone and you say, "Give me this document number 57." The letter has to get where it's going. But the fact that
+01:01:31.920 you want document 57 as opposed to 64, the mail the mail person doesn't need to know that. Okay.
+01:01:39.119 All right. So, the path will be in the tunnel. It will be encrypted. the response will come over the tunnel. So
+01:01:46.160 the adversary just sees encrypted traffic flowing back and forth between Wikipedia and nothing else. Okay. Now
+01:01:52.880 what will happen is as mentioned there'll be like some images or something on the file on the screen. And
+01:01:58.559 so uh the index.html file itself will say I
+01:02:05.200 want you to load this image. It will tell your browser I want you to load this image. Okay this is the number of
+01:02:10.960 pixels that it's going to be. you need to fill that space that you that I left in the HTML with an image, but I don't
+01:02:17.839 have the image. It's not in the HTML itself. You could hardcode it in, but like nobody ever does that. It's it's
+01:02:23.680 not something that that's done. Um, so here's a link to where you can get that
+01:02:28.960 image. Okay? And the link could be from Wikipedia itself. It could be from anywhere else. You could link to some
+01:02:34.400 image that's from Google or Cloudflare or whatever. It doesn't matter. Okay? Then what your browser will do is it
+01:02:39.680 will go over to that second URL and it will download that image. Okay. And will
+01:02:46.480 this happen over HTTPS or not? It depends on how this is coded. Okay. So
+01:02:53.839 index.html will say go get an image. I'm going to tell you where. And when it
+01:02:58.960 tells you where it's going to tell you also how it's going to say get it from httpsupload.wikipedia
+01:03:06.000 Wikipedia or get it from http slash or col slash. Okay, so index.html itself is
+01:03:13.599 choosing to send you over https or not to go get that that image. Okay, that's
+01:03:19.280 an important point and we'll come back to that later. Like you might have questions of like let's say I fetch the
+01:03:25.599 original page over https but then I go and load a bunch of images and they're not over https. then would you say that
+01:03:33.920 I downloaded that whole page over HTTPS or not? You know, is the browser going to show the lock on a page like that or
+01:03:39.440 are they not going to? Okay, so these are questions that that we're going to have to deal with eventually, but for now, we'll just pretend that it's clean
+01:03:45.839 and everything's happening over HTTPS. Okay, now we could have an adversary and
+01:03:52.000 they could be in the middle of both of these connections. Okay. And so again, all they see is uh
+01:03:58.799 Alice in this case is talking to Wikipedia and Alice is also interacting with upload.wikipedia.org.
+01:04:06.799 They don't know the path, so they don't know I'm looking at cfontreal. They don't know the HTML, so they can't read
+01:04:12.640 the article I'm looking at. They don't know what logo I'm asking for. They don't know the file name of the logo.
+01:04:18.480 That's going to be part of the path. And they don't see the picture itself. Okay, so the picture itself, the name of the
+01:04:25.200 picture, the file that I'm reading, like the article I'm reading, the name of the article I'm reading, all that stuff is
+01:04:31.200 hidden. The things that aren't hidden are just the source and destination by IP address. Does that sound good?
+01:04:38.480 Okay. So, if we want to kind of dump
+01:04:43.599 everything that gets loaded, uh, if you go to a website like Wikipedia, um,
+01:04:49.039 you'll see. So, so we can actually do this. Um,
+01:04:55.200 so it's fun sometimes to play around with. So, uh, you might have to turn developer tools on for your browser, but
+01:05:00.400 all major browsers have more or less the same set of developer tools. It looks like this. And so, if I go to network
+01:05:07.280 and then I refresh this, uh, you can see this is, uh, so sorry, I have it on
+01:05:13.680 image itself. Let me do it like that instead. These are all the files that got
+01:05:19.119 downloaded when I'm looking at this page. Okay. So, it's not just it's not like everything's in that first HTML
+01:05:25.839 file. There's a bunch of other stuff that gets downloaded. You can go through and see uh this is the the actual HTML
+01:05:33.119 that loads everything. But then the things that are being loaded
+01:05:38.160 um how do I get out of this view?
+01:05:47.280 Uh there's things like PHP, so these would be like scripts uh that are running server side. Uh there's PGs, so
+01:05:54.720 that's images, pictures. Uh SVG uh is another image type. Uh
+01:06:02.240 there could be JavaScript. Uh Wikipedia is actually a pretty clean website. Uh
+01:06:07.440 and they tend to host everything like within their own servers and things like that. But if you go to like a a messier
+01:06:13.520 website that has a bunch of ad libraries and stuff like that, like TSN, you can see all sorts of stuff being loaded, a
+01:06:19.599 bunch of errors in the JavaScript that's being loaded, and it's all like kind of a mess. Um, so anyways,
+01:06:30.480 and you can also see sort of over time uh the packets come in. And with websites like this too, they just are
+01:06:35.760 constantly loading new stuff. So, like even though I'm not doing anything, I'm just sitting back, there's like new
+01:06:40.960 files that are getting loaded and uh probably like ads and and things like that that are changing.
+01:06:56.559 Okay. So, roughly speaking, we can just sort of look at like what what there is here. So, we have the file name that's
+01:07:03.280 being downloaded. We have uh where it's getting being downloaded from. So like it's being
+01:07:09.839 downloaded from upload.wikipdia wikipedia sorry wikipdia.org.
+01:07:15.359 Uh you have the fact that it's being served over https or it's not being served over https that's indicated by
+01:07:21.039 the lock. We have the kind of file it is. So a PNG for example would be an image. Uh the initiator doesn't this is
+01:07:30.000 don't worry about uh we have the uh size of the file uh and then we have the time
+01:07:36.799 is just like from when you got the first file how long before you asked for the second ones and got them. This is more
+01:07:43.200 for like debugging purposes. All right. So let's go through one by one and think about are they in the tunnel or are they
+01:07:49.039 outside of the tunnel. Okay. So the file name itself.
+01:07:54.960 Okay. Okay, so we think in the tunnel. Everyone think in the tunnels. Okay, so that's right. Oh, so actually this gives
+01:08:01.039 all the answers right away. Uh, ignore that. Although now you can see all the answers. Okay, so this is in the tunnel,
+01:08:07.760 right? Um, what about the fact that we're going to upload.wikipdia.org?
+01:08:12.799 Is that in the tunnel or not? Okay, so that's outside because we have to route the packet to that server.
+01:08:19.359 Okay. The fact that it's going over HTTPS or HTTP, can the adversaries tell the difference?
+01:08:25.279 Yeah, they can. Yeah. So, it's going to look completely different. They can even see like there's a special handshake that
+01:08:31.759 happens when you start an HTTPS uh tunnel. So, they they know for sure. Uh what about the fact that it's an image
+01:08:38.000 that I'm downloading as opposed to JavaScript or something like that? Okay. So, that's going to be inside the
+01:08:43.359 tunnel. All right. So the the file name, the type of image it is, the image
+01:08:48.399 itself in the in the tunnel, uh the protocol that I'm asking for it over, not in the tunnel, and the uh server
+01:08:56.479 that I'm getting it from is not in the tunnel. What about the size of the file? Is the
+01:09:01.600 size of the file going to be in the tunnel or outside of the tunnel?
+01:09:06.719 Okay. Okay. So I think I heard inside and outside. What? Give me an argument
+01:09:11.839 either way. When you look at the It's emp. Okay.
+01:09:19.359 Okay. All right. So, there's two places the file could look at could show up. So,
+01:09:24.960 one is that when I send you a file, I might tell you how big it is just so you know how many packets you're expecting
+01:09:30.080 and things like that. So, that would be like the metadata. That's actually would be inside the tunnel. So, all that
+01:09:35.279 information would be in the tunnel. The second thing is that um when you
+01:09:40.399 encrypt data, let's say I have a file that's 2.21 21 kilobytes. I encrypt it.
+01:09:46.319 Is the encryption is the encrypted version also 2.21 kilobytes?
+01:09:53.120 Okay. So, so you would say it's smaller. Okay. So, it it could be the same size.
+01:09:58.640 Does anyone think it's the same size? Depends on it can be smaller. It can be heavier
+01:10:05.600 sometimes. Okay. So, it could be bigger, smaller or the same size. Okay. So it could be
+01:10:11.679 smaller because of compression. So let's get that one out of the way. Uh HTTPS by
+01:10:17.280 default does not do compression. There is a version of HTTPS and there's alternatives to HDS called like spdy.
+01:10:24.960 We'll talk about them a little later because actually compression is one way you can exploit things. They do layer
+01:10:30.080 compression on top but out of the box HTTPS does not do compression. Uh they
+01:10:35.199 rely on the fact that a PNG is already compressed. So the file format did the compression already. So they don't want
+01:10:40.640 to add extra compression on top. Um so setting that aside, if I tell you that
+01:10:46.800 uh there's no compression anywhere, does that change your opinion? Do we think it's going to be the same
+01:10:52.719 size, bigger or smaller? Same size. Okay. So it could be okay. So it could depend on the encryption as mentioned.
+01:10:59.520 So what what about the encryption would change the size of it? how how it
+01:11:04.640 encrypts the packet but sometimes you can take smaller part and encrypt it and it's a little longer or a little
+01:11:10.159 shorter. Okay, so the way encryption works is there's two main branches of encryption.
+01:11:16.000 There's something called stream ciphers. Uh stream ciphers were uh supported by
+01:11:21.840 HTTPS for a long time but now are no longer supported. Uh mainly because we can't decide on a good stream cipher and
+01:11:28.400 the old ones were broken. It would encrypt bite by bite. Okay, so you would take a bite of plain text, turn it into
+01:11:34.320 a bite of cipher text and go bite by bite. What we use now is called a block cipher. So AES is the major one that's
+01:11:41.040 used. Uh what AES will do is it will take a chunk of about 256 bits. There's different modes of AES, but uh it will
+01:11:48.320 take 256 bits, it will encrypt it. Okay? So if your packet doesn't, you know, if
+01:11:54.239 it doesn't quite fill that last 256-bit block, it will round up to the nearest 256 bits. Okay? Now, the difference of
+01:12:03.120 200 bits, that's not bytes, that's bits, right? That's not going to show up when you're talking about something that's
+01:12:09.040 kilobytes. Okay? So, it's it's going to be such a small difference anyways. It's going to be the same size uh by the time
+01:12:14.719 you get here. Okay? So, when you encrypt data, it does not change the size of it. It's length preserving. Generally
+01:12:21.520 speaking, it may depend a little bit on the encryption that you're doing, but for all the encryption algorithms that
+01:12:28.239 are in uh in HTTPS today, uh it's length preserving. Okay? So, just put it in
+01:12:33.760 your mind that when you encrypt things, it doesn't change the size of them. Okay? And that's more or less true. When
+01:12:39.199 you take 6110, you can, you know, learn all the like like nuance of of whether that's true always or not. Okay? So, the
+01:12:47.360 uh size of the data won't be disguised. Again, you're going to see cipher text, but based on the cipher text size, it's
+01:12:53.679 going to look like it's plain text size.
+01:13:00.000 Okay. So, now let's go back to this example. All right. So, I go to wikipedia.org.
+01:13:07.280 I'm looking at some website. Let's go back to Wikipedia.
+01:13:13.600 The adversary doesn't know that I'm reading the CF Montreal, this this web page itself, right? We
+01:13:19.840 agree. Okay. But what they do see is they see all of these resources being
+01:13:27.199 loaded. Okay. Can they count out? Can they count up how many resources get loaded?
+01:13:37.600 So every one of these will be an independent connection. There is some caching. So like if I have copies
+01:13:42.960 already because I've been browsing for a while, then I might have it cached. But let's just let's take caching out of the
+01:13:48.480 equation for a second. Then they can they'll see that I I form exactly 87 outbound connections.
+01:13:55.280 Okay. Wouldn't know exactly one page, but then they could like group it and have most
+01:14:00.800 of them. Yeah, exactly. So they'll see a burst of activity where I'll go to Wikipedia.
+01:14:05.920 I'll do something with it. A packet comes back to me and then within you can see the time here. So within 250
+01:14:14.000 250 milliseconds, which is probably faster than I can click on another link, right? I go and ask for 87 things. Okay.
+01:14:23.040 And 87 things come from all these different servers, right? And they do
+01:14:28.400 they know which servers those 87 things are coming from? Yeah, they do. Okay. And do they know the size
+01:14:34.239 of everything that's coming down? Yeah, they do. Okay. All right. So that's a lot of information. Okay. So they know I
+01:14:40.960 went to some web one some article on Wikipedia. I don't know which article it is, but it's an article that loaded 87
+01:14:47.840 resources and the sizes of the 87 resources loaded were were such and
+01:14:54.000 such. Okay? And the order that they were loaded and all those types of things. Okay? Now let me ask you a question. If
+01:15:01.679 I go to a different Wikipedia article, let's say I go to Conac Champions League, does this article have the exact
+01:15:09.040 same number of pictures as this article?
+01:15:14.560 Probably not, right? Let's say it does. It just by chance it
+01:15:20.400 happens. They both happen to have exactly 87 uh pictures. Is the size of
+01:15:25.679 this picture going to be bit for bit identical to the
+01:15:31.120 size of say
+01:15:37.360 this picture? Probably not. Okay.
+01:15:42.640 How many pages on Wikipedia? Wikipedia has millions of articles about all sorts of stuff, right? But how many pages have
+01:15:48.800 exactly 87 resources and all the images are exactly the same size? There's three
+01:15:54.480 images that are, you know, whatever size these big ones are. There's a whole bunch of little flags and they all have a certain size. How many how many exact
+01:16:02.080 pages on Wikipedia are going to have that exact fingerprint for it?
+01:16:07.280 None. Right? This is going to be unique. It's going to be the only page on it. Okay? So, if the adversary is in the
+01:16:14.320 middle and they they have no idea what I'm doing, but they know I'm going to Wikipedia doing something and they can
+01:16:20.560 see every resource that I load. they can count them up and they can see the size of them. Could they fingerprint which
+01:16:27.280 article I'm looking at? The answer is yes, they could do it. Okay. So, did
+01:16:32.480 HTTPS prevent the adversary from learning that I'm reading about CF Montreal? It didn't. It failed. Okay.
+01:16:39.760 Does that mean HTTPS is broken? No. It's doing what it's supposed to do,
+01:16:45.280 right? Okay. So, the problem is that in my mental model, I hear I have a lock. I'm secure. And then there's the fine
+01:16:52.080 print of yeah, you're secure, but you know, you can see all the resources and the sizes and we don't protect against
+01:16:57.920 that and blah blah blah blah blah. And then you realize that in practical terms, I'm not secure even though I'm
+01:17:03.679 supposed to be. Okay, so we call this a fingerprinting attack.
+01:17:12.320 And not every website is as complicated as Wikipedia with so many resources and things like that. Um, but uh so somebody
+01:17:19.520 did a study where they went around to a bunch of different websites uh so like
+01:17:25.760 healthcare, finance, legal services, uh videos like on Netflix and YouTube and
+01:17:31.600 they asked themselves, can we fingerprint it? uh like visit it first ourselves, get a fingerprint of what it
+01:17:37.920 looks like when you download it in terms of sizes and resources and then observe an a user go over HTTPS and just based
+01:17:46.239 on matching the sizes and doing pattern matching could we figure out what exactly they're looking at and they
+01:17:51.600 found that with about 90% accuracy they could. Okay, wasn't perfect. It wasn't 100% but it was was good. It was like
+01:17:58.080 nine out of 10 times they could tell exactly what uh people were looking at.
+01:18:03.520 Okay, so this hopefully is a little scary, right? Uh it means that you know
+01:18:08.719 HVS is a lot less secure than maybe you thought uh when we started the lecture.
+01:18:14.480 Now there is good news though. Um the reason that I can do this attack is
+01:18:19.920 because I can go to the website first. I can fingerprint what it looks like and
+01:18:25.199 then I get to see you go to the website over HTTPS. But I have to go there first to fingerprint it. Okay. Can I
+01:18:31.199 fingerprint every website on the web? I can't. But why? Is it an efficiency
+01:18:36.880 issue or what? What's stopping me? Storage efficiency. Okay. So assume I have infinite
+01:18:42.880 efficiency. I'm the government. I'm the NSA. I have warehouses full of computers.
+01:18:50.400 Okay. So I don't have access to every website itself, right? So what I can do is I can go to any public website. So
+01:18:57.040 Wikipedia is a public website. Anybody can go to Wikipedia. If me and you go to it, we see the same thing. Okay. So, I
+01:19:04.080 can fingerprint that website. Could I fingerprint your inbox for Gmail?
+01:19:10.080 No, because I don't have your username password. Okay. So, that's a private website. Sometimes people call it dark web, but usually dark web means like the
+01:19:16.719 tour stuff that we talked about last lecture. Um, so yeah, so there's the private web and that's everything that's
+01:19:22.960 behind a username password. because I can't go there first to fingerprint it, then I can't attack you going there.
+01:19:29.840 Okay? So, I have I can't read your emails over HTTPS using this particular attack. Okay? So,
+01:19:36.880 it worked on Wikipedia because it was a public resource. It doesn't work on private websites. Okay? A lot of the
+01:19:42.640 stuff you care about from privacy perspective is private stuff, right? You probably care more about someone reading
+01:19:48.800 your Gmail than knowing what you're reading on Wikipedia, for example. Okay? But you should keep in mind that for
+01:19:54.320 public websites, uh, this fingerprinting attack basically, you know, people can
+01:19:59.760 identify exactly what you're going to even if you have HTTPS.
+01:20:04.800 Okay, so fingerprinting only works on public websites that you can train on or you can fingerprint uh first uh before
+01:20:12.080 you go to. And you might say, well, the adversary has a Gmail inbox, but like that doesn't cut it because their inbox
+01:20:18.719 looks different than yours. So they'll fingerprint their own inbox, but your in inbox is completely different.
+01:20:28.000 Okay, now let's talk about uh the fact that let's go back to this picture for a second. So I'm loading a bunch of
+01:20:35.600 content. Let's say some of it comes over HTTPS, like the original website comes over HTTPS, but when I start reading
+01:20:42.719 index.html, HTML my browser does uh it sees that it needs to go load some pictures and these pictures are only
+01:20:48.159 over HTTP. So your browser does it anyway. It goes it gets the pictures. It puts the pictures in the website. But
+01:20:54.560 now the browser is trying to decide um when I show this to the user should I
+01:21:00.640 put the lock here or not? Right? When I put the lock here it means that this website was encrypted. But
+01:21:07.360 what does that really mean? Does it mean that this image, this logo of CF Montreal was encrypted? Does it mean
+01:21:13.760 every single picture on this was encrypted? The JavaScript that's running, was it encrypted? Or does it mean some of it was encrypted? Does it
+01:21:20.640 mean that the first thing that got downloaded was encrypted, but the rest maybe was, maybe wasn't? Okay, so we we
+01:21:27.840 need a policy for that. So browsers have to decide how to handle it. Okay, so before we set the policy or I tell you
+01:21:34.400 what the policy is, does it matter? Can we think of reasons why maybe it
+01:21:39.520 matters or maybe it doesn't matter if it's public? So let's say it's public.
+01:21:48.719 HTTP. Okay. Anyone that goes on the website. Okay. So it's not quite true that
+01:21:54.800 everyone would get the same thing because the adversary will be attacking some and not others, right? So the
+01:21:59.840 adversary is in the middle and they have the potential to swap things out. So that's what not going over HTTP means.
+01:22:05.600 So the server will try to serve up the same content to everyone. So that part is true. But what gets to me as the user
+01:22:12.560 at the end is now could be influenced by the adversary. So with with HTTPS the
+01:22:18.080 adversary can't change anything. So this is another way of thinking a better way of thinking of it maybe. Do I care
+01:22:23.600 whether the adversary swapped out this image for another image or swapped out the font for another font or the
+01:22:30.400 JavaScript for other JavaScript? Do I care about that as a user? Yeah. Yeah, probably. Right. I I do care
+01:22:37.679 about it. Okay. Um, now the other thing is browsers don't want to break the web.
+01:22:43.840 So, let's say lots and lots of websites are doing it. They could say, you know what, we're not going to show a lock in this case, but now you go to every
+01:22:50.320 website and there's no lock anywhere because everybody has their images sitting unencrypted because they're big
+01:22:56.159 files and they don't want to encrypt them because of performance issues. Okay. So, browsers also don't want to do
+01:23:01.520 that either. Okay. So what browsers decided to do is they decided to kind of
+01:23:08.239 do something in the middle. Okay. So what they did is they said
+01:23:17.040 first off we think it matters a lot about whether an adversary can tamper with say an image or JavaScript. If they
+01:23:24.400 can tamper with an image all they can do is change that picture. Okay. So that that's bad but it's it's not super bad.
+01:23:31.840 if they can tamper with JavaScript. The way JavaScript works that we'll learn later is if you get bad JavaScript
+01:23:38.560 running on a website, even one script, say you downloaded a 100 scripts and one of them is bad, that one bad script can
+01:23:44.320 undo everything the other 100 scripts are doing, they can completely rewrite the whole website. They could make the
+01:23:50.320 website look completely different. They could load any other images they wanted. They could load other JavaScript that
+01:23:55.679 they want to. They basically, it's like giving root access to your view of the website. Okay, so JavaScript is very
+01:24:03.360 bad. If you get bad JavaScript running, you've probably heard of attacks like cross-sight scripting and things like
+01:24:08.480 that. That's basically just means someone got bad JavaScript running on a website and now you're wrecked. You
+01:24:14.239 can't, you know, it's all bets are off in terms of what you can see. Okay, so what they said is it's really really bad
+01:24:20.000 to have JavaScript running and if it didn't come down over HTTPS, then the
+01:24:25.920 adversary could have tampered with it and so we're not going to display a lock in that case. Okay, we're we're in fact
+01:24:32.080 we're going to do something worse. We're actually going to block it completely. We're not even going to let the user download it. It's going to break the
+01:24:38.960 website. There's going to be an error like at least in the in the logs of the website. And that's fine. The user just
+01:24:44.719 won't be able to use that website. And maybe the server will fix it once they realize that, you know, they have a million users that that can't access
+01:24:50.960 this website. Okay. Um there's other things that are considered active
+01:24:56.880 content. So active is JavaScript. The reason it's dangerous is because it's code. It's running. Okay? It's not
+01:25:02.639 something you look at. It's something you run. You execute. So, anything else that gets executed or is executable is
+01:25:10.239 going to get considered active content. And then things where you just display it, that's considered passive content.
+01:25:17.440 Okay? So, a picture, a movie, an audio file or something like that. Uh, it just
+01:25:23.280 plays it could you could play the wrong thing, but you couldn't like rewrite the website because you had a bad picture on
+01:25:29.440 the website itself. Okay, so this is what Firefox does. Uh,
+01:25:35.600 different browsers do it uh slightly different. Uh what Firefox will do is
+01:25:42.400 they'll show you the lock. Uh
+01:25:47.920 let's see. I just have to remind myself exactly the permutations.
+01:25:59.440 Okay. So if if the website comes down and everything is over HTTPS, you don't
+01:26:05.600 load a single resource over HTTP, then you're going to see a normal lock. Okay?
+01:26:10.639 So that means not only did the root website come down over HTTPS, but every resource that's on it is. Okay? So it's
+01:26:16.960 perfectly secure. If some of the content came down over
+01:26:23.199 HTTP, it's going to depend on which content. If it's just things like images and things like that, we're still going
+01:26:29.920 to show you a lock, but there'll be a little kind of like warning symbol with it. Okay, so it means that it's kind of
+01:26:36.000 like the the image is it's it's more or less a lock, but there's some red tape or a footnote or something like that about it. Okay, so the default is it
+01:26:43.360 looks like a lock, but there's something funny about it. So, it's not quite a lock. Okay, it's kind of like getting a
+01:26:48.560 half dot and this would be a full dot. And then if there's active content, then it will show a slash through it. Okay,
+01:26:55.360 which is meant to indicate that even though you typed in HTTPS and I'm showing you HTTPS slash, we don't like
+01:27:02.800 what we saw and so you should consider it as if there is no lock. You should consider it as if the whole website was
+01:27:09.520 uh downloaded over HTTP. Okay? And then in addition, what they'll do is if it's JavaScript specifically, they'll
+01:27:16.000 actually just block it completely. They won't even show you this. They won't even run it. They'll just block it. It
+01:27:21.760 will break the website. That's fine. Okay. Um, there's a uh website that you
+01:27:29.840 can play with
+01:27:36.480 called badsl.com.
+01:27:41.679 And if you want to see how your browser will react to different kinds of errors, it's just a website that's set up with
+01:27:46.880 basically every kind of error that could get triggered uh by something going wrong with HTTPS. And so for mixed
+01:27:53.600 content, they have uh these ones here. Um so this is Safari. So if I go to this
+01:27:59.520 website which has a mix of uh images and content, you can see Safari's decided
+01:28:05.840 not to show me the lock. Okay, it still says HTTPS. Um actually, let me back up. Uh okay,
+01:28:14.239 sorry. I have to reset my knowledge. Uh because Safari changed how they they worked in the last year. Um, let me uh
+01:28:22.239 actually go to something that I wonder if they have a website that's just not over HTTPS.
+01:28:30.560 Oh, yeah. So, this is good. Okay. So, Safari used to show you the lock when you're over HTTPS and then they wouldn't
+01:28:36.960 show you the lock when you're not. This is now changed. Again, it's a very new change. Uh now because everyone uses
+01:28:43.840 HTTPS, they said instead of us showing you a special thing when it is secure
+01:28:49.600 and not showing you anything by default, we're not going to show you anything if it's secure. Okay? So if it's secure,
+01:28:55.679 we're not going to show you there's going to be nothing. And if it's not secure, we're going to write the word not secure. Okay? So in other words,
+01:29:02.159 we're going to flag things that are insecure as opposed to flagging things that are secure. Okay? So it was kind of a switch. Okay? So this is not a secure
+01:29:10.400 website as you can see because it explicitly says not secure. This is a secure website even though there's no
+01:29:16.239 lock. The fact now no lock means that uh that it is secure. So I'll have to
+01:29:21.600 update the slides. But anyways, okay. So then if I go back to this mix content, you can see that they didn't write not
+01:29:28.239 secure here anymore. Okay. So that means that Safari's happy with this website.
+01:29:34.080 They consider it uh to be secure. Did that picture, this picture here, actually come down over HTTPS?
+01:29:41.360 So, I can't tell just by looking at this. If I'm a developer, I could go into this and I could see that uh you
+01:29:48.560 can see there's a lock here, but a bunch of stuff didn't come down over the lock
+01:29:53.760 itself. Now, uh let's see what's happening here.
+01:30:00.960 Actually, I'm not sure how to interpret this. Zutterero connector actually has nothing to do with the website. It's a extension. Oh, yeah. Here, here it is.
+01:30:07.280 Um, uh, okay. So, ignore the Zutterero connector. That's something that I have
+01:30:12.880 installed. That's an extension. It injects JavaScript into every website. It has nothing to do with this website here, but you can see at the bottom
+01:30:18.880 there's a a warning. It says, "This page requested insecure content from this
+01:30:24.480 image.jpeg." However, Safari said, "You know what? I'm just going to try and see if they'll
+01:30:30.560 give it over to me over HTTPS. I'll just try anyways." They tried. the website
+01:30:35.920 was set up so it also gave it over HTTPS they were able to get it. So then they loaded it over HTTPS. So then when the
+01:30:42.400 image shows up here uh it says that it was loaded over HTTPS here. So that was
+01:30:47.840 Safari being clever and they were like trying it. But if this server did not have this image uh served over HTTPS
+01:30:55.520 then presumably Safari would look the same thing. It would just have an an error instead of a warning there. Um,
+01:31:02.239 now let's say I download a mixed script. Okay, so this is like there's bad JavaScript coming down.
+01:31:09.440 Uh, in this case, what Safari decides to do is they show me the website.
+01:31:15.760 They don't say anything about it not being secure. Okay. But if I look under the hood, I'll see that they blocked the
+01:31:22.800 script. So, this content was blocked and must be served over HTTPS. So basically
+01:31:28.400 they uh whatever the JavaScript was, it's here
+01:31:34.480 nonsecure.js. You can see it didn't get loaded. It's not in the list of resources that got loaded. Safari stepped in. They blocked
+01:31:41.199 it. But after they blocked it, they said, "Well, everything else was over HTTPS,
+01:31:46.719 so that's fine. We're going to consider the the website that I'm showing you right now that has the block script.
+01:31:52.560 That's fine. It's everything else is over HTTPS. So, we're not going to say not secure.
+01:31:58.719 Okay. Um, and then in the slides I have I think uh
+01:32:07.199 um this is what Safari used to look like. So, this is the old version. I'll I'll update them. But, um for a very bad
+01:32:13.920 SSL, it wouldn't show the lock. So in other words, it would be insecure and then it would show that it uh was
+01:32:19.760 blocking content. Uh
+01:32:25.840 and uh so this was blocked and then these two it was just warning you that it was trying to display this stuff
+01:32:31.520 that's not secure.
+01:32:37.280 Okay. Um, so, so anyway, so mixed content, uh, whether it displays the
+01:32:42.880 lock or not, uh, it's going to depend on whether it's active or passive content.
+01:32:47.920 In some cases, if it's really bad, it will explicitly block it. For some browsers, they might show you different
+01:32:53.440 kinds of locks, or in Safari's case, it's just either there's a lock or there's no lock, and then there's going
+01:32:58.560 to be some warnings that are generated in the log about stuff itself.
+01:33:04.719 Okay, any any questions about mix content? Okay, what's another way of attacking uh
+01:33:12.960 HTTPS? So, another thing we could do is let's say that we uh we can't break it uh
+01:33:20.239 because it's in a tunnel, but we just store it and then we're hoping that in
+01:33:26.000 20 years or 10 years or two years we have a quantum computer. And you've probably heard that cryptography breaks
+01:33:31.920 with quantum computing to some extent, right? Uh is it possible that we break
+01:33:37.440 it then? Yeah. Okay. So the answer is yes. Uh so we could break it uh in the future. Now
+01:33:44.400 exactly how we break it you'll learn about in 6110. So HTTPS now only uses
+01:33:51.040 protocols that have a special property called forward secrecy. And forward secrecy actually says that uh that you
+01:33:58.480 can't break it. Um
+01:34:03.760 I let me try and phrase it correctly. Um
+01:34:11.040 okay. Anyways, if if I able to get the key, uh like say I go to Google and I'm able to get their secret encryption key
+01:34:17.840 that they're using for all their traffic, I won't be able to decrypt all the stored information I have. Okay. I
+01:34:23.840 if I have a quantum computer, um I also will not be able to break it.
+01:34:32.159 I would be able to break it if the connection was happening when I have a quantum computer. But after if I store
+01:34:38.320 it later and try and break it later, it wouldn't break. If I have infinite computing power or if there's a flaw in
+01:34:44.239 the algorithm or someone discovers an error in the algorithm, say in 10 years, then I would be able to break it. Okay.
+01:34:51.840 So basically what we're hedging on is the fact that we'd be able to break the algorithm or maybe quantum computers
+01:34:57.360 would apply to more kinds of encryption than we think. Uh so it's kind of a nuanced discussion but anyways the
+01:35:03.120 thought is that um you know people noticed that in Utah uh there was this
+01:35:09.360 like uh site no one had access to it so it was some sort of government site and
+01:35:14.560 from satellite images and things like that you could see from Google Earth. Uh people surmised that they were building
+01:35:19.920 this huge huge data center and people kind of put two and two together and they said okay this is probably an NSA
+01:35:26.000 uh thing. So the US government uh their agency is in charge of keeping American
+01:35:31.360 traffic encrypted and breaking the encryption of any other traffic that's not American. So they're sort of defense
+01:35:38.159 and offense. And uh so anyway, the thought no one knows for sure. Uh but the thought what it looks like is
+01:35:45.360 they're just storing tons and tons of information. What are they storing? They're probably storing all encrypted communication that they can get their
+01:35:51.360 hands on. All right? They're not storing it necessarily because they can break it today. They're storing it because maybe
+01:35:56.719 in 10 years or 20 years there'll be a weakness and then they'll be able to encrypt it. Some stuff they won't care
+01:36:02.159 about. So they're more interested in national security, right? Like say there's some terrorist plot and it
+01:36:08.159 happens tomorrow. Whether I learn about it in 2030 years, probably it's not
+01:36:13.199 going to stop it from happening, right? But then there's other things that are like national strategies and things like
+01:36:19.280 that. and those things could have effects 30 years down the line or you might want to solve certain crimes that
+01:36:24.880 were committed like say 20 30 years ago cold cases and things like that. So it's it's thought that there's enough use uh
+01:36:31.920 for for it. So that that seems to be like one of the strategies that they have.
+01:36:38.239 All right. So uh HTTPS as a partial defense to it they implement something called perfect forward secrecy. This was
+01:36:45.360 always an option, but uh one thing when you do SSL uh your browser and the
+01:36:51.520 website kind of have a back and forth and they talk about what kind of encryption they want to use and the
+01:36:57.199 server might have like a priority list where they like we like to use this kind of encryption, but if the client doesn't
+01:37:03.040 support it, like maybe they haven't updated their operating system in a while, uh then we're happy to do this
+01:37:08.880 instead. And so they have this kind of list and there's this back and forth that goes on. And so uh it used to be
+01:37:15.199 the case that uh you could choose whether you want to do perfect forward secrecy or not. Uh but starting in TLS
+01:37:22.560 1.2 I believe definitely in 1.3 uh you can only do perfect forward secrecy. So
+01:37:29.119 if you've taken a crypto course 6110 uh you might recognize terms like diffy helman. So all TLS is based on diffy
+01:37:36.080 helman. uh it used to be based on key transport protocols, RSA transport in particular, and that's now like scrubbed
+01:37:42.719 out. A because RSA is not really that secure anymore and and then b they want perfect for secrecy.
+01:37:49.840 Okay, so if you are able to steal keys, uh then you can't decrypt communication
+01:37:56.000 because sessions don't actually use the key. So like Google has a key uh they don't actually use it to encrypt the
+01:38:02.080 data. What they do is they use it to derive another key and then once you have the other key that's the key that's used to encrypt and decrypt. Now if
+01:38:08.719 you're able to get the shortterm key then then you can decrypt the information but the shortterm key will be changed
+01:38:15.520 every time and if Google has a million people connected to it'll have a million different short-term keys, one for each
+01:38:21.520 person that it's talking to. Okay. So what we can do is we can kind
+01:38:28.239 of throw this together into an attack tree. Um so the the uh idea I had the
+01:38:35.520 first like kind of branch of it was I want to recover partial data from external observation. So in other words
+01:38:41.520 I just want to stand outside of the tunnel and see what I can learn. Uh so everything that doesn't go over HTTPS I
+01:38:48.400 can learn. Okay. So the domain that's being visited it's written on the outside of the envelope or put in a
+01:38:54.880 header as we call it. And so uh that's something I can learn. uh if I tap DNS
+01:39:01.040 then I can learn the same information as well uh from DNS and if some of the content is going over HTTP some of it's
+01:39:07.760 going over HTTPS whatever is going over HTTP I can learn okay so if images are
+01:39:13.760 being pulled down over HTTP I know what those images are I see the logo of CF Montreal I assume that they're on that
+01:39:19.440 website or at least a website that's related to it um if JavaScript script tries to come
+01:39:27.040 down Uh what I can do is I can modify it if it doesn't go over HTTPS. Uh if I'm
+01:39:33.679 able to modify JavaScript, one thing I can do with JavaScript, I didn't explicitly mention it, is I talked about
+01:39:39.440 how you could rewrite the rest of the website, but what I could do is also just say what is all the resources that
+01:39:47.040 were loaded on this website. I could package it up in a text file and
+01:39:52.560 then I could open a connection to a server and drop that text file on that server. Okay, so let's say you go and
+01:39:58.639 you log into Gmail. You have your inbox that's being displayed. Adversary gets some JavaScript that's running in that
+01:40:04.480 context. The JavaScript can just say, "Okay, you're showing the user like
+01:40:09.760 they're seeing like the names of all the messages, the subjects, and things like that that's sitting in the memory of the
+01:40:15.440 page. Just give me that. I can ask for it. I can get it and then I can send it to wherever I want to." Okay. So if I'm
+01:40:22.159 able to modify JavaScript, I can also read everything that's being displayed to the user on a website that is in the
+01:40:29.360 same context that my JavaScript's running in. So that's the uh cross-ite scripting attack.
+01:40:35.920 Uh if it's a public website that someone's going to, then I can do these fingerprinting attack. Uh so based on
+01:40:42.400 like how many resources and where they're coming from and how big they are, I can more or less uniquely identify like 90% of websites. And so I
+01:40:50.239 can learn it and then I can just sort of store it and try and break it later. This is like a government attack, not
+01:40:56.719 like a, you know, like a personal kind of attack.
+01:41:02.719 Okay. Questions about any of these strategies? Yeah.
+01:41:10.320 Yeah. Isn't there same origin or something that blocks access to random websites?
+01:41:15.760 Okay. So uh there is something called the same origin policy and it governs exactly uh if JavaScript gets loaded
+01:41:24.080 into a website. Let's say you have a website and it weave together content from a bunch of different stuff and some
+01:41:30.000 bad JavaScript starts running what's it allowed to access and what it's what's it not allowed to access. Yeah. So
+01:41:36.719 that's exactly the same origin policy. Now, the policy, we'll do a whole lecture on it, and you probably you
+01:41:43.360 might know that there's been problems with it. Um, and the policy is is different than what people would think.
+01:41:50.000 So, most people would think that if um let's say I get a bad script from evil.com, it can obviously affect any
+01:41:58.400 resources that I load from evil.com, but it's not going to affect resources that I load from concordia.com.
+01:42:04.880 But the same origin policy actually says the opposite. So what it says is when you grab uh the script and you start
+01:42:10.800 running in the context of your website, it's as if you made that script up yourself and wrote it yourself, not it
+01:42:17.840 doesn't matter where you got it from. Where you got it from is just the name of a library that that you got it from. And so it will end up running in the
+01:42:24.400 same context. It won't be isolated. It will be able to do exactly this. Yeah. So that's why it's so dangerous uh to to
+01:42:30.960 run JavaScript. Can you isolate content? Could you have content on the website uh
+01:42:37.280 where some stuff your JavaScript can see and some of it you can't? You can. You have to use iframes. So that's the
+01:42:43.679 mechanism that you use to isolate content. So we'll talk about that. There's going to be lots of slides about that later.
+01:42:51.760 Okay. Other questions about this stuff? Okay. So, uh we're actually nice and
+01:42:58.719 early. You have lots of time to catch the subway uh before the strike. Um and
+01:43:04.560 so uh next next class we'll go to breaking into the tunnel and then we'll
+01:43:09.600 also start a bit of the uh getting the tunnel pointed at you and then we'll do another whole lecture on getting the
+01:43:15.440 tunnel pointed at you. That's kind of like the most substantial uh attack.
+01:43:21.760 Okay, I'll see you all next week.

@@ -1,0 +1,1117 @@
+# tactiq.io free youtube transcript
+# No title found
+# https://www.youtube.com/watch/9hnXNQqt1jI
+
+00:00:08.960 Okay. Uh, is there any questions about anything before we start?
+00:00:14.000 No. So, I understand there'll be an STM strike next month, but nobody really
+00:00:19.199 knows exactly what that is. So, just keep in touch with me. Like, if it if it's going to affect all the students or
+00:00:24.960 no one can make it to class, then we'll do Zoom or we'll we'll find some alternative to it. So I I don't know any
+00:00:31.439 details about what the exact parameters are like if it's going to they're going to run it sometimes or there's going to
+00:00:36.880 be like no bus services or whatever but we'll uh get through it together.
+00:00:42.239 Okay. Uh so for this class uh we're going to switch gears again. Uh we're going to
+00:00:49.440 talk about policies and we're going to spend three lectures on policies. Uh
+00:00:54.480 today we'll talk about uh like sort of an introduction to policies. We'll look at a fun examples which is airport
+00:01:01.039 security and then in the next two classes we'll look at more technical policies. Both of them relate to
+00:01:07.520 browsers. Uh one of them is how a browser handles cookies and one is how it handles uh uh JavaScript and active
+00:01:16.240 content. Okay. Policies, procedures, and processes are critical to security. uh
+00:01:23.920 but they're not really you know they don't get as much attention as concrete
+00:01:28.960 things like protocols or uh like crypto protocols or software security or things
+00:01:34.479 like that. Uh if we go back to stride a lot of what
+00:01:40.240 we'll see under policies has to do with the E in stride. So um again to
+00:01:46.320 re-emphasize in a lot of security contexts you learn a lot about the T uh
+00:01:52.079 tampering you might learn a lot about I information disclosure uh denial of
+00:01:58.159 service is kind of more of a networking thing but in network security you'll definitely learn about D doesn't really
+00:02:04.159 show up in other contexts and then things like SR and E are kind of less
+00:02:09.440 covered okay so in this course when we talk uh about social engineering. Uh
+00:02:16.319 that will be S. Uh so we'll spend a lot of time on S. In these three lectures, we'll spend a lot of time on E. Uh which
+00:02:23.520 is escalation of privilege. Uh we've already seen some examples of
+00:02:29.440 escalation of privilege although I did rearrange the lectures. So some of these
+00:02:35.680 you actually have not seen. So the the first one you haven't seen yet. You'll see it later. Um but the second one uh
+00:02:43.040 we talked about how does a website figure out what your public key is a certificate authority if
+00:02:50.080 they want to issue you a certificate and there was the whole thing of like it will send an email to admin atyoumainca
+00:02:57.200 or whatever. Um so that's an example of a policy. We saw a problem which is that
+00:03:02.959 not every CA used the same list of email addresses. So there was one CA that decided to use SSL certificates. That's
+00:03:09.920 a policy. They decided that they'll accept SSL certificates at domain.ca as
+00:03:15.840 a certificate. Uh, and because that policy was not understood by other
+00:03:20.879 people because it was out of line with what all the other CAS were doing, it created a problem and someone was able
+00:03:26.879 to get a fake Microsoft certificate because of that policy decision. Okay? So, it wasn't really a technical
+00:03:33.040 decision. It was a policy decision uh that that led to that particular attack.
+00:03:40.000 uh policies can be uh sort of subcomponent of other attacks. So it it's not necessarily the the end of the
+00:03:46.879 whole attack uh but it can be something that that gets something in position uh
+00:03:52.000 like some malware in position or something like that and then the malware does another kind of an attack. So we'll
+00:03:57.120 see some examples of that. Uh policies are interesting from a
+00:04:03.439 methodology perspective because we have pretty good methodologies for looking at a piece of software and trying to figure
+00:04:09.519 out whether it has security vulnerabilities or not. We like literally have nothing for policies
+00:04:14.959 almost. Okay. So you can't it's hard to even like like articulate what a policy
+00:04:20.880 is or write it down. Um but we'll circle back to this at the end of of the
+00:04:26.560 lectures when we think about like what what can we do about this problem. Um but but it's interesting from a
+00:04:31.759 methodological standpoint because there isn't clear methodologies. Okay. So I mentioned this already. We'll
+00:04:38.240 do a a sort of fun example of the airport security today. I'll give you
+00:04:43.520 some other quick examples before we do that. Uh next class we'll talk about a browser policy called the same origin
+00:04:49.520 policy. It governs actually I think we do it in reverse order. Uh we'll first talk about uh the cookie. I can't
+00:04:56.639 remember the order that we do it in. Uh but same origin policy uh has to do with active content. If you have JavaScript,
+00:05:04.479 what does JavaScript running on a website do? If the JavaScript's coming from a third party, can it can the third
+00:05:11.039 party see everything that's happening on that website? Can you isolate JavaScript? That kind of stuff. Uh
+00:05:17.199 things like cross-ite scripting or attacks that fall under they're a direct response to the policy decision of the
+00:05:24.479 same origin policy. And then uh we'll look at cookie policies. And so another
+00:05:29.600 branch of attack is called uh cross-sight request forgery. Uh so that's an example of something that fell
+00:05:35.360 out of the way that browsers treat cookies.
+00:05:41.360 Okay. So some quick examples just so we sort of think about like what is a policy and like what are we actually
+00:05:46.400 talking about here. Um so we maybe briefly touched on password policies.
+00:05:52.080 Um, so a password policy would be like you're trying to register for a website. The website says you have to have a
+00:05:57.759 capital letter. You have to have a special character. It has to be 12 characters long. Uh, those that's a policy. Uh, the website doesn't have to
+00:06:04.880 do that. They don't have to have a policy. They decide to do it. It's a decision. It makes an impact on users.
+00:06:11.440 Maybe it's a good impact. Maybe they have better passwords as a result. Maybe it's a bad impact. Uh, I get frustrated
+00:06:18.560 sometimes because I use a password manager. password managers generate really strong passwords like way
+00:06:23.840 stronger than I would ever pick myself and uh but if the kind of format of the
+00:06:30.880 password manager doesn't match the policy of the website like they want a special character but the password
+00:06:36.960 manager is like just putting in uh letters and numbers and dashes uh then I
+00:06:42.560 have to like go back to like making a password up for that website and I probably actually do a worse job so it's
+00:06:48.080 probably less secure uh than if they just let me use my password manager. Um,
+00:06:53.919 another kind of policy that's actually really good. It makes a lot of sense is the website has a list of common
+00:07:00.160 passwords or passwords that they've seen in leaks and if you try to register a password that's on the list then it says
+00:07:05.599 no. So it says u and uh password managers also like do this kind of
+00:07:10.800 thing. I get warnings from Apple all the time about like, oh, this password's now in a leak. You need to change it.
+00:07:20.000 Uh, most websites have some sort of privacy policy. Uh, not just websites like businesses, universities, like lots
+00:07:26.720 of people like that. Uh, so things that that govern. So the word policy is there. Uh, so it could be more of a
+00:07:33.199 legal kind of policy uh that we could be talking about. Uh there was a time a a while ago now
+00:07:40.800 when uh Facebook first turned on two-factor authentication. Uh this was like before Google authenticator and
+00:07:47.199 Microsoft authenticator were popular. So they would just send a a message to your SMS. Uh and uh the problem is you have
+00:07:54.960 to give your phone number to get the SMS response. Facebook being in the business of gathering a lot of data about people
+00:08:01.520 and and selling that data and monetizing it. Uh they now had your phone number and they knew it worked. They knew it
+00:08:07.599 was current because you would you needed it to log in. It can't be like the phone number that you had 5 years ago. And so
+00:08:13.759 that just made their um their data better and more valuable because now
+00:08:18.800 they have phone numbers to go along with it. And so there was push back against them for for doing that. They said it
+00:08:24.879 was just for security. That's why they were doing it. But then people were skeptical that that maybe that wasn't the only reason.
+00:08:32.479 Uh Apple in iPhones uh iPads probably too uh they introduced a policy called
+00:08:38.479 Neuromatch a software. Uh so the idea here was to stop uh images of children
+00:08:43.839 sexual exploitation like child pornography of children. And so if you use the camera on an iPhone, I guess
+00:08:51.600 it's still there today. So if you use a camera on the iPhone, what the software will do is it will look at the picture
+00:08:56.640 really quickly, uh it will run it through an AI neuronet and it will try and decide whether it looks like child
+00:09:02.800 pornography or not. If it does, then it will notify law enforcement and if it doesn't, then it's fine. Then it just uh
+00:09:09.600 goes to your phone. Um and so this is a policy. It's it's obviously good intentions uh something that that
+00:09:15.839 everyone wants, but it also creates problems like false positives. So, uh, once they turned this on, there was like
+00:09:21.760 in the news there were all these articles like there was a parent that took a picture, uh, of their kid because
+00:09:28.320 it had a rash and they were sending it to their doctor. And so, this got flagged, but it wasn't just like, oh,
+00:09:34.560 you can't send that picture. We're going to delete the picture. It's like now the police are coming and the police want to understand this and you have to deal
+00:09:41.120 with the police because you you were trying to get medical services for your child or things like that. So policies
+00:09:46.320 can uh you have to think through the consequences of policies.
+00:09:52.720 Uh there was another case sort of famous law case uh that had to do with uh URL
+00:09:58.880 address manipulation. Um so imagine a URL that kind of looks like this. Uh you
+00:10:04.640 have some bank uh and you see something that looks like this. This is something that we're going to talk about uh a
+00:10:11.600 little later to actually next the next two classes. uh URLs that are sort of structured like this. It's called
+00:10:17.200 RESTful uh APIs. Uh but anyways, uh just based on your experiences using the web,
+00:10:23.360 what does this URL look like? Um so you have the domain, but the actual page itself, we have this weird question
+00:10:29.600 mark. We have profile equals 741. What do you what does that mean to you, if
+00:10:35.360 anything?
+00:10:41.920 Okay, so this is like I'm looking at my bill or something and as according to the website, my profile is 741. So this
+00:10:48.720 is a URL that's personalized to me. So when I go to that URL, it shows me bill
+00:10:53.920 number 741 or for customer 741. So that's like an input parameter and uh
+00:11:00.720 and the website is taking that as an input and then it's deciding what to show me based on what that input is.
+00:11:06.480 Okay, almost every website uses this now. Okay, so there's no there's other ways of doing it. Like you go to the
+00:11:13.120 website first and it kind of remembers like you what you are, who you are and then it kind of carries that information
+00:11:19.440 forward. But now what we do is we just put everything in the URL and uh like I say, we'll we'll talk more about it.
+00:11:26.160 Now, if I see a URL like this and I just go into Safari, like into the address
+00:11:32.880 bar, and I change 741 to 742, what do you think happens?
+00:11:43.600 Okay. So, maybe maybe something bad happens, but it doesn't know that I'm not customer 742,
+00:11:50.079 right? So, probably it's going to show me another customer's profile. Okay. Now, ideally, we would implement this in
+00:11:57.120 a secure way so that only I I could only see my own. Maybe these are like really long numbers, random numbers, so I can't
+00:12:02.959 guess someone else's. But in the earlier days, uh what would happen is websites
+00:12:08.079 would just use sequential numbers. So, if you wanted to see someone else's
+00:12:13.120 document, you would just change this number and then you could see it. Okay? Uh so there was one person who did this
+00:12:18.639 for AT&T which is a big uh telecom in the US and it was for their bills and
+00:12:25.519 they wrote a little Python script that would just go through the numbers 1 2 3 4 5 6 and every time they would go they
+00:12:30.959 would get a bill. The bill would have the person's name. It would have personal information like their address because it was a phone bill. Uh their
+00:12:37.200 telephone number maybe some banking information probably not like their full details but maybe the last four digits
+00:12:42.399 of their credit card or something like that. Uh, and then they were actually charged criminally uh, for doing it. So,
+00:12:47.920 AT&T noticed in their logs that someone was asking for for all of these things. They went to the police. Uh, the police
+00:12:54.880 arrested the person. Uh, they said it was hacking. The person said, "No, it's not hacking. I'm just literally typing
+00:13:02.079 in a URL." Like the the company is showing that information to anyone that asks for it, right? That's not hacking.
+00:13:10.160 And then the courts sort of said, well, because you wrote a Python script, if you if you did it manually, it wouldn't
+00:13:16.720 be hacking, but because you wrote a Python script to do it, then it crossed the line into being hacking. And so they
+00:13:22.000 were actually they went to jail for it. Um, now they weren't a very good person otherwise, so there were a lot of like
+00:13:28.480 kind of other circumstances, extenduating circumstances, but uh that was like kind of like a famous case uh
+00:13:35.040 with it. But anyways, the policy was like, how are you going to show people their billing information? Especially if
+00:13:40.399 you don't want them to log in, you just want them to click a link on the email. It shows it to them. Uh they didn't have to put their username and password in.
+00:13:46.800 So, it's a lot quicker. You give them a unique URL and then that is what would make that work.
+00:13:53.760 Another thing you hear about is swatting. So, this is the idea that uh if I don't like someone, I'll uh I'll
+00:14:00.959 phone the police or usually like 911 or emergency number and I'll act as if
+00:14:07.360 there's like a really horrific crime that's happening at the address of that person and uh that will cause the police
+00:14:14.480 to show up. The police don't know whether it's real or fake. So, they have to come in assuming that it's real. And
+00:14:21.120 SWAD is like when police unif, you know, when they have like the army gear on with the helmets and the pads and
+00:14:27.040 bulletproof vests and things like that, automatic, fully automatic weapons. And so they'll come in. It's very
+00:14:32.160 intimidating if you get swatted. Uh because you you don't expect it. All of a sudden, the police are there. They're
+00:14:38.160 not knocking on your door politely. They're coming in an emergency situation. So they're just kicking your door, you know, yelling at you with guns
+00:14:44.720 and things like that. Sometimes accidents happen. People get shot by a mistake. Uh, so there's all sorts of of
+00:14:50.079 things that happen. So, um, this is a policy, but you you have to think through the policy. Well, what if the
+00:14:55.440 police don't respond that way and it is an actual emergency, right? Then then they're going to the
+00:15:03.279 police are going to be criticized for not responding, you know, urgently enough. Okay? So, it's sort of they're
+00:15:08.560 stuck. So, sometimes policies, you know, you're going to have false positives and you are going to have false negatives and you have to balance the two. Uh, and
+00:15:16.160 so that's another consideration with policies. Uh, air tags are another thing. So, um,
+00:15:24.160 Air Tag, I have one somewhere in my bag. I'm sure you've seen them all. Uh, it's just like a little,
+00:15:31.519 see if I can find it. Very, very, very small device uh, that lets you track things. Uh, so this is the size of it.
+00:15:38.480 Looks like a coin. Okay. How does this track? So, I keep this in my bag. So the
+00:15:44.079 idea is that I leave my bag somewhere. I'll I can go on my phone and it will show me where my bag is. So how do how
+00:15:51.120 do how would you guess that that works from a technology perspective? Okay, so the easiest thing would be this
+00:15:57.680 thing has a GPS in it. Okay, so that would work. What else does it need? Is a
+00:16:03.680 GPS enough? What else would it need?
+00:16:09.199 Transmitting something. Okay. Okay. Okay. So, it' have to have some sort of let's just call it an internet connection bagly. Okay. So,
+00:16:14.800 this thing would have to have a GPS. It would have to have like a satellite internet connection because it wouldn't
+00:16:19.839 necessarily be on Wi-Fi because I could leave my bag anywhere. Then it could transmit its device. Okay. Now, those
+00:16:26.000 things exist. What you just came up with, they exist, but they do not look like this. Okay? They're going to look
+00:16:32.079 like a much bigger device uh because they have a GPS and they have uh transmission things. Okay? This is like
+00:16:39.279 way dumber than that. This has no GPS in it and it has no internet connection.
+00:16:46.480 Okay, it has a Bluetooth connection so it can connect to devices but that's it. Okay, so how does this work?
+00:16:53.920 Doesn't have an internet connection. It doesn't have a GPS. It doesn't know where it is and it doesn't have internet
+00:16:59.040 access yet somehow it works. So, the way it works is it hopes that wherever I
+00:17:05.599 leave my bag and wherever this is, there's somebody else with an iPhone. If someone else is has an iPhone and
+00:17:12.319 they're within distance of this, say 20 mters, I can make a Bluetooth connection to their iPhone. It's not me. This is my
+00:17:19.280 tag, but I'm talking to your phone because you're the person that's there. Okay? And that phone has a GPS and that
+00:17:27.280 phone has an internet connection. Okay? So this talks to someone else's iPhone and their iPhone use gets the GPS and it
+00:17:35.760 updates the database of where this Air Tag is. Okay, so that's how the protocol works. It works because Apple makes the
+00:17:42.400 Air Tag and Apple makes the iPhone and so it can make it so that your iPhone
+00:17:48.960 and my Air Tag can talk together even though we're not the same person and you really can't do anything about it. If
+00:17:54.080 you own an iPhone, you're you're the iPhone for every Air Tag that belongs to you and every Air Tag that doesn't
+00:18:00.160 belong to you. Okay. It's just baked into the protocol of Apple. Yeah. How does the phone
+00:18:08.000 have? So it so the phone so this this will connect to an iPhone that has an
+00:18:13.039 internet connection and a GPS. That phone on behalf of this will update
+00:18:19.120 Apple. It'll basically phone Apple and say, "I just saw this Air Tag at this location." And then Apple will update
+00:18:25.919 their database and show it to me only to me. So you don't you don't know that this belongs to me or anything like
+00:18:31.120 that. Yeah. Okay. Okay. So So anyway, that's why it can be so small. So this is like basically it's a battery. Like
+00:18:37.919 the size of the battery that's in this is almost is probably 90% of the form
+00:18:42.960 factor. And then there's a little bit of circuitry on top. There's even a speaker you can like make it like ring if you
+00:18:49.679 like lose something and things like that. Okay. Uh so super super small. Now when these things came out there was a
+00:18:55.440 big problem uh it's still a problem uh which is that people would use them for stocking. So you would you see someone
+00:19:04.000 you want to know where they live or where they go or whatever. You slip in their bag, you slip in their pocket. It's pretty small. They don't notice it.
+00:19:10.240 You could classically do this anyways with a GPS unit. Uh but they're expensive. The other thing about this is
+00:19:16.240 super inexpensive. Well, it's there's they're not cheap either, but compared to a GPS unit, they're they're cheap,
+00:19:22.480 right? So, I don't know what like a GPS tracker would cost. I imagine it probably cost a couple hundred and then
+00:19:27.760 you might have to like get a SIM card and pay for data. I don't don't know how it works, but these things are about $30. So, you can get like three for
+00:19:34.640 hundred kind of thing. Um, so uh so anyways, so people would use them for
+00:19:40.320 stocking. Uh if they lost it, it was okay. like they would just get another one or whatever. It wasn't like a huge
+00:19:45.840 monetary investment. Um so then Apple said, "Okay, we need to change our policy around this. We have to do
+00:19:52.080 something about this. We like this technology. People like it. They want to know where their stuff is. On the other
+00:19:57.440 hand, we don't want to allow stalking, right? Uh so like what can we come up with a policy that tries to do both?"
+00:20:04.480 Now, not everyone was fully satisfied with the policy, but the policy is as follows. Um, if I'm moving around and
+00:20:13.919 there's an Air Tag that's always like I'm always connected to it. Like say I I I sit down here my phone I have a phone
+00:20:19.840 in my pocket. Some of you may have Air Tags. I'm connected to your Air Tag. That's fine. Your Air Tags connected to
+00:20:25.120 my phone. Okay. But when I leave and start going home, if your Air Tag is
+00:20:30.159 going with me, then it looks like either we're walking together or you're following me, right? Or you're stalking
+00:20:36.320 me or you put the Air Tag on me. Okay. So then what it will do is it will show you a warning uh that basically says we
+00:20:42.559 found an Air Tag. It's moving with you. It's not yours. Uh we we won't tell you whose it is, but but we know it's not
+00:20:48.880 yours. Uh and then uh you can see there's the warning says the location of
+00:20:54.240 this Air Tag can be seen by the owner. Uh your current location can be seen by the owner of this Air Tag. This Air Tag
+00:20:59.679 may be attached to an item you are borrowing. If this Air Tag is not familiar to you, you can disable it and
+00:21:05.679 stop sharing your location. Okay? So you can then disable it. Uh and uh and it
+00:21:12.640 will um I'm not sure exactly what that means. It definitely won't talk to your phone anymore. So your phone will stop
+00:21:18.960 replying on its behalf. I don't know if it if it disables it for everything. That would make more sense. But then
+00:21:25.440 also you might have attacks where someone like walks with you just to disable your Air Tag or something like
+00:21:30.480 that. I'm not so I'm not sure the actual details of of what disabled means, but you can definitely stop it from from
+00:21:36.720 tracking your phone or have your phone track it. So, this happens like for example, I have it on my keys. My wife
+00:21:43.120 takes the vehicle, she has the keys with me. She's getting this warning all the time like that my air tags going along
+00:21:48.799 with her kind of thing. Yeah.
+00:22:00.159 Yeah. So, so the uh you can't uh Yeah. So, so it would Yes, in that
+00:22:06.000 sense. Yeah, that's correct. That's correct. So, so yeah, if someone stole your bag and you had an Air Tag and they had an iPhone,
+00:22:13.200 first off, they're kind of doing you a service at first because because they have their iPhone that's letting you
+00:22:18.559 track the location of it, but then eventually they'll see this warning as well. then they know they have to go
+00:22:23.600 digging for the the uh air air tag. Yeah. I think most uh people that steal
+00:22:29.840 things are aware that these things exist now and so they're sort of like um they
+00:22:34.880 either don't care because it doesn't matter in the end. Like the the other thing is even if you track it, there's
+00:22:39.919 lots of stories about people who've got their bike stolen or things like that where they can track it. They can go to
+00:22:46.000 the police and show them a map of where it is, but the police just don't have time to, you know, it's a it's a laptop.
+00:22:51.919 It's a bike. It's not major crime. And so they they don't do anything.
+00:23:06.320 Yeah. Exactly. Yeah. Yeah. Yeah. So even cars, which is a big thing, too. Yeah. Yeah. They don't have the capacity or uh
+00:23:13.280 also it's like it's not the kind of place where you can just show up as a a single police officer if it's like a big
+00:23:18.559 car stealing ring or something like that. Yeah.
+00:23:23.600 Okay. Uh, another example, uh, there was a nice paper called security policy
+00:23:29.440 audits, uh, why and how. Kind of raised the question of like why why aren't we talking more about policies? They're
+00:23:34.880 they're really important. Uh, but security people like spend a lot of time thinking about other stuff. Um, so they
+00:23:40.799 did one study of SIM swapping. Um, so what's SIM swapping? Does anyone can can
+00:23:46.000 anyone tell me what a SIM is? What does it have to do with
+00:23:52.480 the card that Okay, so it has to do with phones, the phone network, cell phones particularly,
+00:23:59.840 and it's kind of like the mapping between your phone number and your physical device. Okay, so let's say you
+00:24:05.840 call me, you type in my phone number, you press call, that goes to Bell because I I'm with Belle. Uh, and the
+00:24:13.679 phone numbers are kind of like IP addresses. So everyone knows in the protocol, they know that that's a Bell
+00:24:18.880 phone number. They don't know it's me. They just know it's a Bell customer. Then Belle looks at it and they say,
+00:24:24.159 "Okay, that's Jeremy Clark." That's great, but I need to make his physical
+00:24:29.360 iPhone ring, right? So like, where is he in the network? And people lose phones,
+00:24:36.480 they update phones. So you could attach a phone number to a phone, but that's
+00:24:41.600 like inconvenient because if you lose your phone, you lose your phone number. then everyone has to learn a new phone number uh for you. Okay. So what they do
+00:24:48.960 instead is they create like a temporary phone number which is like a SIM number. Okay. And so they map my phone number to
+00:24:56.559 my SIM number and my SIM number is what's in my phone. So my phone usually
+00:25:02.080 has like a physical SIM chip. Like it's a chip that's in my phone. Uh and that's
+00:25:08.320 it rings because that SIM card is in my phone. Okay. Uh now there's e SIM so you can update them. And if I change my SIM
+00:25:15.520 card, then I'm changing my phone number, right? So sometimes if you travel somewhere and you don't want to pay Bell
+00:25:21.760 rates for international roaming, you'll get a SIM card that's local there. You have a new phone number. You're on the
+00:25:26.960 network there, right? And then you can just switch the SIM back. Okay. So a SIM card is what binds your physical phone
+00:25:34.880 to your phone number. It's kind of like the binding uh between the two of them.
+00:25:40.320 Uh, so what they what they did is now if if if
+00:25:46.960 I can convince Belle to change the SIM number associated with your phone number
+00:25:52.799 to a sin sin that I control, then I'm going to get all of your phone
+00:25:57.840 calls. Okay. Why do I care about getting all your phone calls? Well, I might care about like, you know, talking to the
+00:26:04.400 people that you talk to or whatever. But now with a lot of two-factor authentication, especially when it goes
+00:26:09.440 over SMS, that also is another reason to do to try and get your phone number. If
+00:26:14.960 I can get your phone number, I have your password. Now I can break into your accounts even if they're using two-factor authentication if it's
+00:26:20.400 SMS-based. Okay. So there was a period of time now this is also behind the
+00:26:25.600 drive towards a standalone authentication app whether it's Google, whether it's Microsoft, whether it's
+00:26:31.760 Apple's built-in uh authenticator. uh they wanted to get it off the phone number off the phone network because it
+00:26:38.320 was too easy to to get that second factor. Um so what these people did is they would just call up uh all the the
+00:26:46.240 major uh telecoms in the US and they would say I want to change my SIN number
+00:26:52.480 uh or I want to change my phone number and uh I it says a change of phone
+00:26:58.720 number. It was like they want to map an existing phone number to a SIM number. So that's a more accurate description.
+00:27:04.080 But 39 out of 50 of the people that they called it worked and they didn't say who they were. I I should have said that up
+00:27:09.919 front. So they just called they said I want to change it but they didn'tident
+00:27:15.440 ident identify themselves. The only thing they did is they used like what would be publicly known about someone.
+00:27:21.840 So like you might know my name. That's fine. It's publicly known. If you dug a bit you might know my address. You
+00:27:28.240 probably don't know my credit card number. Uh there's so there's stuff that you would know about me and stuff that you wouldn't. So just using public
+00:27:34.159 information uh uh they were able to to succeed in in 39 of of 50 attempts. And
+00:27:40.799 so the uh the way they would authenticate was kind of bad in some cases. So an example of a bad policy was
+00:27:46.799 the following. Um they would say, "Okay, uh we need to
+00:27:52.720 make sure that you actually own this phone number. It's actually yours. So tell me the last three calls that you received. what numbers were those three
+00:27:59.120 calls from? And if the person could tell them, then they would believe that they were the real person. And if you
+00:28:04.480 couldn't tell them, then they would think it's an attacker that's impersonating it. Now, if you look at this, what can you think of why this
+00:28:12.159 isn't a good policy? So, I want to know that this is actually you and it's actually your phone number. So, I just
+00:28:17.520 ask you, who's the last three people that called you? Okay, so the attacker, let's say I'm an
+00:28:23.760 attacker pretending to be you. What I do is I call your phone number three times. Now I know who called you the last three
+00:28:30.559 times. Then I call AT&T or whoever it is and uh and then yeah so it it breaks
+00:28:36.559 that policy. Okay. Now the flaw here in this policy
+00:28:43.600 we we will start thinking about like kind of like putting our finger on what the flaw is in this case. You're basing
+00:28:49.039 authentication on data that the adversary can control. the adversary can
+00:28:54.080 control the last three phone calls that you made or received. Not made but received. Uh and so because it's
+00:29:01.919 adversarily controlled, we don't want to base authentication decisions on it. So that's sort of like one axiom of of
+00:29:07.039 designing a good policy. uh later it's again the slides are out of order but uh from when I originally
+00:29:14.000 made them but uh so in a couple lectures one of the last lectures of the class you'll see this exact same attack happen
+00:29:20.320 again uh in an example called atmat uh it's the same concept of the adversary
+00:29:26.559 can control some data and so they're able to to authenticate on your behalf.
+00:29:33.760 Uh, another thing that they discovered is that sometimes SIMs are recycled. So they'll uh so sometimes you'll get a new
+00:29:40.799 phone, new phone number, new SIM card, but you'll get old text messages from the person who had that phone number
+00:29:46.399 before you. Uh, and so uh um so anyways, that's a problem with two-factor
+00:29:51.679 authentication and you might be able to do password recovery or that type of stuff using the old old number.
+00:29:58.799 Uh so here's some just news story articles. Uh so cryptocurrency is one area where two-factor authentication
+00:30:05.360 over SMS protected a lot of people's accounts and so SIM swapping was very
+00:30:10.480 popular uh attack geared toward stealing people's crypto like their Bitcoin and
+00:30:16.080 things like that and so there's lots of uh stories about you know millions of dollars of Bitcoin being lost uh where
+00:30:22.799 SIM swapping was like one of the components the main component of the attack.
+00:30:30.080 Uh, one other example of a a policy. Uh, this one's more funny than anything. Um,
+00:30:36.720 so this concerns USPS, uh, which is the United States Postal Service. So, Canada
+00:30:42.480 Post, but in the US, uh, so in the US sometimes you move. And
+00:30:49.600 so if you move, you want to have your mail that was sent to your old address be forwarded to your new address. So
+00:30:57.039 that's fine. So, they have a a way of allowing for it. Um, so what they do is they have a paper form. You fill it out.
+00:31:04.799 You say, "This is my current address. This is the address I'm moving to, and I want the mail forwarded from my old
+00:31:11.520 address to my new address." You don't have to prove anything to submit this form. Anyone can submit this form. They
+00:31:17.440 don't check your ID or anything like that. They will they're not going to just do it. So you'll see in a second
+00:31:22.480 they have a a policy for for making sure that you can't hijack someone's mail. Uh
+00:31:27.679 but but it's not something that happens at this stage. Okay? So they're not checking ID. Anyone can drop the form
+00:31:33.200 off. You can maybe even submit it electronically. So this is their policy. So what they do
+00:31:39.840 is they send two postcards uh one to the old address and one to the new address.
+00:31:45.360 And it basically says somebody's requesting this mail service forwarding to happen. And if you don't like it,
+00:31:53.760 call us or, you know, go to this website or something like that. If you don't recognize like what's happening here, go
+00:32:00.480 to this website or phone us or whatever and you can stop it. Uh otherwise, if we
+00:32:06.000 don't hear uh if we don't hear from you, uh then we'll assume everything's good
+00:32:11.360 and then we'll start it like maybe two weeks later. will start forwarding all the mail. Okay. Now, let's say you do
+00:32:17.600 want to hijack someone's mail. So, you're an attacker. Is this a good policy or a bad policy? What? It's a bad
+00:32:24.000 policy. I wouldn't be showing if it wasn't. What could you do as an attacker to try and hijack someone's mail if this
+00:32:29.600 is the policy?
+00:32:36.640 Okay. Yeah. So, great. So what we can do is if that if the postcard that goes to
+00:32:42.159 the new address that's fine that's ours. So that that's okay. Uh the postcard that goes to the old address we have to
+00:32:49.440 stop it from reaching the old address. If it never reaches the old address or if the person never looks at it or
+00:32:55.760 whatever then then the policy goes through. Okay. Um so what we could do is we could try to hijack it like stop it.
+00:33:03.360 We could pick it out of their mailbox when we see it go by. Um, we could we
+00:33:09.360 could even just let it go through and just hope that they don't notice it and they don't do anything. Okay, so this is
+00:33:15.600 an example of what we call allow override. Uh, meaning that if you don't
+00:33:21.279 hear anything, then you assume it's all good. Okay, so a lot of security policies,
+00:33:26.559 it's like I need to explicitly hear from every party that they're okay with it, then I'll I'll like I'll make the
+00:33:32.159 security change. This is the opposite. It's like I'm going to notify everyone and if I don't hear anything back and I
+00:33:38.159 don't hear any complaints, then I'm going to assume everything's good and I'm going to proceed with it. Okay. The
+00:33:43.360 problem with these types of attacks is denial of service prevents it. So, if you never hear about the notification,
+00:33:49.440 then you don't complain. And if you don't complain, they assume everything is good and so they go ahead with the
+00:33:55.440 change anyways. Have we seen this before?
+00:34:03.440 An allow override policy. Something where if we don't hear back,
+00:34:09.760 we just assume everything's good. We try we try to we try but if we don't hear
+00:34:14.800 back, so where we've seen this before is with revoked certificates. So with certificate revocation, we check whether
+00:34:21.520 the certificate's revoked. ask, but if we don't hear anything back, we just assume it's not revoked. Uh, so that was
+00:34:27.599 the OCSP responder. So, uh, allow override is is like one of these themes that show up in security.
+00:34:36.800 Um, okay. So, the attack is you could, you know, either try and drop the postcard yourself, uh, or you can just
+00:34:43.440 hope that it gets ignored, misunderstood. It could just get lost and never delivered. There's there's a bunch of things that could happen to it.
+00:34:51.839 Um, so anyway, there was this story in TechCrunch about this flaw and they
+00:34:57.359 weren't fixing it and it had a really funny story in it, so I thought I would tell you the story. It's kind of long, but I'll just read it. Um, so in a
+00:35:04.560 particularly comical case from 2017, an Atlanta resident was arrested for cashing checks that he had rerouted from
+00:35:11.200 the corporate headquarters of shipping giant UPS. So UPS is not USPS. USPS is
+00:35:17.599 the postal service. UPS is like FedEx or you it's a private uh corporation. Um
+00:35:24.800 resulting in literal bathtubs of mail piling up outside the hapless fraudsters apartment. Uh yet it still took nearly 3
+00:35:32.000 months for UPS to notice that its mail wasn't showing up. Um so he did this attack. He did it on UPS. They probably
+00:35:39.920 sent the postcard but UPS was just getting so much mail that they never noticed it. or maybe the person looked
+00:35:46.000 at it but like they don't have the authority to know whether this is right or wrong. So maybe they were going to
+00:35:51.280 ask their boss who was going to ask their boss and somehow it got lost. Okay, so I who knows what happened and
+00:35:57.440 then imagine like a big corporate headquarters all the mail that's going there all of a sudden is going to like
+00:36:03.520 someone's house like their apartment, right? And so as it says like their bathtub was like piling up with mail
+00:36:09.280 because they had more mail than they could do with it. Some of them were checks. They started cashing the checks
+00:36:14.400 and then uh as a result they the police were notified and the police didn't realize that it was like something to do
+00:36:21.920 with mail rerouting at all. They just showed up because the cash the checks were cashed and then they noticed all
+00:36:27.200 the mail in the bathtub and then they investigated and UPS like it three months later they still didn't know that
+00:36:33.200 their mail was missing. uh they just yeah again it's probably because there's
+00:36:39.440 probably someone in the mailing room who thinks it's unusual but for that information to go to the top of the company uh you know it gets lost
+00:36:46.240 somewhere along the way. Okay, how could we fix this flaw? Uh so
+00:36:51.920 we could say that you can't change the address. You can't even request a change unless if you can prove that you live at
+00:36:58.400 the old address. Uh the other thing we could do is switch from allow override
+00:37:03.760 to the opposite which is deny override. Um so now instead of if we don't hear
+00:37:09.520 from you we assume everything's good. It's like we have to hear from you before we assume that it's good. So
+00:37:15.040 we're going to send you a password or a code or something like that and if if it if the old and the new don't both put
+00:37:21.599 that code into our website then we're not going to instigate the forwarding.
+00:37:28.480 Okay. Now we'll do a kind of longer example uh which is airports and security. So this is something I'm
+00:37:34.800 assume everyone in the room has flown at some point. So you're probably familiar uh with this and there's a lot of
+00:37:40.560 security policies that are at play. Hopefully you'll learn something things that you didn't know before uh about
+00:37:47.280 airport uh security. And uh yeah. Okay. So let's take a flight somewhere in the
+00:37:53.920 world. And uh I'm going to go and uh well I want to take this flight. So
+00:37:59.440 what's the very first thing that I do?
+00:38:05.520 Okay. So I could check at the gate before I check to the gate.
+00:38:11.599 Okay. Book the ticket. So let's go all the way back to the start. So I'm going to go and I'm going to buy the ticket itself.
+00:38:18.160 So I go on the website whatever I'm flying to Bolognia, Italy from Montreal. I have some options. I'm going to
+00:38:25.040 purchase the ticket. All right. What do What do I What do I have to do when I buy a ticket other than spend the money?
+00:38:34.320 Sorry. Have a bank account. Yeah. So, I have to have the money and have a bank account
+00:38:40.720 in Canada or some some way of paying Air Canada. Okay. So, usually they want to know who
+00:38:46.320 I am, right? So, I'm going to have to identify myself. Uh because I'm booking online, I'm not going to physically show
+00:38:52.320 my passport to someone, but they might ask like what my number is or something like that. I type it in and they're able
+00:38:58.880 to identify me. Uh sometimes there's other codes like there's security codes. There's something called a known
+00:39:04.400 passenger ID. Uh there's different things that you would see. Uh I have a Nexus card, so I could put my Nexus card
+00:39:10.320 ID in. Uh things like that. Um okay, let's say I buy a ticket. I can't go to
+00:39:15.839 Italy. Uh, and I So I've already spent the money. It's gone. So I can just give
+00:39:21.440 it to you and you can fly, right? No. So everyone's shaking their heads.
+00:39:29.599 Then you can if you have provided already, you have provided your information then it's
+00:39:36.320 going to Yeah. Yeah. Okay. So basically a ticket is non- transferable. So when I buy a
+00:39:42.560 ticket, it's in my name. I can't give it to anyone else. I could cancel it, book
+00:39:47.839 a re a new ticket under your name, but that's like it's a it's a different ticket at that point. Um, so tickets are
+00:39:55.599 tied uh to my name. Okay. So, what I'll do is I'll walk up to Expedia or maybe
+00:40:01.119 directly to Air Canada. Uh, I'll depart with my money. I'll put in my ID
+00:40:06.240 information. Then, usually it it different things work different ways. Uh but say you book
+00:40:13.599 on Expedia, it might take like a day before you get you'll get a confirmation like okay that you purchase this but
+00:40:19.520 like the airline hasn't confirmed your ticket or something like that and then maybe a few days later you get like a
+00:40:25.119 confirmation email saying okay it's it's all everything's confirmed. Okay. Now what's happening behind the scenes for
+00:40:32.000 that confirmation? Uh what the airline is doing is they're
+00:40:37.440 giving your ID to the government uh some agency within the government and the government maintains a uh list of people
+00:40:44.240 who are not allowed to fly. Okay? Usually some link to terrorism or something like that, some crime, major
+00:40:49.920 crime. Uh and so they're checking whether you're on the no-fly list. And that's why you have to identify
+00:40:55.680 yourself. And that's why you can't transfer your ticket either. So, if I'm not on the no-fly list, I book a ticket,
+00:41:01.680 but then I give it to someone who is on the no-fly list, then the government hasn't checked that uh uh against their
+00:41:08.400 list at all. Okay. Now, let's say you are on the no-fly list. What happens?
+00:41:17.599 Yeah. So, so uh let's answer that in two ways. I'm booking the ticket in Canada.
+00:41:23.440 This is going to the Canadian government. So, it it's not being shared with other governments. is just the Canadian government. Okay. But the list
+00:41:30.800 itself, is the list just the things that the Canadian government, the people that the
+00:41:35.839 Canadian government knows about or is it other governments themselves? And so that's up to the country itself. There's
+00:41:42.079 a lot of secrecy around this. So like not everyone knows everything about it, but through like leaks and things like
+00:41:47.760 that, we know that we at least share lists with the United States and the United States have a much a bigger list.
+00:41:54.079 And so that's one of the lists that we subscribe to. uh there's five countries called the five eyes countries that
+00:42:00.400 share intelligence. So we're going to have a common list with those five countries anyways and then there could
+00:42:06.240 be other sharing that goes on beyond that. So the yeah so the trusted uh traveler
+00:42:12.960 program is it's a little bit different. Um there's yeah so there's sort of like
+00:42:19.599 three things that happen. So you can fly as as like uh like with no affiliation
+00:42:26.319 with any partnership period. Okay. So that's the first way you can fly. Uh the second way you can fly is you can enroll
+00:42:32.720 in I said I'm a part of Nexus. So Nexus is one of those like TTP programs and so
+00:42:38.000 that basically says that the government does some pre-screen clearing of you. So I had to go in and interview. I had to
+00:42:44.560 interview in Canada and I had to interview in the US. So, I had to talk to like law enforcement in Canada and
+00:42:51.119 then I had to talk to law enforcement in the US, but I did it in Montreal because they have a like when you cross through
+00:42:57.280 the US, they you're kind of like in the US when you're going through customs in in Montreal, the way it works. Um, and
+00:43:03.760 so yeah, they'll interview you. They'll they have your record anyway electronic. They'll ask you about what countries you've been to and whatever they want to
+00:43:09.760 ask. Then you're either approved or you're not approved. And all that does is it alleviates the amount of security
+00:43:15.280 scrutiny that I get when I go through the airport. So it doesn't uh it does check the no-fly list as well. So I'm
+00:43:21.200 definitely not on the no-fly list, but then also I can skip security lines and use a terminal instead of talking to
+00:43:26.800 someone. And they they can always intervene and pull you aside anyways. But it that's more or less what that's for. Yeah.
+00:43:33.839 So global entry uh they're all like kind of the same thing. And then there's something else called a known traveler
+00:43:40.880 identifier. and that I'll I'll talk about in one slide. Okay. So, the government will either allow or deny you
+00:43:47.280 uh to it. Okay. Now, another thing that happens when you buy a ticket is you're assigned
+00:43:54.319 a unique code that represents your ticket. Okay. So, you've probably seen it uh on your stuff. Sometimes you have
+00:44:01.040 to type it in when you like check in to your flights and things like that. Uh we call it a boarding pass. Uh the
+00:44:06.880 technical term for it is a P&R uh passenger name record. It's six characters long. Uh,
+00:44:14.160 a booking code is common. It's not a random six characters. So, some of the
+00:44:19.440 characters represent the airline that you're flying with, maybe the airport that you're flying out with, and then
+00:44:24.560 there'll be some random numbers as well. So, it's sort of a mix of things.
+00:44:30.640 Now, this PNR is like everywhere. So, like if you're holding your boarding pass, your P&R is printed on it. Uh, if
+00:44:38.079 you have luggage, you get the bag tags, you put the bag tags on it, your P&R is on it, you're standing in line with your
+00:44:44.560 phone open on the like boarding pass app, it's there, it's like basically everywhere on you. Okay. Uh, so what
+00:44:51.760 became a problem is that let's say you want to do something with your flight, you want to cancel it, you want to
+00:44:57.359 change it, you want to rebook it, you want to make sure you're getting the loyalty points for it, any of those
+00:45:03.119 types of things. The basic way to authenticate that it's you is just to ask you what this code is. So you go to
+00:45:10.000 the website, you don't even talk to someone. You just type in a website. It will say like what's your last name and what's your booking code. If you can
+00:45:16.319 cough up those two pieces of information, then you can basically do anything. You can modify a flight. You
+00:45:21.680 can steal someone's loyalty points or things like that. So what people could do is they could walk through the
+00:45:26.880 airport. A lot of times people are pulling the bags behind them anyways. They have a tag that the code is there,
+00:45:33.280 right? Like you walk behind them, you take a picture real quick or whatever. You have a I don't know, Google glasses or something, meta meta glasses, and uh
+00:45:42.000 you get the code, then you could uh there's not like a huge profit motive, but you could at least grief them by
+00:45:47.760 like cancing their flight. Uh but you could also steal their loyalty points and things like that. Okay, so the PNR
+00:45:54.400 is actually kind of like a password, but it's not treated as a password at all. it's like printed on everything and
+00:45:59.760 people don't try to hide it or anything like that.
+00:46:08.240 Uh, and then even if I want to guess your P&R, I could probably do it without that much effort because the code is so
+00:46:15.280 structured. So like because some of it's the airline, like if I know you're taking a flight on a certain day, I know
+00:46:20.640 what maybe airplane flight you're on, then I could just exhaustively search some of the numbers uh to try and find.
+00:46:27.200 And sometimes I like I don't care about targeting you. I just want to get anyone that's on that flight. So I just put in
+00:46:32.960 P&R possible P&R codes for people that are on that flight. I do a quick exhaustive search and I'm going to hit
+00:46:38.480 someone pretty soon. Okay. So we bought our ticket. We have
+00:46:45.520 our PNR. Uh our name has been submitted to the government.
+00:46:50.720 What's the next step?
+00:46:58.560 Just guess. If you're wrong, I'll say back up or you you've gone too far. Okay. So, we're going to go to the
+00:47:04.560 airport. So, that's that is the next step. And then what's the first thing that we do when we get to the airport?
+00:47:09.920 Okay. And what does check in mean? going to the like authorities
+00:47:17.040 like company then we provide the tickets and
+00:47:22.079 they give us the boarding pass. Okay. Okay. So the input to it is some sort of I'm on this flight. The output
+00:47:28.960 of it is a boarding pass. That's the deliverable that we want. And the person
+00:47:34.079 that we talk to uh could be one of three things. Uh so we could go to an actual
+00:47:40.240 human being uh to the counter. Uh we could do it at a kiosk like these kinds
+00:47:45.839 of things. Then we don't necessarily have to talk to a human. Or what we could do is we could even do it online
+00:47:51.359 with from our phones like the day before and if everything goes fine uh then we don't even have to we can sort of skip
+00:47:58.079 this step. We already have our boarding pass when we reach the airport itself. Okay. Um,
+00:48:04.400 does our ID ever get checked at this step? So, if I go up to the human counter, they usually will ask for my
+00:48:10.480 passport. Okay. And so, they'll probably do an ID check. If I do the kiosk, I
+00:48:15.920 might have to scan my passport. So, it has a copy of my passport, but it doesn't check it against my face
+00:48:21.839 generally. Okay? So, different airlines work different ways, but but 90% of the time, it's not going to check my face.
+00:48:27.200 It's not going to take a picture of me or something like that. Okay? If I do it from my phone, I'm definitely not no
+00:48:32.720 one's looking at my my face at all. Okay. So, anybody more or less could
+00:48:38.400 check into a flight. Uh it doesn't necessarily have to be the person who uh
+00:48:43.760 is the tickets issued to in their name. Okay? So, keep that in mind for later.
+00:48:49.839 Now, let's say you are on the no-fly list. Uh you might think, well, you you'll never get your ticket in the
+00:48:55.200 first place or they'll tell you that it's canceled. Usually they don't work that way. Uh because the people who are
+00:49:01.200 on airline or no-fly list, sometimes law enforcement are looking for them. And so what they want to do is they want you to
+00:49:06.800 come to the airport. Uh so usually you'll get like a like a message that just says like there's there's a problem
+00:49:12.240 with online check-in. You have to go to the counter or something like that. And sometimes you have to do that anyways.
+00:49:18.319 Like I've had to go to the counter because of some issue uh that had nothing to do with being on the no-fly
+00:49:23.920 list. But anyways, that's the kind of thing that you'll do. you'll go up to the counter and then that's when you'll learn uh that you're on the no-fly list.
+00:49:31.200 Um so the at check-in time, Air Canada will have already received authorization
+00:49:36.559 from the government and then they'll either allow you or deny you and then they may alert law enforcement as well.
+00:49:43.680 Uh so we know a bit about this because there's uh lots of cases. So this is one
+00:49:49.760 child uh his name is Adam Ahmad and uh he comes in the news like I've seen at
+00:49:56.480 least three articles at different ages because it keeps happening to him but uh he is on the no-fly list
+00:50:04.400 sort of. Okay, if you look at him, does he look like someone that should be on the no-fly list?
+00:50:11.040 No. Okay. Does he look like a terrorist? Probably not. A little young, right? So
+00:50:16.240 why is why do you think he's on the nofi list if you had to guess? Okay. So it's based on his name itself.
+00:50:23.119 Okay. So his name maybe his full family name uh matches someone who is on the list but he's clearly not the same
+00:50:29.839 person itself. Okay. And so yeah in the news it's like it happened like maybe
+00:50:35.599 three times uh where he was denied. The family doesn't learn it until they go to the airport. So it's when they're
+00:50:41.359 checking in, then they learn about it and then they say, "Oh, we've been through that, right?" But the problem
+00:50:46.960 with it is because it's a government list, it's the spy agencies, there's no process for anything there. At least
+00:50:53.280 there wasn't traditionally a process. So then there was a movement to um first
+00:50:59.119 off, if you're under a certain age, it doesn't matter whether you're on the no-fly list or not, you're not on it
+00:51:04.720 kind of thing. Um, and then now there's a new thing called the known uh traveler
+00:51:10.079 identity or known passenger identity. So if you go through this process, what they'll do is they'll assign you a
+00:51:15.599 number. So you're no longer your name, you're a number and then when you book
+00:51:20.640 the ticket, you have to type that number in and then they check that number and they say, "Okay, that's not that's not
+00:51:26.240 the same person who's on the no-fly list itself." So that was like the the sort of way that goes around it. So,
+00:51:32.800 sometimes you'll see when you're booking your tickets, it will it'll be like, "Do you have a known traveler's number
+00:51:38.800 identification?" I think it's called KTI, known traveler identification. That's what it's for.
+00:51:46.880 Okay. Uh, another thing, there was a question of like who who's on the no-fly list. So, the Canadian government have one. Uh, this came out in terms of a
+00:51:54.720 leak. Uh, that there was a list called Tuscan. Uh, Tuscan uh was
+00:52:01.839 a US list uh that Canada was subscribing to. Uh, it had 680,000 names on it,
+00:52:09.200 which is a lot. It's a lot more than you would expect on a no-fly list. And 40%
+00:52:14.559 when you go through the list had no known affiliation to terrorism at all. Okay, they were on the list. We don't
+00:52:21.280 know why. Well, we sort of know why in a second. Um, how do you get on the list? So any law enforcement in the US can
+00:52:28.160 just fill out a form and put you on this list. So they would do it for anyone. Like say there was someone they were
+00:52:33.440 investigating for like drug trafficking or something like that, they can throw them on the list. Now they can't travel
+00:52:39.440 so they don't have to worry about them. They can still like drive across the border or something like that. Uh but it basically restricts them. And
+00:52:46.640 essentially uh and and uh yeah, so it's really really easy to get a name on the
+00:52:52.079 list. Can you get a name off of the list? It turns out you can't really do it. You would have to sue the
+00:52:57.520 government, take them to court, and then maybe you get off the list and maybe you don't. And if you're Canada and the list
+00:53:05.040 is on the US list, right, then you basically have to go to the US, the government of Canada would have to go to
+00:53:10.480 the US and say, "Can you please take this name off the list?" And then the US government would have to say yes or no.
+00:53:15.839 Um, so there they have no obligation to to listen to Canada at all. Okay. So
+00:53:20.880 this whole like no-fly list thing was was kind of a mess. or it still is maybe to to an extent a mess today.
+00:53:30.240 Okay, so now that we've checked in, we get our boarding pass. Okay, so our boarding pass will have a bunch of stuff
+00:53:36.480 on it. So, for example, it might have my name. Uh here's that confirmation code,
+00:53:42.640 LDBN50. So, that's the thing I was talking about. Uh, so with the these two pieces
+00:53:48.240 of information, if I can get a picture of your boarding pass, then I can change your flight information or whatever. I
+00:53:53.920 can probably log into the airline and uh and do something to it. Uh, there's a
+00:53:59.119 boarding group. Uh, there's this thing called TSA Pre. There's the gate number.
+00:54:05.359 All this stuff. You've seen boarding passes before. Uh, what's a boarding group? Does anyone know what that is?
+00:54:16.400 Okay. So, uh eventually when you get on the plane, instead of having everyone go
+00:54:21.760 up at once, uh they sort of do it sort of in an ordered ordered way. Generally
+00:54:27.920 speaking, would you rather be like the first aboard a plane or the last aorta plane?
+00:54:33.440 Why? Faster. Okay. Faster. But then you have to wait on the plane.
+00:54:39.040 Yeah. Okay. So, you're at least sitting in a comfortable seat. So, that's better.
+00:54:45.040 Yeah. Anything else? Last. Okay. Why? In terms of
+00:54:52.880 Okay. Okay.
+00:55:07.280 Sure. Sure. Sure. Now, let's assume though that your seat is assigned, so it doesn't matter. You're going to be
+00:55:12.640 sitting where you're sitting. period. Yeah.
+00:55:18.079 Okay. Is there any problem that you have if you show up late other than like the plane leaving?
+00:55:25.040 Okay. So, baggage space is probably the big one, right? So, I like to board early because I can get my bag in there.
+00:55:30.960 If I wait too long, then it fills up and uh yeah, so it's just a minor thing. But
+00:55:36.240 anyways, uh so that's the boarding group. What about TSA Pre? Does anyone recognize that or know what that is?
+00:55:46.559 safety of the luggage. Yeah.
+00:55:53.119 Universal key. Okay. So, we'll talk about that in a sec. That's not this. But that's that's a good thing. We'll we'll talk about
+00:55:59.040 that in two slides. But it's that thing that key that you're thinking of belongs to the TSA. Does
+00:56:06.240 anyone know who the what the TSA is or what TSA means? So TSA are the police
+00:56:12.000 officers in an airport. Okay? So they're they're called the TSA. In Canada, we call them CTTSA and they're not law
+00:56:19.280 enforcement specifically, but they're they're like law enforcement in a lot of regards. Uh they have a lot of power
+00:56:25.119 themselves, but their job is just about airport security. That's all they do. They don't they don't like leave when
+00:56:30.400 they leave the airport. They don't have any authority anywhere else. Okay. Uh pre-check. Pre or pre-check. Uh it just
+00:56:37.119 means that I'm on one of those uh programs where uh sometimes when you
+00:56:42.480 line up at the metal detectors, there's like a fast lane and there's a slow lane. And the fast lane is for people
+00:56:48.240 who have been sort of pre-approved or there's a v variety of reasons why you'd be in the fast lane. So that's what TSA
+00:56:53.359 pre is. It's the US name of what that program is. So it just means that you can use the fast lane. Uh you might not
+00:56:59.839 have to take your shoes off or do a bunch of things uh in that line.
+00:57:05.599 Okay. Uh, what's this here?
+00:57:12.240 Okay. A barcode. QR code. In this case, it's a literally a barcode. Um, all
+00:57:17.920 right. So, the barcode is what do you what would you imagine is in the barcode?
+00:57:29.280 Okay. So, is the boarding pass fake or not? So, what I'd like to see in the barcode is probably like a copy of all the information that's printed on here.
+00:57:36.319 And then to make sure it's fake or not, how would you do that? Maybe they have a device.
+00:57:42.880 Let's assume that that's the case. So, and you've probably seen it. You hand the boarding pass, they scan it with like some sort of phone or something.
+00:57:48.559 Okay. So, a signature. Okay. A digital like a hand signature where it would be a
+00:57:53.920 digital signature, right? Okay. So, what I'd like to do is I'd like to see this information. I'd like to see it signed.
+00:57:59.440 it's put here. Then people can't fake this information. If it's not signed,
+00:58:04.799 what could I do? I could print out a boarding pass. I could write anything I
+00:58:10.880 want on it. It doesn't like the airline knows what seat belongs to me. So, I could change my seat number, but it doesn't mean anything. When I get on the
+00:58:17.119 plane, I'm not going to be in the right seat. But boarding pass, they're not like scanning it to make sure I'm not
+00:58:23.040 lying about my boarding group. Sorry, my boarding group. So, if I want to board the plane first, I just write boarding
+00:58:28.720 group one on my fake ticket and there no one's going to double check that. TSA
+00:58:34.480 pre, same thing. If I want the fast lane, I just write TSA pre on my fake boarding pass and uh and then I can go
+00:58:41.760 through. Okay. Uh I could change my name and things like that, but eventually if I have to show a passport and my
+00:58:47.200 boarding pass, then maybe I get caught having a fake name. Okay. But there's nothing stopping me from changing the
+00:58:53.200 name on it. uh other than the digital signature that would be in this barcode.
+00:58:58.240 Okay. Do you think there's a digital signature in this barcode? Probably. Probably. Okay. I can tell you there is
+00:59:05.200 not just by looking at this. Okay. The reason I know there is not is because digital signatures are actually kind of
+00:59:11.599 big. They take a lot of data. This isn't even a QR code. It's just like a normal 2D barcode. There is not enough space.
+00:59:18.720 If I went to put a digital signature on this, it would take up like half of the ticket. like just to cram it. Hashing
+00:59:24.960 doesn't help in this case. Yeah. Yeah. It doesn't h help because uh
+00:59:30.799 you uh the reader would have to have the original signature to check whether it matches the hash or not.
+00:59:38.640 Think about it if you don't understand. I can talk to you about the crypto.
+00:59:49.920 But it can't check the signature if it only has a hash of it.
+00:59:57.200 Yeah. But what I'm saying is the data on the barcode is too big with a signature.
+01:00:03.440 Oh, no. I see what you're saying. You want to sign a hash? Yeah. But what I'm telling you is that
+01:00:09.040 if you first off, you always sign a hash. So like in digital signatures, you never sign raw data ever. So every
+01:00:16.240 digital signature you'll ever see is a sign of a hash. So you your digital signature is always the same size. It
+01:00:21.760 doesn't matter how big the data is. But the size that comes out even after you've done the trick of signing the
+01:00:27.040 hash is still too big. It's still going to be too big. Yeah. To fit on this.
+01:00:32.319 Okay. The other problem with this is let's say let's say there was a digital signature. That means that someone had
+01:00:39.680 to sign it and that means the private key for Air Canada what it's sitting on the kiosk right like because the kiosk
+01:00:46.960 is printing this thing out. Do you want the private key sitting on the kiosk for in every kiosk in every airport across
+01:00:53.200 Canada having a private key sit there? What if someone breaks in and steals that private key? Right? So there's a
+01:00:58.880 whole like key thing that that also it makes it complicated like how you manage the keys and things like that. So that's
+01:01:05.599 probably the reason why. But what I can tell you is there's no security on the boarding pass itself. If you want to
+01:01:12.079 change the information, you can change the information. Okay. Uh
+01:01:19.280 and usually there's nothing fancy about the the uh barcode either like you you
+01:01:24.400 could just read it with a standard reader and you would be able to parse it. There's no like special encoding or anything like that.
+01:01:31.920 Okay. So there's no message integrity on the data. details can be spoofed. We'll come back to that later. Uh the reason
+01:01:38.799 is this PKI public key. How do you know whose key belongs to who and who has the signing key and where are they and do
+01:01:44.720 you have the signing key at the time that you need to sign? Uh all that stuff is hard.
+01:01:50.160 Okay. Now I have my boarding pass. Uh so I've checked in, I've got my boarding pass. What's the next thing I do?
+01:01:59.599 The luggage. Okay, so let's get rid of our luggage. So, I'm going to check my baggage.
+01:02:08.160 Okay. So, the way baggage works is you first off tag it. So, you the kiosk or
+01:02:14.400 whatever will give you a tag. If you check in online, it's the one time where you can't not do something at the
+01:02:19.920 airport. You can't go like straight through. Uh if you just have carry-on baggage, you don't have to do anything.
+01:02:25.599 Uh but if you check the luggage luggage, you have to get a tag. Uh once it's tagged with your name, it's your
+01:02:31.520 responsibility. Like so if you put your tag on someone else's bag, then you're
+01:02:36.720 responsible for it. Or someone gives you stuff to put in your bag, it's your legal responsibility. Um and uh then
+01:02:43.599 what happens is your bag disappears. It goes down a conveyor belt and you don't see it until you land usually. Uh and so
+01:02:51.520 what's happening behind the scenes? Well, there is inspection of the bags themselves. So uh there could be any
+01:02:58.079 kind of uh inspection. Sometimes they'll open the bags uh and look through it.
+01:03:04.319 Sometimes it's X-rays. It could be Yeah. different different things. Now, what if they go to open your bag and it's
+01:03:10.799 locked? So, this goes to what you were saying
+01:03:16.319 before. So, if it's locked, are they going to be like, "Oh, I sorry, I can't check that
+01:03:22.400 bag. It's locked." They're not going to do that, right? They're going to cut the lock, right? So if you now would you
+01:03:28.480 want to lock your let's say you were traveling somewhere. Would you actually want to lock your luggage? Maybe.
+01:03:34.000 Yeah. Why not? Like I mean other people have access to it when you get off the airplane. It's probably going around the conveyor belt a few times before you
+01:03:40.240 pick it up. Uh people could sneak stuff in your leg luggage. You know there's a lot of stuff that could happen. So
+01:03:45.839 throwing a lock on there is is not bad. But the TSA will just cut it or CTSTA if
+01:03:50.960 they uh if they suspect something with it. So what happened is they worked out a compromise. So the compromise is that
+01:03:58.079 you could buy special locks uh that are called TSA approved locks. And the way
+01:04:04.400 the locks work is they have two keys. There's a key that you get that opens the lock. And if you buy 10 different
+01:04:11.599 locks, they'll all have 10 different keys. And then there's a master key, and the master key the TSA owns. And the TSA
+01:04:19.920 can use the master key to open any TSA approved lock. Then they can unlock your
+01:04:25.039 baggage. They can search it. Then they can put the lock back on. And then when it comes back, you know, it's it's still
+01:04:31.280 locked for you. Okay. So that was the thinking behind it.
+01:04:36.960 All right. Now, the problem with this, this is another big lesson in security. You you hear about this concept a lot of
+01:04:42.240 like we should just give the police like a key that unlocks everyone's encrypted communication and things like that. Um,
+01:04:48.160 all it does is, okay, first off, who has to have that key?
+01:04:53.599 So, the TSA have that key. The TSA is an organization, but like physically, like where is that key at any given time?
+01:04:59.680 Well, like in every airport, every TSA agent, or at least the ones that are doing the baggage, they all have to have a copy of that key. Okay? So, let's say
+01:05:07.280 there's 50,000 TSA agents, there's 50,000 of those master keys circulating.
+01:05:14.480 All right? How many does it take to leak? You know, and then everyone can open any
+01:05:20.720 TSA lock. Just takes one leak, right? It goes on the internet. You can 3D print
+01:05:26.079 it. Anyone can 3D print it. And now every single lock, every TSA approved
+01:05:31.200 lock you can open. Okay. So, it took, I don't know, maybe a day or something like that before and I just have to get
+01:05:37.200 a picture of it. You know, if I can get a picture of a TSA lock, I can make the key and then I can uh uh and there's
+01:05:44.079 other things with the way that locks work. If if I can get like a hundred locks, I could probably figure out what the master key is because it has to be
+01:05:50.720 like some combination that opens all hundred of them. Uh but anyways, the the TSA key leaked uh almost immediately and
+01:05:58.319 uh you can 3D print it yourself if you want and it will open any lock itself. So, it is good if you lose your key uh
+01:06:05.440 then you can still get your lock opened. uh just by by doing it. But anyway, so the whole the whole thing was like a
+01:06:11.520 useless exercise probably. It didn't really provide any meaningful security. Anyone that wants to break into your bag
+01:06:18.240 and steal your stuff, now they just have to download a key before they do it. And now, you know, that's the only thing
+01:06:23.440 that stops them from doing it.
+01:06:29.440 Uh this is another example of just it's sort of the same analogy nothing to do with airports but there's this concept
+01:06:35.839 of security clearance. So security clearance uh if you get it it gives you access to documents and so one of the
+01:06:42.960 problems in the US is that there's so many people with security clearances. It's not just people who work directly
+01:06:48.880 for the government. You might be a security contractor that works for a third party uh that gives government
+01:06:54.319 contract services. they have security clearances. It's one of the reasons why, like you probably heard about or we
+01:07:00.880 talked about it actually, the Snowden revelations. Uh so Edward Snowden leaked a bunch of information that was
+01:07:06.880 classified. Why did he have access to classified information? He was not a government employee. He worked for a
+01:07:13.760 company and the company had service contracts with the government and then he had access uh to all of that
+01:07:19.920 information. Okay? So, it's the same concept. If you have like a master key or a security clearance or something and
+01:07:26.400 you have a hundred, a thousand, a million people that have access to it, it's going to leak. You can't keep a
+01:07:32.000 secret amongst a million people.
+01:07:37.839 Okay. So, uh the other thing sort of security consideration uh that happens
+01:07:44.160 generally speaking is that your baggage is physically isolated from the plane. So, let's say you got up in the middle
+01:07:50.720 of the flight and you want to get something out of the bag that you checked. There's no physical way for you
+01:07:56.160 to do that. Like, there's no door that goes from the cockpit or the main
+01:08:01.839 cabin of the airplane uh down to the where the luggage is. Okay. So, this is for a couple reasons. Part of it is is
+01:08:08.559 security. So, let's say there's a bomb or something like that. Uh there's at least some physical isolation. Still
+01:08:13.839 could do a lot of damage if it goes off in the in the baggage compartment. uh but there is some physical uh isolation
+01:08:20.399 from the cabin itself. Uh the other reason is is more practical is just that
+01:08:25.679 uh if you have humans they have to breathe. So you have to do something to control air because you don't have uh
+01:08:32.479 you don't have air pressure at um at altitude. Uh but with the uh baggage
+01:08:38.799 compartment it doesn't matter. Uh so you can it can get really cold in there. It can be not breathable. Uh it doesn't
+01:08:45.120 doesn't change anything. uh and so they don't have to pay to like keep it all pressurized uh down there as well. Now,
+01:08:52.080 sometimes people travel with pets. I think they go in a special area that's that is pressure pressurized. Uh I don't
+01:08:58.158 know exactly what happens with pets, but anyways. Okay. Uh so that's our bags. What's
+01:09:05.679 after we drop our bags off? Yeah.
+01:09:15.040 Is it ever called recogniz? Uh, okay. So, this is something that
+01:09:21.120 happens at the other end. I don't have slides about it. I should add it. Um, that's usually added when you want to go
+01:09:27.839 and pick your bag up, at least in Canada. So, the way it works is you you land, you go through customs, and then
+01:09:35.920 uh you get a ticket, and then the ticket will have a code on it. Then you go to baggage claim and sometimes they want to
+01:09:44.799 like maybe they detected something in your bags when they were searching it back like back behind the scenes. The
+01:09:51.040 problem is when you go through customs you don't have your bags with you already. So they could pull you aside at
+01:09:56.080 that time but then they would have to go and find your bag as well and bring it to you. So instead what they do is they
+01:10:02.000 don't pull you ahead aside at that time. They let you go through but they put a code on your on your
+01:10:08.000 pass. boarding pass. It's so it's on a different pass. It's like a another object in Canada anyways
+01:10:13.520 in Montreal. It's another ticket that you get uh that it's printed out by the customs kiosk that you'll use or it's
+01:10:20.560 given to you by the security officer like the Canadian security officer. Then you'll go downstairs, you'll collect
+01:10:26.000 your bag, and then when you're leaving with your bag, there's another check and all they do is they collect these pieces
+01:10:32.159 of paper. Yeah. and but they look at it and so if they collect it and they see SSS or whatever like the bad codes are
+01:10:38.960 uh then they have search rooms right beside it and they'll redirect you to the search room. So then you go in with
+01:10:45.199 your bag and then they they search it and yeah
+01:10:50.880 okay what what do we do after we uh drop off our bags?
+01:10:59.920 Okay, we're going to go to security now. So like what we think of as security itself and uh we finally made it there
+01:11:06.480 even though there's been a lot of security and policies all the way up to this point. Right? Okay. Now I'm going
+01:11:12.480 to leave you all in suspense of what's going to happen at security for at least 10 minutes. Uh so let's take a break and
+01:11:19.360 then uh in 10 minutes we'll come back and we'll go through security together and see what happens then.
+01:12:25.440 Hey.
+01:12:39.920 Sure. Sure. So, first off, I don't mark them the TAS, but
+01:12:54.159 It looks fine. You're
+01:20:35.360 Uh, probably not. Uh I yeah I used to have them in the past but they were kind
+01:20:41.360 of out of date and so it was kind of useless anyways but yeah
+01:20:48.480 I guess yeah short answer and multiple choice and true
+01:20:53.840 Good. You're welcome.
+01:21:29.280 Yeah. Yeah. I like find every article from
+01:21:42.320 summaries. Yeah. So you can use chat GBD for anything you want. Uh just read the
+01:21:48.000 assignment description or the project but it but we have to include the I know but the limits for you
+01:21:55.600 for example we have like I I want to summarize the essentials for my project.
+01:22:00.960 Yeah. So use it. That's okay. Yeah of course. Yeah, you can use it for anything. Like there's no
+01:22:06.639 there's no limit to it. But that's the kind of thing that I would use it for it myself would be like, can you explain this paper to me and ask it questions
+01:22:13.280 about it? Things like that. Yeah. Yeah. Exactly. Yeah.
+01:22:18.719 No problem. Okay. We'll uh start again.
+01:22:28.320 Okay. So, we're now ready to go through security itself. Uh what do what's the
+01:22:33.679 first thing that we do when we go through security?
+01:22:40.000 Okay. Okay. So, it's actually kind of a trick question before we get to that part of security. There's actually one
+01:22:45.920 thing that happens before uh it usually happens at the start of the line. So, the security will have a
+01:22:51.840 start of the line and there's usually one person that's standing there and they're going to scan your barcode
+01:22:56.880 before you you get on. Okay. Uh so we call this pre-screening.
+01:23:04.080 Uh another thing I failed to mention but I should have mentioned it. Now this
+01:23:09.120 reminds me. Let's go back to the very start. When you get your boarding pass,
+01:23:15.120 we said you could do it on your phone. You could get it to a kiosk or you can talk to someone. Let's say you opt to
+01:23:20.719 talk to someone or you have to talk to someone for whatever reason. Who are you actually talking to? They work for
+01:23:26.639 somebody. Who do they work for? So, they're going to work for the airline itself. So, if I go to the Air
+01:23:32.880 Canada desk, they work for Air Canada. Okay? They're not police, they're not law enforcement, they're not anything
+01:23:38.239 like that. They they work for Air Canada. Okay? And so, as we go through, we we'll start keeping track also of
+01:23:43.920 who's doing what because there's different people that you talk to that are different. Okay? The agent that scans your pass, they're CAT TSA. Okay?
+01:23:52.239 So, transport security agency, they're like police or law enforcement except for they just do airport security.
+01:23:58.239 That's it. They don't they don't do anything outside of it. Okay. Uh in Canada, they don't check
+01:24:05.120 your ID at this stage. Okay. So, you they just scan your boarding pass. Why do they scan your boarding pass?
+01:24:19.760 Okay. Okay. So the you sort of because you were issued your boarding pass, you're kind of already authorized to go
+01:24:25.679 to. But what they can do is they can at least make sure you're in the right line. Yeah. So like you might go to the
+01:24:32.239 fast line, you might go to the slow line. Airports have sometimes more than one terminal. So like maybe I'm flying
+01:24:38.320 to the US, it's a different security gate than if I'm flying to Canada. So part of it logistics. Uh another thing
+01:24:44.880 they do is they time stamp the fact that you are in the airport. Okay? So they now know where you are in the air
+01:24:52.719 airport. And so sometimes, let's say there's a problem like the flight is about to leave and you're not on the plane. Then they can go and they can
+01:25:00.159 say, "Oh, this person, they at least made it to the start of the security line, but then we lost track of them."
+01:25:05.440 Or, you know, they cleared security like an hour ago. I don't know where they are, but like they had lots and lots of
+01:25:11.440 time to get on the airplane, and so we're just going to leave kind of. Uh so it it helps track track you as you go
+01:25:18.400 through it as well. And then the third reason is that uh
+01:25:25.280 this wasn't known until it was leaked, but it turned out in the US they did this program uh that cost millions and
+01:25:32.159 millions of dollars. And what they did is they tried to train the pre-screen people uh with psychological profiling
+01:25:40.800 so that they could potentially identify a terrorist uh before they go through security itself. Okay. And the way they
+01:25:47.679 would do this is just by looking and watching for psychological signs. Okay.
+01:25:53.360 So this program is called spot. Uh and it's kind of fun. So, I'll I'll uh show
+01:26:00.400 you the actual I'll show you a bit about it
+01:26:06.080 so you can read the whole like thing on Moodle.
+01:26:16.080 So, before I zoom in and show it to you, just think in your head. uh someone comes to you and says, "Okay, you're
+01:26:21.760 going to train a bunch of TSA agents and they're going to like kind of look everyone up and down before when they're
+01:26:27.600 standing coming into security line and I want you to try and sort terrorists from non-terrorists."
+01:26:34.159 Does that sound like a reasonable thing to do? Does it sound like something? What would
+01:26:39.840 you look for? Okay, so we can see what the government
+01:26:46.320 came up with. So the way they implemented it was uh
+01:26:54.239 Whoops.
+01:27:03.440 Uh they implemented a point system and so if they saw certain things uh then
+01:27:09.040 they would uh assign you a certain number of points. So for example uh if
+01:27:14.080 you arrive late for your flight you would get one point. If you uh had a
+01:27:20.320 bunch of people that looks like they didn't know each other, but they all have the exact same bag, then we would
+01:27:26.880 say that that's worth two points. Uh if you have widely open staring eyes, you
+01:27:33.679 get two points. Uh if it looks like you shaved recently or you have strong body
+01:27:38.960 odor, you're going to get one point. uh if you uh do anything that that
+01:27:45.360 appears to be deceptive like you have a fake mustache or you uh are asking about
+01:27:51.120 security related things and things like that then you'll get three points. Uh so
+01:27:56.480 anyways they'll collect up a bunch of points. The idea is that if you get you can get to three points and they'll
+01:28:02.080 allow you to proceed. If you get four to five points they'll refer you to secondary screening. Secondary screening
+01:28:08.400 means that they're going to search you personally and talk to you. And then if you get six or more, they're going to
+01:28:14.159 refer you to selective screening. They're also going to notify LEO. LEO stands for law enforcement officers. So
+01:28:20.639 this is like the police police. So the TSA are like the police for the airport, but they're going to notify the police.
+01:28:26.560 The police are also present in airports. So like the RCMP, for example, will have officers uh that that are in the airport
+01:28:32.960 port. Now, if you are traveling with a family, then you get two points taken off. If it looks like you're traveling
+01:28:39.600 with someone that's married and both spouses are over 55 years old by I, uh,
+01:28:46.159 then you deduct two points. And generally, if you're a female over 55 or a male over 65, then you're also deemed
+01:28:52.800 lower risk. And so, they'll take a point off uh for those reasons. Then it goes on.
+01:28:59.520 Uh, so there's you can pick up points for things that you might be carrying. So like if you have a bunch of batteries
+01:29:04.960 and electronics, if you have a GPS unit, uh maps, uh that kind of stuff. And then
+01:29:13.120 there's some other things that will uh uh that are bad enough that they'll
+01:29:18.960 trigger automatic um law enforcement actions. Uh so like excessive throat
+01:29:25.280 clearing your face becomes flashed your eyes are blinking fast uh and it anyways
+01:29:31.760 you can read through it itself. Okay so this was the program they came up came
+01:29:37.199 up with. Uh do you think it helped? Do you think they caught terrorists with this if you
+01:29:44.400 had to guess? Maybe maybe not.
+01:29:51.679 All right. So, first off, it was heavily criticized. So, people with expertise in psychology said that this is all junk
+01:29:59.040 science. So, like somebody who's trying to deceive you, they they're trained not to deceive you. They're going to be able
+01:30:05.760 to suppress these. And there's going to be normal people for all sorts of reasons. You're traveling, you're
+01:30:11.199 stressed, you're worried about losing your flight, and you're going to uh exhibit a lot of these signs even though
+01:30:16.800 you have nothing to do with terrorism. Um, so humans do barely better than 50%
+01:30:22.239 in trying to guess whether someone's being deceptive. And that applies whether you're trained or not. So I have
+01:30:27.840 no training in this. You could have went through the spot program and spent two weeks training in it. Our ability to
+01:30:34.400 identify deceptive behavior is basically a coin toss, both of us, even though you
+01:30:39.600 did all the training. Um, sometimes there's a myth. There's there's even like a TV show about this. uh forget
+01:30:48.320 what it's called uh where there's a guy who like reads micro expressions uh Tim Roth is the lead character and uh and it
+01:30:56.320 actually started in an airport like the opening scene of the very first episode was they found someone who was a TS TSA
+01:31:02.400 agent that was really good at this and then they recruited them to do this but uh basically there's there aren't people
+01:31:08.800 who are like really good at reading other people okay so it's not something that you can just sort of like you're
+01:31:14.800 genetically disposed to it. Um, cops and custom agents are no better
+01:31:20.560 than anyone else. If you're deceiving, there's basically no really reliable cues where you say that is absolutely
+01:31:27.280 100% deception as opposed to something else. And uh there's a lot of reasons
+01:31:32.320 why you might exhibit the signs even though you're not lying about who you are.
+01:31:38.560 Then we can look and see like did it work or not. So, first off, it cost $900 million, which is quite a a lot uh of
+01:31:46.719 money uh to do all this training. Uh we don't know like it was secretive. We
+01:31:51.840 didn't even know the program existed until the media found it and then they leaked it. Uh but when they leaked it,
+01:31:58.719 uh there was one set of data where they did an analysis over five weeks. So over a fiveweek period, uh 4% of people uh
+01:32:07.120 were sent to secondary screening. Of the 4% of people that went to secondary
+01:32:13.040 screening, 0.04 of the 4% uh were referred to law enforcement. So, police
+01:32:18.880 got involved in these cases. Uh, of them, 16 were arrested. So, 0.01% were
+01:32:25.199 actually arrested. And if you count up what they were arrested for, 14 were
+01:32:31.360 immigration reasons, not traveling with the right documents. One was because they were drunk. one was either I don't
+01:32:37.760 know if they had drugs or they were inhibited with drugs. Uh and zero terrorists. Okay. So, it basically it
+01:32:44.880 didn't catch anyone. It was kind of useless. Um people said it's probably about illegal immigration anyways. Like
+01:32:51.199 the government just they say it's about terrorism, but really they just care about uh immigration. People said it was
+01:32:57.360 racist. If you go through like the um if you go through the criteria, you see
+01:33:02.960 stuff that would target people like Middle Easterns in particular. Uh and so anyways, it was heavily criticized. It
+01:33:09.360 went through the press. We don't know what happened to the program. Maybe it still runs, maybe it doesn't. Again, a
+01:33:14.800 lot of this stuff is secretive. Uh but we at least got a snapshot of of what was happening at that time.
+01:33:21.679 Okay, so we make it past the first initial pre-screen. Now we're ready to go through what we call security. Okay.
+01:33:28.960 All right. So the actual security screening itself. Okay. So who's doing it? Uh so the
+01:33:35.600 people doing it is again TSA. So it's CTSA in Canada. CATSA. I've been saying it
+01:33:41.120 wrong all along. CATSA. Uh and uh they do scan your boarding pass, but they
+01:33:47.040 don't check your passport. Okay. So, just I want to pause here and note that
+01:33:52.960 no one's checked your passport yet. Okay? And when you go through security, like we've gone all the way through
+01:33:58.800 security, no one's looked at your face and looked at your passport unless if you happen to check in on like in person
+01:34:04.719 at a at a counter, nobody even knows that the ticket that you have is, you
+01:34:09.760 know, that name matches your name that matches your face. Okay, just just saying. Um, but anyways, okay, what's
+01:34:15.760 the point of this security stuff? What we want to do is we want to search basically what are you carrying with you
+01:34:21.920 onto a plane? Okay. What can you not does anyone know anything that you can't carry on a plane?
+01:34:31.120 Okay. Okay. Uh actually I'll come back to that in a sec. Uh how am I going to
+01:34:36.400 search what you're allowed to take on or onto a plane or not?
+01:34:43.360 Okay. Okay. Okay. So uh what technology will I
+01:34:48.719 use to search? Okay. What else?
+01:34:55.280 Okay. What else? Okay. Physical.
+01:35:05.679 Okay. So there's like six of them I think if I remember correctly. Okay. So let's we'll go through them one by one. So metal detector is the original one.
+01:35:12.719 What does it detect? It's in the name, but it detects metal. Okay. Uh, so you
+01:35:18.239 walk through it, it detects metal. You take your stuff, you like your bags and stuff, you run it through something
+01:35:24.560 else. What's that technology? Is that a metal detector?
+01:35:29.600 It's X-ray. Okay. So, what's an X-ray do? It doesn't just detect metal, but it can look through it. Okay. Why don't
+01:35:36.480 humans go through an X-ray? If your bag goes through an X-ray, why don't you put the human through an X-ray? It's
+01:35:42.000 dangerous. It's radiation. and it causes cancer. Uh so we do a metal detector for the humans, we do for the bags and stuff
+01:35:49.120 like that. We'll do an X-ray. But now there's a new technology which is a very very shallow X-ray. So it is an X-ray
+01:35:56.719 technology. Uh but it doesn't penetrate very far. It basically just penetrates your your clothes, not into your skin.
+01:36:03.920 And that's theme safe. Okay. What's the difference between that and a metal detector? They kind of look the same. uh
+01:36:10.159 you walk through something, but this is the one where you stand and you put your hands up and the thing like kind of whirls around and it takes a picture of
+01:36:16.800 you. Okay. Uh what do they see? They see an image of your naked body and they see
+01:36:22.320 anything else that's on top of it. Now, a lot of people said, "We don't want people to see our naked body." Okay? And
+01:36:29.760 so then the airport said, "Okay, here's the policy. uh the person who's looking at the screen of the picture. They can't
+01:36:37.920 physically be in the same room as you yourself. So they're just looking at a computer screen. They see your naked
+01:36:43.840 body, but they don't see you and they can't they they have no vision of you. So I can't look at a person and then
+01:36:50.400 look at their their picture. So that's how they like tried to solve that privacy issue itself. Okay. Uh, so we
+01:36:57.040 have X-rays, we have uh metal detectors, we have the CT scans. Uh, I forget what
+01:37:05.440 they are called. Um, what else? Physical. So, you you can opt
+01:37:10.800 out of it, too. You could be like, I don't like that. I don't want someone looking at my naked body. I'm scared of getting cancer. I don't want to go
+01:37:16.880 through that. I opt out. They say, that's fine. Uh, step over here. And then they'll do a physical pat down. Uh,
+01:37:22.880 so that's the alternative. So, you you are free to do that. Uh, it's legal for you to do that if you want to. I've done
+01:37:28.000 it before just to see what happens. But anyways, um, okay. Anything else?
+01:37:33.679 There's there's at least two other things that may or may not be used. Okay, so dogs is another one. So, this
+01:37:39.520 was sort of a weird experience where I went to an airport and uh, everyone was standing in line and they said, "Okay,
+01:37:45.199 everyone come over here. Stand in a circle and put your bag in front at your feet." So, they we stood in a circle. No
+01:37:51.280 one knew what really was going on. And then they brought a dog. the dog kind of like runs around the circle a couple times and then it goes off and then they
+01:37:58.239 say, "Okay, now you don't have to go through the metal detectors. You've already been like screened or whatever."
+01:38:03.360 Uh, so what's the dog trained to do? The drugs. Okay, so it's sniffing. So it has very
+01:38:10.320 strong scent. Uh, so that's what it's doing. Now this is a misconception. Okay, there are two things that we care
+01:38:17.280 about going through airports. Drugs would be one. What's another thing that we care about? Firearms. firearms, explosives, bombs,
+01:38:24.000 that kind of thing. CTSA, CATSA, they don't care about drugs at all. Okay? If
+01:38:30.159 they see it, they're going to report it, but they're that's not their job. Okay? Later, we'll meet border services.
+01:38:36.480 That's their job. Okay? CATSA only care about bombs and explosives and things
+01:38:41.520 like that. So, those are not drug dogs. They're explosive dogs, but there there could be drug dogs that are involved as
+01:38:47.119 well. Uh, but that would be border services that would would run that itself. Okay. And then the final thing
+01:38:53.199 along that lines, same line is sometimes you get pulled aside and they have like
+01:38:58.400 these little like swabs. It's like a little circle with a stick and then they like make you put your hands out and
+01:39:04.400 then they like run it across your uh clothes and around your hands and things like that. And again, what they're doing
+01:39:09.840 is they're trying to pick up any traces of explosive material that's on your skin. Then they have a machine. So they
+01:39:15.520 stick it in a machine. The machine does the analysis. It's pretty quick. like it makes a decision about a second and then
+01:39:20.800 they let you go through assuming that it passes itself. Okay. So, this is an
+01:39:26.719 X-ray. This is the uh or sorry, this is a metal detector. This is the the like the X-ray
+01:39:34.800 that's um that's shallow. Uh this is a physical pat down. Oh, there's there's
+01:39:41.600 inspection as well. So that that's another one uh where they if they see something in your bag, they're going to open it up and then they're going to go
+01:39:48.159 through it and look at it. Uh there's dogs and there's this thing wand thing
+01:39:54.639 that uh that tests for chemicals itself. Okay. Now, what are you not allowed to
+01:40:01.920 carry on? Um so this is a list that CTSA are looking for or CATSA. Uh so this
+01:40:09.600 comes from their their parent is Transport Canada in Canada and so this is the the official list themselves. So
+01:40:15.760 you can see guns, firearms, uh devices that can stun sharp objects. So they're
+01:40:21.600 they're basically just weapons by different names, tools that could injure the aircraft, blunt objects, uh anything
+01:40:28.159 that's explosive, uh dangerous goods, acids, compressed gases, inorganic
+01:40:33.440 material. And then you have the classic which is liquids, aerosols or gels that
+01:40:38.719 are over uh 100 milliliters if it's if it's by volume. And uh you can only
+01:40:45.920 carry so much that it could all fit into a one liter bag. Okay. So that's the main restriction that we're all familiar
+01:40:52.000 with. Notice there's no drugs on here. There's no I don't know counterfeit money. There's a lot of unlawful things,
+01:40:58.719 but they don't care about that. Okay? Other people will care about that. law enforcement cares about it, but it's not the job of of CATSA. So, they're this is
+01:41:05.679 what they're looking for themselves. Okay. Um Okay. Uh
+01:41:12.800 let's go to this one. So, you know that you can't take liquids over 100 milliliters, right? Uh why is that?
+01:41:23.760 If you had to guess, why can't you take Why can't you take a bottle of water on the plane?
+01:41:33.920 Okay. So, it could be something that like some leakage or of liquid or something like that. So, that isn't the reason, but it's a good guess.
+01:41:48.159 Okay. So, explosive materials, bombs can be made out of liquids. Okay. And so that's the reason why there's a
+01:41:54.639 restriction is uh it's pretty easy to disguise uh because you can't really
+01:42:00.639 like like if something's in a bottle, you can't really figure out what it is, right? You there's no machine that will
+01:42:05.679 like tell you exactly what's in that unless if you're like testing it, but that's too slow. You can't just like run it through a machine and it says that's
+01:42:11.600 water or that's not water. Okay. Um so what we are worried about is that it's
+01:42:16.960 explosive material. Uh and so but we can't test for it. So what we do is we
+01:42:22.080 just limit the size. Okay. So we say you can't take more than 100 milliliters. Does that mean you can never take a
+01:42:29.280 bottle of something more than 100 milliliters? Is there any exemptions to this rule?
+01:42:36.639 Sorry, the Okay, so there is a whole thing where you buy it there. That's that's another
+01:42:41.679 thing we'll talk about. That's usually you buy it after security anyways. Uh, and it's sealed up and it's more for
+01:42:47.840 like customs reason like if you buy a bottle of alcohol or something like that. But yeah.
+01:42:53.520 Okay. So, I've traveled with kids uh before and so I can tell you one thing that you're allowed to take that's
+01:42:59.119 liquid in any quantity you want is breast milk, formula, anything for a
+01:43:05.520 baby. So, there's an exemption for that. And so, we've gone through with like a lot of like formula uh before. And it
+01:43:12.320 doesn't matter. It can be over 100 milliliters. It cannot all fit into a one liter bag. Why is sort of obvious?
+01:43:18.719 Because you have to feed babies uh and they they're not you can't buy it like in a airport lobby uh or restroom. So um
+01:43:27.360 it's they're sort of stuck that way. But what does that mean for the security policy? If I want to blow up a plane, I
+01:43:33.520 want to use a liquid bomb. What am I going to make it look like? I'm gonna make it look like breast milk.
+01:43:38.960 I'm going to put it in a medela bag and uh and then I can carry it through. Okay. So, a lot of security, there's a
+01:43:46.239 lot of criticism of security policy saying it's security theater. It's meant to make you feel secure and safe
+01:43:53.920 traveling and you're not worried about it. But in the end, it doesn't really do anything. It's not like meaningful
+01:43:59.280 itself. Another exemption is for contact lens cleaner. I don't know why. Or saline
+01:44:06.480 solution. I think it's because usually you get a big bottle and they just didn't make small bottles and so they
+01:44:12.560 carved out an exemption for that and so you can travel with like really big bottles. Uh there's a story uh that's on
+01:44:19.119 Moodle. Uh it's an article uh this is Bruce Schneider. He's like a security expert and then he's also like a big
+01:44:26.400 critic of security airport security itself. And so in this article, he goes
+01:44:31.679 with a reporter and he takes them through the airport and shows them like kind of like all the flaws in security.
+01:44:37.280 And so one thing he does is uh he had two bottles. Uh they were 24 ounces
+01:44:43.280 total. So that's like a lot of liquid. And they they weren't even like official
+01:44:48.400 contact lens fluid. It was just like a bottle and with masking tape he wrote like saline solution on them. And they
+01:44:55.040 did pull them aside at first. So they pulled it aside and said, "What is this?" like why are you traveling with it? Uh and he said, "Oh, it's contact
+01:45:02.719 lens fluid. I'm allowed to travel with it." And they said, "Oh yeah, you're right. There is an exemption for that.
+01:45:07.760 No problem." But why do you have two bottles? Like why not one bottle? He said, "Because I have two eyes." And so
+01:45:14.400 that was a joke. But anyways, they let him go through uh with it. Now, in the same article, you'll see going back to
+01:45:20.400 like the stuff that's printed on a boarding pass and there's no digital security on it. Uh what he did is he
+01:45:26.000 made fake boarding passes. So, they were able to go through the TSA line even though they didn't have TSA status and
+01:45:32.960 they changed their boarding group so they were able to go on the plane right away uh even though they they wouldn't.
+01:45:38.560 And then there's a whole bunch of other stuff in the article that's that's good.
+01:45:45.199 Okay. Uh there's the X-ray itself. So, the X-ray will look uh at your laptop or
+01:45:51.119 sorry, at your bag and see what's in your bag. Traditionally, you have to take your laptop out of your bag. Why is that?
+01:45:59.840 Okay, so there's a couple reasons for it. A, it kind of blocks the X-ray, so you can't really see uh what's behind
+01:46:06.480 it. Secondly, the circuitry in it looks like it could be an explosive as well.
+01:46:12.560 And uh you might try to hide an explosive in a laptop itself. And so,
+01:46:18.320 additionally, another reason that it's off on the side is they may ask you to turn it on. So, that's their check of
+01:46:23.360 like, is this a real laptop or not? Now laptops are so thin that it doesn't I don't think that's like a big concern
+01:46:29.520 anymore. Uh but previously you had like really thick laptops. There's a lot of space, empty space in a laptop. Now even
+01:46:35.920 if you disguise an explosive in a laptop, you could probably make the screen turn on anyways. Like that test
+01:46:42.719 doesn't really work that well because you could have like a very very small like Ardino chip or something like that that runs Linux that makes it look like
+01:46:49.600 a functioning computer even though it's not a functioning computer. Uh, another thing is, uh, shoes. So now
+01:46:57.440 you don't have to take your shoes off anymore at it might be on an airport by airport basis, but in Canada you do not
+01:47:03.600 have to do it. In the US, in recently when I've flown, I've not had to take them off. Uh, but for a long time, we
+01:47:10.159 always had to take our shoes off. Why did we have to take our shoes off?
+01:47:16.239 So, there was one person once that tried to put a bomb in a shoe. got on the airplane, was sitting there trying to
+01:47:22.320 light their shoe, and it wasn't working. And the people that were sitting beside him like pinned him down and said, "This
+01:47:28.719 guy's like trying to light his shoe on fire." So they took his shoes away and then they studied it and it turned out there was a bomb in it. And so that was
+01:47:35.040 all over the news. Next week TSA is like, "Everyone take their shoes off, right?" And then uh and so Bruce
+01:47:42.000 Schneider says, "We defend against what the terrorists did last week." So whatever they did, whatever was all over the news, people are concerned and
+01:47:47.920 they're worried about it. then there's a policy uh to prevent it. But is it really like protecting bombs from
+01:47:54.080 getting on planes? Well, now no one's going to put a bomb in a shoe. So a shoe's like probably like the the the
+01:48:00.400 last thing that you have to check now because like people know that it doesn't work.
+01:48:07.199 Okay, so we make it through security. Uh what's what where do we go next?
+01:48:17.040 So, there's two final steps that we haven't gone through yet.
+01:48:25.679 Okay. So, we go to the gate, we check in, we get on the airplane. Do we talk to someone there
+01:48:31.600 usually? Yeah. Okay. So, there is there's going to be a bit of security around that. And then what's the other thing that happens? Maybe after you land
+01:48:38.400 and now you you know you've landed in the other maybe you're going to a different country. Do you just walk out
+01:48:43.840 of the airport? Okay. So, normally you go through border services themselves. Okay. Uh in Canada, if you go to the US,
+01:48:51.199 you'll do border services first before that you even get on the plane. If you go to any other country, you'll do it uh
+01:48:57.840 when you land. Um okay. So, we'll do border services first and then we'll talk about what happens uh when you
+01:49:03.440 board the plane itself. Uh so, we call this customs or border services. Um
+01:49:12.080 okay. Okay. I I don't have it. I should have it. Uh it's probably the most important thing. Uh okay. You go to
+01:49:17.360 border services. Maybe you type in a computer. Maybe you talk to someone. Probably a bit of both. Uh when you're
+01:49:23.199 talking to someone, who are you talking to? So, let's say you're flying into Canada. You're talking to someone.
+01:49:29.520 They're some sort of police, right? Are they are they police? Are they TSA? Are
+01:49:35.360 they their own thing? And so, the answer is they're their own thing. Okay? So, they're different. So, they're not
+01:49:40.639 police. They're not uh TSA. They're Border Services, Canada Border Services.
+01:49:46.960 Again, they're a form of law enforcement. They look like police officers. They have uniforms and guns and things like that. Uh but they're
+01:49:53.199 they're a separate um thing. They don't really care about terrorism so much.
+01:49:59.199 That's CTSA. At least terrorism that could bring down the airplane, that's the CTSA's job. Okay? So, that's not
+01:50:04.880 their concern. Their concern is just like who's coming into the country and why and are when are they going to leave
+01:50:11.119 kind of thing. Okay. Uh there's a good program uh called
+01:50:17.840 uh the name just escaped my mind. Um it's a
+01:50:23.840 Canadian program anyway. It's like a reality show and they follow around border services. So every episode
+01:50:29.280 there's like three or four cases that happen. Uh and they're like real life cases. Uh it's and uh and you
+01:50:37.760 Sorry. Yeah. Yeah. Yeah. Do you know the name of it? It's I think it's like um maybe it's
+01:50:44.880 just called Border Services. Something like that. Yeah.
+01:50:50.080 Exactly. Yeah. Yeah. Yeah. So it's it's a fun show if you want to see. I learned a lot like just from watching it because there's there's a lot of weird stuff
+01:50:56.159 that I didn't know that they really considered. But Canada Front Line. Okay. Okay. Nice.
+01:51:01.679 Yeah. Um Okay. So they uh so what are they looking for? So this is where they
+01:51:07.440 care more about drugs and things like that. Uh cash. Uh so if you have to declare anything over $10,000 uh that
+01:51:15.040 you're bringing across a border. Um they care about your immigration status. Uh
+01:51:20.800 they care about whether you have a visa, if you need a visa, uh if you're coming to work, things like that. when you're
+01:51:27.760 in that space uh in that like room with them, you basically have no rights as a
+01:51:35.440 citizen. So, if you get arrested by the police and you're sitting in a police like uh office like or questioning room
+01:51:42.560 or something, uh you have a lot more rights than you do standing in front of a border service, okay? Because you're
+01:51:47.840 kind of like not in the country yet. Uh and so they can do basically whatever
+01:51:53.360 they want. They can ask you whatever you want. um they can search you. Uh what
+01:51:58.400 will happen on the TV show is someone will show up and they'll be like um I'm just coming to Canada. I'm visiting
+01:52:03.760 someone and they're like, "Okay, that's fine. Give me your phone." So you give them the phone and they'll be like,
+01:52:09.280 "What's the passcode?" And you have to like legally you're obliged to give your passcode. So you give your passcode and
+01:52:15.520 then they just they go through your phone. They start going through your text messages. They start calling people. They're like, "Hey, this person
+01:52:22.159 like I see they've been texting you. uh they say they're coming to Canada and they're going to be staying with you for
+01:52:28.320 a week. Like do you know them? Like what what are they like? And they'll be like, "Oh yeah, they I hired them to like do a
+01:52:34.320 job or whatever." And then they'll come back to you and say, "Well, this person's saying that you're coming here to work. You're not coming here to visit
+01:52:40.239 or whatever the case is." Uh and so basically, you have like no rights and like those they'll do a thorough search.
+01:52:45.840 They can they'll start calling people on your phone and everything like that. Um, so it's it's a very like intense uh
+01:52:51.760 inspection if it gets to that level. Um, other times they care a lot about like
+01:52:58.000 things like food. Um, so they're worried a lot about uh let's say you're in a country and there's certain like insects
+01:53:03.920 in that country that haven't been introduced in Canada or bacteria or viruses and things like that. So you're
+01:53:09.040 not allowed to bring like almost any food into Canada. So there's a lot of cases where people like bring I don't
+01:53:14.400 know a fruit from like wherever they're from. it's in their bag and so they have to go through this big screening process
+01:53:20.400 and they open up the bags and then they throw the fruit out and things like that. Um so yeah, so anyways, this is
+01:53:25.840 the whole uh customs thing and then uh you're ready to board the
+01:53:31.360 flight itself. So uh when you board the flight, what you'll do is you'll give the boarding
+01:53:36.639 pass and your passport. This is the first time they actually do an ID check, okay? So, they're going to look at your
+01:53:41.840 passport. They're going to look at the picture on it. They're going to look at your face, and they're going to try and figure out whether you're actually the
+01:53:47.920 person uh that that is boarding it, and then they'll either let you go on the plane or not. Uh this is a check where
+01:53:54.960 they have a backend database, so they know everyone that's on the flight. So, even if you printed the fake information
+01:54:00.560 on your boarding pass, it won't match their database. A lot of other places, actually all the other places where TSA
+01:54:06.560 is scanning your boarding pass, they don't know anything about Air Canada and the flight and all that stuff. At least
+01:54:12.560 we don't think they do. They could in theory, but it would involve a lot of database sharing and things like that.
+01:54:17.920 As far as we know, they just know what's basically printed on your your barcode or on your boarding pass, and that's
+01:54:23.280 that's what they know. Um, but in this case, it is tied to to the flight itinerary, so they know it. It's Air
+01:54:29.280 Canada. It's not a police officer or something like that. that's a staff of the airline uh that's doing this
+01:54:35.119 particular check and then they'll either let you on the flight or not.
+01:54:41.360 Uh now you what you show as ID depends if you're traveling within Canada or
+01:54:46.960 international. So if you're traveling international, you need a passport, maybe a nexus card or something like
+01:54:52.000 that if you're going to the US, but you need like a high level of uh identification. If I'm flying from
+01:54:57.280 Montreal to Toronto, I'm not leaving Canada. I'm not going to go through border services, so this whole thing
+01:55:04.000 doesn't happen. Okay? And uh I just have to show a driver's license or something
+01:55:09.119 like that. I don't have to have I have to have some photo ID, but I don't have to necessarily have my passport. Um some
+01:55:14.639 countries, including the US for a long time, uh if it was a domestic flight, they wouldn't check at all. Okay? So
+01:55:20.320 they they would they wouldn't do an ID check. It's just like basically if you have a ticket, then that's fine. Okay?
+01:55:26.080 And this this turned out to be a problem. So, one thing we study in policies are
+01:55:31.679 like kind of loopholes. And so, this was the problem. If you don't check the boarding pass, uh, when I check in to
+01:55:38.639 the flight, maybe I do it from my phone. Okay. Uh, the phone knows whether I'm on
+01:55:43.920 the no-fly list or not, and it's going to issue me a boarding pass. But my phone isn't checking my passport. It's
+01:55:49.760 not checking my face to know whether I'm the right person or not.
+01:55:54.960 When I go through screening, usually they just check the boarding pass. Sometimes in the US they do an ID check.
+01:56:02.159 Um, so like before you get to the security line, there is an officer, it's a TSA officer, and they look at your
+01:56:09.360 boarding pass. They look at your passport, they look at your face, they make sure that your face matches the
+01:56:15.440 passport, and the name on the passport matches the ticket. Okay? But they don't have any like backend database. they
+01:56:21.840 don't know whether you're actually on the flight or anything like that. And then uh when you board the flight,
+01:56:28.880 normally we would check all three things. But what could happen is if
+01:56:34.719 you're flying domestically in the US, they wouldn't do the ID check. And the reason they don't do the ID check is because in the US TSA was checking your
+01:56:41.040 ID anyway. Okay? So all three things got checked at some point, but the problem
+01:56:47.760 was they were being checked by different people and those people weren't necessarily talking to each other. Okay,
+01:56:53.679 so TSA were checking your ID against the boarding pass. The airline was checking
+01:56:59.040 your boarding pass against the nofly list. Okay, but nobody was doing all three. All right, is there a loophole
+01:57:07.199 there? Is there something that we could do to exploit that? Could we get onto an airplane even though we were on the
+01:57:13.280 no-fly list if these were the two checks that were happening and the people doing the checks didn't talk to each other?
+01:57:19.440 And additionally, remember I told you that boarding passes don't have digital signatures. You can write anything you
+01:57:25.119 want on them. Okay? So it took people a long time like a lot of thinking a
+01:57:30.159 security researcher who thought through this whole process but he realized that oh actually what you could do is if you
+01:57:36.320 had two boarding passes you could actually get onto a plane. So this is how it would work is you would
+01:57:44.800 have a boarding pass for someone who's not on the no-fly list. Okay. So that's
+01:57:50.400 the boarding pass and this is the real boarding pass. The only problem is that you're not that person. Okay? You're not
+01:57:56.400 the person on boarding pass one, okay? You're a different person. And what you would do is you would have a fake
+01:58:02.400 boarding pass that would have your real name on it even though you're not on the flight. And then you have your real
+01:58:08.400 passport because it's hard to like fake passports. Okay? And so what would happen is if you go to when you check in
+01:58:14.639 and you board the flight, you would show the real boarding pass which had the real name, but because they weren't
+01:58:20.800 checking your ID, they weren't checking whether you're that person or not. And then when you went to TSA, you would
+01:58:26.320 show the fake boarding pass with your real name and your real passport. They're checking that they match each
+01:58:32.639 other. But what they don't realize is that this person isn't even on the airline, right? They're not even on the
+01:58:38.880 plane because that's only Air Canada knows that. And what they don't realize is that they're on the no-fly list and
+01:58:44.560 they shouldn't be flying in the first place because Air Canada is checking that not not at this stage in the
+01:58:50.320 security process itself. Okay. So policies, they're really complicated. Uh, and it's easy to make mistakes like
+01:58:57.920 this that like like you look at this picture and you think, "Oh, that looks pretty complete." Like somebody's
+01:59:03.280 checking everything, right? But you have to think like an attacker and think about uh what happens. So this person,
+01:59:10.880 he uh he wrote an article about it. Uh he even made a website where you could fake a boarding pass just to prove that
+01:59:17.119 it was real. Um then he got his door kicked down by the FBI and they took all
+01:59:22.560 his computers and things like that and then there was a big like legal fight over it and eventually he was exonerated
+01:59:28.400 of everything. But uh and then they also changed the law.
+01:59:35.119 Uh so then they started checking IDs at the last stage to close that loophole uh as a direct result of of this
+01:59:43.440 identification of a a flaw. Okay. Okay. So, what are the lessons we can learn from all this airport stuff
+01:59:50.080 and all this policy stuff? So, one of the problems that we saw is that uh if
+01:59:56.239 different people are checking different things and they're not talking to each other, then policies get really hard.
+02:00:01.599 Okay? So, airports have a policy, CATSA has a policy, border services has a
+02:00:07.679 policy. You have to make sure there's compatibility amongst multiple policies
+02:00:12.719 and that every use case is getting caught uh through it.
+02:00:19.440 Uh another thing this is a quote from the paper it says technological sophistication and research novelty are
+02:00:25.520 negatively correlated with security impacts on users. Uh meaning that like
+02:00:30.639 people don't really study these issues at all. So like the the issues that matter the most are usually policy
+02:00:36.320 issues. They're the things that affect the most users and they affect your security in like real tangible ways and
+02:00:42.239 yet because it's not like cool research or it's not like involving like elliptic
+02:00:48.560 curve cryptography or you know static analysis and AI and things like that neuronets uh then researchers like tend
+02:00:55.920 to ignore it. Um okay how can we solve this problem? Um
+02:01:03.040 so the first thing we could do is we could try to audit it. So you could bring someone in and say, I want you to
+02:01:08.560 go through the policies. I want you to try and figure out every way that you can break it. There is a kind of profession that does this. They also
+02:01:15.360 employ this in combination with social engineering, which we'll talk about at the end of the course. And you can hire
+02:01:20.960 them. It's like a pentester, but they're they're like a organizational penetration, not like technical like
+02:01:27.679 network level penetration. And so they'll come in and they'll try to understand the policies and they'll try and find loopholes and they'll exploit
+02:01:33.920 it. and they may pretend to be people that they aren't and things like that. Then they'll write a report and tell you
+02:01:39.119 what they found. Um, now this is expensive. So you you
+02:01:45.440 know you're going to spend a lot of lot of time like understanding how the system works and things like that. And
+02:01:51.360 um if you do this job, by the way, you you should get ethics clearance. So even the people that wrote this paper, they
+02:01:57.840 had to get ethics clearance uh to to to even do this research where they called people up and uh asked to have a swim
+02:02:04.239 sim swap. Um another thing we could do is uh we have like software bounties. So
+02:02:10.639 like if you find a flaw in software uh you can report it, disclose it to the company and the company will pay you. Uh
+02:02:17.520 and so we could do the same thing with policies. There's no that doesn't really exist. So if you find a policy flaw then
+02:02:23.679 you could report it you know to the government or to the company or whatever and then uh you could make money and if
+02:02:30.239 you can make money then that incentivizes you to look. So now people are looking for it because they want to make that money uh and so it it tests it
+02:02:37.520 harder. You can try and do regulation. So in the US to stop SIM swapping. SIM swapping is
+02:02:45.040 like not as prevalent as it used to be. And that's largely because the government stepped in and they started
+02:02:50.159 regulating and making sure that uh the requirements for a telecom to answer a
+02:02:55.920 phone call of someone who's like I lost my phone. I need a new SIM. Uh they they make sure that it's the same across all
+02:03:01.199 the board. Across the board. Um you could just have people that blow
+02:03:06.639 the whistle and say there's a flaw here. So that's sort of like what happened with um with the guy who who reported
+02:03:13.840 the flaw in the boarding pass. Uh later in social engineering, you'll see a story where someone wrote a cover story
+02:03:20.639 for Wired magazine because he was a journalist and it outlined a another policy flaw that combined with a social
+02:03:28.159 engineering attack uh got his credentials stolen.
+02:03:34.320 Another thing people have thought is um we're pretty good at like you know if you give me a piece of software I can do
+02:03:41.040 a pretty good job of finding if there's any vulnerabilities in that software. Why is that? It's because I have
+02:03:46.320 algorithms that I can run on it. I can search, you know, for things. I know things that I'm looking for. A policy is
+02:03:52.159 like harder because it's not written down. If it's written down, it's not like it's not like a a computer could
+02:03:58.159 understand it. It's just like English text or something like that. And so what if we took the policy and we wrote it up
+02:04:06.320 almost like it was software like mathematical statements or logical statements. So we translated the policy
+02:04:13.679 into a series of logical statements. Then what we could do is we could run the algorithms on it and try and see if
+02:04:19.760 there's flaws. So there's a whole branch of research called formal methods or formal verification which is exactly
+02:04:26.159 that. you take something um you translate it and then you use algorithms
+02:04:31.360 to try and find if there's like certain conditions like you'll say something like here's all the checks that happen. It's
+02:04:38.239 all coded up. It should not be the case that someone with a nofly who's on the no-fly list should be able to board a
+02:04:44.880 plane, right? And then it will check every like like what if the person does this or this and this check does this
+02:04:51.040 and it will check every combination and if it ever finds a case where they get on the plane then it reports it. Um so
+02:04:56.639 that's sort of effectively how it works. Um
+02:05:02.239 uh now this isn't perfect. So the first thing is when you model it when you
+02:05:07.520 write like you turn the policy into code if you make a mistake you miss something then then it doesn't matter. you run the
+02:05:13.840 analysis on the code, but if the code isn't matched the real policy, then there could be a flaw in the real policy
+02:05:18.960 that's not get reflected in the code and then the the algorithms aren't going to find it. Uh there's also the case of
+02:05:25.040 like policies can be written down and they can be secure as written, but when you get someone on the phone, like say
+02:05:31.599 you call up customer services, they have a bunch of rules. They're supposed to follow the rules, but they'll bend the rules. Okay? So they might do something,
+02:05:38.719 they might skip it, they might, you know, if they believe your story, they might try and help you out. So you could spend a lot of time analyzing the policy
+02:05:45.199 and find that the policy is sound but then when people try to implement it that's where the problem is.
+02:05:51.440 Um another thing with this is that you know if you make any change to the policy it you know you have to redo the
+02:05:58.800 whole analysis. Uh if organization A does it with their policy organization B
+02:06:04.000 wants to do it. The fact that organization A did it doesn't really help organization B. doesn't save any
+02:06:09.360 time because you have to do like like a job from scratch for it. Um so you can't
+02:06:15.199 really reuse it across organizations or across different versions itself.
+02:06:22.320 Okay. So this is like modeling policies and like trying to find loopholes and
+02:06:27.599 make sure that policies are sound is still like a tough area uh to work on
+02:06:32.639 but it's like immensely important and a lot of attacks uh are a component of the
+02:06:38.239 attack would come down to like a flaw in the policy. Uh it's not always just technical attacks that people do. Okay,
+02:06:45.280 any questions about any of this stuff?
+02:06:53.920 Okay, good. So, I'll uh see you all next week.

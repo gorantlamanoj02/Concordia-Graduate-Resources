@@ -1,0 +1,984 @@
+# tactiq.io free youtube transcript
+# No title found
+# https://www.youtube.com/watch/P0-TBPRO_Rs
+
+00:00:00.960 All right. So, in today's lecture, we'll continue talking about policies.
+00:00:07.200 In this case, we're going to shift gears a bit and we're going to talk about technical policies. Um, so
+00:00:15.120 two the two policies we'll talk about, they stem from uh web browsers. Uh web
+00:00:21.279 browsers uh were something so as far as I recall the internet was created maybe
+00:00:27.199 in the 1970s. uh the early days of the internet focused on uh protocols like email.
+00:00:34.640 There wasn't really this notion of websites and you would go and browse the web and uh go to different people's
+00:00:40.640 websites. Uh as a result, there also weren't tools
+00:00:45.680 uh or software programs for allowing you to browse the web uh until about the 1990s. So that's when web browsers came
+00:00:52.719 out. It's when this notion of the worldwide web came out. There was also some more like kind of walled garden
+00:00:58.719 approaches where uh you would subscribe, you know, to an internet service provider and then you could access
+00:01:05.040 websites that were hosted within that. But in terms of the open, you know, internet, um it didn't really come along
+00:01:12.720 until the '90s. The first major browser to break through to the mainstream was
+00:01:18.240 Netscape Navigator. It came in 1994. Microsoft uh introduced Internet
+00:01:23.759 Explorer, put it into all the copies of Windows uh that was being that were being sold and uh that came in '95.
+00:01:31.920 Now today we have things like Chrome, Edge, Edge is is Internet Explorer, uh
+00:01:37.360 Safari from Apple, uh Firefox, uh Opera,
+00:01:42.400 uh and so there's other browsers as well. So uh going back to Netscape,
+00:01:49.520 uh what Netscape did is very early on. So in the first versions of Netscape,
+00:01:54.799 they had to work out a lot of they they made a lot of decisions about how uh
+00:02:01.280 websites should behave and how browsers should behave and you know they worked out different policies uh which is the
+00:02:08.318 focus of of of the lecture. And so they they worked out different policies for for how the browser should handle
+00:02:14.400 certain types of circumstances. And no one had really thought these things through before uh because there there
+00:02:23.200 wasn't really a lot of browsers before and the and the internet was just like in the very very early days. Uh once
+00:02:29.840 they fixed these policies then when new browsers came along they would just sort of copy them. And so for you know there
+00:02:37.519 have definitely been tweaks uh along the way but for a large part uh the uh
+00:02:44.000 decisions that Netscape made in '9495 still shape you know the way that that
+00:02:49.440 browsers work uh today to to a large extent. So what we're going to do is uh
+00:02:54.879 we're going to look at two policies uh today. Uh we're going to look at uh how browsers handle what are called cookies.
+00:03:01.440 And I'll explain what a cookie is uh as as we go through it. And then um uh next
+00:03:08.400 class uh we'll talk about a different policy uh called the same origin policy
+00:03:13.680 and it governs how a browser will handle uh active web content. So scripting in
+00:03:19.920 particular is the most important today. So like JavaScript and things like that.
+00:03:26.640 Okay. Uh so we've seen this slide before when we talked about HTTPS. Uh but we'll
+00:03:33.599 go over it again. Um so the uh content when you download a website, let's say
+00:03:39.360 you go and you visit a website, you're seeing you're getting a bunch of information from the web server. So your
+00:03:44.879 browser is receiving a bunch of information uh from it. And the first thing the browser is going to do is it's
+00:03:51.120 going to split uh what it's going to show to you like what is part of the content of the website itself and what
+00:03:59.760 is just information for the browser to know about the website itself that won't necessarily get displayed to the user.
+00:04:07.040 Uh if you want to use an analogy of an envelope um there's a bunch of stuff that's inside the envelope. So that's
+00:04:13.439 like the content of the website and then there's stuff that's written on the outside of the envelope. Um, so cookies,
+00:04:19.680 which we'll talk about today, uh, cookies are on the outside of the envelope. So they're not something
+00:04:25.040 that's displayed to the user. Uh, it's not part of the content of the website itself. It's something that's just
+00:04:30.560 getting sort of sent along with the website. Uh, and so it it actually is
+00:04:37.600 added both when you request a website and also when you receive the website back. Uh there's other things like uh
+00:04:44.720 you know browsers will talk about uh you know which which um you know like what
+00:04:52.240 version of which first off which browser it is like this is Safari it's this version maybe it's running on this
+00:04:57.840 operating system this is the screen resolution uh here are some fonts that I have
+00:05:02.880 installed or or the website might ask for for the fonts that are installed and things like that. Um, so there's a bunch
+00:05:07.919 of other stuff that goes uh back and forth that's just part of the communication between the browser and
+00:05:13.120 the website. Again, if we go back earlier in the course, we we talked about tour and we talked about uh
+00:05:20.240 deanonymizing people who are visiting your website if you're a web server and
+00:05:25.840 you know you you automatically know their IP address, but with things like tour VPNs or or proxies, uh it's going
+00:05:32.000 to hide that information. Another way to track users is to um try and figure out
+00:05:37.280 if their configuration uh looks like the configuration of any of your other users. And if it's somehow
+00:05:43.520 unique, like it has uh certain fonts that that like that exact combination,
+00:05:49.680 uh you don't have any other user with that exact combination that's maybe running that version of say Safari, uh
+00:05:56.160 you know, from a computer as opposed to a phone, that type of thing. Um, so that's other stuff that gets passed back
+00:06:01.280 and forth in this meta content. Um, okay. Then you have the content itself.
+00:06:06.560 So this is the the resources on the website. So usually the the base piece of content would be an HTML file that's
+00:06:13.600 going to define the website. But the HTML file either inside of it or through links it it's going to pull in other
+00:06:20.560 resources. So it could be other HTML, it could be JavaScript, it could be some sort of scripting um file. Uh it could
+00:06:29.039 be video, it could be audio, it could be pictures. Um so so all of these things
+00:06:34.319 come down. Um and then we also like to distinguish between passive and active
+00:06:40.960 content. So passive content is not code. It's just something that's going to get displayed. So the HTML itself is
+00:06:47.840 passive. Um the images, audio, video, they're all considered passive content.
+00:06:54.080 And then active content is things that uh that is running. It's code that's that's being run. Um so JavaScript is
+00:07:01.680 the big one. Um XML, HTTP request is is is a little
+00:07:07.520 different. It's it's sort of uh it's the way that JavaScript requests that a
+00:07:12.960 website come down. So JavaScript's running, it can also load resources itself. And the way it loads resources
+00:07:19.840 is through this protocol. Um next class when we talk about you know browser
+00:07:25.440 policies concerning scripting we'll we'll we'll see all of these things again. Uh CSS files is another one. It's
+00:07:31.360 a style file. So normally you would use it to say um you you might install it
+00:07:36.720 like say you have a website and there's you have a 100 different subpages but you all want you want them to all look
+00:07:41.840 the same like have the same menu options and have the same border and background and color scheme and fonts and things
+00:07:49.759 like that. Uh, so that's where you would put it, uh, in the CSS file. CSS files should arguably be passive content
+00:07:56.879 because it's not code. It's just a a specification or markup of of what you want the layout to look like. The
+00:08:02.800 problem is that the CSS sort of format, it kind of slipped over the years and developers wanted more and
+00:08:11.199 more powerful features in CSS so they could do more just with the CSS file.
+00:08:16.879 And at a certain point, it kind of crossed the threshold where now it's dangerous. There there's potentially
+00:08:22.800 attacks uh that that could be conducted using these files. And so now we consider it active content. Uh even
+00:08:30.080 though most most CSS files themselves would would not involve anything that looks like active content.
+00:08:39.120 Okay. What are the security goals uh in terms of a browser itself? So if we go
+00:08:45.360 back to stride, uh what the browser is doing is it's essentially trying to
+00:08:51.920 provide two properties. Um so the first property is uh what you see is what was
+00:08:58.800 sent. So I'm looking at a website uh you know it was given to me by google.com
+00:09:05.120 and you know bit forbit what I'm looking at on my browser was bit for bit what the server sent and wanted me to see.
+00:09:11.920 Okay. So there was no tampering uh that that sort of changed the content of the website or that type of thing. Okay. The
+00:09:18.959 other thing we care about is privacy. Uh so what we exchange with one particular
+00:09:25.760 website or domain name shouldn't be seen by other people. Okay? So it could be other people that are on the wire that
+00:09:32.320 are listening to our content. So that would be like HTTPS that would prevent that. But you can also start thinking
+00:09:37.839 about well what happens if uh let's say you load a website and you know there's
+00:09:45.839 you're visiting one particular website but there's content being loaded from a bunch of different websites uh and it's
+00:09:53.120 all getting weaved together on the same page, right? What what about those other websites? Do they know what you're doing
+00:09:58.959 on the primary website that you're visiting? Uh can they sort of trace you or track you? um if you type information
+00:10:06.320 into that website, do do they all get to see that or is it just the primary website? So like how do you isolate
+00:10:12.000 content uh when it it gets weaved together from multiple sources? Uh so things like that. So that's sort of
+00:10:17.760 privacy within a particular website that you're looking at. And then uh you can
+00:10:23.120 also think about privacy from the perspective of let's say I visit the website today I come back tomorrow
+00:10:30.320 uh I didn't log in maybe I change my IP address maybe I'm using tour or something like that does the website
+00:10:36.000 know I'm the same person it might not know who I am but does it know I'm the same person or not okay and so that that
+00:10:42.240 particular privacy or information disclosure property is is more relevant to to what we'll talk about today.
+00:10:50.800 Okay. Now let's consider just an example to warm up uh to the idea of cookies.
+00:10:57.680 So I go to my email client. Say I use webmail. I I use Gmail. So I go to Gmail. Uh it asks me to log in. That's
+00:11:05.440 fine. I put my username. I put my password in. I log in. And it shows me
+00:11:11.440 my inbox. Okay. So I I have whatever 20 messages sitting there. And now I want
+00:11:17.360 to read the first message. Okay. So I click on the first message. Now we all
+00:11:23.760 know the answer to this question. But think about it for a second. Do I have to log in and give my password again
+00:11:32.800 to click on that first message and see that first message? Right? Gmail know knew who I was. It showed me my inbox
+00:11:39.680 because I just put my password in. Right now I'm clicking on the first message. So, don't I need to send my password
+00:11:46.000 again so that Gmail knows I'm I'm the same person or I'm I'm allowed to look at that message.
+00:11:53.120 Okay. So, we all know that, you know, you just click on it and you don't have to log in again. Okay. But it's worth
+00:11:59.920 thinking about how why why how does Gmail know that I'm the same person? Because technically this is a second
+00:12:06.560 request. I I did the first request which was give me my inbox. I go away. Maybe I
+00:12:11.920 go away for a while. Maybe I'm uh I I load my inbox. Maybe I'm I'm like taking
+00:12:19.440 public transit and I load my inbox and then I switch from cell tower A to cell
+00:12:25.279 tower B. Maybe during that switch I get a new IP address. Uh maybe I'm on Wi-Fi.
+00:12:30.800 I'm just leaving my house and I just, you know, I cross the boundary where I switch off of Wi-Fi because my phone is
+00:12:37.600 connected to my house and now it's connected to uh the to the satellite
+00:12:42.959 network, right? My IP address changes, my ISP changes, like like everything about my internet connection just
+00:12:49.200 changed, but yet I don't have to log in again, right? So, so why is that? How
+00:12:54.639 does the website know that I'm the same person? It can't be based on IP address.
+00:13:00.639 Um, you might think MAC address is another kind of unique address that that computers and devices have, but MAC
+00:13:07.279 addresses can be spoofed. You can set it to anything you want. Uh, if I if you're interacting with me, I might know what
+00:13:13.760 your MAC address is, and then I could, you know, I could spoof you. Like, it would be very trivial uh to to to try
+00:13:20.399 and take over your identity if it was all based on Macs. Um, so so it has nothing to do with that. So why why is
+00:13:26.959 it that a website knows that I'm the same person that's coming back?
+00:13:32.560 So think about it for a second.
+00:13:39.200 Okay, so the answer to this is going to be cookies.
+00:13:45.040 Uh so what is a cookie? Um, so first and foremost, what it is at a data level is
+00:13:52.000 it's basically just a number uh or it's a piece of data. Um, and usually there's
+00:13:57.440 a name for it as well. So, so a cookie will have a name and then there'll be the value uh that it stores. Okay, so
+00:14:04.880 the name might be like a user identity or UID and then the value for the UID
+00:14:11.680 would be set to whatever probably hopefully a long complicated looking string. Uh it and by number I don't mean
+00:14:19.600 it has to be an integer. It it's just it's just data. So it could be a string. It could be an integer. Um for example,
+00:14:26.560 let's say you might have language would be the name of the cookie. And then English or French or something like that
+00:14:31.680 would be the value that's associated with it.
+00:14:37.120 Where does a cookie come from? How do how do you get one? So cookies are
+00:14:42.240 created by the website that you go and visit. So, if you get a brand new computer, you turn it on, never been on
+00:14:49.600 the internet, you have no cookies. You have zero cookies. And when you go to a
+00:14:54.800 website for the first time, what the website will do is you'll say, "Hi, I
+00:15:00.480 want index.html." And the website will say, "Okay, no problem. Here's index html, but by the
+00:15:06.800 way, I'd like you to set I I saw when you asked for it that there weren't any
+00:15:12.399 cookies created yet." We'll we'll get to that maybe in a second, but but anyways, it will say, "I want to set a bunch of
+00:15:18.079 cookies." And so it's an instruction to your browser. So that instruction comes
+00:15:23.519 into your browser. Your browser sees that this website wants to set a bunch of cookies, assuming that your browser
+00:15:30.240 settings permit it too. Then your browser will create those cookies. And
+00:15:36.560 uh yeah, and so the they're marked in a set cookie header. And then what the browser will do is it's going to store
+00:15:43.600 that cookie value and it's also going to remember the website that you were visiting when you got that cookie. Okay?
+00:15:51.199 And and based on that information, it's going to do something with that in subsequent uh subsequently. And there's
+00:16:00.320 some rules and things like that like little details that we we have to go through. But in general, what it's going
+00:16:05.519 to try and do is every time you go back to the same website, it's going to send that cookie back.
+00:16:11.759 Okay? So, uh, future requests that you make to that same website, and we'll
+00:16:17.040 talk about what it means to be the same website in a lot of detail. Uh, the browser is going to first it's going to
+00:16:23.360 check really quickly like do I do I have a cookie that's stored for that particular website? And then if it finds
+00:16:28.800 one, then it's going to put it into the header of the request itself. Okay. So
+00:16:34.720 you every time you go to the website, you're sending the cookies back to the website. All right. So how does this
+00:16:41.759 solve the sort of Google Gmail kind of problem that we had? And so the answer is it solves it by uh when I when I log
+00:16:49.759 into Gmail it sets a cookie and then it will set a cookie that uh is kind of
+00:16:56.560 like a password like it will choose a long random number and it will say okay this is your unique identifier
+00:17:04.000 uh and it in the back end it's going to associate it with my particular account
+00:17:09.359 and then when I come back every time I come back I'm going to send that same cookie value and so it's going to keep
+00:17:14.720 seeing that same cookie value and every time it sees that cookie value, it's going to know that I'm I'm me and uh and
+00:17:20.799 then it's it doesn't have to ask me for my password anymore. Okay. Well, again,
+00:17:26.000 we'll we'll talk about uh details uh here in in in a second.
+00:17:34.720 Okay. Now, how does the browser decide whether or not to include that cookie?
+00:17:41.120 That's what we need a policy for. So that's the whole purpose of this class is let's let's talk about what that
+00:17:46.320 policy is. Okay. So do I always send every cookie to every website? Do I try
+00:17:52.080 to only send it to the websites that set it? What does it mean exactly? You know, maybe they're related websites, but
+00:17:58.480 they're not exactly the same website. Like what exactly is the policy about when I send this cookie back?
+00:18:08.799 Okay, so this is just the same thing in sort of pictorial form. Um, so here we
+00:18:14.080 have Alice and say she she asks Gmail for her inbox and Gmail says I don't
+00:18:19.360 know who you are. Why don't you log in? Uh, so that's a request. Um, so the
+00:18:25.760 the give me the login page is a request or the you know give me my inbox as I'm
+00:18:33.440 logging in as a request. uh what the backend database has uh
+00:18:40.400 we've seen this before. Well, we've seen the first two columns before is we have Alice and we have maybe a hash maybe a
+00:18:46.799 salted hash uh of Alice's password and then now what we're going to do is we're
+00:18:52.480 going to introduce a new value which we're going to call as a user identity
+00:18:57.600 or or session ID. Uh so SID stands for session ID and again it's sort of a
+00:19:03.840 password like kind of object. So it's just a sort of random string and uh what
+00:19:09.600 the uh server will do is it will associate the cookies it's handed out sorry the session ids that it's handed
+00:19:16.160 out with the particular users themselves. Uh session ids should be unpredictable
+00:19:22.960 or random. If I can guess what your session ID is then I can log in as you.
+00:19:29.039 Okay. So, I'll go back to the website, but I'll use your session ID. And then because the website is just basing, it's
+00:19:36.160 just it's trying to figure out if I'm the same user coming back, yes or no. And it's based solely on this value. I'm
+00:19:41.840 not presenting my password. I'm not logging in again. Uh so my ability to cough up this particular number governs
+00:19:48.480 whether I get into the website or not. Okay. So, in other words, uh so it needs to be unpredictable and random. Uh it
+00:19:55.200 also needs to be encrypted. So, we don't want anyone that's in the
+00:20:00.559 middle uh to be able to read it. Okay. So, it even though it's in the header,
+00:20:06.880 it's still under HTTPS. Okay. So, HTTPS uh will encrypt headers as well as the
+00:20:16.080 body uh for for any information that's going back and forth. Header. It's a it's a little bit of a confusing uh
+00:20:23.039 discussion because the SSL packets or TLS packets
+00:20:28.320 themselves have headers. So the header of a TLS packet is not encrypted. Um but
+00:20:34.640 this goes to networking. You don't really have to know these details at all, but just for your interests, networking kind of works like a stack.
+00:20:41.600 So you sort of have uh packets that are inside of packets that are inside of packets. And so um all this cookie stuff
+00:20:48.880 is happening. uh sort of at the uh HTTP level uh HTTP as opposed to um yeah I I
+00:20:58.320 don't know I'm sort of uh not explaining it well but but but anyway so it it happens in terms of like
+00:21:05.440 exchanging HTML information um you have the the body of the HTTP you have the
+00:21:13.200 headers themselves all of that gets put into what's called the TLS record and uh
+00:21:19.440 the TLS record will include everything but then the TLS record itself will have a header and that header would not be
+00:21:24.960 encrypted. That header would include things like the IP address. Uh so we we noted that before. Um if you go to a
+00:21:33.840 website and you're going over HTTPS, someone in the middle if they look at the packet, they know who you are as a
+00:21:40.480 sending IP and they know the domain name that you're visiting because they know the IP address of where it's going. and
+00:21:46.640 they can turn that into a domain name by doing a reverse DNS lookup. Um, so
+00:21:51.679 anyways, long story short, with or without the networking details, OSI model stack stuff, um, the cookie is
+00:21:59.360 part of the encrypted payload of it. So you don't have to worry about cookies uh being on the outside of the TLS
+00:22:05.360 envelope. They're going to be on the inside of the TLS uh uh envelope. Now, if you're accessing
+00:22:12.320 a website, okay, and the website is not going over TLS,
+00:22:18.799 okay, then you could pull that cookie value out if you were in the middle. And
+00:22:24.000 if you pull that cookie value out, then what you can do is you can create a a
+00:22:29.360 connection to that website, use the value that you pulled out, and you now
+00:22:35.760 are that person. As far as the website is concerned, it's more or less as good as as having someone's password. Okay?
+00:22:42.320 So, if you're able to lift someone's session ID, put it in your own packet, then when you visit the website, you're
+00:22:48.799 just automatically logged in as that person itself. So, you've probably heard the term session hijacking. And so,
+00:22:55.919 session hijacking is exactly this attack. It's getting someone's session ID, lifting it out of their packet,
+00:23:03.200 putting it in your own packet, and now when you visit the website, it's as if you are that user and you're already
+00:23:08.559 logged in. Um, so session hijacking is uh
+00:23:15.679 um it's more or less as powerful as stealing someone's password sometimes.
+00:23:22.159 And you'll notice for websites um what they'll do is if there's some like deep
+00:23:27.200 administrative settings like say you want to actually change your password or you want to delete the account or things
+00:23:34.159 like that. What the website will do even though you're logged in is they'll make you log in a second time. They'll say
+00:23:39.280 okay you you know in order to do that you need to supply your username and password. And so the reason they're
+00:23:44.320 doing that is because they recognize that it's easier to steal someone's session than it is to steal
+00:23:51.280 their password. Uh and so what that does is it it prevents if you get session
+00:23:56.480 hijacked then uh the person the attacker you know they can do a lot of damage I'm
+00:24:01.919 sure uh but but they can't do complete damage. There are a few administrative things that they will not be able to do
+00:24:07.520 without supplying a website. Um so again that's up to the website themselves. they decide how that looks. That's a
+00:24:14.240 policy, you know, for the website themselves uh in terms of we're going to which are the administrative functions
+00:24:19.760 we're going to put behind uh requiring a second authentication or or a password
+00:24:25.279 itself. But anyways, if if you ever, you know, go to change your password and ask you to log in again, that type of thing,
+00:24:31.600 uh then you'll know that that's the reason why. The other thing I wanted to do is is tell you a a quick story. Uh so
+00:24:38.480 this is about something called Fire Sheep. Uh fire sheep is this is an old story. I apologize a lot my stories are
+00:24:45.919 old. Uh this goes back to 2010. Um but what happened is is that uh back in 2010
+00:24:53.919 lots and lots of websites did not run over HTTPS. The way they worked is you would go to
+00:25:01.120 the website they would ask you to log in. They knew that you know passwords
+00:25:06.320 were sensitive. You don't want passwords in clear text going across a network. And so what they would do is they would
+00:25:11.840 throw you onto an HTTPS connection. They would take your password from you and then once you've
+00:25:19.039 logged in, they would set a session ID and have the session ID, you know, stored. And then they would uh they
+00:25:26.640 would uh throw you back onto HTTP. And the rationale there was that HTTPS
+00:25:33.679 is expensive because you're encrypting a lot of data. And so if you know maybe
+00:25:39.120 it's like a website like Facebook is a classic example from that era. Uh so
+00:25:44.320 Facebook you know there's a lot of images and things like that and so they don't want their servers like to have to encrypt every image every time it sends
+00:25:50.400 it to to a user. And so the thinking was that HTTPS was was prohibitively
+00:25:55.440 expensive. So let's use it just to get the sensitive information which is the password and then get off of it as
+00:26:00.960 quickly as possible. Now today, you know, we encryption is built into like the hardware level, like the chip level
+00:26:07.760 of of most web servers and things like that. And so the cost of doing HTTPS is is negligible over doing HTTP. Um, so so
+00:26:16.000 there's no performance difference at all. Um, but but anyways, that's sort of beside the point. Um, now people also
+00:26:23.600 understood that in theory if there was a man in the middle, uh, you could pull
+00:26:30.080 the session ID out after you've switched back to HTTP and with that session ID, you could log in as as the user that
+00:26:37.120 that you stole their session from. So in other words, you people understood that sess session hijacking was possible. In
+00:26:43.840 fact, it was easy, but the hard part was getting in the middle, right? So you it's very very difficult uh to to to get
+00:26:50.880 into the middle normally uh of of most connections. Um so it was sort of marked
+00:26:57.760 up as a a hypothetical attack uh but it one that that like no websites were
+00:27:02.880 really protecting themselves against. Then what happened is someone uh said uh
+00:27:09.279 let's take this attack and make it super easy as easy as possible. So what they
+00:27:14.480 did is they developed a an extension that you could install in your browser. So you didn't even have to install any
+00:27:20.159 new software. You just got an extension for your browser. Uh it worked in Firefox. Uh and it was called Fire
+00:27:27.440 Sheep. And what it would do uh is if you were on a Wi-Fi network and it was
+00:27:34.960 public and it had to be configured in a certain way but in a very common configuration, what it would do is it
+00:27:40.880 would kind of poison the routing tables in the Wi-Fi network and it would get it so that everybody on the Wi-Fi network
+00:27:47.679 that was connected alongside of you uh all their traffic was going through you.
+00:27:53.120 So you were you were the man in the middle for that particular Wi-Fi router. And normally if HTTPS is enabled
+00:27:59.840 everywhere, I mean, it's not a great thing that someone can connect to your Wi-Fi and and become a man in the middle
+00:28:06.159 for your Wi-Fi network, but at the same time, it shouldn't really matter that much if if we're using HTTPS. But in
+00:28:13.120 this back in this world, we weren't using HTTPS. Um, so you couldn't steal people's passwords, but what you could
+00:28:19.520 do is you could steal their cookies. Now a second sort of challenge is okay you
+00:28:25.200 see some network packets go by. Do you know how to like reach in figure out which cookies are which and then you
+00:28:32.720 know you're going to reconnect to the same website and when you connect to the same website you're going to send that
+00:28:38.399 that hijacked cookie like there there's a technical sort of hurdle or challenge there and so what Fireheep did is it
+00:28:45.200 also completely automated that process as well. So the user experience of using
+00:28:50.640 Fireheep was you go to say Starbucks or somewhere that has a public say a library concordia library you log on the
+00:28:57.600 Wi-Fi you open fire sheep it just opens a separate window and what happens is
+00:29:03.919 that people's social media profiles it supported Facebook Twitter and other
+00:29:09.200 ones that were popular at again in 2010 they would just show up on in in the
+00:29:15.600 side window you know with their usern your name and their picture. And then if you want to be them, you just double
+00:29:22.320 click and then boom, like you you now you're looking at this person's Facebook
+00:29:27.919 account or you're looking at this person's Twitter account. Um so so it really really you know it took an attack
+00:29:33.919 that was was sort of difficult to do and made it so slick and easy uh for users
+00:29:40.320 to do that uh you know it just became this like sensation in terms of the media and everyone was freaking out
+00:29:46.480 about it and you know people were were doing this and so then uh what happened is that all the social media sites uh
+00:29:54.000 they switch. So here you can see this is for Facebook you can s see what it looks like. Uh, so you have this extension.
+00:30:00.000 You can see there's a bunch of accounts, uh, Google, Flickr, Twitter, Facebook, and I just like double click on it, and
+00:30:06.159 then boom, I'm I'm into that person's account. Um, so anyways, uh, sometimes,
+00:30:12.080 you know, there's a few events that like really cause the world to change in
+00:30:17.760 terms of security and sometimes, and Fire Sheep was one of those events. So, it was one of those events that that
+00:30:22.960 made lots of people turn HTTPS on, not just for collecting passwords, but like
+00:30:28.320 the entire duration of when you're logged into a website, you're using HTTPS for the entire duration itself.
+00:30:38.799 Okay. Um, so let's let's go back to our our picture here. So, uh, what Alice did is she sent a request. Uh what the mail
+00:30:46.559 server did is it sent back it said okay I want you to set this cookie uh this is
+00:30:51.679 the value of the cookie and although I said that this is Alice that's for your
+00:30:58.000 information but the web server here doesn't know that it's Alice all it knows is that some user came and uh they
+00:31:05.200 asked you know to to log in or or see their email or whatever. At this point we're going to assume they haven't put
+00:31:11.039 their password in. Uh, and so what it does is it will create a sort of entry
+00:31:17.200 and it will say, okay, I have a user. I don't know who it is, so I don't know their password cuz I I don't know who the user is, but I'm assigning them this
+00:31:24.799 session ID. And then if that user ever comes back, uh, the idea is that I'll I'll know that they're the same user. I
+00:31:31.200 won't know who they are, but I'll know that that at least they're the same user uh, that's coming back to the website.
+00:31:36.320 Okay? And so when they send this set cookie uh to to Alice, what Alice's
+00:31:42.559 browser does is it says, "Okay, this is a message to me." And so the browser has a file called the cookie jar. And the
+00:31:49.039 cookie jar has all of the cookies that it's set for every website itself. So what it will do is it will put uh this
+00:31:56.640 new cookie into the cookie jar. So the value of the cookie is this. The name of
+00:32:02.320 the cookie is this. Both of these things are decided by the website. So the website mail server in this case it uh
+00:32:09.440 it can decide it can name it whatever it wants and it can put whatever value it wants in it and then what uh Als browser
+00:32:17.039 will remember is when I got this cookie the website I was browsing was mail.google.com
+00:32:23.840 okay so that was the website that I was browsing at the time that I got this particular cookie. Now there's a little
+00:32:29.440 bit more inside of a cookie and we're we're going to get there in a few slides. Uh there's a bit more
+00:32:35.600 information uh but but anyways just for now this is a simple view of it.
+00:32:41.519 Then what Alice will do is let's say she's going back to mail.google.com like now she's ready to say log in and send
+00:32:47.519 her username and password. Uh she creates her request but the browser will intercept it. It will say okay I see
+00:32:54.720 you're about to send a request to mail.google.com. Let me quickly go over to my cookie jar and just see whether or
+00:33:01.279 not I have any cookies that that belong to mail.google.com. It sees that, oh yeah, I do have this
+00:33:07.679 cookie. And so what it does is it puts it at the start of the request. Okay. So
+00:33:13.679 now the cookie goes back to mail.google.com. Now you might think, oh, mail.google.com
+00:33:20.880 would be like, okay, that makes sense cuz I I just sent Alice this message and now I'm getting a response back. But
+00:33:26.159 remember, you know, Google has a million people that are connected at the same time. People, you know, they change
+00:33:32.799 their IP address, their devices change it and and things like that. And so Google has no idea like it it it looks
+00:33:40.320 on this slide like it knows when the second request comes back, it knows that it was the person that it just responded
+00:33:46.080 to. But the truth is Google doesn't know that at all. Okay? It doesn't it doesn't want to try and keep track of that
+00:33:51.440 information. Okay? So the reason that it knows that this is the same person that it sent the the response back to is
+00:33:58.480 because of this cookie value because of this session ID. That's the only that's the only way that it knows that it's the
+00:34:04.399 same person. Okay. So it receives this request. It's almost like I got this request from someone. I have no idea who
+00:34:10.320 it is. Uh let me go check real quick. So it will go back to its uh table and it will say, "Oh yeah, okay. I I see this
+00:34:17.280 cookie before. It's in my table. I recognize it. uh I don't I don't know who it belongs to.
+00:34:24.079 Okay. Now this table I should mention a few things about it. This is up to Google themselves. So the way they
+00:34:30.399 implement the table is is how they want to implement the table. Doesn't you know there's nothing about the browser or
+00:34:36.560 Alice. Alice has no say. No one can see what this table looks like for any web server itself. Maybe a cookie value gets
+00:34:43.440 sent and it's not in the table. Right? Then it's up what happens to the mail server. How it handles it is is up to
+00:34:49.918 the mail server. So the mail server can decide whatever it wants. First off, it would it would know that it has never
+00:34:55.040 seen this user before. It might create a new entry using that cookie or it might
+00:35:00.960 say I don't know who you are and it might try to set a new cookie that it chose. Notice that Alice could send any
+00:35:06.880 cookie here she wanted to. So, you know, or she could change it. She the her cookie jar is located on her computer.
+00:35:13.280 She could go in and change the value of this cookie if she wanted to. And again, that's how you do session hijacking. If
+00:35:18.720 I have your cookie value, I go into my cookie jar. I change my value to your value and then I send it. But I could
+00:35:25.680 also just like make up random values and things like that. So the mail server, you know, it's it's it there we can't
+00:35:31.680 say how they're going to handle, you know, cookies that don't match and things like that.
+00:35:39.839 Okay. Then later, let's say that Alice is going to log in. So, she's going to send her username and her password.
+00:35:46.000 Again, because she's going to mail.google.com, her cookie is going to go along for the ride. So, it's always going to go to every request uh to this
+00:35:53.200 website. Now, what the mail server will do is it will say, "Okay, um looking at
+00:35:58.320 the cookie value, I see the cookie value. It's in uh it's in my database."
+00:36:04.079 And assuming that the the username and password is correct, then now I know this is Alice. Okay? Before I didn't
+00:36:10.240 know it was who it was, now I know it's Alice. It's the same person here and the
+00:36:15.359 same person might have multiple session IDs usually. Again, uh this is a good
+00:36:20.560 point to to emphasize again the cookie jar is maintained by your browser.
+00:36:27.119 What does that mean? That means if I have a computer and I have three browsers on it, if I have Safari,
+00:36:33.839 Chrome, and Firefox, the cookies that get set when I'm using Safari are not
+00:36:40.400 transferred over when I use uh Firefox or not transferred to Chrome. Okay. And
+00:36:46.400 if I have multiple devices, the same probably is true. Uh well, it's it's it's the same in the sense that like if
+00:36:53.280 I'm using Safari on my computer, I'm using Safari on my phone, those are different browsers. They're different
+00:36:58.800 software implementations of the same software. And so the cookie that gets set on one won't get set on the other.
+00:37:05.440 Now, there's a big exception to this. The exception is that if you're using a
+00:37:10.880 browser that's provided by a company, say it's Firefox, say it's Google, say
+00:37:15.920 it's Safari, uh Apple, and they know for usability reasons that if you set a
+00:37:22.880 cookie on one instance of a browser, uh say I'm logged into Apple and I set on my computer, Apple may take the
+00:37:30.079 prerogative to synchronize those cookies to my iPhone because my iPhone's also
+00:37:35.520 logged into my same Apple user account uh and I'm also using Safari on my my
+00:37:41.359 iPhone. So in that case it will pass the information back and forth. Okay. So um
+00:37:47.520 generally cookies are are scoped to a particular browser. So if you have multiple browsers it's just for one
+00:37:52.880 browser and if you have multiple devices with or without the same browser it's also going to be scoped to that. But
+00:37:58.480 companies will try to synchronize your cookies just so that you you know you don't have to always be logging in on on
+00:38:04.079 every single device itself. Okay. Um, so back to this. So the um, so once it
+00:38:10.480 recognizes that Alice is there, it doesn't really matter that she has more than one session ID. That's normal. Uh,
+00:38:16.240 lots of people have different browsers or different uh, computers and different brows yeah different devices and things
+00:38:21.760 like that. And so it's not going to freak out about that. It will just have two entries uh, for her. And if Alice
+00:38:27.520 ever comes back with either of the two session IDs, then it will associate uh, this as being Alice who's visiting the
+00:38:34.000 website. Again, uh another thing to say maybe here is uh
+00:38:41.359 because it's uh because the cookie is associated with the browser, it's also
+00:38:48.160 it's sort of obvious, but it's not associated with you as a person, right? It's not Alice herself. So if you share
+00:38:54.320 your browser with someone else uh then then if you log into one website and you
+00:39:00.320 don't explicitly log out uh then what will happen is the next person will sit down at the computer and you'll still be
+00:39:05.760 logged in right that browser is still logged in. It doesn't have a notion of of who the person is. Okay? So,
+00:39:10.880 sometimes you'll go to websites like usually like government websites or things like that and they might have an extra box when you're logging in that
+00:39:17.920 says um uh I'm using this from a public computer or something along those lines.
+00:39:25.520 And then what it's going to do is it's going to be a little more stricter about not honoring someone that comes back
+00:39:31.359 with the same cookie. uh particularly if the browser window closed or maybe uh
+00:39:38.560 it'll have an aggressive timeout like if if there's inactivity for like as little as 2 minutes or something like that then
+00:39:44.320 it might uh stop stop dishonoring on the cookie itself. Okay. Now I can't
+00:39:50.240 remember if I have slides about this but since I'm on to this topic I'm going to explain it now and then we'll just go through it a little faster later. Um,
+00:39:58.400 let's think about two different settings that you might see on a website when you visit it that have to do with cookies
+00:40:05.040 whether you realize it or not. And then uh I also want to talk a little bit explicitly about like how you how do you
+00:40:12.000 what does it mean to log out and and and that kind of thing when it when it concerns cookies itself. Okay. So the
+00:40:17.839 first thing that you might notice when you log into websites there'll be a box that says keep me logged in. So, keep me
+00:40:23.200 logged in uh means basically that the cookie is going to persist. Now, let's
+00:40:28.480 say you don't check that box. So, I go to Gmail, it says, "Do you want to keep me to keep you logged in?" I say, "No, I
+00:40:33.839 don't." It's still not going to be the experience where I type in my password to get my inbox. I have to type my
+00:40:39.440 password in to get message one. I have to type in my password to send a response to message one. Like, I have to
+00:40:45.680 type my password in for every action. Okay? So, what it's doing is it's still setting a cookie. It's still recognizing
+00:40:52.240 me based on the cookie itself. The big difference is that when I close the
+00:40:57.599 browser, it's going to stop keeping me logged in. So, some something's going to
+00:41:03.119 happen to that cookie. Uh, and the event that triggers it is a browser close and
+00:41:10.000 then I won't be logged in anymore. Okay. Now, I I want to be I'm wording this very carefully because cuz we have to
+00:41:16.400 think about what that event is. Okay. The other thing, the other setting uh is is some websites have a log out button,
+00:41:23.520 right? You press the log out button and then when you log out, presumably the next time you go back to it, you have to
+00:41:29.359 put your username, password in, so your session isn't working anymore. Okay. So, what's happening when you log out or
+00:41:37.200 when you close your browser window without having uh made this setting? Uh so, what's happening could there's two
+00:41:44.640 places this could happen. It could be that your cookie jar is actually deleting that cookie. Okay, if the
+00:41:50.240 cookie gets deleted from your cookie jar, then it will never get sent again. Uh, and and then that's fine. You can
+00:41:56.480 see why that would log you out. The other thing it could do is it it could be some setting that's happening at the
+00:42:03.280 server side. So maybe the server is deleting the cookie. Um or it could it
+00:42:08.560 could be more simply like just marking you as as logged out like oh this is the cookie but now that that should be
+00:42:14.319 considered a logged out cookie itself. Okay. So when you set a cookie the
+00:42:20.720 website could choose to have it delete itself when the browser window closes.
+00:42:26.160 So that's one possibility. So if you're relying on the browser window closing to
+00:42:31.760 delete a cookie, uh then that is a setting that the web server could use when they when they ask to set a cookie.
+00:42:38.079 They could give it an expiration that will close when the browser closes. Okay, but that's if you go to a website
+00:42:45.920 and you click the log out button, okay, it's too like the cookie was already set. It was set when you logged in,
+00:42:51.920 right? So now maybe the website will try to like reset that cookie or change the settings of the cookie but generally
+00:42:59.359 what happens is when you log out is the cookie doesn't disappear. Okay? So the
+00:43:05.040 cookie is still there. You keep sending it to the website. The website still knows it's you. But what the website
+00:43:10.880 will do is they'll just mark it as being logged out. Okay? So the website will just say this cookie the user requested
+00:43:17.440 that this that they be logged out. So, I'm I'm no longer going to just if I see
+00:43:22.640 this cookie come back, I know it's Alice that's coming back, but at the same time, I'm going to ask for her username
+00:43:28.240 and password. Okay. So, again, it's a it's a website policy that's being set.
+00:43:33.440 It's not something usually implicit with the cookies themselves. It's usually nothing that's getting changed on the
+00:43:39.760 user side. Okay? So, the user uh is still sending the cookie. So again with another example would be you know I'm
+00:43:46.800 I'm doing my Gmail on a computer that I share with other people. Say I click the
+00:43:51.839 sign out button. Someone else sits down at my computer. They type in Gmail, right? What will happen is my cookie
+00:43:58.560 will still be there and it will still get sent along. What changed when I click the log out button is that
+00:44:04.079 Google's saying, "Okay, I'm no longer honoring this cookie." Okay, I still have it. I still know who it was that
+00:44:10.560 was logged in the last time, but because they asked to be logged out, I'm going to make them submit a username password
+00:44:17.599 and then who knows, maybe it will be a different person that submits it the next time. Okay. Um, so so anyway, so
+00:44:24.400 that's just some details on on how you kind of get rid of cookies. Another thing is a user can delete a cookie at
+00:44:29.920 any time. So anytime you want, you can go into the cookie jar, you can clear it out, uh, you can delete it. Um, another
+00:44:37.680 option that you have is uh private browsing mode. So, there's some confusion about like what what is
+00:44:43.920 private browsing mode? What does it do? Is it like tour? Does it hide your IP address? You know, like what what what
+00:44:50.000 exactly is different about I know it doesn't keep a history. So, that's like the sort of selling feature of private
+00:44:55.680 browsing mode. But aside from not keeping a history, what it does is it actually deletes your cookie jar for
+00:45:01.920 that session for that for that private browser window. but it doesn't touch your cookie jar for your normal browser
+00:45:08.480 session. So sometimes if you um if
+00:45:13.520 you're having trouble like logging into a website or you're in some sort of loop where it like it tries to log you in and
+00:45:19.440 it's looping or something or there's all sorts of weird like kind of technical things. Uh, a good debug thing to test
+00:45:26.720 is open up private browsing mode, go to the website in private browsing mode. And what it does is it it it basically
+00:45:34.000 like it's like you just bought a brand new computer and you've never turned it on for the first or you're turning on for the first time, never been connected
+00:45:40.000 to the internet. It has no cookies. It hasn't picked up anything from any other website. And it's like a fresh freshly
+00:45:47.920 installed browser when you go to it. Okay. But it's different than going and deleting your cookies cuz once you
+00:45:53.920 delete your cookies then like every website that you've logged into you now have to log into again and things like
+00:45:59.119 that. Okay. Um so so anyways that's that's what private browsing mode does.
+00:46:06.880 Okay. Uh users you you have your cookie jar is your own. Okay. So you can do different
+00:46:13.760 things to control what cookies get set. Uh you might configure it so that you
+00:46:19.119 never accept any cookies. you can just turn cookies off.
+00:46:24.319 If you do that, you'll struggle being able to access almost any website uh that requires some sort of login or
+00:46:30.560 something like that. Um you can disable third party cookies.
+00:46:36.319 Uh so these are cookies from third parties. Uh we'll we'll kind of go through what that means in a in a couple
+00:46:42.240 slides. Um and you can clear your cookies at any time and then the browser will empty your cookie jar. Um, you can
+00:46:49.440 also set your browser so that every time you close the browser window, it clears the cookie jar. So, that's another
+00:46:54.640 setting that you could use. Uh, or you can manually go in at any time and and clear out your cookies. Uh, and then
+00:47:01.680 private browsing mode is kind of like a temporary clear. So, it clears it for as
+00:47:07.200 long as you're in the private browsing mode window, you get a fresh cookie jar with no cookies in it. Now, as you use
+00:47:14.160 private browsing mode, like say I I I open private browsing mode, the first
+00:47:19.200 thing I do is I go to Google. When I first go to Google, that first request has no cookies cuz I have nothing in my
+00:47:24.880 cookie jar. But then Google right away is going to want to set cookies. And private browsing mode will accept them.
+00:47:30.960 So, it will accept cookies. It's not like a mode where cookies are disabled. It's just a mode where you start with no
+00:47:38.160 cookies. So, you start from scratch. You start with a fresh cookie jar and then
+00:47:44.000 as you use private browsing mode, it will pick up cookies and then when you close private browsing mode, because
+00:47:50.240 it's it's not your real browser, it's it's this temporary browser, then it will it will clear the the cookie jar
+00:47:55.599 again and then next time you open private browsing mode, you'll again have a a clear cookie jar.
+00:48:02.000 Uh cookies will eventually expire. Uh the server has control over that if they
+00:48:07.200 want to make your cookies expire in 40 years. uh they can do that. So you can't really rely from from you know a user
+00:48:14.480 trying to control their cookies. You can't really rely on expirations to do anything meaningful.
+00:48:20.560 Uh and then uh for assignment two in this course uh you did a usability study
+00:48:26.000 where you looked at some extensions uh that would help you manage cookies and see cookies and maybe do like a site
+00:48:33.680 by sight uh sort of thing like like I'll accept cookies from this site but not from this other site or in terms of the
+00:48:39.920 cookies themselves. I'll accept any, you know, if Google wants to set a cookie on a website that's not Google, that's
+00:48:45.440 fine, but I don't want Facebook to do the same thing or or whatever the example is.
+00:48:52.559 Uh, and then the server, as I said, it controls its its cookies. And so whether
+00:48:59.440 it clears your cookies or not, like say you you tell it to log out, you you have no control. You can't see what it's
+00:49:05.280 doing on it on the server side. Uh so you have no ability to to know what what the server is doing.
+00:49:14.160 Okay. And then the the two examples being uh the um keep me logged in and
+00:49:19.200 the uh logging out explicitly logging out.
+00:49:25.119 Okay. What do cookies look like? Uh so let's say we go to a website. This is an
+00:49:30.559 example of TSN. Uh we can actually do this.
+00:49:50.559 Okay. I don't know why that took so long to load, but anyways, here I am. I'm on TSN. We'll use our friend that we've
+00:49:56.480 seen from uh previous lectures, inspect element. So, this shows me lots of
+00:50:02.000 different information about uh the website itself. I have everything that was loaded on the website. We'll we'll
+00:50:08.880 be looking at some of these other tabs next class. And then um if I go into let
+00:50:15.200 me see if I can find it.
+00:50:20.480 Uh storage. Uh so if I go to the storage tab, this is basically everything that this
+00:50:25.680 website wanted to store on my computer. Uh, and so cookies is is one of the categories. Okay. So, you can see I have
+00:50:32.559 a bunch of uh things that that want to set cookies. Um, you can see for tsn.ca
+00:50:38.640 there are a bunch of cookies that are set. I'm just noting that I'm not signed in, so I hopefully won't get session
+00:50:44.800 hijacked by putting this video on YouTube. Um, and uh, yeah, you can see
+00:50:51.680 that there were a bunch of websites that wanted to set cookies. That's why they're in this list. But for whatever
+00:50:57.119 reason, my computer didn't accept it. Okay, so it didn't accept to store these
+00:51:02.160 cookies. And the main difference, what's the difference between TSN and these other things is well, I'm on the website
+00:51:09.359 TSN up here. Sorry, I'm I'm on the website TSN and the cookies are being
+00:51:14.960 set by TSN. There's a match there, but that's not true of any of these other
+00:51:20.240 things. Okay. So these are uh these are are what we call third party cookies which I which I noted before. Now what's
+00:51:27.280 happening here is my browser is uh when you get a browser for the first time now
+00:51:33.440 it's it was different uh 10 years ago or 20 years ago but now when you get a browser it's going to have some uh some
+00:51:42.079 settings that make it harder for you to be tracked uh by by cookies. Okay. Uh so
+00:51:48.079 what I can do is I can go in here for example I can untclick prevent cross- sight tracking.
+00:51:55.680 Now when I load the website it's going to be a little bit different.
+00:52:00.800 So you can see some of these uh third-party uh websites were able to set cookies
+00:52:07.119 and uh you might also notice that a lot more it's sort of like when the website woke up and realized that oh I'm I'm not
+00:52:13.520 blocking third party tracking then there was a whole bunch of extra uh third party tracking cookies that were were
+00:52:19.440 added. Okay. So,
+00:52:25.200 let me first reenable that setting and then uh we'll go back to the slides
+00:52:31.040 so that it sort of shows the same example. Okay. So, we have a bunch of cookies for
+00:52:36.880 tsn.ca. Uh and then we have a bunch of domains that that when I load tsn uh these are
+00:52:44.720 domains that are also getting loaded at the same time. And uh the name of the cookie is being
+00:52:53.440 chosen by tsn.ca. So if they call it permutive ID, that's the name that they
+00:52:59.040 chose. That's fine. They also choose the value to put into
+00:53:05.040 it. Sometimes the value just looks like a random string of numbers. So for
+00:53:10.559 things like user IDs and things like that, uh that's what you might see. Sometimes they're numbers. So you can
+00:53:16.400 see this is a number one. There's one dot. It kind of looks like some sort of addressing system. Um,
+00:53:24.480 sometimes it's more like code. So, you can see here there's this success true. So, this is like a JSON uh string. This
+00:53:32.400 says the word true. So, like a human can can look at that and and read it. This is kind of like URL parameters uh that
+00:53:39.920 that are being set. So, what the value is it it may be some machine readable
+00:53:45.040 thing. It might be a human readable thing. It really depends on on who's programming and what the purpose of it is. Another thing you might notice is
+00:53:51.760 that there's tons of cookies. So I sort of gave the impression that you go to a website, it sets a sess session ID uh
+00:53:58.720 and then that's sort of it. But in reality, websites set all sorts of cookies for all sorts of things. Um
+00:54:05.280 cookies don't just govern govern login. Uh so login are one component, but there
+00:54:11.520 everything about the website gets governed. Like for example, if you choose to go to a website, it displays
+00:54:17.440 it in French because we're in Quebec uh by default, but you're able to trigger
+00:54:22.800 it to to to display in English. The website may be programmed to set a cookie to remember that you switched to
+00:54:28.960 English. Then if you close your browser, you come back tomorrow, and you go to the same website, it will show you the
+00:54:34.079 English version now because it remembered that that you want to have access to the English version. Okay? You
+00:54:40.559 might zoom in, you might zoom out, you might put on like dark mode or night mode for the website, you know, uh lots
+00:54:47.040 of lots of different things that that you might do with the website itself. All these things can be stored in cookies and then when you go back to the
+00:54:53.680 website, you get the same sort of experience as as when you left the website for the last time.
+00:55:00.960 Okay. Uh the next field, so you have the name field uh which is set by the
+00:55:06.240 server. You have the actual value which is set by the server. So, we're sort of moving through this diagram from left to
+00:55:11.680 right. The next thing is the domain. What this says is when the cookie should be sent back and uh what your browser is
+00:55:19.920 going to do is it's going to remember that this cookie was set when you went to tsn.ca. And so, it's going to do a
+00:55:25.920 comparison between these two and it's going to decide whether it can return the cookie to you. And we're going to
+00:55:32.240 have some slides that show like like what's thetn.ca mean as opposed to say just tsn.ca CA
+00:55:38.480 and things like that. Um actually, okay, maybe it's here, but
+00:55:44.960 um so TSNA, sorry, TSNA, TSN.ca,
+00:55:50.960 uh what that means is it will send it to either an exact match. So if you are
+00:55:57.040 exactly visiting the domain tsn.ca/ whatever, uh then it will send it. But
+00:56:03.920 if you're visiting say a subdomain like images.tsn.c CA then it will also send it as well. So
+00:56:10.480 you can think of the star or sorry the dot here as as an asterisk or a wild card. So it basically is like uh either
+00:56:17.359 the exact the exact domain or any kind of like subdomain of it. Okay. Uh this
+00:56:24.000 doesn't have a dot. So it says www.tsn.ca. So it will only go to www.tsn.ca.
+00:56:31.119 It won't go to any subdomain of that. Not that there would be one. And it won't go to any superdomain either. So
+00:56:36.880 if it was images.tsn.ca, it wouldn't go to that. If I wanted to share the cookie between www.tsn.ca
+00:56:44.559 and between images.tns tsn.ca, then this is how I would denote it. Okay? And you
+00:56:51.200 can't like limit it. You can't say, okay, here's three subdomains and I want to share it with those, but not with any
+00:56:56.240 of the others. It's sort of all or nothing. You sort of take it. Okay. Uh the next thing is this is
+00:57:03.760 probably a mistake. Okay. So what this says is it will match either exactly to www.tsn.ca
+00:57:10.799 or it will uh match to the subdomain of www. But you generally don't have
+00:57:16.240 subdomains of www. So that looks like a mistake but that's what it means. It means it would match to exactly this or
+00:57:22.880 any subdomain of this particular string.
+00:57:29.200 Okay. The next thing is a path restriction. So you can also say only send it back if it's tsn.ca/ CA/im
+00:57:35.520 images/ whatever. Basically, nobody ever uses this. So, you you as far as this
+00:57:40.880 course is concerned, you can more or less ignore it. Um, but it is there. You could restrict a cookie to to not just a
+00:57:47.520 particular domain, but a particular path as well. Then you have your expiration.
+00:57:52.960 So, how long is this cookie going to be kept around for? Uh, the expiration is either a date. Usually with the time it
+00:58:00.319 wasn't sort of I didn't pull it o open far enough for you to see it. Uh and
+00:58:06.000 then you also have uh the word session. What that means is until the browser window closes. So once the browser
+00:58:12.160 window closes then it will uh it will get sent.
+00:58:17.280 Okay. Uh next thing is the size of the cookie. The size is basically just a
+00:58:22.480 function of of how much data you're putting into value here and how long the name is. Okay. Everything else is is
+00:58:28.640 constant size. So um for example here you can see underscore GAT. So that's
+00:58:34.720 only four characters. The value that's being stored is only the number one. Okay. So that's a really
+00:58:41.280 small cookie. And you can see yeah it's only five bytes long. And then some of the other ones, this one I was looking
+00:58:46.880 at it looks short, but actually the the the name is really long and the it's the value that's short. Um and so that one
+00:58:54.559 ends up being 42 bytes. This one has a really long name. It has really long data. It has 290 bytes. So anyways, the
+00:59:01.920 the function of how big it is is basically just what you're seeing on the screen.
+00:59:07.680 Okay. Then you have some security flags. Uh so the security flags are secure and
+00:59:13.119 HTTP only. Uh we'll talk about those. I think there's a a slide actually. Okay. We'll talk about them now. Okay. What
+00:59:20.319 does secure mean? So, what secure means is I'm going to set a cookie and
+00:59:26.720 presumably when I set the cookie, you're visiting my website over HTTPS. If you
+00:59:32.400 ever come back to my website, I only want you to send this if it's over an HTTPS connection. Okay? So, if you're
+00:59:40.240 going to tsnit.ca and it's over HTTP as opposed to HTTPS,
+00:59:46.079 your browser will still send all the cookies where this check isn't marked. Okay? So all those cookies will still
+00:59:52.400 get sent but the ones that are marked it will not send. Okay, it will say it just
+00:59:57.440 it just won't send them. That's it. No error message, nothing like that. It just it just won't send them along.
+01:00:02.799 Okay, so if for example you have a session ID uh so a cookie and the value
+01:00:09.119 of the cookie is basically like a login credential for this website for a user then what you want to do is uh you want
+01:00:15.599 to make sure that that's marked secure. Some websites you go, they mark everything secure because the whole website is always served over HTTPS. So
+01:00:23.359 that's kind of like the best thing that you would want to see. Um, and then for websites like this, there's still a mix
+01:00:29.680 of of secure and unsecure cookies. Okay, the next thing is HTTP only. Now,
+01:00:36.480 if you look at that, it kind of looks at like HTTP as opposed to HTTPS. So you
+01:00:41.680 you might think it's kind of the opposite of this cookie or something like that, but it it actually has
+01:00:46.720 nothing to do with the distinction between HTTP and HTTPS. Uh the distinction here is there's
+01:00:54.720 basically two main ways that uh a user would go to a website and submit a
+01:01:01.839 request. Basically go to a website and say give me like say the HTML file that's here or give me this image or
+01:01:07.119 give me this JavaScript. Okay, the first reason is that the user somehow
+01:01:12.640 navigated to a website. They maybe they typed in ww.google.com, they clicked on it, um they opened a bookmark, something
+01:01:20.640 like that. But basically the user browser initiated this request. The second way is they downloaded some
+01:01:27.760 JavaScript and the JavaScript started running and when the JavaScript started
+01:01:32.960 running it decided that it wants to go visit this website or pull this data or fetch this image or whatever it is.
+01:01:39.040 Okay. Now when JavaScript initiates a request for information uh it uses this
+01:01:45.040 protocol called XML HTTP request. Okay. It looks different. So, uh, your browser
+01:01:52.079 when it sees like you go to a website and and all of a sudden you have to load 10 different images or 100 different
+01:01:58.400 images from all sorts of different servers. When your browser has that sort of birdeyed picture, it knows which of
+01:02:04.559 those were created by like the HTML of the website itself and which of those
+01:02:09.680 are being requested because of JavaScript is running. Okay? And it can distinguish between the two of them.
+01:02:15.119 Now, because JavaScript can just load any resource that it wants to, sometimes
+01:02:20.720 people worry about what happens if you get bad JavaScript running. Next class we'll talk about cross-ite scripting,
+01:02:26.880 which is essentially that attack. Um, and so as far as cookies are concerned, what you could do is you could set your
+01:02:33.440 cookie so that if JavaScript ever comes back to TSN, uh, you don't send those
+01:02:39.359 cookies along. So those cookies don't go along. Now I will note here you might be concerned well like does the JavaScript
+01:02:46.240 see it like somehow I get JavaScript running on your website and I you know
+01:02:51.920 make I I as the JavaScript go and ask for google.com and a bunch of cookies
+01:02:58.880 associated with Google get thrown into that request. Does the JavaScript see those cookies? And the answer is no. Okay. So all it does is it it it creates
+01:03:06.240 a request. Uh but what happens is that those cookies will go along for the ride. We're going to see why that's a
+01:03:13.040 problem in a you know a little later in the lecture with uh uh something called cross-ite request forgeries. But
+01:03:18.720 anyways, for now uh HTTP only is another flag that you could set uh so that that
+01:03:23.839 any any requests originating from JavaScript wouldn't uh be run.
+01:03:30.240 Okay. Then I I showed you this already, but your browser will probably have some settings uh to try and limit uh cookies.
+01:03:38.480 And so if you uncclick that uh and you reload the website, you might
+01:03:44.319 you'll see that that all of these cross-sight uh URLs are also being able to to set
+01:03:51.680 cookies. And you might also see that there's more, you know, sort of resources that get loaded here that that
+01:03:58.640 want to set cookies as well. Okay, now I want to go back to uh all
+01:04:06.000 the way back to here. Uh so we we talked about what does it mean to match, you
+01:04:11.520 know, like does this match TSN and and things like that. So I want to revisit
+01:04:17.039 that with a little bit more detail and give you a concrete example of of what matching means.
+01:04:26.799 Okay. So let's say that I'm going to a website. The website is encss.conordia.ca.
+01:04:32.960 Okay. And enc.conortia.ca is setting the cookie. Okay. And when
+01:04:40.799 they set the cookie, they're able to decide what domain what domain should
+01:04:46.480 match this website. When basically when someone comes back to this website, uh
+01:04:52.319 should the cookie be sent? Yes or no? Okay. Um, and so there's going to be
+01:04:57.760 some rules. This is where the policy itself actually kicks in. It also has to do with something called origins. And
+01:05:04.079 origins are important for this lecture and also for next lecture. Um, so
+01:05:10.960 the origin for the cookie itself, the website that set the cookie is
+01:05:16.160 encss.conordia.ca. It's putting a rule in for, you know, if
+01:05:21.760 I go to other kinds of domains, should the cookie be sent or not? And essentially what the policy would be is
+01:05:28.559 if the origin is the same then send the cookie and if the origin is different
+01:05:34.000 don't send the cookie. Okay. So this is sometimes called same origin and it's directly it's sort of the same rule
+01:05:40.480 that's in the the uh same origin policy that we'll we'll talk about next class.
+01:05:45.520 Okay. Same idea. the the the same origin policy was it's it is about JavaScript
+01:05:51.680 not cookies but it was created uh looking at the cookie policy and
+01:05:57.359 trying to match the cookie policy itself. Okay. So if enc.conia.ca
+01:06:03.039 sets a cookie and they say I only want it to be sent back if if the user is
+01:06:08.960 visiting exactly the same domain that I am then that's fine. The browser's like that's great. That's that's the normal
+01:06:14.240 scenario that we're expecting. Okay. It's an exact match. Um,
+01:06:22.960 uh, okay. Okay. So, so, so, sorry. There's, there's actually kind of like, uh, three things here. I should, should
+01:06:29.280 maybe have a diagram on the side that shows this a little better. So, there's three like kind of origins that are being compared. So, there's the website
+01:06:37.359 that you were visiting when the cookie was set. So, that was say enc.incardia.ca.
+01:06:43.760 There's what's in the cookie itself. So what's in the cookie itself is say
+01:06:49.200 encss.concordia.ca. And then there's what website am I visiting the second time. So the first
+01:06:56.240 time I was on this website, it set a cookie and this was the domain that's in the cookie. Now I'm going back to this
+01:07:03.520 domain. Is this cookie being sent? Yes or no? And so the answer is yes, it is being
+01:07:10.000 sent because they're all three of them agree with each other. Okay, let's say I
+01:07:15.280 go to images.conordia.ca. Concordia.ca or say canada.ca.
+01:07:20.880 In all three of those cases, uh, this cookie is not going to get sent because
+01:07:26.400 none of these domains match the domain that was set. Okay. So, uh, I set
+01:07:33.760 exactly.org.ca. These are not exactly that. And so this
+01:07:38.799 cookie does not get sent by my browser when I visit any of these three domains.
+01:07:45.520 Now what I can do instead is am I allowed to ask for it to set enc.ca
+01:07:51.760 plus any subdomain of it? And the answer is yes. The browser says that's fine. If
+01:07:56.799 your enc.ordia.ca A you're setting a cookie you are allowed to set yourself uh not just that
+01:08:04.319 it gets returned for uh your exact domain but any subdomain as well.
+01:08:10.319 So in this case if a user is going to exactly encss.conordia.ca it will get sent. If they're going to
+01:08:16.000 say images.ncs.conordia.ca it will get sent. If they're going to
+01:08:21.600 just concordia.ca it will not get sent. Okay. because it
+01:08:27.040 doesn't match this pattern. Okay, this pattern says enc.concordia.ca
+01:08:32.560 or any subdomain of it. Concordia.ca is a superdomain of it. Okay, it does not
+01:08:37.839 match images.concordia.ca. Okay, it has to start with encss.conorti.ca.
+01:08:43.520 Then there can be anything in front of it. So it could be nothing in front of it or it could be images.
+01:08:50.319 But it can't be a a sibling domain. Okay? And if it's a completely different domain, it's not going to match either.
+01:08:57.198 Now, maybe I want to set those kinds of things. Okay, so maybe I I do want my
+01:09:02.799 cookie that I'm setting here to be shared with Concordia.ca and images.concord.ca. That's a very natural
+01:09:09.120 thing. So, what do I do? So, the answer is well, I can set it to be a superdomain of myself. So,
+01:09:15.520 enc.incordi.ca CA can set its cookies so they don't just get responded to itself or or sort
+01:09:23.679 of subdomains, but it can go up a domain as well. So I can say um I want my
+01:09:29.279 cookie to be sent back to anything.concordia.ca or do or Concordia.ca itself. Okay. And
+01:09:35.759 the browser will accept that. So the browser says that's a valid thing that you're you're allowed to do. Okay. So in
+01:09:42.640 this case, enc.incardio.ca images.concord.ca CA just Concordia.ca
+01:09:49.279 um any superdomain well any subdomain of concordia.ca uh superdomain of encss.conordia.ca
+01:09:56.960 uh this cookie is going to get sent. The only kind of website it wouldn't get sent to would be like a completely
+01:10:03.600 different domain like say canada.ca. Okay. Now what if I wanted to share my
+01:10:09.199 cookies with canada.ca? Can I go up another level and just do
+01:10:16.239 say a CA? And this is where the browser will say no that's that's too far. You can't go all the way up. If you go all
+01:10:22.880 the way up toca then or say it was.com which is a much more popular domain the
+01:10:28.880 cookie one website sends it's going to get sent to like every other website well every other.com website on the
+01:10:36.239 internet and it's just completely unscalable. Okay. So, uh, browsers will not let you set something at the top
+01:10:43.760 level domain. Okay? Uh, you're allowed to go up to a domain, uh, but not all the way up to a top level domain.
+01:10:55.360 Um, now what if you're Concordia.ca and you want to set a cookie for
+01:11:00.960 canada.ca. Okay, this is what we call a third party cookie. It's basically you're visiting
+01:11:08.000 one website and it's trying to set a cookie for a completely different website. By default, this is going to
+01:11:14.080 now nowadays it's going to be disallowed, but there are ways that you can probably turn this off. And it used
+01:11:19.760 to be that you could it used to be the case that you were allowed to do this. Um, the reason it's not allowed is
+01:11:26.080 usually a privacy reason. Uh, so we're going to go through the privacy example in a bit, but it allows too much. It
+01:11:31.760 makes tracing people across websites too easily, too easy.
+01:11:40.320 Now let's say that we set a domain and I mentioned there's this path field. No one ever uses it but it is there. So
+01:11:47.840 let's just consider one example. So what I could do is I could set the same domain and I could set the same path. Uh
+01:11:54.640 then what that means is uh sorry what that means is if you know if I
+01:12:01.040 visit this website uh this website/ this it's fine any sub path along this is
+01:12:07.520 fine too but if I go to a different website for example manan's website uh
+01:12:12.640 then it's not going to um it's not going to uh it's not going to work.
+01:12:20.880 Okay, so this is hopefully review, but I'll I'll just keep going over it just to to make sure that we're we're getting
+01:12:26.159 what happens. Um, so normally when I go to a website, the website usually has a bunch of like
+01:12:33.040 ad libraries and a bunch of weird stuff like that. And so what it will do is it will say, I want you to go and request
+01:12:39.679 JavaScript or other like images and things like that, other resources from a bunch of other domains. So say from
+01:12:46.960 Google, Snapchat, double check, doubleclick, Twitter, that kind of thing. So what happens is um I create
+01:12:55.280 all these outbound requests where my browser does. Okay? And the browser intercepts it and it says, "Okay, I'm
+01:13:02.000 going to check all of these against my cookie jar." Okay? Now, because this request is going to google.com,
+01:13:08.400 it doesn't matter that TSN is the website that's being visited. Okay. What
+01:13:14.080 I'm looking for in my cookie jar is are there any cookies that were set when I
+01:13:19.280 was visiting google.com previously. They're set up in such a way that
+01:13:24.480 google.com is a match for the website I'm now visiting, which is google.com.
+01:13:30.480 If that's the case, then I'm going to throw the cookie in. So if there's cookies for Google, it gets thrown into
+01:13:36.400 this request. Say I don't have cookies for these two websites, they don't get thrown in. There is a cookie for
+01:13:41.679 Twitter. So x.com now I guess uh so it gets thrown in as well. Okay. So what
+01:13:48.000 the browser is doing is they're checking where you're going.
+01:13:53.360 They're checking against the cookie and what's set in the cookie itself. And then they're doing some other checks
+01:13:59.520 like uh is it expired? If it's expired then it will delete it. And uh we mentioned those flags. So depending on
+01:14:06.000 whether this is over HTTPS or whether it's JavaScript that's initiating these requests, it may or may not send them as
+01:14:11.760 well. Okay. So your cookie your cookie policy is basically like going through
+01:14:16.800 this checklist of of should I put the cookie in yes or no for all of them itself. Okay. Now notice that this
+01:14:23.600 request because it's going to google.com even though TSN told me to load this
+01:14:29.120 resource from google.com I am requesting the resource from google.com. So, the cookie that's
+01:14:35.199 getting sent is google.com's cookie. TSN does not see this. TSN is not on the
+01:14:40.239 wire. So, TSN, it made me request something from Google.com. My browser
+01:14:45.520 said, "Wait a minute. You're about to go to google.com. I'm throwing Google's cookie in with it." But the only person
+01:14:50.640 that sees that cookie is Google. Okay? So, it doesn't it's not seen by any other kind of cookie itself. Okay? So,
+01:15:00.159 this is uh what we call a cross-sight cookie. Okay? because the the site that
+01:15:05.199 you're loading is uh making you create a request to another site and your browser
+01:15:12.159 is throwing the cookie in to this other site. So, by going to tsn.ca, my Google
+01:15:17.199 cookie is being sent to google.com. That's a cross-sight issue. Not an
+01:15:22.239 issue, but like a feature. Okay. Um that's to distinguish it from say a
+01:15:28.080 third party cookie. So a third party cookie is TSN trying to set it trying to
+01:15:33.440 choose the cookie that gets sent to google.com. The cookie here that's being sent to google.com is a cookie that I
+01:15:40.000 happen to have on my computer because I previously gone to google.com. It's not a cookie that TSN set. So TSN is making
+01:15:47.120 me send that cookie to google.com, but it didn't it didn't control setting that cookie. Okay, it it kind of forces me to
+01:15:54.640 send that cookie, but it didn't it didn't force me to create that cookie or choose what the value is in that cookie
+01:15:59.760 or anything like that. Okay, so cross- sight cookies and third party cookies are are different. They both involve,
+01:16:06.880 you know, two different like cookies spanning two different domains, but uh they're they're different in terms of um
+01:16:12.960 you know, who set the cookie essentially. Okay, there's this little video. Uh
+01:16:19.600 because I'm recording this lecture, the sound's not going to go through. It's not going to play right. Uh so what I'm
+01:16:24.719 going to do instead is I'm just going to You're watching this on a playlist on YouTube anyway. So I'll just throw this
+01:16:30.960 video into the playlist. If you want to watch it, you can. It's basically just a like fun video uh that tries to explain
+01:16:38.080 cookies. It's only like 2 minutes long. It's animated and things like that. Uh but but technically speaking, we've seen
+01:16:44.080 everything uh that's that's in the video itself.
+01:16:49.440 Okay, now let's now that we've seen sort of the mechanics of cookies and hopefully we're pretty comfortable with
+01:16:56.159 how cookies work. Uh let's think about some of the ways that cookies go wrong.
+01:17:01.360 So what are some of the issues that we we have with cookies? So the first thing we'll consider is third party tracking.
+01:17:08.080 So let's just do this as an example. Let's say that I uh go to a website like
+01:17:15.040 Lululemon and so I send a request for it. It sends it back uh the index and
+01:17:22.080 let's say I'm looking at a particular shirt. So this is the shirt I'm looking at. I'm thinking of buying it.
+01:17:28.400 What will happen? What's possible that might happen is that Lululemon,
+01:17:33.760 you know, they they want to advertise their their products to me. Okay. So, what they might do is they might
+01:17:40.080 subscribe to a third-party ad uh agency.
+01:17:45.199 And what the ad agency is going to do is it's going to sort of track all the people uh that that visit the website
+01:17:51.440 and the things that they look at and it's it's going to try and help the website in some sense in order to to
+01:17:56.480 market uh to the people themselves. Okay. So, this is what it may or may not look like. There may be an ad agency.
+01:18:03.199 Let's call it agile one. It's here. And uh what will happen is that the user uh
+01:18:09.840 will send a request because I downloaded index.html.
+01:18:15.199 Inside of it, it will make me load a request to agile.com. And what Lululemon
+01:18:20.719 will do is because they're working with the third party ad agency is they'll also send along the item that I'm
+01:18:26.080 looking at. So say every item has a unique identifier. I'm looking at 9483.
+01:18:31.360 So that's the the number that I'm looking at. Okay. Uh so now agile one
+01:18:36.880 knows that it doesn't know who I am. Say I'm not logged in or anything like that.
+01:18:42.640 Uh but what it does know is that some user was coming here and that user was looking at this particular item. Now if
+01:18:49.760 agile one wants to track me, what they can do is they can give me a unique identifier. Okay? So they'll set a
+01:18:55.600 cookie. It will have a unique identifier. Um, usually the reason I'm requesting something from them is, you
+01:19:01.679 know, I'm maybe downloading some JavaScript or something like that. Maybe an image, I don't know. But this this could just be a trivial thing where it
+01:19:07.920 doesn't actually need to send anything back other than the set cookie request. Um, but anyways, it's going to set a
+01:19:14.719 cookie 55 and it's going to have a backend database and it's going to say the user that that has session ID 55,
+01:19:21.760 they're interested in this shirt 9483. Then later I'll go say to CBC. Okay. Now
+01:19:29.520 CBC they I mean they're kind of government funded but they also need to to have revenue and one way that they
+01:19:36.239 make revenue is showing ads. And it may be the case that if you know a user goes
+01:19:41.520 to a CBC, they see an ad, they click on it that somehow CBC gets they get more
+01:19:47.520 money than if they just showed the ad and the user didn't click on it. So it's sort of in their interest to try and show interesting ads to users and things
+01:19:54.159 that users might want to click on. Okay. So CBC may say, "Hey, we're going to
+01:19:59.520 work with ad agencies as well." So Agile One or whoever it is, we work with those
+01:20:05.120 people as well. So what will happen is I go to cbc.ca
+01:20:10.239 and CBC says, "Okay, go add go load an advertisement from agile one." Okay, the
+01:20:18.159 same uh web server that was here. So, what happens? Well, my browser sees I'm about to request something from agile
+01:20:25.040 one. Do I have anything in my cookie jar that matches this? The answer is yes. I
+01:20:30.880 have this cookie that was set previously. It's in my cookie jar. Okay, so as I'm about to go to agile one, it
+01:20:38.880 throws this cookie in and it sends this request. So, from Agile One's perspective, it says, "I just got a
+01:20:46.320 request for an ad. Uh, so I have to I have to cough up some ad. I have lots of
+01:20:51.600 ads I can choose from. There's lots of companies that advertise with me. So, I'm going to choose an ad that I want, but I'm noticing that I think I maybe
+01:20:58.960 have seen this user before cuz I've set a cookie for them." So, they'll go in their backend database and they'll say,
+01:21:04.480 "Where have I seen user 55?" And they'll be like, "Oh, yeah. I remember user 55 was interested in item 9483 from
+01:21:12.960 lululemon.com. Right? So what advertisement are they going to show you? They're going to show
+01:21:19.679 you exactly, you know, for example, an advertisement for the exact shirt that you were looking for. Okay. So, you may
+01:21:27.120 have experienced this browsing the web where you you're looking at some sort of product, maybe you're researching
+01:21:32.880 something, maybe you're looking at cars or something like that, and then you go to like news websites or third parties
+01:21:38.960 like that, and for some reason, it's showing you like the exact same ads. It's showing you ads for the exact same
+01:21:44.800 things that you were looking at, right? And so, this is what's happening behind the scenes. It's all enabled by cookies.
+01:21:51.280 It's also enabled though by having common um common parties that are sort
+01:21:57.440 of ad agencies that are behind all these websites. Okay. So if if CBC works with
+01:22:02.800 a different ad advertisement agency than Lululemon, then this cross- site
+01:22:07.840 tracking doesn't happen. Okay? You can't you can't and this is what it's called, by the way, cross- sight tracking
+01:22:12.960 because somehow my what I was doing on Lululemon is somehow being tracked across when I go to cbc.ca. Okay. Now
+01:22:20.880 there are like like ads or there are like uh companies that are on almost
+01:22:26.719 every website. So Google is on almost every website. Google doesn't necessarily use it for advertising.
+01:22:33.199 That's one of the features of it. Another feature is that it can cross over like it can try and figure out like
+01:22:40.239 the reason you would put it on your own personal website would be you want to get some insight into how people are
+01:22:46.080 finding your website. Like what website were they on right before they clicked on yours? Right? And so if everybody
+01:22:51.760 enables Google, then Google can set a cookie and they can track users around and then they can give you lots of information about who your users are and
+01:22:59.120 the other kinds of websites they visit and and things like that.
+01:23:08.880 Okay. Uh so we as mentioned we call this a cross- site request. Uh so cross-sight request is when I go to one website and
+01:23:16.880 it makes me load a resource from a different website and then my cookie goes along for the ride. Okay. Now
+01:23:23.760 cross- sight request you might if you've heard of an attack called cross- sight
+01:23:29.520 request forgery which we'll talk about in the next slide. You might think this this sounds bad. Cross-ite request
+01:23:34.719 sounds like a bad thing. Okay. But cross- sight requests are not bad in and of themselves. They're actually a good
+01:23:40.159 thing. Okay. What they do is they enable things like um for example there's
+01:23:45.360 Facebook. I'm sure you're familiar with it although it's not as popular today. Um you know it's a social media platform.
+01:23:52.560 They have the ability for you to share news articles that you've read and that
+01:23:57.920 you've liked. Okay. And the way you might do this is you
+01:24:04.000 might um you might set the website sorry you okay the experience that you might
+01:24:09.679 have is you go to CBC you read the article and it's not like you have to
+01:24:14.800 copy and paste the article cuz you liked it into Facebook there's a button right on the CBC article itself. Okay. And
+01:24:23.520 it's like a thumbs up button and if you click it it will automatically like it on your Facebook account. And depending
+01:24:29.280 on how it's configured, it may uh do things like like uh repost the article or or create a post about the article
+01:24:35.679 itself. Okay. Another thing you may or may not see is when you're looking, even though you're on the CBC website, beside
+01:24:42.400 the like button, it might say three of your friends have liked this article. Now, sometimes websites do this for
+01:24:48.080 sketchy reasons, like it's just completely made up for engagement. But in this case with Facebook, it's reputable and like it's literally it
+01:24:55.199 knows which friends of yours. It might even show you like the pictures, like the little icons uh for the exact
+01:25:01.199 friends that that like this article as well. Okay. How does that all work? Is it that um CBC is somehow asking
+01:25:09.440 Facebook, Facebook's telling CBC about your friends and then CBC is displaying the information to you? If that's how it
+01:25:16.080 work, that would be a violation of privacy, right? So the the reason it works is because of cookies and cross-
+01:25:21.760 sight requests. So, what happens is CBC creates like a little box, like an empty
+01:25:27.199 box, call it an iframe, um that's on the website and it says Facebook's allowed to fill this box in any way they want.
+01:25:34.960 And so your user, your browser goes over to Facebook, it says give me some JavaScript. You know, CBC says the name
+01:25:41.760 of the JavaScript itself. Um, Facebook says, "Okay, I see that you
+01:25:47.679 want me to to to give you the JavaScript for this like button, but I also see
+01:25:52.960 that you're logged into Facebook, okay? Or or cookies coming along with you because this cookie is coming along. We
+01:26:00.239 we're not allowing third party cookies, right? So CBC didn't create this cookie
+01:26:05.280 because there's a cookie here on this request. The only possible way that this cookie could be there is because this
+01:26:10.960 user had gone to facebook.com with their browser sometime before before this request is created. Okay, so they
+01:26:18.080 already had a cookie in their cookie jar. Probably they have a cookie in their cookie jar because they're they're
+01:26:23.679 logged in to the website. So let's assume that's that's the case. If they're not logged in, then Facebook will just show a generic like button. If
+01:26:30.560 you click it, it will say, "Okay, log in." Uh that kind of thing. But assuming the user is already logged in, Facebook
+01:26:36.880 will recognize that they're logged in because they see the session ID and they'll go look it up in their database
+01:26:43.120 and they'll see, oh, I I know the session ID. It's it's a valid one. Uh I haven'tled it or logged this user out
+01:26:50.000 yet and I know exactly who the user is. I know it's Alice. So then what Facebook will do is they'll send back a like
+01:26:56.000 button, but it's customized with Alice's information. So they'll look up her profile and see that three of her
+01:27:02.159 friends have liked it and they'll they'll mix all of that stuff in. Okay. Now Alice's browser is weaving this
+01:27:08.320 content together. So it got some content from CBC. It got content from Facebook.
+01:27:13.760 So when the browser looks at the or sorry when the user looks at the website, they see some stuff that came
+01:27:18.800 from Facebook. They see some stuff that went came from CBC. from the user's
+01:27:23.920 perspective looking at the website they don't know what came from CBC and what came from Facebook it all gets weaved
+01:27:29.920 together or it gets mashed up was the term that we used to use okay so it it's
+01:27:36.159 it's weaved together so I don't know what came from where but the browser knows okay so the browser knows and
+01:27:44.000 because it's all getting weaved together in the browser uh CBC doesn't see anything about your
+01:27:50.400 Facebook and Facebook doesn't see anything about CB BC. So there's no there's no information that's being shared uh between these two sites unless
+01:27:58.480 if there's some attempt to try and either pass information back and forth.
+01:28:04.159 So we we saw uh that actually in the previous example where because Lululemon
+01:28:09.360 added this field to the link that went to agile one, Lululemon was sort of able
+01:28:15.760 to talk to agile one. So it was a way of passing information to it. Um, so it
+01:28:20.800 could be that that that they are trying to pass information back and forth or it could be an attack where like one of
+01:28:25.920 these two is an adversary. So maybe this is an adversary and they're trying to learn things about this website or this
+01:28:31.360 website's an adversary trying to learn things about this that we'll talk about next class. Uh, so that's those are
+01:28:37.199 variants of cross-ite scripting uh that that we'll look at.
+01:28:42.880 Okay. Now, another thing I want to talk about that doesn't have anything to do with cookies yet, but we'll we'll need
+01:28:48.320 it later when we talk about an attack and how to fix the attack is um this is
+01:28:54.400 also something that has come up in previous lectures, but I'll I'll spend a little more time on it.
+01:28:59.840 The way the internet works now is uh you go to URLs. They look like this. So,
+01:29:05.840 take a take a second and look at this URL. So, it's for google.com search. So this is Google search and you can see
+01:29:13.199 question mark query equals soccer and page equals 10.
+01:29:18.239 What this URL represents is it represents the 10th page of results for
+01:29:23.679 the query soccer. Okay, if I click on this
+01:29:30.000 I I guess I can't click on it. Um but if I were to click on this link, say I I copy and pasted this into an email,
+01:29:36.639 right? and you clicked on the link uh you would go directly to the 10th page
+01:29:42.960 uh for for the query soccer on Google itself. Okay, so this is a little
+01:29:49.280 different than maybe how you imagine a search engine to to work. So you might imagine that when I go to Google,
+01:29:56.159 it says what do you want to search for? I type in the word soccer. I press enter. It shows me the first page of
+01:30:02.480 results. Okay. And then if I click give me the second page, right? How does it
+01:30:09.600 know that I'm the same person that wants that second page of results, right? So, so we know that we have cookies now. So,
+01:30:16.719 you might say, okay, the first time I go, I set a cookie and then the website remembers, it writes down that the user
+01:30:23.520 with this cookie, they search the term soccer, and they're on the first page of results. So then when I click the next
+01:30:30.800 button, then they they see my cookie come in. They go look up where I'm at,
+01:30:36.239 like what I was searching for, what page I'm at, and they know, okay, the next the next uh set of of um results would
+01:30:44.080 be page two of the search query soccer. Okay, so that is how the internet used
+01:30:49.280 to work. So it used to work that way. The problem with the internet that works that way is that Google is storing a lot
+01:30:55.040 of information. So every user they have to remember what was the last thing they searched and what was the last page they
+01:31:00.639 were working on. It's a lot of what we call state. Okay. So they they're storing a lot of state about the user.
+01:31:08.719 What they'll do instead is what they'll do is they'll they'll write basically
+01:31:15.040 what the user is doing into the URL and then they'll change every URL on the
+01:31:20.080 page. So, for example, if if there's a next button on the page, it will just have the URL google.com search query
+01:31:28.320 soccer page 11 instead of page 10. And that's hardwired into the page now. So,
+01:31:33.440 when the user clicks page 11, the request that they get is right in the
+01:31:38.719 URL itself. So, so whoever clicked on this, they were searching soccer and now they want page 11. And what this does is
+01:31:46.239 it frees up Google from having to remember anything. Okay? So they don't remember anything. All they do is they
+01:31:51.679 rewrite all the URLs so that the commands are in the URL themselves. Then they just re they receive a URL. They do
+01:31:59.199 what the URL tells them to do and then and and that's it. Okay. So we call this
+01:32:04.400 whole architecture uh restful. So let's see how it might work in an
+01:32:09.520 attack. So now we're ready to talk about the cross- sight request forgery attack. Okay. So this is an attack because
+01:32:16.239 forgery is a spoofing attack. You can put it under S in stride. And this is
+01:32:21.280 how it works. So we have Alice. We have an adversary. And this attack only works
+01:32:27.040 if the adversary can lure you to their website. Okay. So they set up a bad website and somehow you you get lured
+01:32:34.159 into to visiting the website. Otherwise, it's not it's not going to work. Okay. Now, how do they get you on their
+01:32:39.440 website? It could be fishing. It could be, you know, there's there's a million different ways to get a user uh to go to
+01:32:45.040 your website. Um, and generally speaking, the web is set up like the security of the web model should be that
+01:32:51.760 even if you end up on a bad website that's controlled by an adversary, they shouldn't be able to do anything
+01:32:58.400 seriously or substantial uh to you. Okay. um other than what maybe they
+01:33:03.679 display on the content of the website itself. But in terms of your security, it shouldn't be like you get a virus by
+01:33:09.920 just visiting a website or you uh you know you get your credentials stolen or
+01:33:14.960 things like that. Okay. Um so it should be like relatively safe to just visit a website. It's not something you
+01:33:20.080 necessarily want to do. Uh but but it you know the web is designed to secure you from this type of thing. Okay. So,
+01:33:26.400 it's totally within the threat model that that you might at some point end up on an adversar's website and nothing bad
+01:33:32.400 should happen to you. Okay. But here's what happens is um so you you download
+01:33:39.280 the HTML and when you download the HTML the HTML can include links to anything.
+01:33:45.120 Okay? So any website anywhere that they want. Okay? So it could include a link
+01:33:50.880 to bank.com and the link could have a bunch of parameters that look like this. You
+01:33:57.840 know, transfer 100 from Alice to Eve. And because the bank doesn't want to,
+01:34:03.280 they don't want to remember that a user logged in, they looked at their checking account, and then they clicked their checking account, then they said, "I
+01:34:09.280 want to create a transaction." And then they filled out the field, and then now they're about to send that transaction.
+01:34:14.719 the bank doesn't want to remember that full history of of how the user got to where they are. So what the bank is
+01:34:20.480 doing, they're using this restful architecture. So they just they program URLs and if they see a URL that says
+01:34:28.560 transfer 100 from Alice to to Eve, then they're going to do what the URL tells
+01:34:34.480 them to do. Okay. Um, so this is a problem because if the user has a cookie set, even though evil.com doesn't see
+01:34:41.920 the cookie, that cookie does get sent. Your browser says, "Oh, you're about to go over to bank.com.
+01:34:48.080 Let's look through your cookie jar. Oh, you have a session ID for bank.com, so I'm going to throw that in." And so this
+01:34:54.480 request that the bank sees this first flow, it doesn't know that it was initiated by
+01:35:00.719 the adversary as opposed to the user just using the bank app normally cuz
+01:35:05.840 eventually they would get to the point where this is the kind of URL that would get created. Okay. So what the adversary
+01:35:11.920 can do is they can force the user to create this URL. The bank misinterprets
+01:35:17.280 it as something that the user was doing in the process of sending the transaction. whatever the URL tells them
+01:35:23.679 to do, they'll do. So, they might put this transfer through, send back a response confirming that the the
+01:35:29.760 transfer went through, and now, you know, just by visiting the adversar's website, Alice ended up transferring
+01:35:36.000 $100 from Alice Eve. Okay, so this was a problem for the web that we
+01:35:42.719 kind of got rid of. I'm going to show you the trick uh for getting rid of it. Um, but it was a problem, yeah, for for
+01:35:49.120 for a while. All right. So, what's the trick uh for
+01:35:54.800 for how do we prevent this or how do we secure uh this from happening? Okay. So,
+01:36:01.199 the trick is very very simple. Uh but it takes it's it's a little hard to sort of
+01:36:06.880 understand. You have to like kind of think about it for a while I think in order for it to sync in. Okay. What
+01:36:12.719 we're going to do is every time the bank the bank doesn't want to go back to keeping state about everyone's you know
+01:36:19.840 what what buttons they were clicking on the website and how they got from website A to website B within within the
+01:36:24.960 website itself. Okay. So they still want to use these restful architectures. And so what the bank's going to do is when
+01:36:32.719 they rewrite these URLs they're going to throw in the user ID uh
+01:36:39.280 that's in the cookie itself. Okay, so the bank will say every time you're
+01:36:44.719 actually doing something on the bank, the bank is creating URLs with instructions. It's almost like instructions for itself. If the user
+01:36:51.440 clicks this, do this action. If they click this, do this action. So they're putting all this stuff into the URL
+01:36:57.360 parameters. They always throw the cookie value of the user as well. Okay? And if
+01:37:03.760 they ever get a request that does not have the cookie value, then they ignore it.
+01:37:09.600 Okay? Now they know the cookie value because they're the bank. So they can put this value here. And when they
+01:37:16.639 receive a request like this, the browser is putting the cookie here, right? And
+01:37:22.480 if the bank created this URL, the bank put the cookie at the end of the URL.
+01:37:28.639 Okay? Because the two match each other, then we say it must have originated from
+01:37:34.159 the bank, right? The bank's the only one that could have put the value here. Okay? Now in the cross- sight request
+01:37:40.320 forgery case, could Eve put this cookie value here?
+01:37:47.280 She cannot. Why can't she put the cookie value here? Cuz she doesn't know it, right? She can create she can force
+01:37:54.320 Alice to create a request that puts the cookie value in the request, but Alice's
+01:38:00.159 browser was the one that put the cookie here. Okay, Eve didn't see that. She doesn't see the cookie itself. Okay. So,
+01:38:07.040 she can trigger Alice's browser into putting the cookie value into a request,
+01:38:13.040 but because the request is going to bank.com, that's the only the only criteria for the bank.com's cookie to be
+01:38:19.040 put here. By definition, Alice doesn't see it because it's going to bank.com instead. Okay. Um, so she has no idea
+01:38:26.320 what her what the cookie is. And by the way, if she did know what the cookie was, she wouldn't have to do this attack
+01:38:32.239 in the first place. She could just session hijack Alice directly. Okay, so Alice can no longer forge this URL even
+01:38:40.320 though this looks like a valid URL for bank.com because it's missing this
+01:38:45.920 cookie element which is the unforgeable bit. It's the bit that nobody knows except for the bank and Alice herself.
+01:38:53.679 Um it's a shared secret between the bank and Alice's browser. Uh those are the
+01:39:00.159 only two parties that know it. So, no one can forge a URL uh for for for a website that they don't know. Okay. So,
+01:39:06.800 that solves the cross- site request forgery problem.
+01:39:11.920 This, by the way, is probably the most complicated attack that you'll see and have to try and understand in this
+01:39:18.080 course. So, if you're not getting it, uh just uh yeah, think about it a bit more
+01:39:23.360 and uh of course ask me questions about it.
+01:39:28.719 Okay, let's go through uh sort of the pros and cons of of the uh policy that
+01:39:33.920 we've seen the cookie policy. Let's actually sorry we'll do it for cookies themselves. Okay, so cookies are very
+01:39:40.080 useful even though they have there are some attacks and there are some privacy problems with cookies. Uh cookies in
+01:39:46.480 general are a good thing. You want to not type your password in every time you go to a website, right? Um, you want a
+01:39:54.239 website to remember that you want the English version instead of the French version. Uh, cross- site requests, even
+01:40:00.400 though they sound bad, maybe if you're familiar with cross-ite request forgery, they're actually a good thing, right?
+01:40:06.400 You want websites to be integrated into each other. You want, you know, um, if
+01:40:12.480 you come to my website, I might embed a YouTube video, right? And so that's fine. You actually don't need cross-
+01:40:18.960 site requests uh to do that. But let's say you watch the YouTube video on my website and you like it, right? You
+01:40:25.920 should be able to do that from the website itself. You shouldn't have to click the like button on my video and then YouTube's like, "Oh, by the way,
+01:40:32.639 you have to log in or we're going to move you over to youtube.com now." Like, it's just like you're watching the video, you like it, you press the like
+01:40:39.040 button. It likes it on your account even though you're on my website, right? And and the video keeps playing and there's
+01:40:45.760 no interruption to anything, right? So that's uh that's cross- sight requests.
+01:40:50.800 Uh so that that's what they enable. Okay. So they're they're a good thing, a net positive for the web.
+01:40:58.320 But cookies have problems. So the first thing is if I if I steal your cookie, it's it's almost like stealing your
+01:41:04.400 password. I can I can hijack your session. It's not exactly the same uh
+01:41:09.440 because usually some deep administrative things you would have to retype the password in. So if I only am able to
+01:41:16.239 steal your session ID then I uh I won't be able to do some deep settings because
+01:41:21.360 I'll it will ask me for the password and I don't know your password. Uh but but other than and eventually the session ID
+01:41:27.280 will time out and sometimes websites will set it up so that if like say I'm
+01:41:32.719 in Canada and uh they know that because of my IP address and then all of a
+01:41:38.560 sudden I'm somewhere else in the world. They might say, "You have the right session ID. You didn't ask to be logged
+01:41:45.119 out, but just just to be cautious, we're going to make you log in again." So, sometimes the website just chooses to
+01:41:51.119 force you to log in again. So, stealing sessions uh isn't quite as strong as stealing a password, but it's it's it's
+01:41:57.520 very similar. You can do a lot of damage by by stealing sessions. And and the
+01:42:02.560 difference uh sorry the difference between uh stealing them or not is also
+01:42:08.480 um is a lot of it falls on the website itself. How the program how the website
+01:42:13.760 is programmed which you as a user have no control over. Right? So if the website is set up in a very secure kind
+01:42:19.920 of way where they're thinking about different attacks and adversaries then you know they can really mitigate some
+01:42:25.520 of the damage from session hijacking. There's other websites where as long as you you're logged in and have the
+01:42:30.880 cookie, you can change any setting you want and they'll never log you out or they'll never require your password.
+01:42:37.280 And then the other con of cookie is that you can of cookies is that you can track users across sites as well.
+01:42:44.880 Okay, so that's what I wanted to say today uh about cookie policies. Uh next
+01:42:50.719 class we'll look at a similar but sort of different set of issues uh concerning also cross-sight kind of requests but in
+01:42:58.159 this case it will be cross-sight uses of JavaScript. So the main instance would be you go to Concordia and there's a
+01:43:04.800 JavaScript running but the JavaScript comes from Google uh you know how how does the browser figure out
+01:43:11.920 uh different different security parameters around around that particular thing. Okay. So uh we'll we'll talk
+01:43:17.600 about that uh next class. So, thank you and I'll see you all next week.

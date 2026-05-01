@@ -1,0 +1,1279 @@
+# tactiq.io free youtube transcript
+# Lecture 06: Attack Trees II
+# https://www.youtube.com/watch/wW27uTpNI3c
+
+00:00:02.000 All right, we'll uh get started. Before I do, is there any uh questions about anything?
+00:00:09.599 All right, seeing none. All right, so we'll continue uh going through the attack tree that we started last class
+00:00:15.120 and next class, which will be in two weeks because of reading week next week, uh we'll finish the attack tree.
+00:00:23.680 Okay, so just remember that an attack tree is all the possible ways of attacking a system and uh not only just
+00:00:32.479 like not every attack on the system but what you do is you start with one particular attack on the system. So you
+00:00:38.399 want to break one property of the system you do an attack tree for breaking just that one property. So it's a brainstorm
+00:00:44.559 of every attack on one property of one system. So the system that we're illustrating it with is called HTTPS.
+00:00:52.640 It's the sort of encrypted version of uh HTTP which is the protocol that you use
+00:00:58.239 for fetching websites. And uh we established that the way we're going to go through the attack tree is
+00:01:05.199 we're going to look at three kind of highle attacks. So last class we looked at what can you learn even if HTTPS
+00:01:13.200 works exactly as it's supposed to. So you have a sec secure tunnel. the secure tunnels in place, but the adversary is
+00:01:19.680 still watching everything that goes through the tunnel. Uh so they can't see inside the tunnel, but they can see uh
+00:01:26.479 sort of the end points of the tunnel. They can see kind of the volume of information uh different subdomains that
+00:01:33.920 are being loaded when a page gets loaded. And so we established that you can actually tell quite a bit about what
+00:01:39.360 a user is doing uh based on just you know even if even if HTTPS is in in
+00:01:44.799 place. Today we'll talk about uh breaking into the tunnel. Um and then uh later today
+00:01:52.720 we'll also start talking about ending the tunnel at the adversary. So get the tunnel pointed at you and then if you
+00:01:58.799 can get the tunnel pointed at you then you can uh read everything that goes over the tunnel and modify it as well.
+00:02:09.360 Okay. So to break into the tunnel, what we're talking about is breaking the crypto. So the cryptography uh that's
+00:02:15.760 involved. And what do we mean to break the cryptography? Uh typically the way
+00:02:23.120 cryptography works is that there's some key that the party has uh that that
+00:02:28.480 you're doing cryptography with. So we'll we'll focus mostly on the uh server's key, but the client will establish keys
+00:02:35.760 as well. And the goal of breaking in the tunnel is basically if I can get that key, then I can get into the tunnel.
+00:02:43.440 Okay? So if I can get the key off the server, uh then I can get into the tunnel. Now, how all the crypto details
+00:02:49.760 work, that's like an entire course. So in 6110 you'll learn about symmetric key
+00:02:56.720 encryption, you'll learn about MAX, you'll learn about signatures, you'll learn about diffy helman key exchange
+00:03:02.720 and HTTPS uses all of those. It wraps it all up into a protocol. And so it's uh
+00:03:08.560 it's not really possible for me to like teach you the cryptography itself. So what we'll do instead is we'll just sort
+00:03:14.319 of focus on the highlevel sort of things. Uh so some ways of attacking is
+00:03:19.680 you can just try and get the key without attacking the crypto and then in other cases we'll we'll look at uh what you
+00:03:25.519 can do at the cryptographic level but just at a high level to get across the sort of the principle of the attack rather than the details.
+00:03:35.599 Okay. So uh my subst strategies here are one is I'm just going to try and get the
+00:03:40.799 key. If I can get the server's key in particular uh then I can break uh the tunnel. And the second thing I might do
+00:03:48.159 is I might try and break the crypto itself. So an attack on crypto assumes that you don't have the key. If you have
+00:03:53.760 a key, you don't have to break the crypto. You can just you can just decrypt. Uh but if you don't have the
+00:03:59.519 key, you shouldn't be able to break the crypto. But let's see if that actually is the case for HTTPS or not.
+00:04:08.640 Okay. So, how do we break or sorry, how do we um how do we uh
+00:04:15.519 find ways to get keys uh off of servers?
+00:04:20.560 So, one thing we might turn to is something called side channel analysis. And this is something useful to know
+00:04:26.000 about insecurity in general. So, this slide isn't about HTTPS
+00:04:31.360 uh exactly. It's it's about side channel analysis in general. Um but the idea of
+00:04:37.120 side channel analysis is when you have a security system you make assumptions
+00:04:43.680 about how it's deployed and you usually don't really concern yourself about the
+00:04:48.800 implementation details. So for example in HTTPS you have some crypto algorithms
+00:04:53.840 they're running on a computer that's fine. So they're going to run on the computer. The computer's going to compute the values. you don't really
+00:05:00.320 think about like what kind of computer is it or how's it computing the values and things like that. Side channel
+00:05:06.160 analysis will take that into consideration. So the adversary might say well the way that it's implemented
+00:05:13.759 actually matters. So I'll give you an example. Let's think about the time it takes to encrypt. Let's say that I can
+00:05:20.400 watch the wire. I see sort of messages that go in and then they get maybe
+00:05:25.600 decrypted and reenrypted and sent out something like that. and I can get a kind of estimate of how much time it
+00:05:31.440 takes to decrypt. Okay. Could that tell me something about the key that's being
+00:05:36.720 used to decrypt? All right. So, if the encryption
+00:05:41.759 algorithm is mathbased, say you have to add integers together or multiply or do an exponentiation. Well, if the integers
+00:05:48.960 are really big, that's going to take a little longer. And if they're a little smaller, then it's not going to take as
+00:05:54.320 long. Okay? And so if your key is one of those integers that that's you're doing math operations on, I might be able to
+00:06:00.560 tell the difference between someone using a key that's small and a key that's big just based on the amount of time that it takes. Okay? And so there's
+00:06:08.400 a lot of study about like every like little step in the algorithm uh
+00:06:13.520 especially where you branch like if the key bit is zero, you do this. If the key bit is one, you do this and there's some
+00:06:20.560 slight difference between them. Uh and so anyway, there's a lot of work. Most of this is like kind of theoretical like
+00:06:26.319 it works like you can you can uh recover keys just by looking at time but you
+00:06:32.800 need really sensitive clocks and if the adversary is on the wire like halfway across the country it's probably not
+00:06:39.039 going to work. But in a lab setting where the adversary is sitting right beside your laptop uh then they could uh
+00:06:44.800 pull out um they could pull out the key or key material uh based on on different
+00:06:51.520 choices that the algorithm makes. Okay. So the one aspect of the algorithm uh
+00:06:57.520 HTTPS algorithm uh that was vulnerable was there was a mode that's no longer
+00:07:02.560 supported. Uh it used an encryption scheme called RSA. RSA is one of the
+00:07:07.680 first public key encryption schemes you'll you'll learn about in crypto. was the original uh scheme and um
+00:07:15.840 RSA had this uh any anyways there's this this thing where you sort of pad uh the
+00:07:22.800 message at the end and there was some vulnerabilities in the padding and uh I
+00:07:27.840 won't go through the details of it but basically what you could do is you could try to sort of tweak encrypted messages
+00:07:34.560 and when they decrypted the padding might catch whether there's an error or not and based on whether there's an
+00:07:40.639 error or not, the person might give an error message really quickly or they might wait a while uh because they
+00:07:45.840 because it happens to come out to a value that's padded correctly, but then the actual value itself is garbage. Um
+00:07:51.919 and so you could you could do subtle timing attacks to try and figure out um which of the two was happening and that
+00:07:57.759 was key dependent. Okay. Now the good news is that today we've done two things
+00:08:03.520 to fix this. So the first thing is we we got rid of algorithms uh that that have these kinds of attacks
+00:08:10.560 to our knowledge. So this padding oracle TLS or sorry RSA is is no longer even an
+00:08:16.720 option in HTTPS. And the second thing we did is we rewrote the crypto libraries
+00:08:23.840 uh especially the very popular implementations. OpenSSL would be an example of one. And what what happens
+00:08:30.960 now is that uh every single operation is time independent. So if you do an
+00:08:38.159 encryption operation, it always takes the same amount of time. There's no optimization that's applied. So if
+00:08:43.839 there's shortcuts that you could take because say your key has a lot of zeros and when you hit a zero value, you can
+00:08:49.279 skip a couple steps. In OpenSSL, they'll do the step anyways. They won't skip it.
+00:08:55.120 uh just so that the time difference between whether your next key bit is a zero or your next key bit is a one is
+00:09:00.800 exactly the same. Okay, so it it does extra work. It's op it's it's the
+00:09:06.320 opposite of optimization uh where everything is constant time. So it takes the same amount of time regardless of of
+00:09:13.200 the key material. Okay, so that was to harden these libraries against uh time
+00:09:18.880 channel analysis. Now there's other kinds of side analysis, side channel analysis that you can look at. So you
+00:09:25.760 can look at the time. Um you can look at for example power consumption. So there
+00:09:31.440 were some attacks on ATMs where what you would do is you would if you had access like say the ATM was plugged into a wall
+00:09:38.160 and you could actually access it. What you could do is put a voltmeter plug plug the the ATM into the voltmeter plug
+00:09:45.200 the voltmeter into the wall. it would take time measurements and then when users typed in their PIN what would
+00:09:51.279 happen is uh if you type a one it creates I don't know the electrical details but it creates some resistance
+00:09:57.279 or something and so you would see it you could see it like on very sensitive power measures uh so it would create a
+00:10:03.279 like kind of disturbance in the in the power consumption but if you press the number three instead of the number one
+00:10:09.360 it would look slightly different so if you were measuring the power consumption very slightly the resistance of each key
+00:10:15.440 would be slightly different and it would make a sort of fingerprintable pattern and then you could read out people's
+00:10:21.440 keys uh just by looking at the sort of the the voltage or the power consumption.
+00:10:27.440 Uh similar attack occurred on voting machines. In this case, uh you're they're electronic voting machines. Uh
+00:10:34.399 so you're if you vote for Alice, you press the button beside Alice's name. If you vote for Bob, you press the button besides Bob's name. the same thing the
+00:10:41.360 just the the uh the electrical engineering the sort of analog circuits that are used if you press the one
+00:10:47.839 button it behaves slightly different at a very like like lowle like millisecond
+00:10:53.519 level than uh if you press the bob button in this case what they were listening for was electromagnetic
+00:10:59.680 interference and so you could actually stand outside of the polling place with a radio and if someone presses a button
+00:11:05.680 it would create a kind of pattern that you could detect with the radio outside and you could differentiate between the
+00:11:12.320 different machines in the polling place and also which buttons. Uh so you could tell whether someone's pressing the A
+00:11:17.440 button or the B button uh depending on just just looking at the interference uh that came off of it.
+00:11:24.079 Um there's you can use sound. Um so I actually I attended a talk when I was
+00:11:30.320 doing my PhD. It was from the S in RSA. So Addy Shamir and uh he was giving a
+00:11:35.920 talk and he was saying that um you know he was sitting at his computer and he had one of these like desktop computers
+00:11:42.640 like the one down here and desktop computers especially maybe 10 20 years
+00:11:48.560 ago they they were always like pretty noisy like there was a lot of like clicking like kind of sounds weird
+00:11:53.600 sounds that emanated from it and those sounds have something to do with the computation that's being done okay but
+00:12:00.399 like tracing the source of the sound to the exact computation you don't really know but you could try to treat it like
+00:12:05.760 a black box. So what he did is he he asked it to do RSA encryptions and he
+00:12:11.279 would measure the sound and he would use the same key over and over and over again and then he would say okay that's
+00:12:17.680 kind of like what that key sounds like when it encrypts. Then he would try another key and it would sound slightly
+00:12:24.000 different and then you could feed it into like a machine learning algorithm or something like that and say find the
+00:12:29.440 pattern, right? And so he was able to do it. And so you know if you could basically put a microphone beside a
+00:12:35.920 computer, you could listen to it do an encryption and then you could read out the key that was being used to encrypt
+00:12:41.519 just because the it sounded different uh depending on the key itself. Um now I
+00:12:47.200 don't know how well that works on modern computers and of course the adversary has to be right beside your computer with a sensitive microphone. They also
+00:12:53.040 have to know when the encryption starts and when the encryption stops. Uh and so it's it's again a kind of laboratory
+00:13:00.160 experiment. Uh but but the fact that you can do it is is concerning.
+00:13:05.440 Uh another thing is uh we all have phones. Our phones have a gyroscope.
+00:13:10.560 What's a gyroscope? Yeah. So it senses the sort of the plane
+00:13:18.000 that the phone's on. Why do we have it? So, if I'm watching Netflix and I hold my phone like this, it's showing me the
+00:13:25.120 screen in portrait mode. And then if I turn it like that, or if I have my camera and I turn it, then now it's in
+00:13:30.959 uh it's in landscape mode, right? So, the gyroscope is the thing that does it. You can also do things like a compass on
+00:13:36.880 a map and and there's different like applications of it. It turns out the gyroscope in your phone is actually very
+00:13:42.079 very sensitive. Um so, it can tell like like small small differences in it. uh
+00:13:48.079 it can uh tell the difference of. So what happens is when people type, they're sort of pressing their phone,
+00:13:53.839 they're kind of rocking the phone a little bit. And if you're pressing a key that's way over on the edge of the
+00:13:59.519 phone, you're going to rock the phone a little more than if you're pressing a key in the middle. Okay? And so what you
+00:14:05.519 can do is you can again using machine learning and live data you could train a model that basically would learn what
+00:14:12.880 does the vibration look like when the person presses the letter A as opposed
+00:14:17.920 to what does it look like when the person presses the letter D and you could essentially read out someone's
+00:14:23.199 password. Uh not 100% but with like high probability high accuracy you could uh
+00:14:28.959 determine what they are if you had access to the gyroscope data. who has access to the gyroscope data. Well, it
+00:14:35.440 could sorry it could be any app that you install on your phone. So, if that's an a permission that's exposed by the
+00:14:41.120 operating system and apps can ask for that permission, you might have to approve it when you install the app,
+00:14:46.880 right? But, uh once you approve it, uh then then those apps have access to that data and so they can read out what
+00:14:53.120 you're typing. Uh another type of side channel analysis
+00:14:58.800 is is just visual. So like there's a lot of work on like reflections. So like say I'm sitting
+00:15:05.360 here, I'm looking at my laptop, you can't see the screen uh because you're behind it, but you can see my glasses
+00:15:10.480 and you can see the reflection of my screen in my glasses. So if you had a highly sensitive camera or a high like
+00:15:17.760 uh high definition camera, could you take a picture of me looking at my computer, go into like zoom in on my
+00:15:25.360 glasses and the reflection, and could you actually reverse out what I'm seeing on my screen? And so the turn it turns
+00:15:30.560 out that you can do that like fairly effectively. Uh and so in a lot of offices for example, you might be in the
+00:15:36.880 office building across the street. Uh you can point a camera at it. Uh if
+00:15:42.240 there's a window and there's some sort of reflection on the window, if you can get the screen on any sort of reflection, uh then you could actually
+00:15:48.240 read out the contents of the screen again with high probability. Okay. So these we all can we consider all these
+00:15:53.839 like sort of side channel meaning that you're sort of exploiting something that wasn't modeled for. Right? So uh so
+00:16:01.759 anyway side channel analysis shows up a lot because the adversary doesn't care whether you modeled for something or you
+00:16:08.000 didn't model for it. The adversary doesn't care. They just want to attack your system. So if they can attack it through side channel then they're going
+00:16:13.759 to attack it through side channel. Uh they don't have to go through the front door of of how you want them to attack
+00:16:18.959 the protocol. Okay. Uh questions about side channel.
+00:16:27.680 Okay. Uh next thing I'll talk about is a a bug called heartbleleed. Uh so heartbleleed was a vulnerability. Uh it
+00:16:34.480 was a well-known vulnerability like you could read about it in CBC news or whatever. Um
+00:16:41.839 and uh this is sort of the way it worked. Uh so the vulnerability was
+00:16:48.240 actually it was on the server side not on the client side. Okay. Uh so web servers may or may not have had the
+00:16:55.120 vulnerability. If they had the vulnerability it was because they were using a particular software stack. So
+00:17:01.120 the uh vulnerability existed in a library called OpenSSL.
+00:17:06.720 OpenSSL is the default HTTPS library
+00:17:12.240 that you would use if the server you're running is called Apache. Apache is a Linux server. It's the most popular web
+00:17:18.319 server uh on the Linux, Unix, open- source side. Okay. Uh rivaled by like
+00:17:23.839 Windows and and other uh like closed source uh networking server like
+00:17:28.880 operating systems. Um, and so if you had Apache and you turned on HTTPS and you
+00:17:36.240 didn't do anything different, you just accepted the default, you'd be running OpenSSL. And OpenSSL had a library
+00:17:42.160 called Heartbeat and this was also turned on by default. Okay, so it's estimated that maybe 40 or 60% of
+00:17:48.640 servers on the internet had this configuration and uh are going to ultimately be vulnerable to this um to
+00:17:56.640 this vulnerability. Okay, the heartbeat protocol is sort of a weird protocol. It um
+00:18:04.799 it was something that was like in the code from the very beginning and nobody really used it and people kind of forgot
+00:18:11.679 it was there and it wasn't also like studied or scrutinized uh very well. And
+00:18:17.120 the way it worked was it was sort of like a livveness test. So if you just wanted to check whether a server uh
+00:18:23.120 supported the protocol they were running the library or something like that, what you could do is you could just send them
+00:18:29.039 some bytes on a special port or I I forget how you distinguish it. Uh but
+00:18:34.240 you would distinguish the packet as as being a heartbeat packet. Uh you would send it some bytes and then the server
+00:18:39.840 would just repeat the bytes back to you. And if you got that repetition back then you knew that that it had enabled
+00:18:45.840 OpenSSL. Okay. And then for I don't know efficiency reasons or something they
+00:18:52.320 there was a second parameter which is you could you could give it a bunch of bytes and then you could say don't send me all the bytes just send me the first
+00:18:58.400 five bytes. Now I don't know why you wouldn't just send the first five bytes if you only want the first five five
+00:19:03.679 bytes like why why send more than you want back but anyways that this was how it was uh coded up. So you would send a
+00:19:11.039 byte string. Uh you would um ask for the
+00:19:16.320 first five bytes back and then it would echo it back and then it would tell you that that it was on. Okay. Now this is
+00:19:22.799 pretty simple, but does anyone have a feeling of maybe something that might go wrong with this because it looks maybe
+00:19:28.559 like something that you've seen before.
+00:19:36.480 Okay, no problem. What if for example instead of uh instead of saying actually
+00:19:44.080 I'll I'll ask you some questions about it before instead of saying echo five bytes back what if I echo back 10 bytes.
+00:19:52.960 Okay what should happen is it should say well you only sent me seven bytes you
+00:19:58.320 want me to echo back seven or 10's more than seven so I'm not you know it there's an error right I won't do that
+00:20:04.720 for you. Okay, but the way it was coded is it didn't check that condition. Okay,
+00:20:10.880 so what you could do is you could say uh you know here's a string echo back a
+00:20:16.240 thousand bytes. Okay, and it wouldn't throw an error. It would try to do that. Okay, now I don't
+00:20:23.840 know what it's going to do, but it's going to try and it's going to try and honor. It's not going to throw an error. Okay, so it's going to send you back a
+00:20:30.799 thousand bytes of something. Okay. So, what's your guess as to what what happens in that case? So, software is
+00:20:37.120 not going to throw an error. It's going to send you back a thousand bytes of something. What's the something that it's going to send back?
+00:20:44.799 Say loud. I just can't hear it.
+00:20:51.039 So, garbage garbage from where?
+00:20:56.240 Okay. So, it could draw random numbers out of the random number generator. So, it won't do that in that case. That
+00:21:01.280 would that would be like sophisticated. It's going to do something simpler than that.
+00:21:06.400 So it could send the it could repeat the message. That would be a sensible thing again. Again, you would have to program
+00:21:12.080 it to behave that way. In this case, they didn't program it to do anything. They basically they didn't expect that
+00:21:17.360 someone would ask that. Like just imagine you it never even occurred to you that someone would ask for more
+00:21:22.559 bytes than they sent. Okay. So your program's just going to do what it's going to do.
+00:21:28.559 Yeah. next one. Okay. And what's what does that mean? The next value
+00:21:34.480 request. Okay. Okay. So, it could wait for the next request, but it's going to do it right away. So, I send ABCD FG. It sends
+00:21:42.240 back a th00and. It can't wait for the next request. It it's going to send me back something right away. So, it is
+00:21:48.240 going to send the next value in a sense. But what what is the what's the next value? Where where is that next value?
+00:21:55.440 What exactly is it? So it's going to send back basically the data that's sitting beside ABCD FG.
+00:22:03.679 Okay. So what happens is when you send the request because it knows it has to
+00:22:08.720 remember that string what it does is it puts it in memory and it not write to
+00:22:13.760 the hard drive. It puts it in RAM. So RAM is like the working memory. Okay. Then when it echoes it back basically
+00:22:19.919 what the code does is it says I remember the address where I sto store stored this in RAM. Uh, so I'm going to go
+00:22:26.400 there. I'm going to start reading the first bite, the second bite, the third
+00:22:31.440 bite. I'm going to go to a thousand bytes. And when I'm done reading, then I'll I'll send all of that across the
+00:22:36.880 wire. Okay. So, it's basically whatever's sitting beside that value in RAM of the computer, that's going to get
+00:22:43.520 sent back along with it. Okay. Yeah.
+00:22:54.559 So, so what like tell me tell me more about what you mean because you're you're on to something.
+00:23:07.440 So, I didn't say that. I just said it will screen store whatever is beside it in RAM. Yeah.
+00:23:15.520 Okay. Okay. All right. So then what will happen is it will uh Okay. So first off,
+00:23:21.200 how is RAM? You said the first request. So why is there nothing beside it if it's the first request? Let's start
+00:23:27.280 there. You're right. But why?
+00:23:35.919 Okay. So RAM works like a stack. You might have heard that term, right? So stack it's like a um
+00:23:44.320 uh it's like an elevator I guess. So you the first people in the elevator are the
+00:23:49.440 last people out, right? So stack is when the server starts up, it boots up for the first time. It's starts writing
+00:23:56.720 stuff into memory. So it writes at the first address and it adds it and adds it. And then when it consumes something
+00:24:02.159 like when it pulls this out of memory, it's done with it. It doesn't have to do it anymore. Doesn't have to see it anymore. So it moves the stack pointer
+00:24:08.960 down. And so the stack kind of grows and shrinks over time. Okay? So the stuff
+00:24:15.200 beside it in memory is going to be the stuff before it in the stack. So it's going to be the stuff that's already in
+00:24:21.679 memory uh that hasn't been erased yet. Okay. Uh
+00:24:27.600 now if you uh if you hit it at the very start right like this machine just boot
+00:24:33.520 up you get whatever's in memory uh to start and there it's probably already full with stuff because by the time you
+00:24:40.159 launch the operating system you launch open SSL you take a network connection
+00:24:45.760 you do the cryptography you probably have enough stuff sitting there that like you're not going to run out. But if
+00:24:52.000 in theory you did, what it would do is it would just wrap around to the end of RAM and then it would pull at whatever
+00:24:57.279 is at the end of RAM. Yeah. And RAM is uh uh what happens to RAM when you turn
+00:25:03.840 your computer off? Does it like zero it out? Like what happens?
+00:25:09.600 Okay. So it it race it gets erased because it's like um it's not persistent data. So when you write to it, it's the
+00:25:16.559 electricity of your computer that's keeping the RAM contents intact. Uh when you turn your computer off, uh the all
+00:25:24.480 the electricity disappears and so the RAM starts to like the values start to dissipate. Okay, it does happen slightly
+00:25:31.279 slowly over time. It's not an instant process. So there is an attack called a cold boot attack where you uh you get
+00:25:37.919 someone's computer, you freeze the RAM which slows down the process of them like literally freeze it like with cold
+00:25:45.039 something cold. Uh it slows down the rate that it dissipates. You yank the RAM out of the computer which cuts the
+00:25:51.120 power. You quickly put it in another computer, power it back up, and then you can recover uh the contents of RAM like
+00:25:58.080 pretty reliably. Uh so cold boot attacks are like um something that anyways it
+00:26:03.840 that's another whole attack has nothing to do with this. Okay so the point is that um so we call this a buffer
+00:26:09.600 overread. Uh so it's kind of related to a buffer overflow but in this case we're we're not writing data outside. So the
+00:26:17.200 buffer is sort of like the fact that this string is seven bytes long that's considered a buffer. It's just it's a
+00:26:22.799 bunch of characters that has a certain length. And because we're reading beyond the end of it, uh we call it a buffer um
+00:26:31.440 a buffer overread. And if we were writing beyond the the end of it, it's called a buffer overflow, which is
+00:26:38.400 another type of attack as well. So, uh generally we want to check anytime you read or write strings, you want to have
+00:26:44.720 like the length of the string, and you want to check that you don't go beyond the length of the string. Okay. Um, it
+00:26:51.200 turns out for heartbeat you could ask for different values here. You couldn't
+00:26:56.559 ask for an infinite amount of data. So there was an upper limit on it, but the upper limit was 64 kilobytes, which is a
+00:27:02.400 lot of data. Okay, so you could ask for up to 64 kilobytes. Um, and so it would
+00:27:08.400 just send you back like basically the most recent data that was in RAM that hadn't been erased yet. Uh, also when
+00:27:14.960 you're done with stuff in RAM, you don't erase it. you just, you know, the stack moves down, but the old stuff just sits
+00:27:20.799 there uh as well. So, I can't remember if the overre wrote read up in RAM or if
+00:27:26.400 it read down, but in any case, you're getting a bunch of stuff that's sitting uh on the server. Okay. What's the kind
+00:27:32.640 of data that would be sitting on a server like an internet server in the server's RAM that someone might even
+00:27:39.440 possibly care about? The service. So, stuff related to the service itself.
+00:27:46.240 What are other things that that have to go into RAM at some point? The variables for the the database or
+00:27:53.679 whatever. Okay. So, there could be some Yeah, there could be the different configuration variables, settings, stuff
+00:27:59.520 like that. Not caring too much about that yet.
+00:28:05.520 Okay. What if you send a password? You're going to log in. What does the server have to do? Well, it has to take
+00:28:10.559 your password, hash it, compare it to the database of passwords. So, what it's going to do? Well, it has to put your
+00:28:16.480 password in RAM. Then it calls the crypto library. It hashes it. Then it
+00:28:22.080 has to pull in the library of the database of all the passwords. It has to put that in RAM. And then it's going to
+00:28:27.200 compare the two. Okay? So everything goes into RAM at some point. So someone's password that they just typed
+00:28:33.279 in because they connected recently to the uh website. That's the kind of thing that could be sitting in RAM that you
+00:28:39.120 might get. Okay. Is it possible to something
+00:28:45.279 bigger than the size? I don't I don't know. So, you could
+00:28:50.799 request up to 64 kilobytes. If the server had less than 64 kilobytes, say it had 32 KB RAM. I imagine it would
+00:28:58.320 just go in a cycle. Uh because that's how it would be programmed by default, but I'm not exactly sure. Yeah. And most
+00:29:04.559 servers are going to have way more than 64 KB KB. Yeah. Even at the time of this attack. Okay, so passwords, uh,
+00:29:13.760 usernames, cookie values, which are kind of like passwords. We'll talk about cookies a little bit later. Uh, also
+00:29:20.720 just data. So like for example, if people are uploading things, they're reading their emails, the server has to
+00:29:26.720 put it in RAM before they construct HTML to send down to the user. So there's all this stuff that's just sitting in RAM.
+00:29:33.760 And every time you ask for this, the RAM contents will change, right? So this is an attack where you can just run it on a
+00:29:40.480 loop and then you're sort of getting 64 k bytes uh kilobytes of of sort of
+00:29:46.000 slices of RAM at different times and then you can sift through it and and try and pull out passwords, keys and and all
+00:29:52.320 that type of stuff. Okay, so this attack was was really bad. Um, so it was very
+00:29:58.320 devastating uh because for about half of the web you could just pull out people's
+00:30:05.279 usernames and passwords and and and things like that.
+00:30:12.559 Now, one thing that would be extra devastating is going back to HTTPS.
+00:30:20.000 uh when a server starts up for the first time, it has a secret key and we'll talk a bit
+00:30:25.919 later where the tunnel ends, like what that key is used for, but it basically it's going to use that key in every
+00:30:31.360 single connection. Okay? And this key is something that it keeps for about two
+00:30:36.399 years and then, you know, two years later it might change the key or something like that. Okay? So, if you
+00:30:42.480 got Google's long-term key, you could impersonate Google for about 2 years.
+00:30:49.279 Okay, module the fact that they find out about it and try and do something about it, which is something else that we'll talk about called revocation. But
+00:30:56.159 anyways, uh the problem with the TLS key is it actually goes back to the earlier point, which is it's like the very first
+00:31:02.799 thing that's loaded into memory. So it's the very first thing when this when this open SSL opens, it grabs the key right
+00:31:09.840 away. Then the server gets busy with stuff and all that stuff ends up usually
+00:31:14.960 more than 64 kilobytes deep into the stack. And so when you do this attack,
+00:31:20.000 you're never able to get that private key because it's it's past the reach of 64 kilobytes. Okay? You can't reach far
+00:31:26.960 enough back in time to to to grab it. Um so it was speculated that even though
+00:31:32.799 this was a bad attack, uh the adversary was only getting ephemeral information, information that uh would allow it to
+00:31:39.840 break connections that were happening at that moment, passwords that were happening at those moments and things
+00:31:44.880 like that. They couldn't get this long-term key. Okay, then security researchers, they read about this and
+00:31:51.919 they said that sounds crazy. Like there's got to be a way in order to get this key. And so they came up with an
+00:31:58.320 attack and the attack was basically they found vulnerabilities in servers unrelated to to OpenSSL that would
+00:32:05.919 trigger a reset. So basically they would hit the server, they would send some malformed data packets or something like
+00:32:12.399 that, the server would crash. uh it would automatically reset uh to bring uptime back on. So a few seconds later
+00:32:19.360 it would come back online. But now that it had just reset, it had completely wiped the contents of RAM and so it was
+00:32:25.360 now fresh and that key was you were still you were sitting very close to the key. So if you did heartbleleed on it
+00:32:32.799 immediately after a reboot, then you could get that key out. And so they were able to successfully demonstrate that
+00:32:39.200 you could steal uh the long-term signing keys as well. And so now this is even bigger problem because all these
+00:32:45.840 companies they have these keys and they're expecting the keys to be around for two years and now it looks like like
+00:32:52.960 any anyone could have gotten those keys. You can't trust whether someone got those keys or not. Um so now you have to
+00:32:59.039 change your keys. Everyone has to change their keys. Um okay. Uh so anyway there are stories
+00:33:07.760 too. This was just an interesting story. Uh so this was a a high school kid uh in
+00:33:12.799 Waterlue uh nearby actually sorry London London Ontario and uh he read about
+00:33:18.960 heart bleed. He was obsessed with computers and so he thought uh it this is fun. Let let me just try and see
+00:33:24.960 which websites I can find that are vulnerable. And so one of the websites that he tried was the Canada Revenue
+00:33:30.240 Agency. So the tax agency in Canada and uh he was able to pull down like I don't
+00:33:36.399 know social insurance numbers and different personal information. He didn't do anything with it. He was just playing around with it, trying to
+00:33:42.720 understand the attack. He wanted to see uh that it worked and see it with his own eyes. The problem for him is that
+00:33:48.640 CRA, even though they were vulnerable to it, they were also keeping server logs. So, after the attack came out, maybe a
+00:33:55.840 day later or a day two, it was all over the news and they decided like they were updating it. Uh, one thing that would
+00:34:02.559 occur to them is, well, I wonder if anyone exploited this. So they'll go through their server logs and they'll look for anyone that called this
+00:34:08.879 heartbleleed uh protocol over open SSL during that window of time when it was vulnerable. And so they found his IP
+00:34:15.280 address, he didn't use tour uh and then uh he actually got charged uh criminally
+00:34:21.440 with it. So this is just a little lesson to you, right? If you hear about
+00:34:26.879 vulnerabilities and they sound cool and even if you're just trying it out, you don't mean any harm. You're not going to
+00:34:32.079 harm anyone. It still is an offense. It's a legal offense. Okay. Now, in his case, he um uh they they even though he
+00:34:41.520 plead guilty, it added to a criminal record, they didn't give him like a harsh punishment. I forget what it was,
+00:34:46.960 but he kind of got a slap on the wrist and you know, don't do it again kind of thing. But anyways,
+00:34:55.359 uh I don't know why that there. Maybe I'll delete it.
+00:35:04.160 Okay, questions about harpbleleed. Okay, so this is another way that you can get the key out. If you can get the
+00:35:10.560 key out, then you can break the tunnel. Uh so that's how it relates to the attack tree.
+00:35:17.760 Okay, another thing that help happens over HTTPS is uh HTTPS is kind of a
+00:35:23.599 tricky protocol uh because we saw last class there's a lot of different versions of it. There's SSL 3.0, 2.0, 0
+00:35:30.560 TLS 1.0, 1.1, 1 1.2, 1.3. Um, there's a lot of computers out there
+00:35:36.480 in the world and there are some people that don't upgrade their computer ever, right? They're still running, I don't
+00:35:42.400 know, Windows XP or something like that and it's unpatched, okay? And so, they're not going to have the latest and
+00:35:48.800 greatest in terms of crypto technologies. The other thing that uh HTTPS gave you is it gave you lots and
+00:35:55.200 lots of options about what encryption you want to use. These aren't chosen by the user. It's not like the it's popping
+00:36:01.839 up like do you want to use I don't know AES and Diffy Helman or do you want to use RSA? Uh it's not it's not giving the
+00:36:08.160 user the choice but your browser is negotiating with the server and you're going sort of back and forth trying to
+00:36:14.640 figure out what's the best version of SSL that you both support. It's also the
+00:36:19.839 case that you might connect to an old website. So your browser might be the one that's up to date and the website is the one that's not up to date. Okay. So
+00:36:26.720 for backward compatibility uh browsers don't just implement the
+00:36:31.760 latest version they also support all the past versions. Servers are the same way. Everyone tries to get the most the
+00:36:38.640 newest version and the strongest crypto algorithms possible. But sometimes because uh one of the clients isn't
+00:36:45.440 updated uh that's not possible. Okay. So there's a negotiation that happens about what crypto that you want to use. All
+00:36:52.880 right. Now, what an adversary can do is notice that that this negotiation has to
+00:36:59.200 happen before the tunnel is formed, right? This is a negotiation about what tunnel you're going to put in place. So,
+00:37:06.800 the negotiation itself is not happening over the tunnel. If you already had a tunnel, then you don't have anything to
+00:37:12.640 negotiate. Okay? So, this it's called the handshake protocol. But basically, the handshake has to happen in plain
+00:37:19.280 text. And then once the handshake is done, then both parties turn on crypto,
+00:37:24.720 now you have a tunnel and then the rest of your interaction can go over the cryptography. So what that means is if
+00:37:30.720 there's an adversary on the wire, they can see everything that's happening during the handshake and they can change
+00:37:37.760 anything that's happening during the handshake as well. Okay. So if I say,
+00:37:43.280 "Hey, I want to talk TLS 1.3 to Google," and Google supports TLS 1.3, but there's
+00:37:49.520 an adversary between me and Google, the adversary can change my message and say, "Hey, I'm an old client. I only support
+00:37:55.760 SSL 3.0." Then Google will receive that I only support SSL 3.0. And it will say,
+00:38:03.280 "That's fine. I support it as well. I I would prefer to use 1.3, but you know, for backwards compatibility reasons, I
+00:38:10.000 support it." So I guess if that's the only thing you support, it's better than nothing at all, right? And so then it
+00:38:16.160 will say, "Okay, let's go ahead with SSL 3.0." Then the adversary in the middle flips the message and says, "Hi, I'm
+00:38:22.400 Google. I support 1.3." So I think I have a connection to Google that's over 1.3, but the adversary is in the middle.
+00:38:29.599 And so it's it's relaying stuff over SSL 3.0. If there's an attack on 3.0, it can
+00:38:35.520 exploit that attack, okay? because it's going to happen on the data and um so so
+00:38:42.400 anyways uh so it can it and it can do other things too about like the crypto
+00:38:47.839 that's being used and things like that. So we call this a downgrade attack. So a downgrade attack is basically an
+00:38:52.960 adversary in the middle that's trying to downgrade uh your connection to something that's that's less uh than
+00:38:59.119 what you're asking for. And uh it turns out that TLS actually
+00:39:04.560 has a clever cryptographic solution to this problem. So what they do is they
+00:39:10.400 set up keys. They do the whole negotiation uh we call it optimistically. So they're hoping
+00:39:15.599 there's a not an adversary tampering with it, but they're not trusting that there isn't an adversary. So they do the
+00:39:22.000 whole thing and then once both parties have their keys set and they have a secure tunnel, then they actually go
+00:39:28.079 back and they revisit it. And so what the client will do is they'll say, "Hey, we just had this negotiation and what I
+00:39:34.880 heard you say is that you wanted to talk TLS 1.3 and you wanted to use this crypto cipher suite and the server will
+00:39:42.079 say yes, that is what I said or it might say no, that's not what I said at all." Okay? And then in that case, you would
+00:39:48.560 tear down the connection and you would restart. Okay? So what you do is once you have the tunnel in place, you
+00:39:55.040 basically go backwards and you double check about whether the negotiation happened. Okay? And the reason this
+00:40:01.520 worked is because even if you negotiated the worst possible tunnel possible,
+00:40:07.839 uh you still had what's called message integrity. So you couldn't change messages in the middle. At best, what an
+00:40:14.400 adversary could do is they could read the messages. Uh so they could break the confidentiality but not the integrity.
+00:40:20.640 uh even with the worst possible choices of of every every like version of the protocol in every cipher suite. Okay. Um
+00:40:27.920 so that was lucky. Basically what happened is they didn't let you negotiate details about the message
+00:40:33.040 integrity. They only let you negotiate details about the message confidentiality. And so because you
+00:40:38.560 always had integrity, you could always do this check after and see whether the handshake uh you heard the right
+00:40:45.599 handshake or not.
+00:40:54.079 Okay, the next attack we'll talk about is something called uh crime.
+00:40:59.520 Uh this is an acronym
+00:41:05.920 and this is sort of a complicated attack. So again, I'm just going to try and give you the sort of flavor or the
+00:41:11.359 highle principle behind it. But this setup of an attack, the way that it's
+00:41:16.560 sort of set up, uh you can break HTTPS, like there's an there's four or five
+00:41:22.319 different attacks that all use the same setup. Okay, so there's one called Beast. It's actually the original. Uh
+00:41:28.480 there's one called Lucky 13, one called Poodle, uh one based on RC4 biases, and
+00:41:33.920 they they all work kind of the same way. Uh but the the the detail is is a little different. There's one piece of the
+00:41:40.079 protocol that's a little bit different, but I think crime is probably the easiest to understand if you don't know
+00:41:45.119 anything about cryptography. Okay. All right. So, this attack is sort of uh
+00:41:50.960 it's sort of elaborate. We're we're going to assume a little more than just we have a man in the middle that's intercepting traffic. Okay. What I'm
+00:41:58.000 going to assume is that we have a man in the middle. They're looking at all the traffic. It's encrypted, so they're
+00:42:03.119 seeing it go back and forth. I'm also going to assume that they have some JavaScript and the JavaScript is running
+00:42:10.640 on whatever website the user happens to be looking at. Okay, so they're able to infect uh this uh uh website with some
+00:42:19.040 JavaScript. Okay, now JavaScript is pretty powerful. It can do almost anything. Uh so some things that it
+00:42:25.280 could do is it can open a connection to any URL that it wants to. Okay, so let's
+00:42:30.640 say that it opens a URL to Gmail. All right, it can do that. It can create a
+00:42:36.079 little frame and then whatever comes back from Gmail, it can display. But the JavaScript can't really read what comes
+00:42:41.760 back from Gmail for for reasons that we'll get into later when we talk about the same origin policy. But what it can
+00:42:47.440 do is it can create that outbound connection. When it comes back, the browser takes it, but it says that
+00:42:53.440 because this came from a different place than the JavaScript, we're not going to like we're going to isolate it uh from
+00:42:59.520 each other. Okay. Now, let's say that you're logged into Gmail. Okay? So, you
+00:43:04.720 get some bad JavaScript running. Uh what and and the JavaScript says go open
+00:43:10.720 mail.google.com/inbox. What your browser will do is it will construct that packet. It will drop that
+00:43:17.280 packet on the wire and send it out. And if you're logged in, what that means is
+00:43:23.280 you have a special value called a cookie and your browser is putting that cookie value into the packet. Okay? So you have
+00:43:30.800 a request that says give me my inbox and the header of that packet is going to
+00:43:36.480 have a value which is your cookie value. And if the adversary is able to steal your cookie value then the adversary can
+00:43:43.920 effectively log in as you. Okay? So they can it's called session hijacking. They basically are you at that point. Okay.
+00:43:51.599 So, what we're going to assume is that the adversary can create
+00:43:57.040 packets that have your cookie values embedded in them. We're going to assume that they just
+00:44:02.880 can't read the JavaScript. They can't read the cookie value out. Okay? It's going to a completely different website, so they can't just easily read it out.
+00:44:10.000 And we're also assuming that that HTTPS is in place. So, even though the adversary is in the middle, the cookie
+00:44:16.000 value goes across the wire, but it's inside the envelope that's being encrypted. Okay? It's not it's not
+00:44:21.200 something that's on the outside of the envelope. Okay. So, what the adversary sees is they see an encrypted version of
+00:44:26.560 the cookie. They see the cipher text. Okay. But what the JavaScript can do is it can initiate like say a thousand
+00:44:32.560 requests. So, they could see a thousand versions of that encrypted cookie. Okay.
+00:44:37.599 Now, what we want to do is we want to try and break the encryption. And what
+00:44:43.440 we're going to do is we're not going to completely break the encryption. What we're going to ask ourselves is, could
+00:44:49.440 we just get a couple bytes of the stuff that's being encrypted? For example, if
+00:44:55.040 I could get a couple bytes of this cookie, maybe I could guess the rest. Or maybe the cookie is short enough that I
+00:45:00.240 could get all the cookie, right? The cookie is just a small value. It's, you know, whatever 16 bytes, whereas it's
+00:45:06.079 not like I'm decryting everything like kilobytes and megabytes of information. Okay. So, is there a way to like like
+00:45:12.960 with encryption, usually we like to think of encryption as all or nothing. It's like you either get all of the message or you get none of it. But is
+00:45:19.760 there a way that we could actually target specific bytes and try and and remove uh those bytes?
+00:45:27.280 Okay. Now, the other assumption of crime uh is it doesn't actually work on normal
+00:45:33.359 HTTPS. Uh so the the HTTPS that we're running, this this particular attack
+00:45:39.200 will not work on it. uh some of these other ones that are based on the same principles. If your version of HTTPS is
+00:45:45.760 old enough, these attacks will work. Okay, but this targeted um
+00:45:52.079 uh HTTPS that use compression as well as encryption.
+00:45:57.359 Okay, so there were some protocols uh that that uh use compression. TLS has
+00:46:03.920 it like kind of supported, but it doesn't really turn it on usually, but there were some people like like Twitter
+00:46:10.560 for example, they had a a competitor to HTTPS called Speedy. Uh, and so Speedy
+00:46:17.359 was something like if you went to Twitter and and you used Chrome and Chrome supported Speedy and Twitter and Google supported it, then you would
+00:46:24.240 instead of doing HTTPS, you would talk speedy instead. Okay? And it was kind of meant to be a modernized version of
+00:46:29.839 HTTPS that made a bunch of optimizations. And one of the things that they optimized was they turned on
+00:46:35.040 uh compression as well. So they would compress the data then they would encrypt it when you received it. You
+00:46:40.960 would decompress it and then you would uh decrypt sorry you would first decrypt it then you would decompress it and then
+00:46:47.280 you would look at the data itself. Okay.
+00:46:53.920 All right. Now what can Malerie do? So what Malerie can do is she can um
+00:47:00.720 you know this request value here that's getting sent she basically see the
+00:47:05.760 purple bit she controls that completely okay so she can choose what request what
+00:47:11.520 web server you're going to what URL you're going to she can put in parameters into the request whatever she
+00:47:17.760 wants she she can control once the request leaves the JavaScript the
+00:47:22.880 browser is the one that puts the cookie value in so she doesn't see the cookie. She doesn't control the cookie. She has
+00:47:28.480 no control over the cookie. Okay? So, think of it as a packet and then there's
+00:47:33.599 a header. And so, the packet itself is under the adversar's control. The header
+00:47:39.119 of the packet is not under their control, but they want to learn what's in the ha the header. Okay. Now, the
+00:47:45.280 header and the packet get sandwiched together. Okay. So, they get put together. Then, it's fed into a
+00:47:51.839 compression algorithm. Then it's fed into an encryption algorithm. Then it goes across the wire and the adversary
+00:47:58.079 gets to see the end result of that. Okay. So they get to see the compressed encrypted version of it. Uh and that's
+00:48:05.040 all they get to see itself. Okay. All right. So this seems like if the
+00:48:11.680 encryption works fine, right, there should and she doesn't see the cookie value, seeing an encryption of the
+00:48:18.319 cookie value shouldn't help her at all. Right? if she sees an encryption of it that doesn't give her any information
+00:48:23.359 that she didn't know already. Okay, the problem here, the thing that wasn't was
+00:48:28.480 wasn't really thought through is that the compression applies both to the cookie value and it
+00:48:36.640 applies to the request value equally. Okay, now um let's talk about
+00:48:43.119 compression for a second. Okay, so what where is compression used? Can someone give me an example of something that you
+00:48:50.079 would see on the internet that would be compressed?
+00:48:55.440 Okay, so a large file. Uh, anything else?
+00:49:06.480 Yeah. Okay. Picture. Picture is a good example. Are pictures compressed or not?
+00:49:12.800 Yes. Always. Sometimes. Sometimes. Okay. So it depends. What does it depend on?
+00:49:19.599 Format. Okay. File format. So what's an example of a file format that's a compressed image?
+00:49:26.319 Uh yeah. So PNG, JPEG, GIF, that kind of thing. Anyone know an uncompressed file?
+00:49:32.800 Okay. I don't know that one. Bit map's the one that usually is the traditional one. Yeah.
+00:49:39.119 SVG. SVG is maybe compressed or not, but it's it's a little it's not really a picture
+00:49:44.800 technically. It's more of a drawing, but yeah. Um, and then, you know, you can think about music. So, like a wave file
+00:49:51.440 would be uncompressed, an MP3 would be compressed. Video, MP4, that kind of stuff would be compressed. Um, AVI, I
+00:49:58.800 guess, is the uncompressed version for video. Okay. Now, let's say you have a picture. I'll give you two pictures.
+00:50:05.359 Okay. One picture is a picture of a landscape. And you know, the top
+00:50:12.800 two/irds of the picture is the sky. The sky is blue. There's no clouds. That
+00:50:18.800 kind of thing. Okay. And the other picture is a picture of a concert and
+00:50:24.079 the crowd and there's lots of people, little people all over the image and it's everyone's wearing different colors
+00:50:30.160 and things like that. Okay. Which of those two pictures you think would compress better if that's all you knew
+00:50:36.079 about it? Why the first one?
+00:50:41.680 Oh, the first one's the landscape with the blue sky. Probably the blue sky. Why?
+00:50:47.520 It's simpler. It's less changes in color. Okay. Okay. So, it's simpler. There's
+00:50:53.839 less changes. And another way of saying the same thing is that the same pixels are repeated a lot. Okay. So, that one
+00:51:00.880 shade of like the blue is a gradient, so they'll be slightly different, but there's going to be a lot of repetition
+00:51:06.160 in that image. If you have an image that doesn't have a lot of repetition, then it's going to be hard to compress.
+00:51:12.079 Repetition is easy to compress because instead of saying ABC ABC a thousand
+00:51:17.680 times, all I do is I tell you write down ABC a thousand times. And that's a lot
+00:51:22.720 shorter than actually, you know, saying ABC a thousand times. Okay? So that's more or less how compression works. It's
+00:51:28.559 a little more sophisticated than that. But the key, the only principle that you have to understand is that if you repeat
+00:51:33.839 the same values a lot, it compresses well. If you don't repeat the same values, then it's not going to compress well. The worst thing to compress would
+00:51:40.640 be a random image. If you have a perfectly random image, it probably doesn't even compress at all. Okay. Uh
+00:51:46.880 so you can't you can't uh compress it. Okay. All right. So, back to this
+00:51:51.920 attack. So, the adversary controls the purple bit. The browser is putting in the black bit. They're getting
+00:51:58.319 compressed together. Okay. and then the adversary is seeing
+00:52:03.520 the results of the encryption. Okay. Now remember from last class let's say I
+00:52:08.880 have some data and it's 32 kilobytes long and I encrypt it. How long is the cipher text the encrypted form of it?
+00:52:16.720 Same 32 kilobytes. Okay. So it's like length preserving. There might be like very very minor differences like in
+00:52:23.040 terms of the exact bit length but more or less encryption is length preserving. Okay. All right. What if adversary or
+00:52:30.400 sorry, what if uh Eve or yeah, sorry, the adversary here, Mallerie, uh what if
+00:52:35.520 Mallerie starts putting guesses at this cookie value in the purple spot here.
+00:52:41.359 So, let's say she just starts with the first four bytes. So, she tries a a a
+00:52:46.559 she puts it in the purple bit. It gets compressed together, it gets encrypted,
+00:52:52.000 then she's able to see the compressed length. Okay. All right. If she's wrong
+00:52:59.359 about her guess, so for example, let's say that she puts 093A. 093A is not
+00:53:05.359 anywhere in this string. There's no repetition. It's not going to compress. Well, if she's right, she happens to
+00:53:12.319 randomly guess a right value. Then it's going to compress better because you don't have to repeat that that thing.
+00:53:18.480 You just say, "Okay, put this value in these two spots." Okay. Can she tell whether it compresses good or bad even
+00:53:25.520 though she's only looking at the cipher text? She can because compress well means shorter and compress bad means
+00:53:32.400 longer. And she can see the length because cryptography or encryption is
+00:53:37.599 length preserving. Does that make sense? Okay. So what she's going to do is she's
+00:53:43.280 just going to try every value, say the first four bits, and anytime she sees a shorter cipher text come out, she's
+00:53:49.760 going to guess that those four bytes are somewhere in the cookie. Okay? And so she's going to do that and then once she
+00:53:55.920 gets a couple chunks that she thinks is in the cookie, she'll try different combinations in different areas. If she
+00:54:01.440 gets two bytes side by side that are correct, then it's going to get even shorter. Okay? So she knows she's on the
+00:54:08.319 right path because when she's guessing it's getting shorter and shorter and shorter and then eventually she'll guess
+00:54:13.599 the cookie value. Okay. So she's able to do this even though she didn't have access to the key. Uh she just saw you
+00:54:21.359 know the encrypted data. But what she had access to was we call this an oracle
+00:54:26.800 a compression oracle because the oracle is taking the secret value. So the the
+00:54:32.400 browser does know the secret value and it's creating things that the adversary can see that are based on that secret
+00:54:38.640 value because the adversary can see the length of the cipher text. The length depends on this value here. If you
+00:54:44.559 change this value, the length changes because the compression changes. And so in a sense, it's leaking
+00:54:52.000 information about the contents of it uh because it's being used in compression
+00:54:57.440 and the the amount of compression you're able to see. Okay. So, it's a very
+00:55:03.599 subtle attack, right? And you're only able to get like partial information. Again, you can't just like rip through
+00:55:09.760 the cipher text and decrypt everything. you're going to have to try 10,000 or more, you know, guesses, and there's a
+00:55:16.480 good chance that your firewall or something's going to shut you down before you're able to open 10,000 outgoing connections with different
+00:55:22.240 guesses here. So, there's a lot of reasons why maybe this is like a laboratory attack and it's not going to work in practice, but in principle, it
+00:55:30.720 does work. Okay, so you can break it and there's ver versions of it or variants
+00:55:36.400 of it um uh that are based on other kind of flaws
+00:55:42.000 in the cryptography that leak tiny tiny bits of information. So there's things called initialization vectors. If you
+00:55:48.079 can predict them, it leaks information. Um there's padding schemes uh that tell
+00:55:54.480 you something about when you when you start modifying uh cipher text bits they either the padding is right or wrong and
+00:56:01.359 you get to learn whether it's right or wrong and you can exploit that. And then there was a stream cipher that was used
+00:56:07.359 uh that was uh um it it was supposed to be purely random and it eventually was
+00:56:15.280 you know computationally random but uh at the very start when it was sort of
+00:56:20.319 get when it would start get going it like uh wasn't random enough. So there was a bit of bias in whether uh the the
+00:56:27.359 initial bits would they would favor zero instead of one or something like that. I forget what the bias is in but anyways
+00:56:32.640 if the cookie happened to sit uh in the packet where that bias was then you
+00:56:37.760 could get some partial information and if you do enough requests then you could actually siphon out uh the value
+00:56:47.200 okay so limitations you need cross-ite scripting because you have to get JavaScript running and you have to be a
+00:56:53.119 man in the middle so it's not a very realistic setting um you have to know where kind of the cookie is you have to
+00:56:59.040 know the cookies there. Uh you don't want to have a lot of other stuff that's sitting beside it. So there's things
+00:57:05.040 like that. Um it's pretty slow. You can only steal like kind of bytes at a time
+00:57:10.400 and so it's uh it's not the the greatest attack and it generates a lot of traffic
+00:57:16.319 because you have to do a lot of guesses and the person as soon as they browse away from this website or they close it
+00:57:22.400 then the attack is over. If the network picks it up either on the client side or on the server side uh it it
+00:57:29.839 uh notices that there's an enormous amount of traffic, then it might try and do something about it as well. Okay, so
+00:57:35.200 it's not uh it's not like a very super practical attack, but it works in theory.
+00:57:41.359 All right, questions about about that attack.
+00:57:48.960 Okay. So if we kind of fill in the attack tree a bit more, uh what we want to do is we want to break uh the
+00:57:56.319 cryptography in the protocol itself. And to do that, we want to either get the
+00:58:01.440 key or we want to attack the um the protocol itself. So you could attack the
+00:58:07.920 crypto uh you could attack the protocol which is sort of like what bundles the crypto
+00:58:13.200 together or you could attack the implementation of the protocol. Okay. So
+00:58:18.240 depending on where you are, there's a bunch of attacks here. Uh again, we didn't talk about all of these attacks.
+00:58:23.760 I'm just sort of including them for completeness. But of the ones that we did talk about, I gave you kind of the flavor of a version downgrade. Uh so
+00:58:31.200 where you try and downgrade. Uh by the way, the worst thing that you can downgrade to is no encryption. So there
+00:58:37.119 is an option for zero encryption. You could also downgrade to a key that's 56
+00:58:42.559 bits long and you could break I could break on my laptop in a couple seconds. Okay. Okay, so it's just like really
+00:58:48.480 really small. Why why were keys so small? Why were they ever part of SSL? So this is another story. Um when the
+00:58:56.000 internet first came out and uh SSL was first like introduced in '94 95 kind of
+00:59:02.480 thing. Um at the time uh encryption wasn't used anywhere else for for like normal
+00:59:09.680 people. Normal people would never use encryption. The internet was the first place where people tried to use
+00:59:15.359 encryption. like you and I and normal people would use it. The other place it was used was the military and in the
+00:59:22.160 military it was considered a secret. Uh so we didn't talk about encryption. We didn't talk about how we did encryption
+00:59:28.000 and that type of stuff. And when cryptography as a field of research first came out in like the 70s and the
+00:59:34.880 80s, the U it sort of most of them uh most of the researchers were working out of the US and so the US government tried
+00:59:42.240 to shut down that whole field of study and they stopped tried to stop them from having meetings about cryptography and
+00:59:48.079 things like that. But the cryptographers did it anyways. And then eventually, you know, the the government backed off a
+00:59:55.280 bit. And then when the internet came out, they said, "Okay, this is really bad because anyone can download Netscape
+01:00:01.440 Navigator from anywhere in the world. It's not just for Americans. It's for any anyone can do it. It's the internet. It's the worldwide web." And so now
+01:00:08.960 we're going to put strong encryption in the hands of everybody. All right? We don't want that. Encryption is a
+01:00:15.440 military secret. there were actual like laws that you couldn't export the algorithm of an encryption uh to another
+01:00:22.000 country. It was kind of like exporting a hand grenade or weapon or something like that. Okay. Um so what the government
+01:00:28.640 did is they said, "Okay, here's what we're going to let you do. We're going to let you make two versions of Netscape. One's going to have a super
+01:00:35.359 weak key uh that we can break uh 56. It's still a bit of effort at that time
+01:00:40.480 to break it, but technically the government could get in if they wanted to. you uh Netscape, you're allowed to
+01:00:46.000 give that browser to anyone in the world. Okay? But if people come to you and somehow prove that they're American,
+01:00:52.160 I don't know how that worked. Um then you can give them a different version of Netscape and this has strong encryption
+01:00:58.640 in it. Okay. So what Netscape did is they said we can't really figure out who's American and who's not and we're
+01:01:06.240 kind of lazy and I forget what the exact story is, but basically what they said is forget then just forget the strong
+01:01:12.240 encryption. we'll just increase we'll we'll release one version of the browser will have weak encryption. Okay. And so
+01:01:17.839 that was the browser that everyone had at first. Then eventually they introduced the stronger ones. Uh the
+01:01:23.599 government changed their policy uh around that time. So like this would be like the Clinton administration. So
+01:01:30.079 sometimes in the 90s they they relaxed that law. they got rid of it and then you could all of a sudden you could
+01:01:35.440 export um export the Netscape which had strong encryption in it and but because
+01:01:41.359 of legacy clients and legacy uh servers that 56-bit encryption was always there
+01:01:47.920 right you could always fall back to it and so that's what attackers did for a long time is they would try to just
+01:01:53.200 downgrade you to the weak encryption um but yeah anyways so that was one attack
+01:01:58.960 RSA was the one that was based on time heartbleleed even Even though it was a an attack on OpenSSL, it actually has
+01:02:06.319 nothing to do with SSL. That that could have been a protocol that uh was in any
+01:02:11.920 web service that was offered by servers. Okay. The the reason I put it in the attack tree isn't because it came out
+01:02:18.240 out of OpenSSL. The reason was because you could pull SSL keys. It was one of the things that was sitting in RAM and
+01:02:24.559 you could pull it out. Okay. If there's any other attack that would let you dump the contents of RAM of random web
+01:02:30.720 servers, then I would put that attack in as well. Okay. So, the fact that it happened to be on OpenSSL is just sort
+01:02:36.400 of incidental. Um, Beast, Lucky 13, Poodle, uh, RC4 biases,
+01:02:44.799 they all work kind of the same as Crime. It's about stealing small bites of data. It's about sort of leaking information
+01:02:50.880 slowly over time. And, uh, and then crime's the one that that we talked about.
+01:02:58.160 Okay. Any questions about about these crypto attacks? Yeah. Where is the
+01:03:05.119 uh spear? I didn't put in the tree. Uh I think I mentioned it maybe.
+01:03:17.200 I thought I had it somewhere. Oh, back with downgrades.
+01:03:22.960 Anyways, it's it's sort of a a combination. It's it's a downgrade attack. Uh
+01:03:30.720 it's only a downgrade attack. I think it's a an implementation. You could maybe put it under uh implementation and
+01:03:37.039 downgrades. I think I don't remember exactly how it works, but I don't think it exploits any crypto details. I think
+01:03:42.559 it's strictly about downgrading you uh to Yeah.
+01:03:48.000 Other questions. Okay. So these attacks if if you're really into crypto and wanted to do like
+01:03:53.440 a course project or something like that on it, that's where you would do it. Um but other than that, I'm not going to
+01:03:58.880 like we're not going to see these details. We're not going to see these attack in details.
+01:04:10.160 Okay. Uh next thing we're going to do is we're going to move from breaking the tunnel into trying to get the tunnel
+01:04:16.960 pointed at us. Um, and this is kind of the largest category of attack. It's the one that that we'll spend the most time
+01:04:23.200 on. Uh, however, the time is good for a break. So, why don't we take a 10-minute break? Uh, we'll come back at 4 and then
+01:04:30.000 we'll go into the getting the tunnel pointed at you.
+01:04:53.920 Okay, we'll get started again.
+01:05:02.960 Okay, so uh attack tree. Recall we're trying to break into the middle to see
+01:05:08.559 what just to read, uh what's going over the tunnel. We can look at the outside of the tunnel and try and infer the
+01:05:15.039 information even though we're not trying to break it. We can try and break into the tunnel itself. And the final thing
+01:05:20.799 we can do is we can try and get the tunnel pointed at us. So the adversary or sorry the user thinks that they have
+01:05:26.799 a connection to Google but what they actually have is a connection to us and
+01:05:32.480 uh we're reading everything and then we can forward it on to Google if we want and uh whatever responses come back from
+01:05:38.960 Google we can feed to the user and the user doesn't know any different.
+01:05:46.000 Okay. So from the user perspective, the client, the browser or operating system,
+01:05:51.280 all you know is all your computer knows is that you're dropping packets into a
+01:05:56.720 tunnel, right? But you have no idea where the tunnel ends. Okay? Does the tunnel end
+01:06:03.280 at the Wi-Fi router? Does the tunnel end at a completely different person? Does
+01:06:08.640 the tunnel end before it even leaves your computer? Right? These are all possibilities. And so what we'd like to
+01:06:15.359 do is we'd like to establish where the tunnel ends. We have to more or less. Okay.
+01:06:22.559 All right. So what what is where does the tunnel end? Does anyone know the answer before I show it?
+01:06:33.920 Okay. So this is the one piece we where we're going to pull crypto back into it, but then we're going to drop all crypto.
+01:06:39.359 Everything else is going to be not a crypto problem. Um the public key ends at uh what's called a public key. So a
+01:06:46.000 public key is part of cryptography. It's used to sign messages. It can be used to encrypt messages for someone. If you
+01:06:52.400 want to do encryption with other people, what you'll do is you'll create a public key and because it's public, you can
+01:06:59.200 distribute it to everyone. You can say this is my public key and you have a corresponding private key. Okay? Okay,
+01:07:05.280 so the private key corresponds to the public key and uh everyone knows your public key and you use your private key
+01:07:12.079 and then you can do communication and so when I send messages in a tunnel what I'm doing what you can think of is
+01:07:18.240 you're sending them to a public key. Okay, so and they will go to that public
+01:07:23.280 key. You do have a secure tunnel to that public key and no one else in the world that doesn't have the secret key associated with that public key is going
+01:07:29.440 to be able to read what's in the tunnel. Okay, so you have a tunnel to a public key. Okay, the problem is how do you
+01:07:37.920 know anyone's public key? Okay, so if I want to connect to Concordia, I'm I have
+01:07:43.760 to connect to Concordia's public key, right? I I make my tunnel to Concordia's public key, but how do I know that
+01:07:49.680 Concordia's public key is their public key? How do I get it in the first place?
+01:07:54.720 Okay, so that's the problem uh that we're trying to solve. And if you can solve that problem, just have a list of
+01:08:01.599 here's a bunch of people and here's all their public keys, then there's nothing to do in this attack tree at all. Okay,
+01:08:09.599 this attack tree just like collapses at that node and it's all done. But we're
+01:08:14.720 going to talk about it the rest of today's class and we're going to talk about it all of next class. Okay, so
+01:08:20.319 that should give you some indication that this isn't an easy problem even though it sounds super easy to solve.
+01:08:26.319 Okay. All right. So, tunnels go to public keys. What we want to know basically is
+01:08:33.679 for example, let's use the the idea of Concordia. What is Concordia's public key? Say this is Concordia's public key.
+01:08:39.839 How do I know whether it's it's public key or not? Okay. Does anyone have any knowledge or guesses as to how?
+01:08:49.120 Okay. So, uh what we could do is uh okay, first off, why why do we want to
+01:08:55.198 do that? What problem is that solving? That's solving this key
+01:09:02.640 because if you just ask a key, anyone can just send it send a random key and you won't have any way to check it.
+01:09:09.920 Okay. Okay. So, let's start there. So, let's say I just ask I could go to Concordia and say, "Hey, what's your public key?" Okay. So, I do that. Now,
+01:09:17.759 can I do that over a tunnel? Can I ask Concordia's public key over a tunnel?
+01:09:22.799 No. No. Why not? They don't know what where the tunnel where how to make it down.
+01:09:28.000 Okay, so the tunnel needs their public key. So if I don't know their key yet, then I can't ask for it over a tunnel.
+01:09:33.920 Okay, so I have to ask it for it over clear text. Once I have a key, then I can make a tunnel to that key and then
+01:09:40.000 we can continue that conversation. Okay, if there's an adversary in the middle and I say, "Hey, Concordia, what's your
+01:09:46.799 key?" And that packet is going, you know, from Concordia to me, the adversary can just swap it out for their
+01:09:53.439 own key. Now I get a packet back. I ask Encortio what's your key? I get a packet back,
+01:09:58.640 but it has the adversar's key in it. Okay, so we're going to solve it the way that's suggested, but uh we we let's
+01:10:05.520 just denote this attack first. Okay, so the idea is that uh there's an
+01:10:12.000 adversary, they can switch this value out. And so when I just get this piece of information back, I still have no
+01:10:18.000 idea whether it's the right key or not. Okay. If it's the wrong key, if it's the adversar's key and I create a tunnel to
+01:10:24.560 it, then I've created a tunnel to the adversary, right?
+01:10:30.719 Okay. All right. So, how do we solve this? So, the suggestion is what if we have somebody else uh vouch for the fact
+01:10:37.920 that these this is correct. Okay. So, we could go to a third party and say, "Hey,
+01:10:43.120 do you know Concordius key?" And the third party will say, "I I I know what Concordia Key is." Or one thing that
+01:10:49.920 comes with public key encrypy is you get something called a digital signature. So we could have that party basically sign
+01:10:57.040 a document that basically just says here's Concordia, here's the key. Uh
+01:11:02.239 there's a signature on this document and there's a company like Global Sign that signs this document. Okay? A test saying
+01:11:09.600 that this is Concordia's public key. All right? So we call this a certificate. You might have heard that term before,
+01:11:15.679 but a certificate is just here's an entity, here's their public key, and
+01:11:21.679 somebody signed that information uh saying that that that's true. Okay, so
+01:11:27.120 that's cert certificate. Now, there is more in a certificate than just the subject name and the public key. There's
+01:11:32.800 a lot of stuff, we'll see examples of certificates. You can look at a certificate anytime you want. Um so you
+01:11:39.679 know just go to like say we go to Moodle and then um
+01:11:47.760 not sure where they they always change this but uh it's let's see so if you go
+01:11:54.080 to connection security details says that you know you have a encrypted
+01:12:00.159 connection or tunnel to moodle.concordia.ca CA uh it tells you a little bit about what that means and
+01:12:05.600 then there's a show certificate and so you can see that um this is the thing that I was talking about it's signed by
+01:12:11.920 global sign and uh somewhere in the all the details of the certificate there
+01:12:17.679 will be the public key uh so it will be right here and that may or may not be the actual
+01:12:24.080 key I guess I when I made these slides it was actually real but but it's been changed
+01:12:33.600 Okay, so that's certificates, right? This solves the problem.
+01:12:41.679 Any problem with this?
+01:12:54.480 Okay. Okay. So, there's a there's uh that's one point. So, do I trust Global Sign? What if Global Sign is lying about
+01:13:01.440 what Concordia's public key is? Okay, so that's true. Let's say I do
+01:13:08.159 trust Global Sign. I think they're honest. They do a good job. What's another concern?
+01:13:20.880 How do I check a signature? What does that mean? Check a signature.
+01:13:27.199 So, this thing has a signature on it. What does that What does that mean? I I check the signature. What that means is
+01:13:33.040 I go get global signs public key and I feed into an algorithm. Here's Global
+01:13:38.080 Signs public key. Here's the signature and here's the thing that was signed, the plain text, the certificate, and is
+01:13:44.800 this signature valid or not? Okay, that's how digital signatures work. All right. Where do I get global signs
+01:13:51.600 public key from?
+01:13:58.320 Okay, it's kind of the same problem, right? I uh I wanted a concordious public key. I had no idea what it was.
+01:14:04.000 So now I have this certificate, but to make sure it's signed, right, I need global signs public key.
+01:14:10.080 So I'm back to square one. I there's someone out there and I don't know what their public key is. Okay. And then the
+01:14:16.159 final problem with this is how did global sign figure out that that's Concordia's public key,
+01:14:22.239 right? Like I I didn't know what Concordia's public key is. That's why I'm working with Global Sign, but how
+01:14:28.000 did Global Sign figure it out? Okay. Yeah. Maybe a verification to get the
+01:14:34.080 signature. Okay. Okay. So, we'll we'll talk about that. So, there there will be a process that they use that we'll we'll outline.
+01:14:40.159 Okay. All right. Now, the adversary here. So, the adversary here could change the
+01:14:46.480 public key to something else. here if you get a certificate the adversary could just they could say hey I'm global
+01:14:52.880 sign they could sign say they could change the key to their own key and then
+01:14:58.239 they could sign it with they could sign it saying they're global sign with their own key as well okay so I need to know
+01:15:03.760 global sign's real key to know that it's uh actually being signed by global sign and not by the adversary
+01:15:12.640 okay so the is certificates are not at all a complete answer uh to the
+01:15:18.320 So, uh, how do I get the public key of the certificate authority that signed
+01:15:23.440 the certificate? All right. And if I'm able to get their public key, like
+01:15:29.280 somehow I have method call it method X and I have method X and I can use it to figure out what global global sign's
+01:15:35.600 public key is, then why don't I use method X to figure out what Concordia's public key is,
+01:15:42.080 right? And then I don't need global sign anymore, right? I just whatever method I use to figure out this was right, I can
+01:15:48.000 figure out that this is right. Okay, so this idea of having a third party sign
+01:15:53.040 seems like it doesn't it doesn't help at all. Right? Because now it's I'm back to
+01:15:58.080 the same problem. I still don't know what their key is. And if I have a way to figure out what their key is, then I
+01:16:03.600 have a way to figure out what Concordia's key is and I don't need them. Okay, so we shouldn't even have
+01:16:08.800 certificate authorities at all, you would think. Okay, but we'll we'll talk about why why they exist.
+01:16:15.679 And then the the second issue is uh how does the certificate authority know uh
+01:16:20.800 what the key is of the website and why can't Alice use the same method uh to determine the key of the website.
+01:16:28.320 Okay. Uh so we'll do deal with these and then the third issue that's not on the slides is related to the first one which
+01:16:34.159 is how do how do I trust global sign in the first place? You know why? Who made global sign the authority of Concordia's
+01:16:41.520 uh public key? Okay. Uh I flashed the answer, but uh if
+01:16:49.920 you didn't quite have a chance to read it, does anyone know how we solve this first issue
+01:16:58.320 or want to guess?
+01:17:15.199 be stored maybe. Okay.
+01:17:21.120 So, right terminology but conceptually.
+01:17:28.800 Okay. So, the answer is I go to the Apple store. I buy a brand new computer, MacBook Air, never turned it on, never
+01:17:36.800 connected to the internet. I boot it up for the first time. Global signs key is
+01:17:42.000 on that computer already. Distributed by Windows. Okay, it's distributed by Windows. It's distributed by Apple. Sometimes when you
+01:17:48.960 download a a browser like Firefox, it will come with its own, they call it a key store. Uh, and so it's hardcoded in
+01:17:56.640 your computer or the software that you're using and that's how you get it in the first place. Okay. So I get
+01:18:02.480 global signs. I didn't learn it somehow. I didn't ask someone about it. Well, you kind of ask you're kind of asking Apple
+01:18:08.000 in an indirect way. Uh, but I get it on on my computer. Okay. So we call it a
+01:18:13.440 root certificate. Uh, because it's stored on your computer.
+01:18:22.400 All right. Now let's say I want to see global signs root certificate. Yeah.
+01:18:28.960 Root certificate where does it come from? Is there any standardization that
+01:18:36.480 okay great question. All right. So, this actually goes back to the other point which is so global sign I bought this
+01:18:42.239 new computer. Global signs key is on my computer, right? Who decided that global
+01:18:47.360 sign was trustworthy and put it on my computer? Like Apple put it on the computer, but like what was the process
+01:18:53.760 behind the scenes for saying they are trusted or they aren't trusted? So, the answer is yes. Now there is a process.
+01:19:00.800 So, there didn't used to be a process. It was just sort of like like word of mouth. you sort of went and talked to
+01:19:07.120 Apple and then they would kind of put it on your computer or Microsoft or whoever. Uh but now it's become a
+01:19:12.800 problem and so now uh browsers are very careful about who's allowed to have a
+01:19:18.239 root certificate and who's not allowed and there is a process there's a a sort of uh kind of like an industry form
+01:19:25.679 called the CAB CA browser form and the decisions and recommendations they're
+01:19:31.600 not standards because they're not law like no one is forcing you. you ultimately Apple could do what they want
+01:19:36.960 to do, but they at least they talk about it and make regulations that they
+01:19:42.000 self-regulate with. So they they wouldn't have to strictly follow it, but they more or less agree to follow it.
+01:19:47.360 Yeah. And so if you look at um like global sign, if it's on my computer as a
+01:19:52.960 Mac, it's going to be on your Windows computer, it's going to be on your Android phone, you know, more or less
+01:19:58.560 the that if it's a root certificate on one operating system, it's going to be a root certificate on all operating systems because they all kind of like
+01:20:05.280 come together and they kind of agree on the fact that global sign is trustworthy for this purpose. Does that make sense?
+01:20:12.320 Okay. Um Okay. where how let's say I want to
+01:20:17.840 see global signs certificate uh so I can see it uh so on a Mac it's called keychain
+01:20:28.080 and so uh there's uh system roots and here's the root certificates now you can
+01:20:33.760 see a piece of this list uh I said global signs on this list how many other companies do you think are on this list
+01:20:42.960 how many root certificates like is global sign the only No. Are there are there like 10 of them?
+01:20:54.400 Five or six? Okay. Good. Good answer.
+01:20:59.920 Everyone, anyone strongly disagree with that?
+01:21:04.960 Okay. So, that was certainly the vision for the web. So, the web was that we would have five, six, maybe 10
+01:21:10.560 certificate authorities. All right. Now what we ended up with is different.
+01:21:16.640 Okay. So here are the root certificates.
+01:21:22.400 So you can see uh global sign will be here somewhere. Now you can see they
+01:21:27.520 actually have a couple. They have about 10 different certificates themselves. But these are all from the same company.
+01:21:32.719 Okay. But if you go through you can see this list is pretty long. Okay. This is we're not talking five or six companies.
+01:21:39.360 We're talking like 50 companies here. All right.
+01:21:45.199 So that might surprise you. Uh why are there so many certificate authorities?
+01:21:52.159 And so the answer is sort of like it has more to do with business reasons. Uh back in the back in the earlier days of
+01:21:58.639 the web, uh browsers, you know, anyone that wanted to be a certificate authority, they would sort of go to the
+01:22:04.080 browser, they would convince them, and it was hard for the browser to say, I'm going to let you be a certificate authority, but I'm not going to let you.
+01:22:10.719 Okay? So what they ended up doing is they ended up adding a lot of people and
+01:22:15.760 when you get one of these certificates that's signed
+01:22:22.400 like Concordia goes to global sign that is not free for Concordia. Okay they're
+01:22:27.760 paying money to global sign to have this certificate. Okay. And it used to be it
+01:22:33.280 the prices have come down. Now you there are options that will give you free certificates but historically it wasn't free and
+01:22:40.000 global sign didn't actually have to do that much information. Like it was more or less a fully automated process,
+01:22:45.840 right? And so it was like costing them pennies to issue a certificate, right?
+01:22:51.679 Other than their reputation on the line, but they would charge $1,000 or $2,000. Okay? So being a certificate authority
+01:22:58.000 was lucrative and so lots of people wanted to do it and the browsers and operating systems weren't saying no or
+01:23:04.080 they had a hard time saying no, you can do it and you can't do it. Uh and so they just sort of let everyone do it and
+01:23:09.600 then all of a sudden it ballooned and we now we have 50 root certificates in our store. Now everyone's a little more
+01:23:16.400 concerned about it and so it's a lot harder uh to become a certificate authority. We got rid of a bunch. Uh but
+01:23:21.920 anyways, we're we're kind of in this situation where we have lots and lots. Okay. Now, does it matter? Who cares? If
+01:23:28.320 there's, let's say this was 500 or 2,000, what what difference does it make? Who cares how many certificate
+01:23:34.639 authorities there are? It's a problem because they could some malicious.
+01:23:41.600 Okay, so let's say that one out of the 50 is malicious. How bad is that?
+01:23:48.000 The website that they are authenticating basically could be attacked. Okay, so
+01:23:54.639 different websites like Concordia uses global sign and Google maybe is their own certificate authority and you know
+01:24:00.880 different websites have different certificate authorities. So if one of these certificate authorities goes rogue
+01:24:05.920 let's say it's global sign that's going to be a problem for Concordia because Concordia uses global sign right is it a
+01:24:12.639 problem for Google if Google uses their own certificate authority. Okay so very intuitively we would say no
+01:24:20.320 it's probably not a problem. Okay, but here's the issue. My browser, let's say
+01:24:26.000 I get a Google certificate and it's signed by global sign. Even though
+01:24:32.560 Google themselves don't use global sign, does my computer know that?
+01:24:38.719 It doesn't know that information, right? All it says is was this certificate signed by something in this store? Okay.
+01:24:45.120 So even though it's unusual that I would get a certificate for Google that was signed by global sign who's not their CA
+01:24:52.320 as far as my computer's concerned it is signed by a certificate authority. The certificate authority is in the list of
+01:24:58.560 root certificate authorities. Therefore it's valid. Okay. So the most important thing to remember is that any CA can
+01:25:07.120 sign a certificate for any website and your browser will trust it. Okay. So
+01:25:13.440 back to this question. Let's say one of this one of these 50 is malicious.
+01:25:18.800 Okay, they can impersonate any website on the internet,
+01:25:24.800 right? So if you're an adversary and you get access to one of these root certificates, you can man in the middle
+01:25:30.320 every single HTTPS connection. It doesn't matter whether that website uses that certificate authority or not. Your
+01:25:35.679 browser doesn't know it. Your browser will accept that certificate. So what I do is I just make up a certificate. I
+01:25:41.360 make up a key for Google that's my own key. I sign it with my fake CA or my
+01:25:46.560 like CA that's real CA I guess that's in the list and then I send it to your computer. Your computer will accept it.
+01:25:52.000 It won't ask any questions. Okay. It's part of the protocol. Okay. Now there is a bit of nuance there. We'll get to it
+01:25:58.000 in a couple slides. Um but that's generally true unless if you're a really big player then maybe your computer
+01:26:04.800 knows a little bit more about what CAS uh you should be using. But for like a site like Concordia, computers have no
+01:26:11.120 idea who Concordia CA should be. So they'll accept any any certificate.
+01:26:18.080 Yes. Yes. Uh so I'll uh I'll give you some examples probably in the next slide. Yeah. Okay. Uh
+01:26:28.639 okay. The the other thing too is uh if if we look through this list, it's kind of small, but let me just read out a
+01:26:34.320 couple names. Uh how many people have heard of digert? Okay. Inrust,
+01:26:42.719 uh, GeoTrust, Global Sign, we've heard of because we just saw it. GTS,
+01:26:50.080 Harata. Okay. So, anyways, the point is that a
+01:26:56.400 lot of these companies, you may have heard of a couple of them, and there are some big names, but a lot of them are like they're not companies you've ever
+01:27:03.120 heard of before, okay? They're not Amazon and Google and Apple, right? They're some weird company. And so why
+01:27:09.520 do you trust them, right? Like you you don't even know who they are and yet they can sign a certificate for for any
+01:27:15.920 website at all. Okay. Um so the fact that there's 50 of them is kind of a problem. There's 50 companies that we've
+01:27:22.239 never heard of and we're basically trusting them for like all our secure
+01:27:27.440 tunnels. We're trusting all of them for all of our secure tunnels to every website.
+01:27:34.400 Sometimes in security we call this weakest linked. So weakest link means you know you have 50 and if you can
+01:27:41.199 attack the weakest one then you get access uh to it. Okay. So some security
+01:27:46.639 isn't always that way. Say you have a door and there's 50 locks. If you can pick one of the 50 locks you still have
+01:27:52.000 49 locks. Okay. It doesn't help you. It does help you. It helps you mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar mar marginally. Okay. Weakest link is the opposite. If
+01:27:58.719 there's 50 locks and you pick one of them, then you get access uh and you can choose which fif of the 50 you want to
+01:28:05.120 you want to pick. So you can pick the weakest one. Okay. Now another thing that happens in
+01:28:11.280 certificates is uh it's usually not so simple as you know Concordia gets a
+01:28:16.400 certificate and global signs it. What usually happens is that uh Concordia
+01:28:22.080 will get a certificate that's signed by global sign. Global sign will have a certificate that's signed by someone
+01:28:28.159 else and then that someone else will be a a root certificate in your store. Okay. So we call these certificate
+01:28:34.639 chains. So you have the site certificate on the end. You have some sort of some
+01:28:40.880 number of intermediary or subsidiary certificates and then you have the root
+01:28:46.080 certificate which is in your computer. No one has to sign your root computer signature. Sorry. No one has to sign
+01:28:51.520 your root certificate because it was put there by Apple. So you just trust it by default. Usually if you looked at the
+01:28:57.600 format of the certificate, you would see that they just signed themselves. So it's called a self-signed certificate. But anyways, it's it's just put there.
+01:29:04.480 Okay. And sometimes the intermediary is the same company and sometimes it's
+01:29:10.320 different companies. Okay. So let's go through the motivation. Why would uh a
+01:29:16.560 company let's say global sign owns both the intermediary and the root.
+01:29:22.800 So again uh this is exactly the example that we see here.
+01:29:29.199 So global sign this RSA SSLCA 2018 signed Moodle's certificate and then
+01:29:36.719 this was signed by another certificate which is global. So we have this chain of certificates. Now if global sign is
+01:29:42.639 is signing this certificate anyways in the end why don't they just sign it with their root certificate? Any ideas as to
+01:29:50.080 why?
+01:29:56.719 Okay, so this has to do with operational security. So in order to sign a
+01:30:02.159 certificate, you need to get that private key. So let's say you're doing the signature on a computer or maybe an
+01:30:08.880 HSM, some sort of device, the private key is sitting in that device. Okay, it's vulnerable. If if the device is
+01:30:15.120 compromised or it gets compromised, then that key is gone. If you lose a root
+01:30:20.320 key, okay, then anyone can impersonate any website with your root key and
+01:30:25.920 there's no easy way to change it either other than a software update and everyone have to install the software
+01:30:31.280 update. Okay, so you don't want to lose access to your root uh your root key. All right. So, what CAS will do is
+01:30:38.320 they'll literally keep their root keys like locked in a safe in maybe like
+01:30:45.040 split up among multiple safes around the world on like different devices. And what they'll do is like maybe every two
+01:30:51.679 years they'll come together, they'll do a big ceremony and there'll be different people in the company that have access
+01:30:57.679 and three of them have to put their fingerprints into like to get access to the room and then they get it out. And
+01:31:03.600 what they do is in that like that ceremony is they sign one of these intermediate certificates
+01:31:10.239 and then they take that intermediate certificate and its private key out of that room. The root key goes back into
+01:31:16.560 storage and then for the next few years they'll use that key to sign everything else. If it gets lost it it at least,
+01:31:23.920 you know, it has a two-year kind of time window on it. And because it's a middle certificate, there is an option to
+01:31:30.000 revoke that certificate that we'll talk about like next class. But anyways, um root certificates by contrast there if
+01:31:36.800 you go into the root store, their expirations are usually 40 years away. So root certificates are meant to be uh
+01:31:43.760 secure for for 40 years kind of thing. So the reason that they use a middle certificate is just because this is a
+01:31:50.400 40-year certificate and this is like a two-year certificate and so they don't want to keep this. And every time like
+01:31:55.840 Concordia goes and says I need a new certificate, they have to get the private key out in order to sign it. And
+01:32:02.159 if that's an online process, that means that private key sitting on a server. So the the key here is like a lot more
+01:32:08.400 vulnerable uh than the key here. Here there's a lot of operational security around the key itself. Okay. Now
+01:32:14.000 sometimes the intermediates are actually different companies too. So global sign you might go to instead you might go to
+01:32:19.199 Apple and say I want to be a CA and Apple says no we don't we don't want you to be a CA. What you could do instead is
+01:32:24.719 you could go to global sign and say, "Hey, you're a CA. Sign my certificate and make me a CA and then now I can be a
+01:32:32.159 CA." Okay? So, that's another option to become a CA. So, you don't have to necessarily convince Microsoft or Apple.
+01:32:40.000 You could also convince someone that's already a root certificate to give you a CA certificate and then you could issue
+01:32:46.960 uh certificates yourself. Okay. Yeah.
+01:32:55.440 So, usually they would get paid to do it. So, I would go to them and say, "I'm going to pay you." And then they'll be
+01:33:00.480 like, "I'll make more money on that deal than I'll lose in business." So, that's fine. Yeah. Or it could be more like
+01:33:07.679 political, too. So, like a government or something goes to them and says, "Make me a CA." Yeah.
+01:33:13.440 Okay. Uh, so we said there's about 50 companies that have root certificates. You can see them. They're on a list on
+01:33:19.360 my computer. Uh, how do I figure out how many intermediate certificates there are?
+01:33:30.960 So, the problem with intermediate certificates is they're not on my computer. The root certificates are on
+01:33:37.040 my computer. They're in a file. The intermediate certificate I literally I never see it until I go to a website
+01:33:43.679 that uses it. So, because I went to moodle.conordia.ca, A I saw that this was the intermediate
+01:33:50.239 certificate and that might be the first time I ever have seen that certificate in my life. Okay. So I don't see it
+01:33:56.400 until someone uses it. They they cough up a chain that has it. Okay. So can I
+01:34:02.800 go and figure out how many intermediate certificates there are? The answer is kind of yes and no. So no, I strictly
+01:34:10.080 can't. No. If there's an intermediate certificate out there, it's signed something and I've never seen it, then I
+01:34:15.600 don't know whether it exists or not. Okay. The best thing I could do to try and figure out how many there are is go
+01:34:22.880 to every single website on the internet and write down the intermediate certificate that I see. Okay? Or I could
+01:34:29.840 require that intermediates are logged somewhere else and I won't trust it unless if I see it in a log. Um so those
+01:34:37.280 approaches um have been used to try and measure the number of intermediary certificates. Um so what you can do is
+01:34:45.840 you can uh you can't scan IPv6 it's too big but you can scan IPv4. So the
+01:34:52.480 traditional IP addresses that's like you know 256 some 256.256.256
+01:34:58.000 256 those numbers you can try every single IP address you can see what you can ask for HTTPS uh over it and then if
+01:35:06.719 they respond you write down their certificate authority uh that that you see so people did those measurement
+01:35:12.880 studies they found that uh in addition to the 50 companies there's about 200 companies uh that just have
+01:35:18.000 intermediaries that aren't in the root things themselves and at the time there were about 2 million websites that
+01:35:24.560 supported HTTPS this number now is going to be huge these numbers is a little out of date, but um now almost every website
+01:35:32.480 supports HTTPS. Okay. Uh there's also a log called certificate transparency. Uh
+01:35:38.239 and so some browsers will only accept certificates if it's logged. And so in that case, you do have a list. Uh you
+01:35:44.880 can see the list. Uh the problem is that CT logging in CT is not turned on for
+01:35:49.920 every kind of certificate by every browser. So it's sort of it's not yet at the stage where 100% of certificates
+01:35:56.719 need to be in CT. There's some rules about which ones have to be and which ones don't. Um so in a while another
+01:36:02.960 couple years we'll we'll actually have a list. Uh but for now we have an incomplete list.
+01:36:11.920 Okay. So uh CA system uh we also call it public key infrastructure PKI. So PKI is
+01:36:18.560 just like Concordius. you have Concordian, you have their public key, you bind that information together. It's
+01:36:23.840 called PKI. Um, it's weakest linked. Uh, if you can breach one CA, you can issue
+01:36:30.000 a certificate for any site. Um, and so, uh, someone asked has this happened in
+01:36:35.920 real life and so the first thing is would you know that it happened?
+01:36:41.199 Let's say a CA was breached. It started issuing certificates say for Google,
+01:36:47.360 right? people but but it is a CA that's in people's trust store. So they would
+01:36:52.719 go to Google what they thought was Google. They would establish a tunnel that they thought was ending at Google.
+01:36:58.800 Their browser was telling them it ended at Google. Their browser was showing them the lock or it was not saying it
+01:37:04.159 wasn't secure. Okay. And so but it's actually an attack. How would you even
+01:37:09.679 figure out that that's an attack? Right? So it doesn't leave a fingerprint of an attack. Okay. So the problem is
+01:37:16.560 for the longest time we didn't know whether this attack occurred. We knew that in theory it could could happen but we had no way of knowing it. Um then
+01:37:24.080 what Google said is hey we're we're sort of in in a unique position. Um, we now
+01:37:30.800 have a browser Chrome and it's very very popular and we also have a website Google and it's also very very popular
+01:37:38.400 and we have some like private stuff like Gmail and things like that that people want private that people like attackers
+01:37:44.239 would be interested in impersonating. Okay, so like targeting someone's Gmail might be like a standard thing that you
+01:37:50.320 might want to do. Okay. So, what Google did very quietly, they didn't really say that they were doing it, is they figured
+01:37:56.800 out what keys they were using or at least the certificate authorities that they were using, they hardcoded it into
+01:38:03.199 Chrome. So, Chrome knew that if it ever went to a Google website, it knew what certificate to expect or at least what
+01:38:09.679 certificate authority to expect. And if it ever saw something different, it would it wouldn't say anything to the
+01:38:16.159 user, but it would collect that information and it would phone home to Google with it. Okay, so they turned
+01:38:22.080 this feature on and then I think it was like within a week they noticed that there were CAS out there. Uh, one of
+01:38:28.719 them was Digenotar and then a little while later there's one called Komodo and they were issuing Google
+01:38:34.880 certificates even though Google didn't use them as their CA. So Google
+01:38:40.400 basically caught them uh impersonating them. Then they uh then they started
+01:38:45.840 studying it more and they you know they grabbed users browser data and stuff at least people who checked the box that said allow you know allow you to send
+01:38:53.280 your data back uh to Google and they figured out that oh they weren't just impersoning Google they had Facebook
+01:38:58.719 certificates and other popular things at that time uh different websites that were popular at that time. Then they
+01:39:05.440 went to Komodo and Digotar and then Digotar did an investigation and they
+01:39:10.560 realized that they were breached and then um in Digotar's case they were
+01:39:16.159 actually kicked out then of the CA store. So then everyone removed uh their certificates company went bankrupt and
+01:39:22.400 they folded Komodo basically same vulnerability same problem. The problem with Komodo is they were big. Diginoar
+01:39:28.960 was like this little Dutch CA. They didn't have a lot of like websites, but Komodo was everywhere. And so they said,
+01:39:34.560 "Ah, Komodo's too big to fail. If we revoke it, it's going to, you know, there's going to be so many certificates
+01:39:40.560 that have to get revoked. It's going to be a mess." And so they sort of, you know, scolded them, but then we're
+01:39:46.080 allowed they were allowed to stay. And so to this day, if if you look at this list, you'll see Komodo in the list. So
+01:39:51.840 it's kind of a double standard. Some people thought it was hypocritical to penalize one instead of the other. But
+01:39:57.520 anyways, that's more or less what happened. And so now you can expect that uh it's not just Google. So Chrome then
+01:40:04.719 people said, "Oh, that's awesome if you're Google, right? But like what about me? I'm not Google. I don't have a
+01:40:10.480 browser. Like it's not really fair that Google's able to protect themselves, but I'm not allowed to." So then Google
+01:40:15.600 said, "You know what? We'll we'll give this feature to anyone. So, if you write to us and go through this little
+01:40:20.960 procedure, you can uh give us what's called a preload and we'll put it in Chrome alongside our preloads and then
+01:40:27.280 uh people that visit your website, they'll they'll check out your certificate authorities. Yeah.
+01:40:34.560 Okay. Um Okay. Another point is that uh CAS
+01:40:39.679 are not necessarily politically neutral. Um so, CAS are in different parts of the
+01:40:45.280 world. uh they're in different c countries and different countries have different laws and the governments of
+01:40:51.920 different countries have the ability to interfere with companies to varying degrees depending on what country it's in. Um, so some companies, uh, okay, so
+01:41:01.199 some CAS are actually government. So for example, in the US, the Department of Homeland Security, it had an
+01:41:07.280 intermediate certificate. No one really knew about it until they went through the whole web and then they noticed
+01:41:12.560 that, oh, like some CA that's in the root store gave the government uh, the US government a certificate authority.
+01:41:19.440 Uh, and by the way, if you if you want to be, let's say you're an adversary and
+01:41:26.000 you're able to get an intermediate certificate or a root certificate, it more or less gives you the same power.
+01:41:32.159 You can still sign any website. Uh, there's no real reason why you have to like be a root certificate to attack the
+01:41:38.880 system. Uh, you can also be an intermediate certificate.
+01:41:44.480 Um, okay. So some are government strict government some seem aligned with
+01:41:50.480 government and then there's some that are like companies that are independent of the government but they have collaborated with the government in in
+01:41:56.400 the past. Uh so for example there was a a telecom company in Saudi Arabia. They
+01:42:02.400 had got caught installing malware on phones uh in the firmware of the phone.
+01:42:07.679 And so that happened like a couple years before and then people were going through all these CAS and they noticed
+01:42:12.880 oh that same company has a root certificate. So then there was a big push to try and get them kicked out. Uh
+01:42:18.239 but then I think ultimately they didn't they didn't get kicked out anyways, but there were people that were trying to to
+01:42:24.000 to have that happen. Okay. Uh there's some news articles
+01:42:30.080 about that stuff.
+01:42:35.840 Okay. So let's go back to the two issues that we had with CA. So the first issue is how does Alice know that the public
+01:42:41.920 how does how do they know the public key of the certificate authority. Uh so the answer is it's hardcoded in their
+01:42:47.119 computer. And then the other one we didn't really answer but I'll answer it now which is why can't I use the same
+01:42:52.320 method? So uh I want to know Concordia's public key and so I'm learning what
+01:42:57.840 Concordia's public key is because global signed it and I know what global signs public key is because it's in my
+01:43:04.000 computer. Why don't you just put Concordia's key in my computer? Right. Then I don't have to use global sign at
+01:43:10.000 all. Right. Okay.
+01:43:16.000 Yeah. Exactly. Okay. So websites are changing all the time. So they Concordia may not have existed when I bought my
+01:43:21.920 computer, right? They might be a new university and they just put their website up yesterday. Even if they've
+01:43:27.440 been around for 30 years or 50 years, their certificate maybe changed over time. Maybe they just turned on HTTPS
+01:43:34.480 for the first time, so it's a new certificate. So the site certificates are changing all the time. Um and so
+01:43:42.239 they're dynamic so we can't hardcode them. Sorry. Uh but the root certificates are meant to be stable over
+01:43:47.840 time. Okay. So maybe there's there's a new root CA that gets added every couple years or something like that. And
+01:43:54.080 usually when they're added they also get another existing root certificate to sign them an intermediate certificate so
+01:44:00.800 that people who don't update their computer uh have access to the certificate both ways. uh but then they
+01:44:07.040 eventually get a root certificate as well. So um one example of a project that's a relatively new CA is called
+01:44:13.360 Let's Encrypt. And so Let's Encrypt started as an academic project and their goal was to give certificates for free.
+01:44:19.840 So instead of charging thousands of dollars for a certificate, they would give you a certificate for free. And uh
+01:44:25.040 and so they uh eventually were given an intermediate certificate and now I think
+01:44:30.480 I could check it I guess but I think they have a root certificate as well. Um, so like for example, if you right
+01:44:36.800 now like a a pretty popular way to host websites, if you don't want dynamic
+01:44:41.920 content on your website is to use GitHub pages. Uh, so if you have a static website, you just put it on GitHub and
+01:44:48.639 then you can press a couple buttons and GitHub will give you uh uh a website and
+01:44:54.159 then you can have a custom domain or it can be like your thing.getpages.com getpages.com and then uh if you want to turn on SSL,
+01:45:01.280 you just push a button again and then uh GitHub will go and they'll go to uh let's encrypt, they'll get a free
+01:45:07.119 certificate, they'll configure it all and then the whole thing just works out of the box. Um so it's very easy to turn
+01:45:12.960 on HTTPS.
+01:45:21.360 Okay, so let's move on to the second question. Um, Global Sign somehow figured out what
+01:45:28.000 Concordia's public key was, right? So, how did that happen? How were they able to figure it out? I couldn't figure it
+01:45:34.480 out. That's why I had to use global sign. So, how did they figure it out? And if they have a method for figuring
+01:45:40.320 it out, why don't I just use that method? Again, I don't use need to use global sign anymore. Yeah,
+01:45:46.159 they ask to make verification process to for them to get the signature.
+01:45:51.840 Okay. So, let's let's try and think that through a bit. So, Concordia goes to Global Sign and says, "Hey, I'm
+01:45:57.280 Concordia. Uh, this is my public key. I want you to sign my certificate." The CA
+01:46:02.560 says, "Okay, we're going to do a verification process." What would that look like?
+01:46:07.600 Using maybe like since it's related to the host using
+01:46:13.280 DNS report. Okay. Okay. So, one thing that's a great idea. So one thing we could do is we
+01:46:19.360 could try to like say okay if you're Concordia then you control Concordia.ca.
+01:46:25.280 So why don't you modify your DNS record and say put your public key in your DNS record and then we'll know it's you.
+01:46:32.080 Okay. So that is more or less one method that could be used. Anyone have any ideas about any other methods?
+01:46:43.920 Okay. While we're on that point, let's say that that was the process. So, Concordia puts their public key in their
+01:46:49.440 DNS record. The CA pulls the uh public key out of the DNS record and then they
+01:46:55.440 sign the certificate. Okay. Now, let's think about the second thing. Why can't
+01:47:00.719 I I'm getting Concordia's DNS anyways, right? I need their IP address because I
+01:47:06.880 want to go to there. So, if their key is just sitting in their DNS, why do I need global sign or certificate? Why do I
+01:47:12.480 just pull their key out of DNS and then use it?
+01:47:21.040 Okay, that is a very important question. Okay, that's a question that we'll circle back to. And the answer is is
+01:47:26.639 sort of like you could do that. Okay, and there are people that in the future in 5 years down the line, they want that
+01:47:33.440 to be the process. They want to completely get rid of global sign and just have everyone's key sitting in DNS
+01:47:38.880 and that's how you figure out what people's keys are. Okay, so keep that in mind. We'll it's one of the last things we'll we'll talk about in this little
+01:47:44.719 segment. But okay, now there's two kinds of certificates. Um at a high level, you
+01:47:52.480 can think of a certificate going to bind a public key to say Concordia University. But what is what does it
+01:47:58.400 mean to be Concordia University? Does it mean that you're, you know, the university that's in Montreal as opposed
+01:48:04.560 to the other Concordia that's in Edmonton and the other Concordia that's in the US? Okay. Is that what it means
+01:48:10.400 to be Concordia? Uh, another thing about Concordia, the thing that that the reason why
+01:48:16.080 certificates come up is because you're going to Concordia's website. Okay, so you're going to Concordia.ca.
+01:48:22.239 Okay, so that's another kind of part of like I want a tunnel to Concordia.ca,
+01:48:27.679 right? And then I want Concordia.ca to be the website of Concordia, the
+01:48:32.800 University of Montreal. So those are almost like two separate pieces of information. Okay? And so in a
+01:48:39.040 certificate, do we try to figure out that uh this key belongs to Concordia.ca
+01:48:45.199 or do we try and figure out that this key belongs to Concordia, the University of Montreal or both? All right. And so
+01:48:51.760 the original vision for the internet was that you would try to figure out it belongs to Concordia, the University of
+01:48:58.000 Montreal. Okay. The problem with this is you have to Well, we'll talk about the
+01:49:04.239 process in a second. So that's a a a a traditional style of certificate. Then
+01:49:09.600 there was a switch and we started issuing certificates that would only bind a key to a domain name. It wouldn't
+01:49:17.440 bind it to actually the identity itself. And we'll talk in a second about why that switch happened. And then the idea
+01:49:24.639 of a traditional certificate kind of came back and they called it an extended validation certificate or an EV
+01:49:30.960 certificate. Okay. And so today there are these two kinds of certificates. There's also something that's kind of in
+01:49:37.040 between called an OV certificate which is for our purposes we'll just lump it in with an EV certificate. And uh if you
+01:49:44.480 were really paying close attention you will see that global sign RSA OV there's
+01:49:49.760 that term OV in this uh here that's a reference to the type of certificate it is but
+01:49:56.480 okay. So let's start with the EV certificates or the certificates where we try and
+01:50:02.080 figure out that it is Concordia the university. This is like an in-person process. Okay. So it would be a phone
+01:50:10.080 call between the CA and Concordia. You know they might want to see documents. Maybe it's a like in-person visit where
+01:50:16.400 someone shows up. They show an identity card or something like that that proves that they are it at Concordia or
+01:50:22.080 something like that. This not like an automated it's not machines talking to machines. It's a in-person process.
+01:50:28.080 Okay, there's business documents. Uh, the business has to be government registered. Uh, the certificate will
+01:50:34.159 pull the details like the address of Concordia out of the government records and all that kind of thing. Okay, these
+01:50:41.040 certificates, as you can imagine, they're kind of slow. So, it might take you two, three days, it might take you
+01:50:46.639 two weeks uh in order to get one of these certificates because it has to be validated. uh it's expensive because
+01:50:52.960 you're paying for humans on both sides, you know, to supply the information, someone else to validate uh the
+01:50:58.960 information, but it's pretty secure because they're going through, they're checking everything. It's good. The one
+01:51:05.520 attack that's still possible is social engineering. So there is an example of someone that uh worked at Microsoft and
+01:51:11.760 got fired but then he was mad. So he went and got a certificate for Microsoft
+01:51:18.320 uh because he still had his employee card and the CA was like okay it still looks like you work at Microsoft and so
+01:51:24.480 they were able or they decided to give it to him. Anyways in that case it wasn't actually for HTTPS. It was for
+01:51:30.159 signing code like for if you write an application and then you want to have it signed uh by Microsoft. Uh so it was for
+01:51:37.199 a slightly different purpose but the PKI side of it was the same. So there is social engineering where you could try
+01:51:42.639 and pretend to be uh someone that you're not but other than that it's going to be a pretty secure process. Okay. Now
+01:51:49.119 there's one big problem with this. The big problem is besides the the the
+01:51:54.880 expense is uh certificates only last a certain amount of time. Okay. So usually
+01:52:00.480 you get a certificate now it's standard that they might be a year or two years at most. Okay. So, I'll get a
+01:52:06.560 certificate. It lasts a year. That's great. I'm I start my e-commerce
+01:52:12.560 business. I'm making a million dollars every day. People are buying stuff on my website. Everything's good. All right.
+01:52:18.320 And then one day, I wake up and I have a ton of emails from support saying, "When
+01:52:23.360 we go to your website, it doesn't work. Our browser is giving us an error." And then some people like send a screenshot
+01:52:29.599 and the error says certificate expired. And I'm like, "Oh, no. I forgot to renew my certificate." Okay, I, you know, I
+01:52:36.719 had um, you know, it had an expiration date and before the expiration date, I should have got a new certificate. I
+01:52:42.239 just totally forgot about it. Okay, now I have to go through this process again and it's going to take three days and
+01:52:49.199 I'm losing a million dollars every day. All right, so people said, "That's crazy. You can't do that." People forget
+01:52:55.199 all the time. Uh, and so we need something that's faster. Ideally, I'd like it to be automatic, like just my
+01:53:02.400 computer talks to your computer and then it's done. So, that's how Let's Encrypt works. It's just ping ping ping done.
+01:53:08.400 Okay. So, that's what I want is some sort of fully automated process. Uh this is just about the Verasign
+01:53:15.760 certificate. Uh the Microsoft person who was able to steal it.
+01:53:22.239 Oh, uh, another thing to, uh, before I turn to the fully automated one, if you want to tell the difference between an
+01:53:28.080 EV certificate and not, uh, there was a time period where they would try and show you the difference, but nobody
+01:53:33.440 understood what it meant and so all browsers got rid of it. But just for your interest, what they would do is
+01:53:38.480 they used to have like green as an indication. So, for example, this is Safari, which I use the most. So, you
+01:53:45.199 would have a lock and it would be green as opposed to gray. So if it was gray, it was just a domain validated and if it
+01:53:51.920 was green, it was Eevee or OV. Um, and then what they would do is they'd also write the name of the company, the
+01:53:57.679 business name. So it would say like Concordia University or Twitter Inc. or something like that here, as well as
+01:54:03.599 having the URL itself. So that's for a while they decided that it was important for users to they they wanted to create
+01:54:10.639 a ecosystem where users liked EV certificates better and then it would force everyone to use EV certificates
+01:54:17.199 and then the web would be more secure. But instead people had no idea whether it was green or gray. They didn't care.
+01:54:22.560 They didn't know what it meant and so everyone just used gray anyways because it was cheaper and then eventually they
+01:54:28.639 got rid of it. Yeah. So they're still used, they're just not
+01:54:33.920 distinguished. Yeah.
+01:54:40.480 Okay. So then we said, okay, can we do this in a fully automated way uh machine
+01:54:46.159 to machine? And so the thinking was if it's machine to machine, my machine as a
+01:54:52.000 CA has no idea what Concordia University is. It doesn't know about Montreal. All it knows is about is like internet
+01:54:57.599 stuff. It knows about IP addresses and HTTP and it can go get websites and things like that. It can go to DNS and
+01:55:04.080 get stuff, but it doesn't know anything about like Concordia or Montreal or addresses or things like that. Okay, so
+01:55:10.320 let's just completely forget about even trying to put that those details into a
+01:55:15.520 certificate and have it like authenticated. What we're going to do is we're going to try and make a lighterweight certificate that just says
+01:55:22.080 this public key belongs to whoever is running Concordia.ca. I don't know if that's Concordia
+01:55:27.360 University in Montreal. I don't know if it's in Edmonton. I don't know if it's an adversary that says that they went and registered Concordia.ca,
+01:55:34.000 but whoever is running that web server, this is actually their key. Okay, so that's all these certificates try to
+01:55:40.560 establish. And then CA said that we can probably figure out in an automated way.
+01:55:45.599 So they had different ideas of how to do it. Um,
+01:55:51.520 oh yeah. So, one problem with this though is that uh if you go to the URL and it's not who you think it is, like
+01:55:57.679 you go to Google with three O's and you think that's Google the company in Mountain View, you might still see a
+01:56:03.199 certificate. There might still be a lock, right? But it doesn't mean anything about it being Google, the
+01:56:08.480 company you think it is. Okay? So, the lock kind of has a different meaning. Now what the lock just means is you have
+01:56:14.800 a secure tunnel and it's ending at the person who controls the URL uh that
+01:56:20.159 you're visiting and that's all it means. Okay? It doesn't mean they are trustworthy. It doesn't mean that they
+01:56:25.520 are the company that you think they are. It doesn't mean anything. It just means that your tunnel is ending at the same person that controls this domain.
+01:56:34.880 Okay. So there's three ways to do this. Uh there's the email way. I'll explain
+01:56:39.920 first. uh there's a way that you can use APIs or HTTP. Let's encrypt uses this.
+01:56:45.360 And then there was the DNS suggestion uh that was mentioned already. All three of them are very very similar. So I'll I'll
+01:56:51.280 just explain the email one and then the other two are are more or less the same same thing.
+01:56:57.599 Okay. So this is how email works. Um, I go to a CA like uh um
+01:57:06.000 uh Global Sign and I say, "I'm Concordia." And Global Sign says, "Okay, I have no
+01:57:12.080 idea whether you're Concordia or you're Jeremy Clark pretending to be Concordia." Okay. So, I'm going to try
+01:57:17.119 and figure out whether you're Concordia or not. So, here's what I'm going to do. I'm going to make up a secret password
+01:57:22.880 or like a like a number, a random number challenge value. I'm going to email it
+01:57:28.080 to admin@concordia.ca. Okay. If you're really Concordia, you're
+01:57:34.320 going to go into that email address. You're going to copy and paste that value and you're going to put it in the web form and send it back to me. And if
+01:57:40.960 you can echo that value back to me in the web form, then I'm going to believe that you're Concordia and I will sign
+01:57:47.760 your certificate and then we're done. Okay? If you're not able to do that, then that's fine. then I I just won't
+01:57:53.280 sign it and I'll just ignore you until until you can do it. Okay, so that's the
+01:57:58.480 process of it. Uh looking at this process, uh thinking like a security
+01:58:04.880 person and you want to attack this somehow, you want to get a certificate even though you're not Concordia.ca,
+01:58:11.280 where do you think you might try to attack this protocol?
+01:58:17.760 Yeah. Okay. So whose mail server
+01:58:23.920 the domain? Okay. So the domain or Concordia in this case. Yeah. So that email is sitting on
+01:58:30.560 the mail server, right? And the password sitting in that email. If someone has physical access to that server, then
+01:58:37.679 they can get that email. Okay? So it could be an IT person. It could be someone impersonating an IT person. It
+01:58:44.080 could be someone that just walked by and the server room was not locked or they picked the lock. I don't know, somehow
+01:58:50.639 they get access to it. They're able to get that and now they have a certificate and they can sign for Concordia. Okay,
+01:58:56.560 so that's one way. Uh, do you need physical access to get that email off the server?
+01:59:02.960 Can you get Okay, so normally like emails you can
+01:59:08.639 download through some protocol. Uh, so like IMAP or POP would be the two
+01:59:14.239 protocols. Uh, if you download you all have Concordia email addresses. What does Concordia need from you in order
+01:59:21.440 for you to log into your email? Username, password,
+01:59:27.360 credential. Yeah. So, username, password, that's it. Maybe two factor, but I don't know if that's even turned
+01:59:32.560 on. I guess it is for uh Outlook, but um not for our engineering specific one,
+01:59:38.800 but you need a VPN to get the engineering one. Anyways, uh okay. So, let's say I get access to it. I guess
+01:59:44.480 your password. I install a keystroke logger, something like that. If I get that for the admin account, right, then
+01:59:51.920 I can log in and just download that email. Okay, so even though we're using HTTPS is about encrypted tunnels, we're
+01:59:58.719 using keys, really strong encryption, if I can just get the email the sorry the
+02:00:03.920 password for one email account, I can defeat all of it. So even though we're trying to use strong encryption, it
+02:00:09.920 actually like the security is kind of falling back on things like username and passwords. Any other ideas?
+02:00:21.280 Okay, let's say I'm in the middle. So, I'm not I don't have access to the mail server, but I'm in the middle and that email message goes by. Is email
+02:00:27.599 encrypted? Okay. Yes. Who thinks yes? Who thinks
+02:00:33.679 no? Okay. If you think yes, put your head hand up. Email. You send an email.
+02:00:40.239 Someone's on the wire. Is it encrypted? Okay. So, yes, maybe three yeses. How
+02:00:46.159 many people think no? Okay. Well, I'll answer the question, but who thinks no besides
+02:00:53.199 you? Okay. And so, three yeses, two nos, and lots of don't knows. Okay. The
+02:00:59.360 answer, it's actually sort of in the middle, but it might as well not be encrypted is the end story. So, email is
+02:01:07.040 not what we would call end to end encrypted. So, what we would like is I encrypt it as a sender. you get the
+02:01:13.760 email and it's now on your device and you decrypt it and anyone in the middle can't read it. Okay, we don't have a
+02:01:19.520 secure tunnel for email. We actually sorry we do have it the protocols exist but just nobody uses them. So the two
+02:01:26.719 that exist are PGP. Uh so that's something that's open source that you could use if you wanted that would give
+02:01:32.159 you encrypted email or there's a sort of corporate version called Esime. And then there's some other stuff too like Proton
+02:01:38.080 Mail and uh there's a few things that have like if you're internally emailing
+02:01:43.520 like I'm at Proton Mail and I'm emailing someone else at Proton Mail then it will be encrypted. But if I email Gmail from
+02:01:49.599 Proton Mail then there's there isn't encryption. Uh mail servers will do what's called link-to-link encryption.
+02:01:55.760 So they'll they'll just they'll they'll uh encrypt it for the next hop and then
+02:02:01.199 that hop will encrypt it for the next hop. The problem is how do they figure out the key of the next hop? There is no
+02:02:07.520 PKI for email. So there's no certificates and certificate authorities and stuff like that. Uh and so the way
+02:02:14.159 email works is that you just ask the server what's your key? The server tells
+02:02:19.520 you their key and you believe it. If there's an adversary on the wire then you believe the wrong key. you get the adversar's key. If the adversary is not
+02:02:26.480 on the wire the first time, then you get their right key and because you have the right key then then all subsequent
+02:02:33.280 encryption will be fine uh until it expires. Okay. So we call that again
+02:02:38.800 that's called trust on first use or we call it optimistic encryption where you
+02:02:43.920 just you ask for a key and you hope that it's the right one and if you get the right one then everything's good but if
+02:02:49.920 you get the wrong one then everything's bad. Okay. So if there's an adversary in the middle uh and they're able to break the
+02:02:56.800 opportunistic encryption uh then then they're able to read that email. There's no encryption on it or there's not
+02:03:02.800 encryption that that locks the adversary out of it. Then they just read the code out and then they can get the
+02:03:08.639 certificate itself. Okay. We could attack the client. Same thing. Uh we
+02:03:13.679 could try and get the key out of conc uh or sorry. Okay. We that's sort of covered already. Um any other ideas?
+02:03:22.480 we could try and guess the code. Okay, so the web form we could just submit a bunch of random codes. That may or may
+02:03:29.520 not work. Uh it depends on whether the code is long and random. And so the suggestion would be that it's it's a
+02:03:35.360 long and and random code. Okay, I have one other idea. Um how many people use
+02:03:41.199 Gmail? Okay, a bunch of people. What's your Gmail address? I you don't have to say
+02:03:47.920 exactly what it is, but is that something that Gmail gave to you or is it something you chose?
+02:03:53.599 You chose it. Okay. So, what if I am what if I go register a min.google.com and nobody's or sorry, admin@gmail.com
+02:04:00.639 and no one happens to have registered that already. Then I get that email address. Now, CAS
+02:04:08.560 are sending certificate information to those to that email address. Okay. So
+02:04:14.880 another thing a sort of hidden assumption here is that uh Concordia has to know enough to know that they don't
+02:04:21.199 give a min at Concordia out to anyone. Okay, that's their certificate itself.
+02:04:26.800 Okay, or sorry that's their email. It's private use only its can use it as well.
+02:04:31.920 Okay, now is that common knowledge? Does everybody know that you shouldn't hand out the special email admin?
+02:04:39.520 Okay, so no, maybe yes, maybe no. probably for admin it is. Are there CAS
+02:04:45.119 that would send it to any other email address?
+02:04:51.199 Okay. Why why admin? Like I I chose that specifically. So that is the specific email that's used.
+02:04:58.080 But like why why is that like what is admin mean? Administrator. Okay. A min is short for administrator.
+02:05:04.560 Okay. So people are supposed to realize that that uh uh is meant to be only for
+02:05:10.480 administrators which are are IT experts. I'll ask a really stupid question. The
+02:05:15.679 word administrator, what language is that in? English. English. Does uh does every country
+02:05:23.199 speak English? Okay. Uh do CAS exist in non-English-speaking countries?
+02:05:30.400 Yeah. Are there CAS outside of Canada and the US? Yeah, absolutely. Okay. Do you think
+02:05:35.599 that maybe in those countries those CAS might not use the word administrator? They might use whatever administrator
+02:05:42.480 the equivalent would be in their language. Okay. Now, if I'm in the US like Concordia, can I go to a CA in
+02:05:50.159 somewhere else in the world that speaks a different language and get a certificate from them? I still can try,
+02:05:55.679 right? And so not only does Concordia have to keep a min at domain, they have
+02:06:01.679 to keep every like language version of a min, every translation of a min in every
+02:06:06.880 language. And then it's not even just the word a min. So there's other like terms like hostmaster. That's another
+02:06:13.599 like sort of reserve term. And so you have to know like what are all these reserve terms itself. Okay. And then it
+02:06:20.159 just takes one CA to do something weird. So, for example, there were a CA that would send it to SSL certificates at
+02:06:26.960 domain whatever. All right? And it was the only CA in the world. It was one of the 2,00 CAS. It happened to use SSL
+02:06:34.800 certificates. It wasn't well known that the CA was doing it. Somebody noticed it
+02:06:40.000 and they said, "Oh, that's weird. This CA is willing to do verification with this address." They went over to uh
+02:06:45.840 Hotmail, Microsoft's version of Gmail, uh now called live mail, I guess, uh and
+02:06:51.520 they said, "I wonder if anyone's registered SSL certificates and no one had." So, they registered it. They asked
+02:06:59.280 for a certificate. They sent the certificate because the domain they were asking for was atlive.com. SSL
+02:07:06.239 certificates atlive.com. They got a certificate for all of live.com. Okay, live.com is Microsoft's like whole
+02:07:14.079 thing, right? Like not only just their email, they have like tons and tons of services. Okay, so they could
+02:07:19.360 impersonate live.com uh, you know, as a man in the middle for
+02:07:24.400 anyone that wanted to connect to any resource at live.com, they could they could impersonate. Now, the person was a
+02:07:29.840 security researcher, so they did it as a proof of concept and then they disclosed it. Uh, and they even set the
+02:07:35.760 certificate up so that it wouldn't be valid. I forget why they they put something in it that would make it invalid. Anyways, but they just proved
+02:07:41.679 that it could be done. Then people got mad at the CA and said you shouldn't use SSL certificates as a domain name. No
+02:07:48.000 one knew that like we were supposed to save that domain name. Uh but still there isn't like a standard list of
+02:07:54.000 names, but people have assembled them. I have that in a slide. Um okay, so let's go through these sort of one by one.
+02:08:01.280 So I could try and get remote or physical access to the mail server. Then I get a copy of the email and then I can
+02:08:07.520 read it. I can guess or steal the password for a min.ca.
+02:08:14.159 Uh I can intercept the email uh because email uses uh so it's called SMTP. So
+02:08:20.639 that's simple message transfer protocol. Some people think S stands for secure uh but it means simple and uh it's
+02:08:27.360 opportunistic uh meaning that it's link to link and trust on first use all those things.
+02:08:36.159 I could try and guess the secret value. Uh but if it's long and random, that's a vulnerability that we can exclude. Uh if
+02:08:44.079 it's web mail, I could register admin at domain or some other special email address that CA might use. Um, so this
+02:08:51.920 is an example of the the story I told you about uh the security researcher who got Microsoft research for live.com and
+02:08:59.440 they did it because they were able to register SSL certificates at live.com at live mail or what was used to be called
+02:09:05.760 Hotmail. This is a list of some of the the uh
+02:09:11.599 things that you're supposed to set aside. So admin is one of them, but you should set aside abuse, administrator,
+02:09:17.280 hostmaster, info, and the list goes on and on. And then some other people said, "Oh, that list isn't very good. Uh, we
+02:09:23.920 have an even better list, and this list has 1,250
+02:09:29.040 words that you're supposed to keep set aside just because there might be some
+02:09:34.159 CA or some other process that expects that to be an administrator account as opposed to a normal uh user account."
+02:09:42.880 Um, another thing we didn't talk about, uh, is, okay, so I send an email to Concordia.ca.
+02:09:49.119 Uh, how do I, so I'm the CA. I drop that email on the wire and it finds its way
+02:09:55.760 to Concordia's mail server. How do I know where that email goes? How do I direct it? Okay, so the answer is I go
+02:10:02.560 to DNS. I go to DNS and I say, I'm sending mail to Concordia.ca and I need the IP address of the mail
+02:10:09.760 server. I don't want to visit the website. I want I want the mail server address. So in your DNS record, you can
+02:10:15.840 have different IP addresses. You can say if it's a web request, send it to this address. If it's mail, send it to this
+02:10:22.480 other address. Uh so the mail records called MX uh record. And so uh if you're
+02:10:28.719 somehow able to change the MX record on DNS or at least the CA's view of DNS,
+02:10:34.400 then that email is going to go to the wrong address. Okay. Uh how could you change that DNS? There's different ways
+02:10:40.639 of attacking DNS like poisoning attacks and things like that. Uh you could guess the password that's used to register the
+02:10:47.599 DNS. So, uh Concordia will have a username password set up for their whoever their domain registar is and
+02:10:54.880 then uh you could try and break into that account. Uh you could call up, say they use GoDaddy, you could call up
+02:11:00.800 GoDaddy and say, "Hi, I'm so I'm Concordia.ca. I'm having a problem. Can you help me troubles fix it?" And then
+02:11:07.119 somehow get the password out. So I'll later when we talk about social engineering I'll show you someone that did that exact attack not for the
+02:11:14.079 purposes of getting a certificate it was for something else but they did that attack where they attacked it via social
+02:11:20.079 engineering on DNS. Okay. And then quickly uh there's two
+02:11:26.800 variants. So one is instead of sending an email what you can do is as a CA you
+02:11:32.000 can say if you own the domain put a text file at this location on your domain.
+02:11:37.199 Okay. and then we'll go fetch it and uh if it has a copy of your key then we'll
+02:11:43.040 believe that it's actually your key. Okay. Now the problem here is it falls
+02:11:49.440 suffers sort of from the same problems. The first is the CA has to fetch this over HTTP. Why why can't they use HTTPS?
+02:11:57.760 Well, the reason we're doing this in the first place is because we want a certificate and we want a certificate to
+02:12:02.960 be able to do HTTPS. That implies we don't have a certificate already. Okay, so if we required HTTPS, then they would
+02:12:10.639 already have a certificate. So then we'd have a chicken and egg problem where you can't get a certificate without already
+02:12:16.400 having a certificate. Okay, so we have to fetch this over HTTP because we can't assume they already have a certificate.
+02:12:22.639 That's why they're asking for a certificate. Um, so anyone in the middle could grab that value or change that
+02:12:28.480 value. Um, so it's kind of like an email that goes across in clear text. This request and response also goes across uh
+02:12:35.360 clear text. And just like uh with email, you can like with web mail, you can
+02:12:40.800 register your own email address. There's other things like, you know, web hosts
+02:12:45.840 tools and things like that that let you set up a web page. And if you set up a web page, sometimes you can choose where
+02:12:51.199 you want it located. And so if you're able to choose to put a file here, uh
+02:12:56.880 then you would be able to to to compromise this process.
+02:13:02.320 Um, and then everything else, man, DNS. You could attack the DNS record for this, get the IP pointed at yourself.
+02:13:09.360 Uh, you could try and attack the web host computer that's serving this website up, break into the password, get
+02:13:14.960 physical access. Very, very similar. And then DNS uh would be it's actually even
+02:13:21.599 better than these ones because in DNS you just have that DNS threat. So you go the basically you put your key in
+02:13:28.239 another record called txt where you can just store plain text. So you put your key in txt and then that's it. The
+02:13:34.800 problem with DNS is it's not over encrypted channels by default. So we talked about this I think twice already.
+02:13:41.280 Uh so when you go to DNS you get back a response but if there's an adversary in the middle they can change that
+02:13:46.639 response. Uh and so if you ask for someone's key uh from their DNS record
+02:13:53.760 and there's an adversary between you and the DNS server, then they can just change the key to their own and then you don't get security. Okay. Now, CAS will
+02:14:00.880 do this because they trust their DNS. They usually run their DNS themselves. And there are protocols like DNS SEC
+02:14:07.520 that give you signed DNS records. And so a CA may say, "We're going to use DNS SEC just for this purpose." Um, but then
+02:14:15.599 we don't have to use DNS everywhere. Okay, so that also kind of answers the question of why can't users just do this
+02:14:21.440 themselves? Uh, so they could if we had DNS sec then we could everyone could just put their public key in DNS and
+02:14:27.840 then we wouldn't need HTTPS the whole CA public infrastructure. Um,
+02:14:34.800 so that process is called DANE. Uh, and uh the problem is we don't have wide
+02:14:41.280 adoption of DNSC. If we had wide adop adoption, then we could actually get rid of CAS completely and uh just rely on
+02:14:48.400 DNS for figuring out what public key belongs at least to what domain. Okay. Uh questions about any of that?
+02:14:59.119 Okay, we're running out of time. So, uh we'll put a pin in it here and then uh
+02:15:04.239 we'll pick this up uh next week and we'll talk about other problems with the whole PKI on the web.

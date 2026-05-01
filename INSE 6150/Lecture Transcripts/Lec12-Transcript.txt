@@ -1,0 +1,202 @@
+# tactiq.io free youtube transcript
+# No title found
+# https://www.youtube.com/watch/q9UqpWHmNOk
+
+00:00:01.839 okay so I'm back uh hopefully that was a
+00:00:03.719 fun video uh for to to watch and it
+00:00:06.680 shows you that you know a lot of
+00:00:09.320 attention needs to be paid to uh the
+00:00:12.559 policies that companies use when you
+00:00:14.799 call them and how they try to
+00:00:16.920 authenticate you and we're we're also
+00:00:19.520 going to do a lecture on policies
+00:00:21.680 themselves uh and so that that will be
+00:00:23.720 another thing that that we'll we'll talk
+00:00:25.439 we we'll cir go back to this this idea a
+00:00:27.320 little bit later but for now I'm I'm
+00:00:29.359 just going to tell you uh one last story
+00:00:32.840 um okay so this story uh concerns uh
+00:00:36.960 somebody that was in prison okay and so
+00:00:41.440 uh they were in prison and there was
+00:00:43.760 actually software that was used to
+00:00:45.600 manage you know like there's a database
+00:00:47.800 where it's like okay here's the
+00:00:48.879 prisoner's name here's their ID uh
+00:00:52.480 here's when they get out a prison and so
+00:00:55.079 all that is just recorded in a database
+00:00:56.920 if you're able to breach that database
+00:00:59.160 uh then you're able to to change the
+00:01:01.039 release date and you know it's there's a
+00:01:03.800 chance that that like no one's you know
+00:01:05.640 everyone goes by that information right
+00:01:07.479 no nobody remembers firsthand uh what
+00:01:10.280 what things are supposed to be and so so
+00:01:12.000 it it might be able to do it you might
+00:01:14.240 be able to to you know actually get
+00:01:16.320 someone out of prison by just changing a
+00:01:18.280 database okay and so the the attacker
+00:01:20.680 wanted to do this and so there their
+00:01:24.119 idea was to get malware onto one of the
+00:01:27.280 the the on the network uh that that
+00:01:29.880 controlled this this prisoner database
+00:01:31.960 okay so what they did is they uh did
+00:01:35.759 what we call uh domain spoofing okay uh
+00:01:39.240 so there was a website uh that is used
+00:01:44.079 uh by like employees of the prison
+00:01:46.680 system and it looks like this it's like
+00:01:48.840 ewash tal uh.org I I I forget what the
+00:01:52.600 website does uh actually try and click
+00:01:55.240 on it and
+00:01:56.960 see looks like it's it's it may be no
+00:01:59.320 longer uh exists but anyways um okay so
+00:02:03.479 so this is uh this is the real website
+00:02:06.280 uh that these people used a lot okay and
+00:02:09.758 uh what the attacker did is they
+00:02:12.080 registered a domain that looks very very
+00:02:14.120 similar okay so the only difference is
+00:02:15.959 that instead of a w here there's two v's
+00:02:19.400 now in the particular font on the slide
+00:02:22.519 right that uh that looks quite different
+00:02:27.360 uh than than a w right but depending on
+00:02:29.440 the font of a browser or the email
+00:02:31.319 client that's displaying a link having a
+00:02:33.840 w as opposed to having two v's could
+00:02:36.920 could actually look similar and
+00:02:38.239 certainly if you weren't looking very
+00:02:39.599 closely and you were just sort of
+00:02:40.640 skimming it uh it looks kind of correct
+00:02:44.400 okay so we sometimes call this domain
+00:02:46.800 squatting uh because you you you you
+00:02:49.200 sort of sit on a domain that's that's
+00:02:51.680 similar uh to to to another existing
+00:02:54.400 domain okay um so again it's not like
+00:02:58.680 all the details are are are spelled out
+00:03:00.720 but there was a news article uh about
+00:03:02.959 this and so we know that there was uh
+00:03:06.200 some sort of phone
+00:03:08.000 call okay and uh the adversary the
+00:03:11.319 social engineer used the pretext of
+00:03:13.360 working for it within it um I believe
+00:03:17.319 that somehow they said oh I sent you an
+00:03:20.000 email can you click on it or whatever
+00:03:21.799 but somehow they got them to visit this
+00:03:23.560 site instead of this particular site uh
+00:03:27.000 and then there was an exploit uh on the
+00:03:29.159 website that they were able to do maybe
+00:03:30.920 because they were using an old browser
+00:03:32.239 version or something like that again the
+00:03:33.640 details aren't in the article uh but
+00:03:36.000 they were able to get malware on the
+00:03:37.720 computer okay so the social engineering
+00:03:39.799 attack is calling up pretending to be it
+00:03:43.640 getting uh the person with the computer
+00:03:46.519 that's going to get infected to visit a
+00:03:48.680 URL uh that looks a lot like a URL they
+00:03:51.239 would normally visit but is is is
+00:03:53.000 actually different okay uh so once they
+00:03:55.439 got malware on the network they were
+00:03:57.120 able to to sort of move around from
+00:03:58.959 computer to computer
+00:04:00.360 uh they were able to get login
+00:04:01.680 credentials uh they were stored in a in
+00:04:03.760 a file I guess or something like that um
+00:04:06.799 and they were then able to break into
+00:04:08.480 the software that had the The Prisoner
+00:04:10.400 database and they were they they changed
+00:04:13.079 the release date for one prisoner so
+00:04:15.319 that that prisoner would be released uh
+00:04:17.478 earlier now in this particular case it
+00:04:19.600 was spotted and so and and then there
+00:04:22.479 was an investigation and they actually
+00:04:24.160 caught the person who who had hacked in
+00:04:26.960 and and they faced criminal charges if I
+00:04:28.880 recall correctly
+00:04:30.160 um but but anyway so this this was
+00:04:33.000 another uh social engineering
+00:04:36.320 attack okay so what are the kind of
+00:04:39.440 highlevel principles that we can think
+00:04:41.840 about and and kind of walk away from
+00:04:43.600 this lecture uh with um so the first
+00:04:46.600 thing is we saw a kind of weakest link
+00:04:49.199 principle
+00:04:50.720 where uh if like for example in the ATM
+00:04:54.240 story Amazon was the weak link right
+00:04:56.680 they had an error in their policy and
+00:04:58.800 because of that error in that one policy
+00:05:01.720 the adversary was able to to take over
+00:05:04.039 Gmail Twitter Apple you know a whole
+00:05:06.160 bunch of accounts okay so the adversary
+00:05:08.320 is always going to it just takes one of
+00:05:09.759 these companies to have some weird
+00:05:11.320 policy uh and then the adversary might
+00:05:13.600 be able to to to to break down the whole
+00:05:16.160 entire system okay uh if you think about
+00:05:19.639 how would you protect against this say
+00:05:21.880 your Amazon how how would have you
+00:05:23.600 caught this error uh before and so there
+00:05:26.560 aren't good methodologies this is a
+00:05:28.520 methodologies class and so I'm here
+00:05:31.160 we're studying this actually not because
+00:05:32.960 there's a good methodology we're
+00:05:34.080 studying it because there's not a good
+00:05:36.080 methodology so you can think a bit about
+00:05:38.199 it but it it's obvious that it's it's
+00:05:40.120 going to be pretty hard to analyze and
+00:05:42.280 protect against because it's very like
+00:05:43.880 specific like sometimes it's like
+00:05:45.680 policies on the phone sometimes it's
+00:05:47.319 like well how do you know who you're
+00:05:48.600 talking to um how do you make sure that
+00:05:51.440 your humans aren't coni you know tricked
+00:05:53.919 by other people you know it's it's it's
+00:05:56.360 it's not like a technical thing where
+00:05:58.639 you can throw some crypto cryptography
+00:06:00.000 at the problem for example right um you
+00:06:02.639 know it seems like sort of difficult to
+00:06:05.440 deal with but despite that corporations
+00:06:07.880 are are are trying to deal with it uh
+00:06:10.240 and so you know there's a lot of
+00:06:12.080 Education about these kinds of attacks
+00:06:14.160 there's training so we do training at
+00:06:16.360 Concordia as faculty it's not directly
+00:06:19.520 on social engineering but it you know
+00:06:21.440 fishing and those kinds of things which
+00:06:23.639 are are a piece of of social engineering
+00:06:25.680 they're they're covered uh in these
+00:06:27.080 training sessions um and then going over
+00:06:30.599 the policies and and just trying to find
+00:06:32.280 those loopholes and and see if you can
+00:06:34.479 uh spot them and then of course if
+00:06:36.280 someone exploits it then being able to
+00:06:38.039 to quickly respond and fix it is also
+00:06:40.360 important okay um another General thing
+00:06:43.240 that you can do is instead of having one
+00:06:44.919 person screen access you can try and
+00:06:47.599 split that responsibility up amongst
+00:06:50.720 multiple people uh so for example let's
+00:06:53.440 say there's a signing key you could
+00:06:55.039 split it up so that any seven of 10
+00:06:57.479 people can sign uh information and um
+00:07:00.199 that that that type of thing so now you
+00:07:01.639 have to compromise multiple people not
+00:07:03.199 just a single person um you can go out
+00:07:06.240 and hire a security firm and they'll
+00:07:07.919 come and they'll they'll try and do
+00:07:10.000 social engineering attacks against your
+00:07:11.720 company uh and then they'll write you a
+00:07:13.599 nice report about what worked and what
+00:07:15.520 didn't work and what you could improve
+00:07:17.879 um and then you can also question your L
+00:07:20.080 you know how much do you rely on things
+00:07:21.800 like like email addresses domain names
+00:07:24.479 those are are particularly vulnerable
+00:07:26.800 because they can be reset uh Sim number
+00:07:29.599 we'll we'll come back to in in a few
+00:07:32.160 lectures when we talk about policies but
+00:07:34.000 that's that's another thing that can
+00:07:35.520 often get reset with the phone number
+00:07:37.240 and it can be actually quite
+00:07:42.160 damaging okay so uh that's it uh for the
+00:07:45.360 lecture and uh yeah thanks and I'll see
+00:07:49.400 you when I see you in class
+00:07:52.599 next

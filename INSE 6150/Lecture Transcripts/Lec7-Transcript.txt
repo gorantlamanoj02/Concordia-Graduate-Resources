@@ -1,0 +1,833 @@
+# tactiq.io free youtube transcript
+# No title found
+# https://www.youtube.com/watch/VFkGqEaKFoE
+
+00:00:00.880 All right, we'll get started. More people will probably filter in. Uh, so the first thing, just as a
+00:00:07.680 reminder, uh, assignment two is due in two weeks. Uh, so I'll, uh, just go
+00:00:13.040 through it. So it's the same policy about slip days. If you didn't slip on assignment one,
+00:00:19.600 you might as well slip on assignment two. And if you slipped on assignment one, then you'll have to hand it in uh,
+00:00:25.680 by the deadline. Uh, that says 6 p.m. It should say 8:00 p.m. Let me uh fix that
+00:00:31.840 before.
+00:00:49.039 Okay. So, you'll do a cognitive walkthrough. Uh, you'll choose one of these two tools. I suggest using the
+00:00:54.320 first one, but I always have the second one just as a backup option. It is free open- source software. This is like kind
+00:01:00.559 of like a commercial product, but use the free version of the commercial product. Uh so to do the cognitive
+00:01:08.000 walkthrough in step one, you'll find seven core tasks. Uh, so you will
+00:01:14.320 describe each task with three sentences and why it's like considered a core task
+00:01:20.560 as opposed to just like a a task that's maybe not as important. Then choose
+00:01:25.759 three of the seven core tasks that you propose and you'll actually do the walk through uh for for those three. So try
+00:01:32.159 and choose three where you're going to have, you know, enough material to talk about, not like three things that are uh
+00:01:38.000 over like very triv. Um, I suggest using the same guidelines that we used uh for
+00:01:43.920 tour. Uh, if you want to change them, that's fine, but you don't need to change them. They're very general and
+00:01:49.840 they work for all sorts of security software. Um, so for each of the three you choose, just give a sentence for
+00:01:57.280 like why I chose this of of of the seven that I could have chose. That's this is why I chose one this one. And then uh do
+00:02:04.719 the actual evaluation. So, walk through uh the software and uh talk about how it does or doesn't
+00:02:11.760 match the guidelines at each step. Uh I'd like one page per core task uh no
+00:02:17.440 more. Uh but if you have a lot of screenshots and things like that, you can kind of have like an extra page for
+00:02:23.840 screenshots sort of in some uh across them. So something like a four-page kind
+00:02:28.959 of report. Again, the limits are mainly just so that the TA doesn't have to read lots and lots of uh material.
+00:02:36.879 Uh okay. So questions about the assignment.
+00:02:43.840 Okay. All right. So today we'll wrap up the
+00:02:49.040 attack tree on HTTPS. Uh so last lecture
+00:02:59.360 I'll just back up a bit. I'll go through these quickly. So, we talked about how a certificate
+00:03:07.360 authority figures out that you actually own the domain that you want a certificate for.
+00:03:13.200 So, there's three ways. It could email you like a code at adminyoudmain.com
+00:03:19.040 typically, but it could be at other email addresses. Uh, you could put a file up uh or you could put something in
+00:03:25.280 your DNS record that has your public key or your request for a certificate.
+00:03:31.360 So we went through the different vulnerabilities uh for email. Then we said the other two are like very
+00:03:37.440 similar. Um and then what I wanted to pick up on and just spend a few more words before
+00:03:43.760 we move on is we asked ourselves one of the overlying issues with the
+00:03:48.799 certificate issuance is uh if the CA can figure out that Alice owns domain.ca
+00:03:57.040 then it uses some method right. So why can't the user just use the same method?
+00:04:02.239 Then we don't need a CA to figure it out. Okay. So in theory, you could send an email every
+00:04:09.840 time, like say I go to Concordia.ca, I've never been there before. I want to get their certificate. I could send an
+00:04:15.599 email to admin at concordia.ca and say, "Tell me your certificate." Or, "This is a certificate I'm receiving. Is it right
+00:04:21.759 or wrong?" And they could respond yes or no. And then that would effectively be the exact same security model as what's
+00:04:29.360 going on. But that's impractical. I'm not going to send an email to every domain that I visit. I even when I go to
+00:04:35.520 one website, I might pull in like 40 domains or something like that. So I I you know it just it's it makes more
+00:04:41.360 sense for one person to do it once than for all users to do it all the time. Okay. Similarly with uh retrieving it uh
+00:04:49.360 from from the website. The the other thing too is you only have to secure that process once. So the CA has to do
+00:04:54.720 it once securely then everyone else is secure. Uh whereas users would have to do it securely every time. Um
+00:05:03.360 now the one method of all of them though that kind of makes sense is what if they
+00:05:09.120 put it in their DNS record? Because if they have their certificate or their public key or their something a hash of
+00:05:14.880 their certificate or something like that sitting in their DNS record, I have to get their DNS record anyways. It's the
+00:05:21.360 same thing that the CA is doing to figure out who they are. Uh so why don't I just get their information out of DNS.
+00:05:28.400 So this is a proposal. Um so people have proposed that hey why don't we just
+00:05:34.960 everyone puts their public keys in uh DNS and then we're done. Uh the problem
+00:05:40.000 with it, well there's a bunch of problems with it, but the main problem is that we have no encryption.
+00:05:45.440 In particular, it's not so much about privacy, but message integrity between the user and their DNS.
+00:05:51.759 So in that case, if there's a man in the middle, they can change uh the response
+00:05:57.039 that you get back from DNS. And usually your DNS server is given to you by your Wi-Fi router anyways or your ISP. uh and
+00:06:05.600 so you know the ability for them to attack you specifically would be very very easy. Now if DNS records were
+00:06:13.840 signed then we could do that. Okay. Then we could actually just put keys in DNS. Uh
+00:06:20.400 and so there's a proposal to have DNS records signed called DNS SEC. It's kind of like rolled out but not like 100%.
+00:06:28.000 And uh the proposal to put public keys in given that you have DNS SEC is called
+00:06:33.680 date. Um so this could potentially eliminate CAS in the future but right
+00:06:39.440 now we don't really have wide adoption of DNS SEC and therefore we don't have wide adoption of DE.
+00:06:48.960 Okay. So there's two lessons that we can learn from this whole like area of like how do I bind a uh identity to a
+00:06:57.199 cryptographic key which is the problem that we call PKI public key infrastructure. Um the first is that
+00:07:03.520 certificate authorities even though they have the word authority in their name they're not actually authoritative over
+00:07:09.440 whose public key belongs to who. They don't know anything more than you do. So like does what's Concordia's public key?
+00:07:17.039 the certificate authority. It's not like they have an inside like they know people at Concordia or something like
+00:07:22.560 that. They they don't know anything more than you or I know. Okay? They have a process and they've implemented that
+00:07:28.080 process and they've run it successfully for many years. Okay? But at the end of
+00:07:33.199 the day, they're just relying on DNS working right, email working right, fetching things over HTTP working right
+00:07:40.080 in order to figure out whose key belongs to who. Okay? So, uh they're not really truly authoritative. And then the second
+00:07:47.120 lesson is that HTTPS is a cryptographic protocol. We're using keys and hash
+00:07:52.240 functions and signatures and encryption. Uh as opposed to the normal web model where we use passwords and then maybe a
+00:07:59.680 a cookie, a session cookie or that type of stuff. But if you want to attack HTTPS, one place you could attack it is
+00:08:07.680 you could attack this issuance process. And there there's lots of opportunities that if you know just the right
+00:08:13.120 password, for example, the password to an email account like admin domain.com to the DNS registar, then you could
+00:08:20.560 attack this whole system. Okay, so it does kind of collapse back onto like passwordbased security even though it's
+00:08:27.120 it's using a lot of fancy cryptography.
+00:08:32.240 Okay. So, if we want to fill in our attack tree, this isn't the whole tree, but it's the subtree of obtaining a
+00:08:38.719 valid certificate. Um, or sorry, the subtree is can we get the the tunnel
+00:08:44.159 pointed at us. If we can get the the tunnel pointed at us, uh, then we can
+00:08:49.440 intercept uh, HTTPS traffic. And one way of doing that is to get a valid certificate. Okay? So we could try to
+00:08:56.959 hack into a CA, steal their key or subvert their uh process. So Dig Notar
+00:09:02.720 and Komodo are examples of that. Uh we could subvert this issuance process. So
+00:09:07.760 for EV certificates, it might be some sort of social engineering attack. For automated validation or domain
+00:09:14.480 validation, uh for example, for the email, we could guess the password for
+00:09:19.519 the email account. We could intercept the email when it's being sent. Uh we could try and get the email redirected
+00:09:25.920 to us through DNS. Uh we could try and just own a particular email that a CA
+00:09:33.360 would send this type of challenge to. Um or we could uh I I guess I'm not sure
+00:09:40.720 what DNS attack is here if it's different or the same. Um but uh we can uh change the DNS record. So basically
+00:09:48.000 the uh email comes to us. Okay. And then the other two are kind of
+00:09:54.160 similar to above. Uh and then we could also to get a valid certificate if the
+00:10:00.720 attack is happening in a country uh where the government say wants a certificate they could lean on uh a
+00:10:07.680 company that is a CA in that jurisdiction. Uh and then there's another interesting thing called
+00:10:13.279 interception proxies. I didn't talk about them. Um but there is some software that actually manles your
+00:10:19.680 HTTPS. That's basically how it works. So like examples of it would be um parental
+00:10:26.720 control software uh or some types of like malware detection antivirus software. So the
+00:10:34.640 reason they man in the middle uh HTTPS is because they want to see the content uh that's going across and HTTPS
+00:10:41.600 prevents them from seeing the content. So what they'll do generally is they'll uh make a custom root certificate and
+00:10:48.560 when you install the software on your computer then it installs that in your root store. So now the software has a
+00:10:54.720 custom certificate and then they can intercept uh your traffic. Um now it
+00:11:00.480 turned out that uh some people went some researchers went to um another another
+00:11:06.800 place that uses interception proxies is organizations. So like Concordia for example, if they want to filter traffic
+00:11:12.880 better than they are now and they want to look inside of HTTPS, uh then what they could do is they could make
+00:11:19.440 everybody install on their computer a custom root certificate uh that they
+00:11:24.959 could use to intercept the traffic. So that would be a a solution. And so there are people who sell this technology. So
+00:11:31.760 they sell the software for employers to install on employees computers and they
+00:11:37.440 uh sell the middle box the server that basically will do the man-in-the-middle attack because uh once you see an
+00:11:44.160 outbound HTTPS connection you do have to decrypt it. You have to drop your key in
+00:11:50.000 uh your fake key in have the tunnel formed but then you also have to form an outbound tunnel uh to the server itself.
+00:11:56.560 So, it's not it's not an attack of it. It's like a fairly sophisticated attack
+00:12:01.760 or feature or whatever you want to call it. Uh because you have to do you do have to maintain an active
+00:12:06.800 man-in-the-middle uh connection. So, there's uh companies that will sell you a server basically that will do this
+00:12:12.560 automatically. And uh a security researcher went to one of these big security conferences and was walking
+00:12:18.240 around talking to some of the vendors and some vendors were promising something that seemed impossible. They
+00:12:23.839 were saying, "We have this middle box. It will intercept all HTTPS traffic."
+00:12:29.040 And what makes us better than our competitors is you don't actually have to go around and install root
+00:12:34.800 certificates on your client's machines, okay? It will just work. You plug it in and it will work. And the security
+00:12:40.880 researcher said that's impossible. There's no way that that could work uh because HTTPS doesn't allow that. And so
+00:12:46.959 they obtained one of the boxes to try and figure out what was going on. And what they realized is that the company
+00:12:53.040 had actually got a root certificate. I'm sorry, not a root certificate, but they've got a a a certificate for
+00:12:58.639 issuing certificates. It would be like an intermediate certificate. Uh but they had gotten a certificate that made them
+00:13:04.320 a CA. And they put this CA like certificate on this box and they were selling this box. Okay. And so that's in
+00:13:12.000 violation of of like what it means to be a CA. And the other problem with it is
+00:13:17.680 if someone could hack into the box, they could take the private key because this is generating certificates on the fly.
+00:13:23.680 So it's has to sign things. So the key has to be on that box somewhere. If I can extract that key off the box, now I
+00:13:30.560 have a certificate. I have the ability to to issue certificates for any website that I want to. Okay. So it's a very
+00:13:37.839 dangerous uh piece of uh it's a dangerous thing to have sitting on some product that you're selling. And so
+00:13:44.399 anyway, there was an investigation into it and then uh these companies got um their certificates revoked essentially
+00:13:51.760 and the CAS that had issued them the certificates also had their certificates revoked or there was some sort of
+00:13:58.079 punishment against them. I I forget the exact details.
+00:14:03.760 Okay, let's move on to validation. So like when you see a certificate, what
+00:14:08.959 are you actually looking for? What do you actually need to validate? Okay, so the first step is uh Alice will say I
+00:14:16.240 want to talk HTTPS. The server will say I talk HTTPS. That's fine. Here's my certificate and then it will start
+00:14:23.279 negotiating the details. But when you get that certificate, you have to go looking through it and you want to check
+00:14:28.720 and make sure certain things are correct. Okay. Now, they're kind of obvious things uh but I just want to
+00:14:34.959 list them because there's actually been problems with all of them even though they're they're pretty obvious things.
+00:14:41.279 Okay. So the first thing that we want to do is we want to see is this certificate actually signed by a CA and can we trace
+00:14:47.920 that CA back to it's either signed by a root CA or it's signed by a certificate and I have a chain that goes back to a
+00:14:54.079 root CA. Okay. So if it's if it doesn't trace back to a root CA then I'm not
+00:14:59.120 going to accept that certificate. The certificate will have the domain
+00:15:04.800 name of uh like it's for Concordia.ca. And so you do a simple comparison which
+00:15:10.959 is I'm trying to visit Concordia.ca. I'm getting a certificate for Concordia.ca.
+00:15:17.199 Are they the same website? Is the website I'm visiting and the website I'm getting a certificate for the same?
+00:15:22.399 Right. So like you couldn't if I was going to Concordia.ca and Concordia sent
+00:15:27.680 me back a Facebook certificate, I'm not going to say I'm not going to accept that as a certificate.
+00:15:36.399 uh the CA certificates. Uh so CA certificates are just certificates.
+00:15:42.720 Uh this is maybe best illustrated by just looking at it.
+00:15:53.199 So this is a little small but um
+00:16:01.440 this is like what Concordia certificate looks like. Okay. Okay, so there's there's a bit more detail here than I alluded to, which is just like it's just
+00:16:08.320 Concordia and the public key. There's there's more stuff here. We're not going to go through what all the fields mean,
+00:16:13.360 but anyways, this is what a certificate looks like for Concordia. If we go up the chain to Amazon, which issued it,
+00:16:20.000 this is what a certificate looks like for Amazon. And then Amazon has a root certificate. And this is what a root
+00:16:25.600 certificate looks like. And the point here is that Amazon can issue
+00:16:30.959 certificates. They can use this certificate to issue a certificate for any website on the internet. Okay? But
+00:16:37.839 Concordia can't use their certificate to issue certificates. Okay? Their
+00:16:44.240 certificates like a an end certificate, meaning all it does is it links their key and their identity together. It
+00:16:50.639 doesn't make them a CA. Okay? But when you look at a CA certificate versus a website certificate, they kind of look
+00:16:57.120 the same. They have like all the same stuff, right? So like what makes this certificate able to issue new
+00:17:04.400 certificates below it and what stops this certificate from issuing certificates below it. Okay. And so the
+00:17:11.280 answer is there's a field uh right here uh called basic constraints and it says
+00:17:18.480 certificate authority no. So this certificate is not a certificate authority uh because that flag is set to
+00:17:25.760 no. Whereas if I go into the Amazon certificate and find the same field
+00:17:32.240 basic constraints certificate authority is set to yes. Okay. So uh another check
+00:17:38.000 that you have to do it's you have to check that the CA certificates are actually CA certificates. Okay.
+00:17:48.000 Uh so this is just showing this the zooming in on that one extension.
+00:17:53.840 Uh certificates also have expiration dates. So you want to check what's what time is it and uh when's the certificate
+00:18:01.600 valid for and if it's past the expiration date that you you won't accept it. Now sometimes this causes
+00:18:07.120 problems. It's it's not so common now because computers have gotten better but in previous years you would um
+00:18:16.480 uh okay so let's say that you uh say you have a laptop. A laptop's a good example. the battery on your laptop
+00:18:23.440 completely dies. Okay, so your laptop is dead. All right. Now, when you turn your laptop on again, say a couple hours
+00:18:29.600 later after you charge it, does it remember what time it is?
+00:18:34.720 Generally, it does, right? Okay. Why is that? You might say, well, maybe it goes out to the internet and fetches the time
+00:18:40.640 and then reprograms it. Or somehow it's remembering the time even though it lost all its power, right? And so the answer
+00:18:47.840 is the second. it's remembering it because there's another battery, not the battery that you charge, but there's like a more permanent battery uh that
+00:18:54.640 remembers the time. Um, but the the other thing is true too. It also tries to fetch the time online, but if you
+00:19:00.799 don't have an internet connection, it won't do that. Um, what would happen is uh people's like that that smaller
+00:19:07.200 battery that was in their computer after 5 years or something like that, it might die as well. Okay, it doesn't it's no
+00:19:13.039 problem for your computer except for every time your computer loses power, it forgets what time it is. So then you
+00:19:18.640 boot your cert your computer up. It has a completely wrong time, right? And then you start visiting the web because you
+00:19:24.799 don't notice that the time's wrong. And every website you go to the it's like the certificates expired, it's expired,
+00:19:29.919 it's expired, right? And so the reason that's happening is because the local time is wrong. And so it's not matching
+00:19:35.919 the certificate validity period. Um but anyways, um and then there's going to be a
+00:19:41.360 concept of revocation uh that we'll we'll spend the last part of the lecture talking about. Um, so I'll introduce
+00:19:47.840 that when we get there. Okay. So, these are are some of the
+00:19:53.280 checks. They're not all of them, but they're they're some of the key ones. And I pulled these check out checks out to highlight because there are
+00:19:59.840 historically there was there's been problems with all of them. So, I'll just tell you some stories
+00:20:05.760 about things that went wrong. Okay. So, the first story I'll tell you is about a bug. Uh, it's called Goto
+00:20:12.960 Fail. That's what people call it. Um so this bug affected Apple and their
+00:20:18.160 implementation of HTTPS which is called secure transport. Uh so
+00:20:23.520 it's their library that that's used in Apple computers and uh this was like a while ago in 2014. Uh and just to fast
+00:20:31.919 forward this is an implementation error. So there's no problem with HTTPS itself. It's not a problem with the protocol.
+00:20:37.120 It's purely the implementation of the protocol. So the problem uh was in software and
+00:20:45.919 I'll I'll try and sort of explain how the software worked at a very high level pseudo code kind of level. Um so there
+00:20:54.480 were a bunch of conditions that were related to the certificate itself. So it was doing it was checking like basically
+00:21:00.480 these kinds of things you know is it actually signed are the certificates matching the domains are they actually
+00:21:07.200 CAS and things like that. Okay, so I had a whole list of conditions to check. All right, and the way they programmed it
+00:21:13.840 like was they had a variable called check a boolean and or an integer if you
+00:21:19.840 want and uh it if the check passed uh they would set it to zero and if one of
+00:21:27.360 the checks failed they would set it to one. Okay, the default value was zero.
+00:21:32.960 All right, so what it would do is it would say here's condition one. uh it
+00:21:39.120 either passes or it fails. Uh if it passes, we write a zero into check. If it fails, we write a one. Then we check
+00:21:45.679 whether the check is equal to one. Okay? If it's equal to one, that means it just failed. And if it just failed, then
+00:21:53.039 we'll go to fail. And go to fail means you just skip over the rest of the checks and go right to the end. And then
+00:21:59.120 the fail condition is to just return the variable in check. Because it failed, uh it will have a one sitting in it. Okay.
+00:22:07.280 Uh the reason why we go to fail is if we're going to fail anyways, like say I
+00:22:12.799 check that it's I check to see if it's signed and it's not signed, I'm not going to accept it anyways. So I don't
+00:22:18.799 need to bother checking everything else about it. Like is it expired? Is it revoked? It doesn't matter. I'm going to reject it anyways at the end of the day.
+00:22:25.600 Okay. So that was why the logic of the routine was was programmed this way.
+00:22:31.440 Okay. Now, it turns out that this code that is on the screen is fine. There's no problem with it. Okay, go to gotos
+00:22:38.559 are a little weird. Uh people security people don't always like using them. Um but aside from that, there's no actual
+00:22:45.679 vulnerability in the code. Okay, so the vulnerability was introduced uh by a
+00:22:51.760 simple change of one line of code which looked like this.
+00:22:57.440 So by accident probably, but maybe deliberately, no one knows for sure. uh
+00:23:02.880 there was an extra go-to fail in one of these conditions. Okay. Like look look look like a copy paste error or
+00:23:08.880 something like that. All right. All right. Now let's think about the consequence. Does this matter that we
+00:23:14.960 have this extra go-to fail or not? Okay. So what will happen is we'll go through condition one and let's say it passes.
+00:23:22.720 Okay. So then we write zero into check. Check's not equal to one. So we skip the
+00:23:30.000 next line. go to fail. Then we check condition two and let's assume that condition two passes as well. So
+00:23:36.559 condition two passes. So we put a zero into check. Does check equal one?
+00:23:43.200 No. Okay. So what's the next line of code that I'll execute?
+00:23:53.440 Say it loud. Which go to fail? Why?
+00:24:02.799 Okay. Okay. So, ifs are this if is not true. So, I'm going to skip. It says if
+00:24:09.360 this uh so I'm going to skip over what it wants me to do if those conditions were true. Okay. Now, go to fail here.
+00:24:16.640 The second one's indented though, right? Yeah. So, it's next condition. Next.
+00:24:21.679 So, is it part of the same condition or is it not? It's part of the same condition. Okay. Okay. So, it depends on the
+00:24:27.120 programming language. So, some programming languages have conventions where tabs mean something. I forget what
+00:24:33.039 this was programmed in like C, maybe objective C or something because it's Apple. Uh, but it like there was no like
+00:24:39.600 like indentations mean nothing. Okay. All right. So, if an if statement
+00:24:45.360 doesn't have braces around it at the end, then the automatic assumption is
+00:24:50.720 the next line is the one that you skip and then you go on to the next line itself. Okay? So if there were brackets
+00:24:58.080 here then uh both go-to fails would be inside the bracket and then you would
+00:25:03.360 skip over both of them and there's no problem with the code. Okay. But because there's no brackets then when I I skip
+00:25:10.159 the first go-to fail but then I go to the second one. Okay. Now what happens? So I hit this second goto fail.
+00:25:17.679 Where do I go next? The second go to fail. Okay. So I hit the second go-to fail.
+00:25:23.679 But where do I go from here? What's the next line of code I execute after this?
+00:25:28.720 Okay. Okay. So, I go I skip over condition three and four. I go to return check. What am I returning in check?
+00:25:36.640 The value in the check that is one which is one which means it passed. Sorry, it would be zero because it
+00:25:42.880 passed, right? Because check if check was equal to one, I would execute this. Uh, so I return one. So, the last thing
+00:25:50.320 I did was I check condition two. It passed. So I I put a zero into check.
+00:25:56.000 Then I go to go to fail and then I return zero which is a pass. Okay. So if
+00:26:02.640 I pass condition one and two, the variable contains the fact that I passed and then I just skip over three and four
+00:26:09.440 and then I return that it passed. Okay. All right. So do I ever check conditions three or four in this code?
+00:26:15.360 No. Okay. So if if it if there's a problem with condition one or two, I fail early
+00:26:20.880 and I return the fact that I failed. If there's no problem in conditions one and two, I never check three or four even
+00:26:28.159 whether they're right or wrong. Okay, but what if three and four are important things?
+00:26:36.400 So I don't check them. So doesn't matter. Okay, so it turns out that three and four were important things. So like
+00:26:43.120 one of the things that was checked was does the certificate name like the the name that's issu the certificates issued
+00:26:49.840 to match the domain that you're visiting. Okay. Uh
+00:26:55.760 so this oh by the way this is like unreachable code. So it's just there's no there's no execution path uh that
+00:27:01.440 would reach it. Okay. So uh what that meant is say I get
+00:27:06.559 a I have a certificate for pulpspy.com. Okay. I see you going to google.com.
+00:27:12.880 You say, "I want to talk https." I'm in the middle and I say, "Yeah, I talk https. Here's my certificate for
+00:27:19.440 google.com and I give you my certificate for popspy.com, which has nothing to do with google.com." When Apple would
+00:27:26.000 process that certificate, it would skip over that check. Okay? So then it would say, "Yes, that looks great. It's signed
+00:27:32.320 by a CA. It's valid. It's not expired. It looks like a great certificate. I'm going to use the public key that's
+00:27:38.000 inside this certificate." and assume that that's Google's public key and then all of a sudden I'm in the middle and
+00:27:43.440 it's they're encrypting things for me, not encrypting things for Google. All right, so uh so anyway, so this was a
+00:27:50.400 software vulnerability. Um how can we prevent this? So obviously
+00:27:56.640 we can always code things better and not make mistakes, but that's not always possible. Um, another thing that
+00:28:02.320 happened after it came out is there's a lot of vendors that create static analysis tools and they said, "Oh, we
+00:28:08.799 took their code because it was open. It Apple's operating system isn't entirely open source, but some of their libraries
+00:28:14.399 are and so this library is open source." And so they're like, "We took Apple's code, we ran it through our static analysis tool, and it flagged this
+00:28:22.320 error, right?" Um, so that's good. It's true. It probably did flag that error. I
+00:28:28.080 don't dispute that. The problem with stack analysis tools, especially at the time, is that in addition to that error,
+00:28:33.440 it was flagging, you know, 10,000 other things that weren't errors. So, you still need a human to go through and
+00:28:39.200 say, "Oh, that one is actually an error," as opposed to all the ones that aren't errors. Okay? So, uh the the
+00:28:45.120 stories didn't really talk about how many false positives it also generated.
+00:28:50.159 So the best way to prevent this would be unit testing where you have a bunch of bad certificates and you're like like
+00:28:57.200 and you would have a certificate that's for the wrong domain and every time you implement or do a software update on the
+00:29:04.159 library itself, you would run through, you know, your good certificates and make sure it's accepting all your good
+00:29:09.919 certificates and you run through a bunch of bad certificates. Okay. Um and uh in
+00:29:15.520 that case if you notice that it was accepting bad certificates then you could figure out why it's doing that.
+00:29:21.279 Okay. Uh and so then uh researchers said that's a really good idea. Why don't we
+00:29:27.279 make every kind of bad certificate that we can think of and just run it through
+00:29:32.799 these libraries and see if there's other vulnerabilities that no one has caught yet. Okay. And so they do a a process
+00:29:38.399 called fuzzing uh where you do like like it wasn't just like they thought about like bad combinations. It's like they
+00:29:44.559 generated random strings or things that weren't in like unic code and things like that. They like it was just a
+00:29:50.000 randomized algorithm that would basically throw like crazy sort of they called them frankincerts like just like
+00:29:57.120 m like you take two certificates and you kind of like concatenate them together and things like that. They just made a
+00:30:02.399 whole bunch of crazy certificates. uh they ran it against a bunch of libraries and they indeed found lots and lots of
+00:30:07.600 vulnerabilities uh that were then fixed uh as a result.
+00:30:15.679 Okay. Uh what if I get a certificate say for pubspy.com and I say I'm now a CA.
+00:30:21.679 So I just I go I create a fake Google certificate and someone has to sign that
+00:30:27.440 fake Google certificate. So I just sign it with my private key that I have for my certificate. Okay. And then I see a
+00:30:34.799 user that's going to Google and I present the whole chain. I say here's Google's certificate. It's signed by pulsy.com and pulsy.com signed by uh
+00:30:43.760 whoever. Uh and then it it does indeed trace back to a root certificate. Okay.
+00:30:48.880 So what stops me from doing that? Well, I don't have that flag set in my certificate that says I'm a certificate
+00:30:54.159 authority. So I'm allowed to to present my public key, but I'm not allowed to issue certificates uh against my public
+00:31:01.360 key. Okay, so we want to be able to sign check and make sure that this flag is
+00:31:07.840 actually set. All right. Now, there was a problem with this. It actually goes right back to the very early days of
+00:31:14.000 Windows when Windows introduced Internet Explorer. Uh it turned out that they
+00:31:19.200 were not uh checking this constraint. Uh so for whatever reason, the developers
+00:31:24.399 had skipped over this and it took a while for people to realize it because most people are just use HTTPS as it was
+00:31:30.480 intended. So people weren't trying to do weird things like uh issue certificates with site certificates. Uh but a
+00:31:37.039 researcher noticed it and they issued it uh they used their site certificate just
+00:31:42.240 like it was a CA certificate and noticed that Windows wasn't rejecting those certificates and so that was written up
+00:31:49.200 uh in 2002. Uh and uh so I actually I misspoke.
+00:31:54.480 Internet Explorer came out in like 96 or 94. So this would have been like a later version of Internet Explorer, but at
+00:32:00.559 some point in in time, uh they uh they
+00:32:05.600 stopped checking this condition. Now, everyone said that's really stupid,
+00:32:10.640 right? Like bad on Microsoft. They're dumb. Like why did they do that? I don't know. Uh we'll never do it again. It was
+00:32:17.679 embarrassing, but we'll never do it again. Okay. Then the Apple iPhone came out and Apple's like, "Uh, we need a
+00:32:25.919 whole new operating system. We're not going to take the operating system that's on Macs. We need like a stripped
+00:32:31.360 down operating system because it's a mobile device. So, we're going to rewrite the operating system from scratch. We're going to rewrite the
+00:32:37.360 internet libraries. We're going to rewrite the SSL libraries. Everything is getting rewritten." And guess what they
+00:32:42.880 forgot to do? They also forgot to check basic constraints. And then everyone said, "Okay, Apple, that's, you know,
+00:32:49.279 that's really dumb. Bad on you. It's not going to happen again." Then a bunch of IoT devices came out and again they were
+00:32:56.480 like, "Okay, this is a super constraint device. We want to implement the minimal operating system possible. Uh, we do
+00:33:02.640 want to support HTTPS because we want secure communication, but we're going to like custom make a a new library that's
+00:33:09.120 like a lot lighter than OpenSSL or something else that we could put on one of these devices." And guess what? They
+00:33:14.240 also skipped that things again. Okay. But the good news is it's not going to happen again. Okay. We we uh we did it
+00:33:21.600 three times. We've learned our lesson now. And so we're good. We're set for the future.
+00:33:29.200 Okay. Another thing that could happen is uh what if you uh didn't get your
+00:33:36.640 certificate signed by a trusted CA? Okay, so you're supposed to get one that's trusted and it traces back to the
+00:33:43.760 root. What if you just said, "Who cares? Let's just make up a CA that doesn't exist and uh it's not in anyone's root
+00:33:50.799 store and we'll just send the certificate anyways. What's the worst that could happen? So, the worst that
+00:33:56.799 could happen is that uh the user would get an error message. So, back in 2011,
+00:34:03.840 they would get an error message that looked like this. Okay, so it basically says there's a problem with the website
+00:34:10.239 security certificate blah blah blah blah blah. Uh you can click here to close
+00:34:15.359 this web page or you could just continue to this web page by clicking here. All right now pretend you're a user. You
+00:34:22.239 want to check Facebook uh and so you uh you you go to Facebook.
+00:34:28.320 It's not working. You're looking at this this error screen. What are you going to do? If you're a novice user, you don't
+00:34:34.239 know what tech you don't know what a security certificate is. You don't know anything about computers. You can barely
+00:34:39.599 get online, right? you're probably just going to click continue to the website. If you do
+00:34:45.199 that, what will happen? The website will load and from then on it's like nothing
+00:34:50.239 happened. Okay, so there were attacks people noticed where that seemed to be
+00:34:56.159 like what the intention was. People were just making up certificates. They were completely invalid. Uh they had no trace
+00:35:02.960 to root certificates and they were just hoping that users would click through. And even if 100 not 100% of users did,
+00:35:10.400 if I'm so this was sort of a nation state doing surveillance, sometimes I get 70% or 80% of people that click
+00:35:16.400 through, then that's fine. I can at least look at what they're all doing on Facebook.
+00:35:21.440 Okay. And someone did a user study as well where they brought people into the labs and uh they uh talked about like
+00:35:29.200 whether they would click through or not. And so like lots of people like about half of people were saying that they
+00:35:34.640 would uh click through. Okay. Now, uh
+00:35:43.599 what people uh what the browsers did is they said um this is this is kind of on
+00:35:50.800 us because we we're making it really too easy for users to click through, right? Even though it says it's not
+00:35:56.480 recommended, that's not really strong enough uh to to like really prevent users from clicking through. And we're
+00:36:02.960 also using a lot of jargon and we're trying to explain what's going on and we're using terms like trust and
+00:36:08.240 certificate authorities and sec security certificates and stuff like that. Right? So what we need to do is we need to
+00:36:15.520 still let users click through if they really want to, but we got to stop the sort of casual click-through rates and
+00:36:22.160 we have to explain what the risks are better. Um so what Chrome did, Chrome sort of went first and led the way. Uh
+00:36:29.200 so they changed their uh prompt. So it now says your connection is not private.
+00:36:34.240 Attackers may be stealing your information from whatever the domain is. For example, passwords, messages, or
+00:36:40.560 credit cards. And then there's a back to safety button. And there's no continue
+00:36:45.599 on button. Okay. So first off, the jargon is gone. So this is a much
+00:36:50.960 clearer message. It's easier to understand. Secondly, you can't just casually click through. Now there is an
+00:36:56.800 advanced button. And if you press it, then there's a new prompt that comes up. Okay. And so advance is more for the
+00:37:03.520 tech users. Now it switches to like more of a technical description of what's going on. There's the actual error code
+00:37:10.800 that's getting thrown. And there is the option still to proceed. Uh even though
+00:37:16.000 if you want to Okay. So now you have to you have to read a message that's a lot clearer to understand. It makes it sound
+00:37:22.880 more dangerous. You'd have to click on advance and then you would have to to click on it uh to actually go through to
+00:37:28.400 the website. Okay. So, it was a way of you didn't take users freedom away from them. Uh, sometimes people just use, I
+00:37:35.119 don't know, self-signed certificates. It used to be a thing. Now, you can get certificates for free, so it's less of a thing. But, you know, sometimes people
+00:37:41.599 wanted to just use self-signed certificates and have their users accept them or whatever. Um,
+00:37:48.400 so it was important that users do have the option of overriding it if they want. But anyways, so Chrome did it.
+00:37:55.119 They ran a bunch of user studies. they showed that the um the error the click-through rates went down to
+00:38:01.520 basically like small marginal levels and then uh all the other operating systems
+00:38:06.800 sort of copied it and so they all have very similar looking things today. Uh to
+00:38:12.400 see what Chrome or what Safari looks like today we can go to this badsl.com
+00:38:17.920 and we can uh try and find say a self-signed certificate.
+00:38:23.200 So this is what Safari says. It says this connection is not private. The website may be impersonating badsl.com
+00:38:29.680 to steal your personal or financial information. You should close this page. Close page. There's a show details. Then
+00:38:37.280 it has some more text about it. And then uh to view to learn more, you can view
+00:38:42.880 the certificate. If you understand the risk involved, you can visit the website. Okay. So, I could and then if I
+00:38:49.599 click on it, there's yet another prompt that says, "Are you sure you want to go to this website even though it's not
+00:38:54.640 private?" And if I'm like, "Yes, I really really want to go," then I I can get through it. Okay. But it's it's a
+00:39:00.240 lot um it's a lot harder to just kind of swap swat that kind of error message
+00:39:05.839 away saying that's annoying me like just like close it and then move on.
+00:39:13.359 And then uh the wrong host is this is uh probably the same. Yeah, it's the same
+00:39:18.880 error message, but
+00:39:35.839 okay. Now uh another thing is when I get a certificate I need to compare uh the
+00:39:42.160 website I'm visiting with the uh name of this uh website that's in the
+00:39:47.440 certificate itself. Okay. So I have two strings uh the string of the URL that
+00:39:52.560 I'm visiting the string uh that's in the certificate. They have to be the same. Uh the domains have to match otherwise I
+00:39:59.200 reject it. Okay. Now when you parse strings it's something that should be super easy right? you just read in a
+00:40:05.839 string. Uh but it turns out it's there's a lot of like security vulnerabilities around how you do something as simple as
+00:40:12.640 parsing strings, especially when uh things are written in different languages.
+00:40:18.400 Okay, so consider this. Let's say I go to a certificate authority and I say
+00:40:24.480 give me a certificate. The domain I want is google.com null character.concordia.ca.
+00:40:32.720 Okay, so this is a weird kind of URL to request. Okay, but the CA is just a
+00:40:38.160 machine. It's not a human, right? It's just a machine. So, it's going to look at this. It's going to send an email to
+00:40:44.240 admin at the domain that I'm requesting, right? And it's going to try and issue
+00:40:49.440 me this certificate. Okay. So, if you're the CA software and you're looking at this string, what domain are you going
+00:40:56.480 to send that email to?
+00:41:02.560 So, say it louder. Okay. So, what I could do is I could um
+00:41:07.920 I could say I don't know what this null character is. Like, it's not a valid
+00:41:13.200 character. Uh so, I'm just going to kind of skip over it. I'll read this string in. I I want to send it to the domain
+00:41:19.839 anyway. So, I'm going to send it to concordia.ca. That's the last part of the domain. it's the top uh sorry not
+00:41:25.119 the top level but the the the the domain itself as opposed to the subdomain. I can just drop all the subdomain things.
+00:41:31.920 Okay. So that's that's one valid thing that you could do. Okay. Another thing you could do is you could
+00:41:38.079 look at it and just say I'm going to reject that string completely because it has an invalid certifi uh invalid character. Try again without using an
+00:41:45.680 invalid character. Okay. So there's at least two responses to this. It could be I'm just I'm not going to accept this at
+00:41:51.599 all because I don't recognize one of the characters. Or it could be I'm just going to skip over or drop that character that I don't recognize. Then
+00:41:58.079 I'll process the string uh as well as I could. There's a third option. Does anyone know what the third option could
+00:42:04.160 be? Anyone who's programmed in C.
+00:42:14.079 So lots of programming languages like Java if you have a string um it's going to uh when you save the string to memory
+00:42:23.359 uh it's going to like wrap it. So it's going to say oh this is a string by the way and it might put the length of the
+00:42:28.560 string and things like that. Okay C is not like that in C. If you have a string and you want write it to memory it just
+00:42:34.560 says where do you want me to start and it goes to that address and starts writing the string in. Okay there's no
+00:42:39.760 header or anything. So it doesn't look any different than an integer or a data arbitrary data buffer or anything like
+00:42:46.160 that. Okay? Uh it doesn't distinguish between any of that. All it does is it starts uh at the address that you supply
+00:42:52.560 and then it keeps reading or sorry it keeps writing. Okay? And then when it's done now let's say you go back and you
+00:42:58.240 want to read that string out of memory you'll go to that memory location. You'll start reading but when do you
+00:43:05.040 stop? How do you know when the string ends? because there's no uh there's no
+00:43:10.319 length you don't have a length for the string. So how do you figure out where the string ends? So in C the convention
+00:43:16.640 is you put a null character at the end of the string. So this is called a null terminated string is the jargon uh for
+00:43:23.599 it. Okay. So in C you just you get a memory address you start writing your string in and when you're done you put a
+00:43:29.760 null character and if I read it all I do is I load that memory address and then I just read until I hit a null character
+00:43:35.200 and then I stop. Okay. So if C, a program written in C, was reading this string, they would interpret it as
+00:43:42.400 google.com because they would read to google.com. They would hit null and they'd say, "Okay, this string is over.
+00:43:47.839 Let's move on." Okay. All right. So those are basically the three options. You could reject it. You could drop the
+00:43:54.800 null character in which case it's google.com.conordia.ca. Is this a valid domain?
+00:44:00.640 Google.com.concordia.ca. Yes. Okay. Yes. No.
+00:44:06.319 So it is a valid domain. Okay, there's nothing wrong with it. It just it I mean it looks weird, but com can be a
+00:44:12.160 subdomain of Concordia. So it's really Google's a subdomain of comm which is a subdomain of concordia.ca. So this is a
+00:44:19.839 Concordia.ca domain with with two subdomains. Okay. Uh or you can terminate it at the null
+00:44:27.040 character in which case you get google.com. Okay. So problems are uh first off
+00:44:34.400 there's no right or wrong thing. Probably the first one is the safest. Everyone should do that. But as long as
+00:44:40.640 everyone in the world does the exact same thing, let's say everyone in the world does two, then there's not a
+00:44:46.880 problem. Or if everyone in the world does three, there's not a problem. The problem happens when different software
+00:44:53.280 does different things. Okay? So, for example, let's say the CA looks at it and says, I'm written in Java, so I'm
+00:45:00.640 just going to drop that null character. Uh, and so it's going to send uh an email to a min.conordia.ca.
+00:45:08.160 Right? Concordia, the person at Concordia is going to answer that email. They're going to get a certificate. The
+00:45:13.200 certificate will be for the full string. Okay? So, they'll sign off on the full string. Then what will happen is a user
+00:45:20.240 is going to Google. The attacker Concordia in this case is the attacker. they drop in that certificate. Now,
+00:45:26.960 let's say that the user's browser is written in C. Then when it says, oh, I
+00:45:32.640 just got a certificate for google.comnull.conordia.ca. It says I got a certificate for
+00:45:38.079 google.com. Am I visiting google.com? Yeah, I am. So, this is the right certificate. I got the right certificate
+00:45:44.240 for the right website. Even though it's the the CA issued it for Concordia, not for google.com. Okay. And you can think
+00:45:51.200 of it in the vice versa direction as well. uh where the CA stops here and the browser cons consumes the whole string.
+00:45:58.720 Uh although it works a little less well in that case but anyways.
+00:46:05.040 Okay. And so it turned out that there there were examples of CA software and browser combinations that would uh
+00:46:12.000 exploit this error. Okay. The final thing I want to talk
+00:46:18.480 about uh is revocation. Okay. So, revocation basically what
+00:46:25.440 happens if someone breaks into your server and they steal your key. Okay? If they steal your key then they
+00:46:31.440 can impersonate you. They can issue they can get a certificate where they can just use your certificate because they
+00:46:36.800 now have the key for it. And so they can take that key. They can go somewhere else on the network.
+00:46:42.079 Anytime a user tries to connect to your website, they can intercept that because they have the key. All right. Now, let's
+00:46:48.880 say that Concordia wakes up and they realize they go through their server logs and they realize that oh, there was a fishing attack or something like that
+00:46:55.359 and someone got access to the servers and now we we we've noticed that it's it's been circulating out there someone
+00:47:03.280 or maybe they go out and they see for somehow they figure out that people are using their private key. Okay, what can
+00:47:09.599 the server do? So, what we want is we want the server to be able to cancel that certificate
+00:47:16.000 effectively. So the fancy name that we use for cancelling something is revocation. So I want to revoke that
+00:47:21.920 certificate itself. Okay. And notice it's not good enough if
+00:47:27.200 Concordia just goes out and gets a new one. They could just be like, okay, that certificate's compromised. I'm going to get a new one. That doesn't cancel the
+00:47:33.920 old certificate. So now Concordia is using a new certificate, but the old certificate is still valid and the
+00:47:39.280 attacker's out there using the old certificate.
+00:47:45.200 So even if a user goes to Concordia.ca and Concordia sends the new certificate,
+00:47:50.480 what the attacker will do is they'll just drop in the old certificate and as long as the old certificate is still valid, then uh then the user won't know
+00:47:58.079 the difference. They'll accept the old certificate. The user has no idea that the certificate changed, right? All you
+00:48:03.440 do is you you give you get a certificate, you look at it, you do all your checks, and if they pass, then you
+00:48:08.560 say it's a valid certificate. And this was this old certificate was a valid certificate, right? Um okay. Now
+00:48:15.440 eventually certificates will expire. So you could wait two years then the old certificate is not going to work
+00:48:20.960 anymore. But two years is too long to wait for most people. They want to get rid of certificates right away. So we
+00:48:26.800 need a way to actually actively cancel the certificate. And the challenging thing is how's Alice going to learn
+00:48:32.480 about it? How does Alice know that a certificate was cancelled?
+00:48:44.640 Okay. So, HTTPS has a couple options. The there's two that are are mainly
+00:48:49.839 used. Um, the first one is what you do is every time you get a
+00:48:56.559 certificate, you're going to ping someone and ask them, "Is this certificate still valid?"
+00:49:02.640 They're going to tell you yes or no. Okay? Okay, if they tell you yes, then you use it. And if they tell you no,
+00:49:08.880 it's been revoked, then you don't use it. Okay. Now, who's that person that
+00:49:14.240 you're going to ping and ask? Well, the certificate itself will tell you. So, the certificate will have the URL of a
+00:49:20.720 server that you can go to to ask about whether the certificate is valid or not.
+00:49:25.760 And typically, 99.99% of the time, that server is going to belong to the CA that issued the
+00:49:31.760 certificate. Okay? So if I got my certificate from let's encrypt then
+00:49:37.200 let's encrypt has a server somewhere and you can ping let's encrypt and ask about whether my certificate is valid or not.
+00:49:45.040 So the protocol is called OCSP uh online certificate status protocol and again
+00:49:50.079 it's one of these things that's in a certificate itself.
+00:49:55.760 So, if we go back to Concordia and look at our certificate,
+00:50:05.520 somewhere in one of these fields, uh, there'll be a thing for OCSP. Let's find it.
+00:50:18.000 So, it's right here. And then there's a URL. You can see the
+00:50:23.359 URL is.mamazontrust.com. Amazon is the certificate authority that
+00:50:28.480 issued the certificate. Okay. So what my computer did before it uh it loaded this
+00:50:34.640 website and showed me the lock is it pinged this URL and it uh basically asks
+00:50:41.599 you know is this certificate valid or not? It doesn't send the whole certificate. It just sends a hash of it basically and says uh is it valid or
+00:50:48.240 not?
+00:50:54.000 Okay, now let's say that uh I know the slides have a lot of references to Facebook and almost no one uses Facebook
+00:50:59.839 anymore. I should update them, but let's say that you're a new CA and you're really excited because now you're a CA.
+00:51:06.079 You can make a lot of money issuing certificates uh to people. People will pay you. Uh it's not a lot of work. You
+00:51:12.079 just run a server that sends them emails and things like that. And uh you offer really really low prices.
+00:51:19.359 uh will set aside the fact that you can get certificates for free and all of a sudden Google, Facebook, Twitter, Tik
+00:51:25.760 Tok, whatever, they all sign up for you because you're cheap. Okay? So, you're really excited because you're now the
+00:51:31.280 certificate authority for all those websites. All right? What's going to happen when this protocol kicks in?
+00:51:42.960 So, you're going to have to put up a server that basically says, is Google's current certificate still valid or not,
+00:51:50.160 right? How many when when is somebody going to ask your server about that certificate?
+00:51:56.000 Every time they connect to every time they connect to Google. Okay. Let's say there's a 100,000 people that
+00:52:01.359 hit Google in the next 10 seconds. a 100,000 people in the next 10 seconds are going to hit your server and ask,
+00:52:08.400 "Is this certificate still valid or not?" Okay. Plus all of Facebook users, plus all of Twitter's users. Okay. Do
+00:52:14.480 you have to have a pretty robust server? Yeah. Yeah. Almost like as robust as Google itself. Not quite because the messages
+00:52:21.440 are a lot shorter. You just have a one round trip. You don't have to like serve up a whole website, but basically as as
+00:52:28.160 yeah, as much bandwidth as being directed at a major website, you have to be able to handle that yourself. It's now getting directed at you. Okay.
+00:52:35.440 Historically, do you think CAS had that kind of infrastructure? No, not at all. Okay. So, CAS like they
+00:52:41.200 didn't really think it through. They put up the server because it was required of them. But but uh they just, you know,
+00:52:47.359 they would get overwhelmed as soon as they signed up a big website. All right. All right. So then what what should
+00:52:53.280 happen? So let's say that I download a certificate. My browser goes to the CA server and says, is this valid or not?
+00:53:00.240 and I just don't hear anything back. Okay, because it's overwhelmed. I'm not getting a response. Maybe I time out and
+00:53:07.119 try again, but I' i've tried now for for five seconds. I can't get a response from it. What should I do as a browser?
+00:53:15.599 So, I have two options. One is I can display a a an error message to the user. Okay, but now the user is going to
+00:53:22.800 get error messages on like every website they go to because these servers are always down. Okay. Or the other thing I
+00:53:28.240 could do is I could say, you know what, I'm just going to try and ask. If I hear that it's revoked, I'll definitely warn
+00:53:33.839 the user, but if I don't hear anything back at all, I'm just going to assume that it's good. Okay? I don't want to
+00:53:40.000 keep the user waiting, you know, and especially when you load websites and they're loading like ad libraries and a
+00:53:46.240 whole bunch of things from like 20 30 different domains. Just takes one of those domains not to get a response for
+00:53:51.359 and then the whole website hangs, right? Um so what browsers did is they said okay
+00:53:57.760 we're going to fail open. So this is a concept that we talked about before um
+00:54:02.880 which is that we just we try and if it fails the failure in this case is we don't get a response we assume the best
+00:54:10.640 as opposed to assuming the worst. Okay. Uh and so let's say you want to attack a
+00:54:18.000 system. Let's say that you steal a certificate. It does get revoked. You find a user that's going to the website,
+00:54:24.720 you have the certificate in hand. You're going man in the middle of them, but oh no, you see that they're going to the o
+00:54:31.119 OCSP server and they're saying is the certificate still valid or not? And then you see that it's actually responding
+00:54:37.200 back that no, the certificate has been revoked, right? So you're in the middle and you see this message coming in that
+00:54:42.800 says the certificate is revoked. Right? And it's going through you to the
+00:54:49.119 user. What are you going to do? you're just going to drop it because if
+00:54:55.359 I drop it, right? Then the ser the server, sorry, the user is just going to
+00:55:00.480 assume, well, I didn't hear back. Okay? So, uh what the adversary will do
+00:55:06.480 is they'll just they'll drop any response uh from the server from an OCSP
+00:55:11.760 server that says that the certificates revoked. Now, another thing you could do is you could actually just flip the
+00:55:17.440 response as well. So in if it if the server says uh um yes it's revoked, you
+00:55:24.400 could flip that to no, it's not revoked as well. Okay, but you don't even have to do that much. You could just drop it.
+00:55:30.160 Now you might say, well, how come you can flip that message? Isn't there message integrity on that, right? Like
+00:55:36.160 why why can I flip that message? Is there message integrity on a message sent to this server?
+00:55:44.400 So look at this URL and think about whether a man in the middle could change the traffic that's sent from this server
+00:55:51.359 to a user. So what do we think? Yes or no?
+00:55:58.720 So the answer is in this URL.
+00:56:04.480 question. So if the user is interacting with the server sitting at this URL and there's a
+00:56:10.559 man in the middle, could the man in the middle changed the traffic to and from the server?
+00:56:20.559 So how do we get message integrity? Let's say we want the property that any messages that are sent, if they're
+00:56:26.319 tampered with in the middle, then uh we're going to at least be able to detect that they were tampered.
+00:56:32.720 What's the protocol that gives us that property? HTTPS. Okay, so HTTPS is the protocol
+00:56:40.400 that gives us message integrity. Is this going over HTTPS?
+00:56:45.839 It's just going over HTTP. How do I know that? Okay, because the address is HTTP here.
+00:56:52.160 Okay, so if you see HTTP, that means there's no message integrity. So anyone can change it. That's why like
+00:56:57.440 downloading JavaScript over HTTP and all that stuff is dangerous. Okay. Uh, anyone in the middle can change it.
+00:57:04.720 Why Why is this not over HTTPS?
+00:57:14.079 It seems pretty important, right? I'm asking whether certificates revoked or not. Uh, presumably I'm asking it
+00:57:19.680 because the the only danger to me from a a revoked certificate is if there's a
+00:57:25.520 man in the middle. If there's no man in the middle, it doesn't matter whether the certificate's revoked or not really.
+00:57:30.880 Right? So the danger with me, the only time that a revoke certificate really matters as a user is if there's someone
+00:57:36.559 in the middle that's trying to impersonate it. Okay? So if they're already in the middle and my protocol is
+00:57:44.160 asking through the person in the middle whether something's valid or not, it's asking over a protocol that's not
+00:57:50.000 secure. And so even if the response back is no, it's been revoked, then the person in the middle can just flip it to
+00:57:56.640 yeah, it's still valid, right? Like what's even the point? There's there's no point in even doing it, right? So
+00:58:02.480 what I want to do is I want to flip this to HTTPS. If I flip it to HTTPS, my
+00:58:08.079 problem's solved, right? Then uh it could still drop the packet in the middle, but it couldn't at least it couldn't change the response, the
+00:58:14.720 attacker itself. Okay? Why can't this run over HTTPS?
+00:58:31.440 Okay. So, let's walk through slow motion. What would happen if I made this HTTPS? Okay. So, what I'll do is I'll go
+00:58:38.640 to let's use Concordia as the example. So, I go to httpsconordia.ca
+00:58:44.319 and I say, "Hi, I want to talk https. Do you talk https?" yes or no. Concoria
+00:58:50.559 says yes, here's my certificate. Okay, so that's the first step. I go into the
+00:58:55.760 certificate and I say, okay, I got to check whether this is revoked or not. I find the URL, which is now HTTPS,
+00:59:04.000 and I say, okay, I'm going to ask this server whether it's revoked or not. Okay, what does that mean? I'm going to
+00:59:09.359 ask this server whether it's revoked or not. Well, I'm going to go over to ocsp.globalsign.com globalsignignignignignignignignignignignignignignignignignignignignignignignignignignignignignignignignignignignignignignignign.com
+00:59:15.520 and I'm going to say first thing do you speak https yes or no and global sign
+00:59:22.720 will say yep I speak https here's my certificate okay so now I have global sign
+00:59:29.119 certificate now I say is this certificate revoked or not all right is
+00:59:35.440 it revoked or not well I go into the certificate I find the URL for its OCSP responder and then if it's over HTTPS s
+00:59:43.680 I go to that responder and say do you speak HTTPS yes or no it says yes here's my certificate now I have another
+00:59:49.920 certificate and I have to ask whether it's revoked so I have to find the URL in it and it's over HTTPS so I go
+00:59:56.880 somewhere else and I and it basically it never stops okay I can never get out of that loop because I can never check
+01:00:04.319 whether something's been revoked or not because every time I check I get a new certificate okay so that's why it has to
+01:00:10.400 strictly be HTTP if it's HTTPS PS you get in this circular dependency loop uh
+01:00:16.160 where you can't uh break out of it. Okay, so the adversary has two responses. One is because browsers are
+01:00:23.440 not strict, it could just drop the response. But if browsers tomorrow said it's important to enforce o OCSP, uh
+01:00:31.760 then they could also just change the response in the middle. Now browsers have gotten strict recently.
+01:00:38.799 Okay, they started getting strict for EV certificates. So they said for EV certificates you have to have a
+01:00:45.200 responsive OCSP server. We're going to test it periodically. I'm not sure how the exactly they assure it but it's like
+01:00:52.559 one of the asurances that they have a certain amount of uptime. Okay. Um so
+01:00:57.599 there was actually an intermediate period where a bunch of browsers just completely turned off OCSP. They said
+01:01:03.200 it's it doesn't do anything anyways. Let's just turn it off. And then uh so there's a period where they just dropped
+01:01:09.680 it. then they turned it off and then now there's the period where it's turned back on again and it for some kinds of
+01:01:15.760 websites for sometimes the certificates and it's very strict so they have to respond. Okay, but this second attack
+01:01:21.839 still works. You can still just change the response because it's still just over HTTP.
+01:01:30.319 Okay, so is it valid? No, you just flip it to a yes.
+01:01:38.079 Okay, the second option that we can do is we can use uh certificate revocation lists. So these are lists that are sent
+01:01:44.720 or they're posted by the certificate authority. So it's almost the same idea. Um the difference is with OCSP
+01:01:52.559 I when I get a certificate I go and ask whether the certificate's revoked, yes or no. So it's like an online protocol.
+01:01:59.359 That's why it's o online. It's like a I ping it at the time I'm looking at the certificate. with CRLs. Every day I go
+01:02:06.559 to the CA, I say, "Give me your latest list." And it has a list of a whole bunch of certificates of websites I'll
+01:02:12.640 never visit, right? But then it it may have some on there that I do visit. And
+01:02:18.640 so then when I get a certificate, I check it against the list which I downloaded. And then if it's on the list, I don't trust it. And if it's not
+01:02:25.680 on the list, then I I let it go. Okay. Um
+01:02:32.400 uh so browsers will do this automatically for you. So uh Chrome uh has something called CRLS set uh and it
+01:02:39.680 will go automatically around to CAS and it will get it. Um this is like very old
+01:02:44.720 data so I don't know how accurate it is uh today but at the time CRL set was
+01:02:51.040 like very incomplete. So uh 75 or 85% of certificates were missing from CRL set
+01:02:59.599 uh back then. So you were only getting coverage of like 25% of of this of the
+01:03:04.720 CAS itself. Um but but anyway, this is this is a second option that can be
+01:03:10.640 used. Uh a third option I forgot about that there's a third option. Um this option
+01:03:18.000 actually probably makes the most sense. It's just unfortunate that it didn't it didn't work for like kind of implementation reasons. Uh the problem
+01:03:25.920 with OCSP is that uh the the big problem with it
+01:03:31.599 is that the server gets overwhelmed. Okay, the server gets overwhelmed because every visitor that goes to
+01:03:37.359 Google is also visiting the OCSP server for Google's certificate authority.
+01:03:43.119 So what about this as an alternative? What if Google themselves go to the OCSP server and say, "Tell me whether this
+01:03:50.319 certificate is revoked, yes or no, and sign it." Okay, so I get back a response, it's signed. Now, when users
+01:03:58.079 come to me and ask for my certificate, I send them the certificate and I also send the signed OCSP response that says
+01:04:06.000 it's still valid. So, I send both of those things to the user. Now, the user doesn't have to go over to the server.
+01:04:12.319 So Google can do it once. Say maybe the they they're only valid for three hours. That's fine. Every 3 hours Google goes,
+01:04:19.680 but the server is only getting one request every 3 hours, right? And every
+01:04:25.359 user uh is getting the response from it. Okay? Because Google has to send their certificate anyways, right? So they can
+01:04:31.599 just add the response on. Um so this is called OCSP stay plain. So you basically
+01:04:36.799 just Yeah, you get it signed, you throw it in with your certificate, you give it to the user. Now the user doesn't have
+01:04:42.079 to go and check themselves. Um this works this worked for a lot of the
+01:04:49.119 internet but there were certain there's certain like uh backbone internet um
+01:04:55.520 uh computers that do like traffic shaping. And so what they do is they do like some sort of deep inspection of
+01:05:01.119 packets. Uh deep doesn't mean that they're necessarily reading the content, but they're at least reading the
+01:05:06.240 headers. And when you threw this extra information into the protocol, there
+01:05:11.760 wasn't a field for it that existed. And so these middle boxes would just be like, I don't know what that is, this
+01:05:17.920 this looks malformed because there's this extra information in a field where there shouldn't be. Um, I'm just going
+01:05:23.200 to drop it or maybe I crash because I I see it. But I think it's more likely that they they just dropped it. And so
+01:05:29.680 unfortunately, this didn't work because there were a bunch of middle boxes that were just dropping uh this this
+01:05:35.039 information. Um now eventually in time if middle boxes
+01:05:40.240 update uh this could come back. So this is something that's just it's sort of an implementation issue away from from
+01:05:46.400 being deployed and it's probably the most sensible of of all three of the options.
+01:05:55.280 Okay. Another option for an adversary is they could just not use a certificate at
+01:06:00.799 all. And what I mean is like not use an invalid certificate. I mean like just not use a certificate. How do you not
+01:06:07.440 use a certificate? Well, you only need to present a a certificate when the user
+01:06:12.480 asks whether or not you speak HTTPS. Okay? They ask, "Do you speak HTTPS?" Then you have to send us a server. Okay?
+01:06:20.160 But what you could do is um what the adversary could do is they could try to
+01:06:26.559 make it so that the user never asks. So basically they go to HTTPS and they
+01:06:31.680 never leave. Sorry. They go to HTTP and they never leave HTTP for HTTPS. Okay.
+01:06:39.599 So, a common template for websites that's now thankfully mostly eradicated.
+01:06:45.440 But, uh what would happen is you go to a website, say it was like concordia.ca
+01:06:50.640 and there might be a signin uh uh thing right in the toolbar like username password. Maybe you have to
+01:06:57.200 click on something uh but it might just take your username password right from the root screen. And what the website
+01:07:02.720 would do is it would come over HTTP. Okay, but there would be a field that
+01:07:08.960 would accept your password and when you click the submit button, the submit button would send it over HTTPS.
+01:07:15.520 Okay, so the submit button was wired up to send it over HTTPS. You as a user
+01:07:20.640 looking at the website, you don't know whether that's the case or not. Okay, it's in the HTML of the website. So when
+01:07:26.079 when the user clicks that submit, you take that information and you post it somewhere. what's that URL that's in the
+01:07:32.240 HTML itself. But the websites were coded correctly. They weren't sending users passwords over HTTP. They were sending
+01:07:39.200 them over HTTPS. Okay. Um the the problem though is that they were doing
+01:07:44.319 it from an HTTP page. Okay.
+01:07:51.119 So if I want to know does does this thing go over HTTP or HTTPS, I would
+01:07:57.680 have to like go into inspect element. I would have to find this like signin
+01:08:02.799 button and then I could see okay it's sending it to you know httpshub.conordia.ca.
+01:08:08.880 So because there's an s in the html of this website that signin button is fine.
+01:08:14.079 There's no problem with the sign signin button itself. Okay. Okay. Now the problem is if this page comes down over
+01:08:21.679 HTTP. Okay. So even though the the the link
+01:08:27.198 links you to HTTPS, if the page itself comes down over HTTP, can the adversary
+01:08:33.198 change that page if it comes over HTTP? It can. Okay. You can always change anything that comes
+01:08:38.640 over HTTP. Okay. What can they change about the website?
+01:08:44.238 So yeah, they can change anything they want. Could they change this signin button if they wanted to?
+01:08:49.520 Yeah, sure. Why not? Could they change this URL if they wanted to? Yeah.
+01:08:55.040 Could they send it to HTTP instead of HTTPS? Yes. If they did that, then if a user typed
+01:09:00.880 in their password and click sign in, would it go over HTTPS or HTTP if they changed it?
+01:09:06.799 It would go over HTTP. Could the adversary read it then? They could because they're in the middle. Okay. So
+01:09:12.640 there's a basic attack which is if you see any website that's uh that's coming
+01:09:18.238 to you over HTTP. What you do is you quickly parse the source code of the
+01:09:23.920 website and you don't even have to be that smart. You don't have to go in and figure out what's this button do and
+01:09:29.600 like all that type of stuff. you do a much simpler attack uh where you basically say anytime you see https
+01:09:37.120 slash replace it with http slash done
+01:09:42.238 okay and so what it will do is it will do that for every single HTML page that it comes and what will end up happening
+01:09:49.198 is the user will never leave HTTP because every time it clicks on a link
+01:09:54.238 that would redirect them to HTTPS it's now been rewritten as HTTP okay so they'll just stay in HTTP forever.
+01:10:00.880 Eventually, they're going to put in username, passwords, whatever. And then those things are going to go over HTTP.
+01:10:06.960 Okay. So, there's a a tool called SSL strip uh that that automates this. Uh
+01:10:13.520 this is an older tool. I don't know if it still works today, but anyways, and the whole thing is called SSL stripping
+01:10:19.280 uh this particular attack. Now, your browser will warn you though if you do try and put your password
+01:10:25.840 through an insecure channel. The browser itself will also populate a warning that says you're about to submit information
+01:10:32.000 that's not over a secure channel. Do you want to proceed or not? Uh, and again, the user could click through that if
+01:10:37.120 they wanted to. So, it's it's up to the user. Okay. So, once you're on HTTP, the
+01:10:43.679 man-in-the-middle adversary can basically keep you there. Um, so they can move the entire site. This should
+01:10:49.199 sorry say HTTP, not HTTPS. So, they can move the entire site to HTTP.
+01:10:58.960 All right. Uh, here's another attack. Um, all right. So, here what what tell me
+01:11:05.280 what you see when you look at this picture.
+01:11:12.800 Okay. What's the How many How many browser windows are here?
+01:11:17.920 Okay. So, we call this a popup. Do you see popups a lot? Yeah. Yeah. Yes. No. Okay. not as much as you
+01:11:24.400 used to. I guarantee you like 10 years ago, 20 years ago, most times things pop up in new tabs. Uh, and if they pop up,
+01:11:32.159 they usually don't pop up with a full browser, Chrome or whatever. It's more like a message or something like that.
+01:11:37.520 But it used to be the case that every time you click on it something and it was a different website than what you
+01:11:42.640 were on, they would just open a whole new window. So, you would get these popup windows and then sometimes you go to malicious site and it would open like
+01:11:48.480 a hundred popup windows. Um, but anyways, okay. So, this is what we call a pop-up window. Okay. Uh, the inner
+01:11:55.120 site, you can't really read it, but uh, what do you think the inner the smaller popup is for?
+01:12:03.840 So, for PayPal, and if you looked at the URL, you would see that it indeed says paypal.com.
+01:12:10.320 Uh, it's it's an EV certificate, so it's green. And there is a lock and it says
+01:12:15.840 PayPal Inc., so you know it's the company PayPal. It's not some other weird PayPal. uh and and all of that
+01:12:21.840 stuff looks fine. Okay. Now, there's a login screen here. So, let's say I put my email address in, I put my password
+01:12:28.800 in, I click login. Is that password sent securely or not?
+01:12:40.480 So, I'm putting a password in the password field. I'm clicking logged in. I'm on a website. The website starts
+01:12:46.400 with HTTPS. There is a lock initial.
+01:12:53.280 Uh so the initial website it
+01:12:58.800 say it louder.
+01:13:04.400 Okay. So it's true. So there is a the the other window is loaded over HTTP. If I have two windows open and one's over
+01:13:10.880 HTTP and the other one's over HTTPS, is my traffic going over HTTP or HTTPS?
+01:13:20.480 So if I'm in window two, that stuff's going over HTTPS and everything I'm doing window one's going over HTTP.
+01:13:27.679 So that shouldn't be a problem. Now I know you all know there's an attack here. So no one wants to say that this
+01:13:32.880 is fine. But is it fine?
+01:13:37.920 Okay. So if if everything is the way I described it, it actually is fine. Okay,
+01:13:42.960 there is a lock. It is over HTTPS. You can submit a password over HTTPS and that's the guarantee of the protocol is
+01:13:49.360 it will go to paypal.com or whatever the certificate's for. They're the ones that have the decryption key and they can
+01:13:54.560 decrypt it. Okay. The question though is is there actually a lock here?
+01:14:01.040 Why why is there a lock? Where where is the lock? Maybe that's a better way of putting it.
+01:14:09.600 So the lock is right here, right? Is that an HTTPS lock?
+01:14:17.360 I don't know. I can't see. Yeah, you can't really see it. Uh, so, okay. Um, let me ask another question.
+01:14:24.320 Uh, are you actually looking at two browser windows here? Is there any other thing that you could be looking at?
+01:14:32.000 Say it. Okay. So, let's say it's an iframe. Uh, but what what does that mean?
+01:14:38.960 It's a window open. So, it's like embedded baby.
+01:14:45.199 Okay, if it's embedded, it's fine. It's actually no problem. So that's forget about that. But you're on the right track
+01:14:55.920 as HTTPS. So they can see everything. But how how how's that possible?
+01:15:01.520 Okay, go back to the original question. Are you looking at two browser windows? Is there any explanation other than you're looking at two browser windows?
+01:15:15.040 So the second browser window, the smaller one, is completely contained within
+01:15:20.480 the website, the the bigger website itself, right? Could this just be a picture that they're showing you on this
+01:15:27.360 outer website? Yes, it could be, right? Could it be a a little more fancy than a picture like an
+01:15:34.080 HTML where like if I click here it would actually like give me text and things like that but this whole thing the close
+01:15:40.640 button the expand button that's not the operating system. It's not actually the browser. It's just something that's in
+01:15:46.080 the content of the website itself. It could be right. Yes. Okay. So that's what a picture and
+01:15:51.840 pitcher attack is. So the pictureand picture attack is you show what looks like a popup but it's not actually a
+01:15:57.440 popup of the window. It's just in the content of the website. You can make it so that if the user clicks on it and
+01:16:03.120 drags it around, it actually drags it around. But what the user couldn't do is drag it outside of the the content of
+01:16:10.880 the website itself. Okay. So when we look at a browser window just for terminology sake, uh you have the
+01:16:18.159 content of the website which would be in this square for the outer website and then all this extra stuff like the
+01:16:23.280 forward button, back button, URL, it's actually called the Chrome of the browser. So that's like where the Google
+01:16:29.199 Chrome gets the name from. Uh but it's called the Chrome of the browser. So you couldn't drag the Chrome of the inner
+01:16:35.920 thing over top of the Chrome of the outer because it's actually part of the website itself. Okay. But if this is
+01:16:42.400 just inside the website, is this actually an HTTPS connection? It's not, right? It's just a picture of a lock and
+01:16:48.880 some text that says it's going over HTTPS. Okay. So, if you put your username password in there and you click
+01:16:54.239 it, where it actually goes is it goes to the the original website itself, which could it could also be over HTTPS. It's
+01:17:00.800 just as long as it's it's adversarily controlled, then they're going to get your username password. Okay. So,
+01:17:06.960 because of attacks like this, we no longer really prefer pop-up windows.
+01:17:12.239 Okay. We really like to put things in new tabs. They're also annoying for a number of reasons as well. And so, you
+01:17:18.560 don't get like the traditional popup. I I don't even know if it's possible to create a true popup where it has the
+01:17:24.480 full browser Chrome uh for things like you can get popups that don't have browser Chrome, but I think um I don't
+01:17:32.159 think this is even possible to do anymore with modern browsers. Okay, so the adversary controls the
+01:17:38.560 other website. They create a fake browser window. Um and then we also see
+01:17:44.960 this instead uh sometimes it's like like alerts like operating system alerts uh
+01:17:51.040 that may or may not be uh you know right in the website itself.
+01:17:57.520 So it might be part of the content of the website itself. Um the other thing about these alerts by the way is that
+01:18:04.480 the the the website that issues it is free to set the text to whatever they want. Okay? So if they want to put in
+01:18:12.400 custom text, they can. The problem is all you can do is click okay as a user,
+01:18:18.719 maybe stay on page or leave page, and that doesn't help the adversary. Like it doesn't matter what I click here or
+01:18:24.159 here, it's not going to help the adversary. Okay? So it's not really viewed as an attack because the the
+01:18:30.800 adversary can create a a a fake error message, but at most the user is just going to click on it. It's going to go
+01:18:36.960 away. Okay. So what the advers what fraudsters will do is they'll try and
+01:18:42.080 put what they want you to do that's bad into the content of the message itself.
+01:18:47.120 So you can see these messages are like you got to phone this phone number, right? So they make up some fake thing
+01:18:52.880 about like there's there's a problem with your computer and you can't fix it from clicking on things on your
+01:18:58.239 computer. Uh but you could fix it by like phone phoning uh something or
+01:19:03.520 something in the content or visiting this URL. Uh that kind of thing.
+01:19:11.120 Okay. So if we complete our portion of the attack tree, uh we want to subvert
+01:19:18.800 server authentication which is a fancy way of saying get the tunnel pointed at us. Okay. Uh we might get it through an
+01:19:25.840 invalid certificate and there was a whole tree that we had expanded a few slides ago. But other options would be I
+01:19:31.840 could just use an invalid certificate. I could use a revoked certificate or I could just not use a certificate at all.
+01:19:38.719 Okay, if I want to use an invalid SOL certificate, I could just make one up. The user will get an error and I just
+01:19:44.239 hope that they click through it. Uh if there's some sort of flaw in the implementation of the user's SSL, uh
+01:19:51.040 then I could also do it. And then there's some cryptographic attacks we didn't talk about. Uh but you could try
+01:19:56.480 and exploit collisions between certificates. I I won't go through those details. Okay. Now, let's say you're
+01:20:03.199 able to steal what was a valid certificate, but now it's no longer valid because it's been revoked. Then
+01:20:08.800 what you can do is you can attack the the revocation check uh itself.
+01:20:15.040 Or the other thing you could do is just not use any certificate. So you could strip all references to HTTPS, keep the
+01:20:21.360 user only on HTTP. Uh you could spoof the browser Chrome so
+01:20:26.960 it looks like they're on HTTPS, but it's really just part of the content of the website. And then there's other things
+01:20:32.239 too, like you can put locks on this website. Like you could say username, password. You have a picture of a lock.
+01:20:39.199 Does that mean it's going over HTTPS? It doesn't. It's just a picture on the website. You could put a picture in what's called the favicon of a website.
+01:20:45.760 The favicon is like the um uh like the little logo here. So there's
+01:20:51.520 a little lock beside bad SSL. Because there's this blue lock here, does that mean that this is a secure website over
+01:20:58.000 HTTPS? Not necessarily. It's just an icon that you can put and browsers used to put those icons up here beside the
+01:21:04.719 URL. So, it was extra confusing because you could get the lock like pretty close to where the lock would be. Now, it just
+01:21:10.560 puts them in the tabs itself. But,
+01:21:17.040 okay. So, questions about any of these attacks?
+01:21:24.560 Okay. All right. So the full attack tree uh you can see here uh or it's on Moodle
+01:21:31.360 if you want or on the website. Um and so you can see all the different things uh
+01:21:36.800 that we talked about. All right. Um so what are the sort of takeaways from
+01:21:42.159 doing this big exercise of of doing an attack tree? Okay. So first off, you got to see what an attack tree looks like
+01:21:48.960 with a thorough example. So many many classes ago, we talked about breaking out of a parking garage without pain.
+01:21:55.440 That was kind of a toy example. This is what an attack tree would look like for a thorough example. Um, and this is like
+01:22:02.400 pretty professional or or like it's pretty comprehensive and complete. We needed to know a lot in order to do
+01:22:08.239 this. So even though it's a highle methodology, a tax tree you can use with any analyzing the security of anything.
+01:22:14.960 Uh, it still can allow you to go into a lot of detail. Now the level of detail that you put into this, it depends on
+01:22:21.600 you doing the attack tree. So you could do a very like lightweight attack tree for HTTPS as well. So the basically the
+01:22:29.360 amount of depth is up to the person making the tree and so you can put as much depth into it as you want and you
+01:22:35.440 can actually communicate like pretty deep technical things using this uh as
+01:22:40.960 well. Um so you can't yeah so you need some domain knowledge in order to do the
+01:22:46.800 tree. Uh, another thing I like about this methodology is some of the attacks were like not technical attacks. It was
+01:22:53.840 like the government goes over to this company and says give me a certificate or someone who used to work at Microsoft
+01:22:59.760 goes in and they still have their ID and so they show their ID instead. Okay. Uh, or I guess the password for your email,
+01:23:07.280 whatever. Okay. So, these types of attacks you can put in an attack tree alongside the cryptographic attack where
+01:23:13.199 you're, you know, messing around with block ciphers and things like that. Okay. both of them can live together. So
+01:23:18.400 the attackry is nice because you can include all kinds of attacks. You can have side channel attacks, you can have
+01:23:24.159 humanbased attacks, social engineering, you can have very technical attacks. All of them can live together uh in the same
+01:23:31.360 in the same methodology. Okay, so it gives you a lot of breadth. Uh the next
+01:23:36.480 thing is uh the tree gives you two things. So one things it does is it gives you structure. So if we just
+01:23:43.280 actually go back here, you can see there's a pattern here. obtain a valid certificate, an invalid certificate, a
+01:23:49.199 revoked certificate, use no certificate. And once you sort of establish that pattern, it's easy to say, is there
+01:23:55.520 another thing that we could have done? Like what about an expired certificate? Use an expired certificate, right? So
+01:24:01.840 that's something we don't have in the tree. Maybe we need a node for that. Okay. So once you see like sort of
+01:24:07.440 commonalities between it, it's easier to find other possible attacks.
+01:24:13.679 And then the second thing is it it will tell a complete story like when you start at the root node and you go to one
+01:24:19.760 of these leaf nodes itself. Okay. So my goal is to break I know you can't read it's too small but my goal is to break
+01:24:26.400 HTTPS. How am I going to do that? I want to read everything that's going over HTTPS.
+01:24:32.080 Well the user has a tunnel and I can't read what's going over the tunnel. So I'm going to get the tunnel pointed at
+01:24:37.280 me. How am I getting the tunnel pointed at me? Well, I need a certificate because
+01:24:43.440 tunnels end at certificates. Okay, so if I can get a certificate, then I can end the tunnel at me. So, I'm going to do
+01:24:49.760 that. I'm going to get a certificate, but I can't just go ask for a Google certificate because I'm not Google. So,
+01:24:54.800 how am I going to do that? Well, what I'll do is I'll go over to the certificate authority and I'll tell them
+01:25:02.560 that I'm Google even though I'm not Google. Okay? Now, that's going to be a problem because the certificate
+01:25:08.080 authority is going to say, "Well, you have to prove that you're Google." We're going to send an email to admin@google.com and it has a password
+01:25:14.639 in it. And you say, "Oh, that's great. What I'm going to do is I'm going to intercept that email." So, when it goes
+01:25:19.679 from the CA, it's not encrypted. I'm going to intercept it. I'm going to get that password. And when I get that
+01:25:25.280 password, I'm at a leaf node here. Then you can backtrack and you can say, "Okay, I got that password. So now the
+01:25:32.159 CA believes I'm Google. Now they give me a certificate for Google. Now that I have Google certificate, I can get the
+01:25:38.400 tunnel pointed at me. And now that the tunnel is pointed at me, I can read all the traffic uh that the user is sending
+01:25:44.560 to Google. Uh it's going through me now and I can decrypt it because I have that certificate. Okay. So the the attack as
+01:25:51.600 you sort of go from um from leaf to node, it tells a story of what the attack is and then you can backtrack
+01:25:58.639 back to see that it satisfies all the constraints that you need it to. Okay. And you can do that with any path
+01:26:04.000 through the tree. So there there are nice like kind of things for um so sometimes for projects like
+01:26:10.480 students will do this. Uh you don't need to do an attack tree by the way. I I should emphasize this as many times as I
+01:26:16.800 want as I can but sometimes students think they have to do either an evaluation methodology like an
+01:26:22.560 evaluation framework or an attack tree or a cognitive walkthrough. You for the projects you don't have to do anything
+01:26:27.600 we talked about in class. You can do something that's not covered in class in terms of the methodology as long as
+01:26:32.880 you're talking about what the security is. And if you do do an attack tree, I want just a project that is just an
+01:26:39.040 attack tree. I don't want an attack tree and an evaluation framework and a cognitive walkthrough. Uh I'd rather
+01:26:44.480 have one really in-depth thing than a whole bunch of like things that aren't in-depth itself. Okay. But anyway, so
+01:26:51.120 you could do a tax tree for a project, but also an industry like say someone wants a report uh on the security of
+01:26:57.360 things or what the attacks are. Attack tree is a nice way to get everything on one piece of paper. Um you won't be able
+01:27:04.080 to understand the attack necessarily from the tree itself. Like you can see the words in the boxes, but there's a
+01:27:10.000 lot of technical detail that goes into it. So it usually would be accompanied by a write up where you would be
+01:27:15.280 explaining all of the nodes itself, but it kind of situates the attack and you can kind of see it alongside the uh
+01:27:21.920 other kinds of attacks. And then from a defense perspective too, if you're really worried about say this attack
+01:27:27.199 here, you know, any if you can defend at any of the nodes leading to the attack
+01:27:32.960 and cut the attack off there, then you can prevent the attack from happening as well. Okay? And the higher you can sort
+01:27:40.239 of implement a defense, like if I can implement a defense here, then it cuts off this whole sub tree, right? And so
+01:27:47.840 it also helps you plan out like where you might put defenses in as well. Okay, so it's a pretty useful tool uh even if
+01:27:54.239 it's like relatively simple. Okay, questions about the attack tree or
+01:28:00.000 HTTPS or anything that we've talked to up to this point?
+01:28:09.679 Okay, seeing none. Um, all right. So, that's it for these
+01:28:14.800 three lectures. Uh, next class we'll switch topics again. Uh, I forget where
+01:28:20.800 we're going next. I think we're going to same origin policy. Let me just double check.
+01:28:29.199 Okay. Yeah. So we'll next the next two classes we'll talk about policies and then the last two classes we'll talk
+01:28:34.880 about what's called social engineering uh as well. Okay. So that's it for today
+01:28:40.320 and I'll see you all next week.

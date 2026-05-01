@@ -1,0 +1,3008 @@
+# tactiq.io free youtube transcript
+# Lecture 06 & 07: Social Engineering II
+# https://www.youtube.com/watch/EQrnnQP0A2M
+
+00:00:00.240 so I hope you uh enjoyed that video uh
+00:00:04.319 it was kind of fun maybe a little cheesy
+00:00:06.520 but uh it demonstrates a an actual
+00:00:10.400 social engineering attack and it it
+00:00:12.040 actually demonstrates the framework uh
+00:00:14.120 pretty well okay so let's go through the
+00:00:16.640 framework and we'll see how it applies
+00:00:19.199 to this specific scenario and then after
+00:00:22.359 that then we'll go into more of the
+00:00:23.840 boring details of of going through each
+00:00:25.519 of the elements of the framework and and
+00:00:27.920 kind of working out the theory of it
+00:00:31.000 okay so remember the framework is
+00:00:32.960 information gathering pretexting
+00:00:36.120 influence uh either a persuasion or
+00:00:39.120 elicitation Okay so let's start with
+00:00:41.280 information gathering so think about the
+00:00:42.920 video and think about what kind of
+00:00:46.000 information
+00:00:47.480 gathering did the attackers have to do
+00:00:50.879 before conducting the
+00:00:53.719 scam so I'll pause I'll give you a
+00:00:55.840 second to think about
+00:00:58.920 it
+00:01:02.239 okay so the answer is that there's
+00:01:04.479 actually not a lot of information
+00:01:05.799 gathering so this attack is is more a
+00:01:07.759 lot more about the pretext and about you
+00:01:10.880 know the persuasion El elicitation is
+00:01:13.280 actually the main one um but there's a
+00:01:15.560 few things that you might pick up on and
+00:01:17.360 I should note that this is just it's not
+00:01:19.479 like I analyze every every little Last
+00:01:21.400 Detail so so I might be missing things
+00:01:23.079 as well but um the first thing is you
+00:01:26.759 you need a location in order to conduct
+00:01:29.600 it and so knowing that a food court is a
+00:01:32.000 good good sort of place to do it you
+00:01:35.159 know people are there uh they they might
+00:01:37.680 not be looking at their their
+00:01:39.680 handbags uh there's other people's
+00:01:41.960 around it's easy to to distract them
+00:01:44.000 like with with asking them to take a
+00:01:45.680 picture that type of thing um uh if you
+00:01:49.439 walk by and pick up the handbag you're
+00:01:51.880 you're maybe not as likely to to to
+00:01:54.200 someone's not like there's the chance
+00:01:56.039 that a third party notices it right but
+00:01:58.200 food courts tend to be pretty busy and
+00:02:00.159 people are concentrating on on talking
+00:02:01.799 and eating and things like that and so
+00:02:03.520 anyways just sort of picking that as
+00:02:06.039 it's not like the only location that
+00:02:07.360 would work there's probably lots of
+00:02:08.479 locations but it was it was a good
+00:02:10.038 location okay so some thought went into
+00:02:12.239 that um then when you show up you have
+00:02:15.800 to find a Target so they could have
+00:02:16.920 targeted anyone in that food court okay
+00:02:19.959 and so they're looking for someone where
+00:02:22.400 uh the the banking card is is probably I
+00:02:25.400 mean there's always a chance that it's
+00:02:26.920 in their pocket or something like that
+00:02:28.200 even if they have a handbag but you're
+00:02:30.239 you're looking for that um in this case
+00:02:32.800 the target was targeted because their
+00:02:35.120 friend had left uh to use the washroom
+00:02:37.720 uh so they were alone at least for that
+00:02:39.519 moment and um they felt that they were
+00:02:43.680 able to distract them uh in order to to
+00:02:46.280 you know offer to take a picture they
+00:02:47.720 didn't look unfriendly like they would
+00:02:48.959 say no to taking a picture or something
+00:02:50.400 like that they weren't you know
+00:02:52.760 clutching their handbag the handbag was
+00:02:54.840 sort of on a chair that was sort of you
+00:02:56.959 know beside them that all that type of
+00:02:58.760 thing okay
+00:03:00.440 um so anyways and then uh there's also
+00:03:05.280 like the pretext which we'll get into
+00:03:07.560 like what all they were but each of the
+00:03:09.760 pretexts you would also have to have
+00:03:11.360 some background information on like what
+00:03:13.959 what that pretext will look like so I'm
+00:03:16.239 deliberately not saying what they are
+00:03:17.560 because I I want you to think about that
+00:03:18.879 next but um there's there's all the
+00:03:20.720 background researchers on creating a
+00:03:22.360 realistic
+00:03:24.280 pretext okay so pretexting so what uh
+00:03:28.879 what what are the pre prex so this is
+00:03:31.200 you know someone pretending to be
+00:03:33.120 someone that they're not okay so what
+00:03:35.200 what elements of of pretexting are there
+00:03:37.360 so think think about
+00:03:43.799 it now I want to encourage you to I mean
+00:03:46.920 there's there's one that's obvious right
+00:03:48.840 which is the the the bank employee right
+00:03:52.000 pretending to be the bank employee but
+00:03:53.799 there's more than that pretext so if
+00:03:55.280 that's the only pretext you got take
+00:03:57.480 another couple minutes and and think um
+00:04:00.079 there's four by my count you could maybe
+00:04:02.360 count them in slightly different
+00:04:09.599 ways okay so the the four that I saw
+00:04:12.640 were um there was the the tourists uh
+00:04:16.798 that were acting like tourists it was
+00:04:18.720 sort of a spontaneous interaction they
+00:04:20.399 asked for a picture okay so that was the
+00:04:22.720 first
+00:04:23.479 one uh they look like tourists uh you
+00:04:27.840 know they they uh
+00:04:30.680 they looked like like there was nothing
+00:04:32.639 really about that pretext that that that
+00:04:34.639 you wouldn't believe or you would think
+00:04:36.360 that they were people that were acting
+00:04:37.919 in that role okay they look like they
+00:04:40.120 could be a couple like there was there
+00:04:41.759 was nothing really that was sort of off
+00:04:43.840 I would say about that interaction um it
+00:04:46.000 was
+00:04:47.160 pretty um natural to ask someone else
+00:04:50.479 like you maybe been in places where you
+00:04:52.320 see other people taking pictures and and
+00:04:54.240 and they asked other people that are
+00:04:55.440 around to take pictures and so there was
+00:04:57.280 anything like particularly strange about
+00:04:59.120 that interaction action so it came off
+00:05:00.360 as as Pretty Natural and so some thought
+00:05:02.639 went into that uh in in terms of of
+00:05:05.680 making that spontaneous okay now the
+00:05:08.680 result of that was that the victim was
+00:05:11.400 distracted and they weren't watching
+00:05:13.120 their handbag and so the uh the one guy
+00:05:16.720 who's actually the author of the book uh
+00:05:18.280 who's pretending to be be the bank
+00:05:19.759 employee uh he was able to steal the
+00:05:22.319 handbag okay then the bank employee okay
+00:05:26.160 that's the other pretext and so also
+00:05:30.160 again there was you know Bank employees
+00:05:33.039 don't necessarily look a certain way but
+00:05:36.680 everything about the way he looked was
+00:05:39.639 consistent with what you might think of
+00:05:42.000 a bank employee or maybe a Hollywood
+00:05:43.840 interpretation of a bank employee right
+00:05:46.080 you know formal he was wearing formal
+00:05:48.360 like a suit uh the briefcase is also
+00:05:51.160 something that that you tend to to to
+00:05:53.120 use if in more formal uh situations uh
+00:05:57.160 the way he talked he he was very
+00:05:58.960 confident and he sort of took charge of
+00:06:01.680 the
+00:06:02.440 situation um he knew about the processes
+00:06:06.199 uh that banks used uh and all of those
+00:06:09.479 types of things so so everything uh sort
+00:06:11.880 of about that situation was was um would
+00:06:14.720 lend you to believe that that it wasn't
+00:06:16.360 someone impersonating a bank employee
+00:06:18.160 okay now you're never 100% sure right um
+00:06:21.759 but but but anyways then this is
+00:06:25.080 something else I thought of that that
+00:06:26.599 could have been clever uh that they
+00:06:28.240 didn't do but
+00:06:30.360 one one type of thing that uh sometimes
+00:06:33.560 people look at as a piece of
+00:06:34.800 authentication even though it's not are
+00:06:36.319 business cards so if you're like I work
+00:06:38.160 at Concordia and then pull out a
+00:06:39.400 business card and the business card sets
+00:06:40.759 Concordia somehow that adds credit to
+00:06:43.280 the idea that I actually work at
+00:06:45.000 Concordia right but the truth is that
+00:06:47.880 anyone you can get a business card
+00:06:49.520 printed with any name and any logo that
+00:06:51.720 you want right so what the bank employee
+00:06:54.919 could have done is he he doesn't know
+00:06:57.039 remember he ask her you know what what
+00:06:58.680 bank are you with with she says
+00:07:00.160 Barkley's then he says oh I work at
+00:07:02.199 Barkley's he doesn't come up to her and
+00:07:03.840 say oh I work at Barkley's what's wrong
+00:07:06.599 right like like that was but it's it's
+00:07:08.520 easy to miss that right so she said a
+00:07:10.240 different bank than he would have said I
+00:07:11.759 worked at that bank and what he could do
+00:07:13.599 is he could actually have a business
+00:07:14.879 card of of the five or 10 major banks in
+00:07:17.919 his pocket and then when she says
+00:07:20.400 Barkley's then he pulls out the
+00:07:21.759 Barkley's business card and gives it to
+00:07:23.840 her so anyways that's just an idea for
+00:07:26.560 for a way of of making it even more
+00:07:28.520 realistic
+00:07:29.919 okay another spoof is the call center
+00:07:32.319 operator right and so it sort of sounded
+00:07:34.960 like a call center uh you know you have
+00:07:38.160 the office noise playing in the
+00:07:40.000 background the way they're talking
+00:07:41.960 sounds kind of like they're bored like
+00:07:43.720 they they they talk on the phone all day
+00:07:45.440 they're very polite but but not
+00:07:47.280 necessarily engaged they don't make
+00:07:48.639 small talk sort of scripted you know
+00:07:51.280 like like this is the 10th call that
+00:07:52.800 they've gotten that day about uh
+00:07:54.400 somebody that's lost their bank card um
+00:07:56.840 so so anyways everything about it was
+00:07:58.560 sort of tailored to to make it seem
+00:08:00.400 realistic and again you're just trying
+00:08:02.319 to not have the victim have a Shadow of
+00:08:05.400 Doubt in their mind right nothing is
+00:08:07.680 sort of off about
+00:08:09.440 it and then the last thing you can call
+00:08:11.560 it pretext or not uh but it would be
+00:08:13.879 that sort of automated system um and so
+00:08:17.560 this you know also you you it was meant
+00:08:20.879 to be automated so it sounded robotic
+00:08:22.479 even though it was a human that was that
+00:08:24.159 was reading the script out and they had
+00:08:26.360 like sound effects for tones and things
+00:08:28.039 like that uh that that made sound like
+00:08:29.720 you're you're actually talking uh to an
+00:08:31.360 automated
+00:08:34.320 system okay uh persuasion and
+00:08:37.000 elicitation so this is what is the
+00:08:39.200 attacker trying to get the victim to do
+00:08:41.760 so in terms of persuasion they're trying
+00:08:43.719 to get them to do something and
+00:08:45.920 elicitation is they're trying to give up
+00:08:47.800 information so giving up the bank pin
+00:08:50.080 number is elicitation so that that's the
+00:08:52.480 main uh element of the um of the social
+00:08:56.680 engineering attack but that doesn't mean
+00:08:58.560 that there aren't smaller aspects of
+00:09:00.480 persuasion or other even other aspects
+00:09:02.480 of elicitation so think for a second
+00:09:04.519 about is was there any aspect of
+00:09:06.480 persuasion Beyond uh you know just
+00:09:09.000 trying to get the PIN
+00:09:12.560 number so I noticed too there there
+00:09:14.920 might be more uh one was that you wanted
+00:09:18.399 to get the victim to turn their back on
+00:09:21.600 the bag uh so that was with the
+00:09:23.760 distraction of the tourist asking for a
+00:09:25.600 picture that's persuasion I mean you're
+00:09:27.760 you're persuading them uh to do
+00:09:29.320 something and then the other one that's
+00:09:31.160 a big one is this whole attack worked
+00:09:35.160 because the victim used the social
+00:09:38.480 engineer's phone okay if the victim had
+00:09:42.360 pulled out their own phone and said okay
+00:09:43.959 give me the number of Barkleys I'll call
+00:09:45.480 them right that that may still work you
+00:09:48.160 could give them a number that actually
+00:09:49.480 routes to you and they might not know
+00:09:51.040 whether it's a real number or not um but
+00:09:54.320 anyways but the fact that they Ed you
+00:09:56.640 know the the victim's phone uh you know
+00:09:59.079 you know that that made the whole thing
+00:10:00.680 go very very smoothly okay and so you
+00:10:03.880 know he says he dials it he doesn't even
+00:10:06.120 ask he just is like I work at Barkley's
+00:10:08.079 whips out the phone puts the number in
+00:10:10.000 you know before she can even say
+00:10:11.279 anything and and it's like here you go
+00:10:13.760 okay and in this scenario too it's it's
+00:10:17.640 persuasion because it's not just okay
+00:10:19.959 she could pull out her own so think
+00:10:21.399 about the Alternatives so what are the
+00:10:23.480 Alternatives so she could use the phone
+00:10:25.600 the attack Works she could pull out her
+00:10:28.000 own phone
+00:10:29.560 um in this case her phone's probably in
+00:10:31.279 the bag that's missing anyways okay so
+00:10:33.279 that that's another thing
+00:10:35.440 about uh that that makes the attack work
+00:10:38.040 a little nicer um because she's at a
+00:10:41.240 mall there's a good chance that there's
+00:10:43.160 a Barkley's branch in the mall so she
+00:10:45.320 could just say uh it's fine I'll I'll
+00:10:47.279 just go to the bank in person and and
+00:10:49.959 talk to them and so that's actually a
+00:10:51.800 risk so so a shopping mall might not be
+00:10:53.680 the best place to do this attack because
+00:10:55.440 that's an easy alternative uh to to to
+00:10:58.200 accepting the phone
+00:10:59.680 okay and then the fourth thing is to
+00:11:01.600 basically say you know oh I don't I I'm
+00:11:04.920 I'm not going to use your phone for this
+00:11:07.320 uh you know um and basically reject the
+00:11:10.880 offer to help and the problem with this
+00:11:13.399 is it it can sort of seem insulting like
+00:11:15.200 you're sort of insulting the person
+00:11:16.399 you're basically saying I don't I don't
+00:11:17.560 believe you you know in terms of who you
+00:11:19.839 are and so persuasion plays on that it
+00:11:22.200 makes you have to do something that's
+00:11:24.240 emotionally uncomfortable or socially
+00:11:26.920 uncomfortable in order to do the right
+00:11:29.079 thing so the right thing would be to not
+00:11:30.600 accept the phone and not use the phone
+00:11:32.680 but you know because the way the
+00:11:34.200 scenario has been concocted uh you would
+00:11:36.600 have to do something sort of socially
+00:11:37.880 awkward to to sort of get out of of
+00:11:39.680 using that you risk offending someone
+00:11:41.639 that's actually trying to help
+00:11:43.279 supposedly right uh and so so all of
+00:11:46.079 that I mean that's manufactured to try
+00:11:48.040 and push you into just you know take the
+00:11:51.079 phone and and and and use
+00:11:54.079 it okay and then elicitation so you have
+00:11:58.040 uh basically the the idea of obtaining
+00:11:59.880 the pin is elicitation okay and so again
+00:12:04.440 it's not just you ask and they say yes
+00:12:07.240 it's you manufacture like the the
+00:12:09.519 adversary is
+00:12:10.760 manufacturing um a scenario here to make
+00:12:13.480 it an easier option to just give up the
+00:12:15.959 information right so it's kind of a
+00:12:18.560 stressful
+00:12:20.160 situation the idea of it being time
+00:12:23.199 sensitive like if you don't cancel it
+00:12:24.880 quick enough then the person who stole
+00:12:26.959 your card might use it right right that
+00:12:29.560 that's sort of a subtext of of what's
+00:12:31.480 happening and so it makes it seem time
+00:12:33.079 sensitive like you know I have this
+00:12:34.800 phone I can just do it right now and in
+00:12:36.560 5 minutes I'll be done or I can go to
+00:12:39.720 the bank or go home and call from a
+00:12:41.560 different phone or whatever but you know
+00:12:43.199 that's going to be an hour later and you
+00:12:46.000 know by that time it might be too late
+00:12:47.279 or whatever right so putting that time
+00:12:48.839 pressure that's a a common tactic uh
+00:12:51.360 that's used um in order to persuade
+00:12:53.839 people to to influence people to do
+00:12:55.680 things whether it's persuasion or
+00:12:56.880 elicitation it's also stressful so
+00:12:58.920 you're not thinking straight um you know
+00:13:01.360 this this thing happened and you you
+00:13:03.399 want to fix it right away you're not you
+00:13:06.360 know you don't have the luxury of time
+00:13:07.600 you're not sitting back you're not
+00:13:08.639 relaxed uh thinking about it it's a very
+00:13:10.440 stressful situation okay so all of these
+00:13:13.480 tend to lead the victim to give up
+00:13:16.639 information more easily than they might
+00:13:19.199 otherwise um the other thing is that the
+00:13:21.800 banker you know seems confident they
+00:13:24.399 seem helpful um so you have a kind of we
+00:13:27.120 talk a lot in Social Engineering about
+00:13:28.880 Rapport which is your kind of how
+00:13:31.320 comfortable you feel with the other
+00:13:32.800 person right so if the other person
+00:13:34.680 makes you feel comfortable uh then we
+00:13:37.120 would say you have a good rapport and if
+00:13:39.240 they make you feel uncomfortable or they
+00:13:41.560 give some indication that something's
+00:13:42.959 just sort of off about them then you
+00:13:44.800 might say you have a bad Rapport and so
+00:13:48.440 you you know it's a human condition to
+00:13:50.920 to to to be more vulnerable to to
+00:13:53.959 influence uh by someone that you have a
+00:13:56.000 good rapport with as opposed to a bad
+00:13:57.759 rapport uh the other kind of elicitation
+00:14:00.759 was the use of the automated system so
+00:14:02.959 this is all part of the same thing I
+00:14:04.519 just I split it out just so that we
+00:14:05.920 could talk about its specifically um
+00:14:08.240 it's still about eliciting the pin um so
+00:14:12.199 in this case uh they set up this idea
+00:14:16.360 that uh that the human operator can't
+00:14:20.079 take the pin off you so you have to use
+00:14:22.199 the automated system that doesn't
+00:14:24.639 actually really hold up I
+00:14:26.880 mean if the automated system system can
+00:14:29.079 learn the pin why why can't the human
+00:14:31.480 because there's some human that controls
+00:14:33.079 the automated system even in a real life
+00:14:35.519 kind of banking scenario and so so
+00:14:38.480 anyways it it's kind of a a weird thing
+00:14:41.839 uh from my view but uh but anyways it
+00:14:44.279 seemed to work and and the person seemed
+00:14:45.800 comfortable using it and it seemed
+00:14:47.680 somehow more secure to to give it to a
+00:14:49.800 robot as opposed to give it to an actual
+00:14:51.720 human um so so anyways I I can't argue
+00:14:54.279 with it if it if it actually works right
+00:14:56.800 now one thing that's a little dangerous
+00:14:58.480 of about it is you they did say I forget
+00:15:02.360 the exact quote but but but they said
+00:15:04.279 I'm you know the the the human operator
+00:15:06.399 said I'm not allowed to take the pin off
+00:15:08.199 of you uh for security reasons or
+00:15:10.600 something like that so what you're doing
+00:15:12.880 is you actually are planting a flag you
+00:15:15.720 know the person hears it now you've
+00:15:17.839 primed them to think about security so
+00:15:20.440 now they're thinking about oh yeah why
+00:15:22.160 why why is it that a human like this all
+00:15:24.160 happens so fast that that it probably
+00:15:25.880 isn't a complete thought but they you
+00:15:27.560 run the risk of them really sitting back
+00:15:29.480 and saying oh yeah my pin is secret
+00:15:31.079 information and I can't just give it to
+00:15:33.079 everyone else and this person you know
+00:15:35.440 this person's not going to take it off
+00:15:36.759 of me why should I trust this robot to
+00:15:38.839 take it off of me and so you're kind of
+00:15:40.720 preloading this this idea of you know
+00:15:43.959 you're getting them to think about
+00:15:45.959 security when you actually don't want
+00:15:48.199 them thinking about security at all
+00:15:50.120 right this is a scenario where you're
+00:15:51.399 trying to get them not to think about
+00:15:53.560 you know that's why it's stressful and
+00:15:54.920 and it's time sensitive and things like
+00:15:56.319 that you're trying to get them to
+00:15:57.319 abandon thoughts of security and just
+00:15:59.360 just get it done um and so so anyways so
+00:16:02.000 that's that's another thing about the
+00:16:03.480 attack that that's maybe a little
+00:16:04.639 dangerous but anyways so the point is
+00:16:06.959 that this um framework is actually quite
+00:16:09.440 useful we can use it to break down the
+00:16:11.160 attack we can even see ways that the
+00:16:13.040 attack could maybe be uh improved and
+00:16:16.079 maybe some areas where the attack might
+00:16:17.880 not work quite as well as you would
+00:16:21.720 think okay so now what we're going to do
+00:16:24.160 is we'll go again slowly through all
+00:16:28.079 five four you know like three three plus
+00:16:31.440 two subcases uh so we'll go through the
+00:16:33.680 framework kind of line by line and I'll
+00:16:36.800 I'll give you lots of information about
+00:16:38.880 information gathering stuff background
+00:16:40.600 about pretexting and influence and all
+00:16:42.279 that uh and then at the very end I'll
+00:16:44.759 just tell you a bunch of stories kind of
+00:16:46.880 like the video that we just saw about
+00:16:48.720 other social engineering
+00:16:51.959 attacks okay so the first stage that may
+00:16:55.759 be present it's usually present at least
+00:16:57.560 in some extent
+00:16:59.040 um in a social engineering attack would
+00:17:00.959 be information gathering okay so this is
+00:17:03.759 where the adversary wants to learn as
+00:17:06.599 much as they can about the target uh the
+00:17:08.760 more you know it it's usually always
+00:17:11.439 useful to know more as opposed to less
+00:17:14.559 and so there's lots of different ways of
+00:17:17.359 doing it um but some common ways of
+00:17:20.919 doing it would be just starting by
+00:17:22.959 seeing what you can see from the
+00:17:24.160 internet so the internet has lots of
+00:17:25.720 information especially when the
+00:17:27.359 adversary is targeting a business you
+00:17:29.360 know businesses usually have websites uh
+00:17:31.960 they might have the some of the
+00:17:33.720 employees like maybe the executives that
+00:17:35.640 work at the company uh there's social
+00:17:38.559 media uh like LinkedIn that's you know
+00:17:41.200 you could go and see you could find all
+00:17:43.240 the employees that work at a particular
+00:17:44.919 company you could learn the name of the
+00:17:47.000 division that they work for you could
+00:17:48.440 try and figure out the org chart as they
+00:17:50.280 call it like who who's whose boss uh in
+00:17:53.000 the
+00:17:53.720 organization uh you can learn names and
+00:17:56.320 and maybe contact information and things
+00:17:58.640 like that then you can go beyond and
+00:18:01.120 look at personal social media so you
+00:18:03.360 know Facebook Twitter LinkedIn or not
+00:18:05.840 LinkedIn but uh Instagram uh that that
+00:18:08.320 Snapchat whatever um Tik Tok and you
+00:18:11.919 could you know try and and then you
+00:18:13.600 could try and get gather like you know
+00:18:15.880 interests and other things maybe maybe
+00:18:18.760 they even talk about the company stuff
+00:18:20.799 uh on social media as well um you could
+00:18:23.240 see like oh they're hanging out with
+00:18:24.919 this person who they work with and and
+00:18:26.720 that type of thing um there's some tools
+00:18:29.280 that that try and make this uh automated
+00:18:31.880 so so a lot of this if you're just
+00:18:33.120 pulling information off a website that
+00:18:34.760 could be automated um so a tool like
+00:18:37.240 malte egoo will will will automate some
+00:18:39.400 of those tasks and find the links uh
+00:18:41.440 between people and things like that give
+00:18:43.320 you some
+00:18:44.280 visualizations uh another thing that's
+00:18:46.200 used is password profiling uh so this is
+00:18:49.400 where say you want to guess someone's
+00:18:52.039 password or that's part of the attack so
+00:18:55.000 the
+00:18:55.640 adversary knows that people pick
+00:18:57.720 passwords poorly we've seen that in
+00:18:59.840 previous lectures uh and so one thing
+00:19:03.600 that someone might do is they might
+00:19:05.440 actually choose a password that's sort
+00:19:06.799 of based on some of the business terms
+00:19:09.120 that they're using like say there's a
+00:19:10.520 product name or something like that and
+00:19:12.960 sometimes products have weird names like
+00:19:14.400 they're not like a typical English name
+00:19:16.600 that's in an English dictionary uh and
+00:19:18.919 so that it kind of looks like it might
+00:19:21.080 be a good candidate for for a password
+00:19:23.840 um and so what an adversary might do is
+00:19:26.559 they might just scrape the company
+00:19:28.440 website distill it down into just the
+00:19:30.840 words that appear on the on the company
+00:19:33.280 website and then they can they can build
+00:19:35.280 a password guessing dictionary out of it
+00:19:37.240 so they they'll include all of those
+00:19:39.120 words but they'll include variations you
+00:19:41.679 know substituting numbers for letters
+00:19:43.360 that type of thing like the number the
+00:19:45.760 the number three for the letter e you
+00:19:48.640 know those kinds of substitutions trying
+00:19:50.799 compound words you know matching up two
+00:19:53.280 the words and things like that so um
+00:19:56.280 anyway so that that's that's a way that
+00:19:57.919 you can um that the adversary might
+00:20:01.200 tailor uh a a basic just password
+00:20:04.000 guessing attack against a specific
+00:20:07.679 person okay another thing uh that's very
+00:20:10.440 very useful is that that you can often
+00:20:12.880 gleam from things like social media
+00:20:14.679 would be vacation plans okay so vacation
+00:20:18.600 plans are important uh for an adversary
+00:20:20.960 to learn because when someone goes on
+00:20:23.640 vacation There's A disruption to who's
+00:20:27.159 doing what task like someone if they go
+00:20:29.240 for a vacation for a long time like say
+00:20:30.720 a week or two weeks then somebody else
+00:20:32.400 has to fill in for them uh in their in
+00:20:35.240 their job okay and so let's say let's
+00:20:39.320 just go back to the the basic example of
+00:20:41.480 you're pretending to be an IT person and
+00:20:43.960 you want access to a server room think
+00:20:46.280 of the administrator that normally would
+00:20:48.720 would say yes or no that administrator
+00:20:51.039 you know they deal with it people all
+00:20:53.480 the time they probably know their names
+00:20:55.200 they know their faces and so when you
+00:20:56.600 show up saying that that you're there
+00:20:58.640 that person's going to recognize that
+00:21:00.400 that that you're not you know actually
+00:21:02.679 one of the people that they've
+00:21:03.640 interacted with in the past now you
+00:21:05.520 might have a story or a cover for for
+00:21:07.320 why that's the case but anyways it it
+00:21:09.440 adds to the complexity of of the social
+00:21:11.440 engineering attack um but if that person
+00:21:14.360 goes on vacation now there's someone
+00:21:15.640 else that's sitting there and that
+00:21:17.080 person has no idea right they they they
+00:21:19.400 Maybe cover that that desk you
+00:21:22.159 know for two weeks every year just when
+00:21:25.039 this other person's on vacation right
+00:21:27.240 and so they don't they don't know who
+00:21:28.400 the normal people are they don't know
+00:21:30.039 all the protocols and the procedures and
+00:21:32.039 things like that CU it's not their
+00:21:33.080 day-to-day job okay so they might not be
+00:21:35.240 familiar uh with everything and so they
+00:21:37.360 might be an easier Target uh to to to
+00:21:40.640 influence and and try and get what you
+00:21:42.720 want now this can also backfire you
+00:21:45.159 could get the exact opposite right it
+00:21:47.240 might be that uh because it's not their
+00:21:49.559 day-to-day job they're really diligent
+00:21:52.279 and kind of paranoid about doing
+00:21:53.840 something wrong and so they're actually
+00:21:56.200 a lot more strict with the rules uh and
+00:21:58.720 they follow the rules you know to the
+00:22:00.200 letter whereas the person who's been
+00:22:01.799 doing it for four or five years they
+00:22:03.159 tend to bend the rules um so so it it
+00:22:05.799 doesn't necessarily work in your favor
+00:22:07.400 it could it could go either way but uh
+00:22:09.720 there is that chance that that that um
+00:22:12.960 that that disruption uh you know changes
+00:22:15.799 the person that you're interacting with
+00:22:17.120 and and their sort of experience their
+00:22:18.600 past experience in that job and that
+00:22:20.200 that could change how easy an adversary
+00:22:22.799 finds it to influence um there's other
+00:22:25.320 kind of disruptions Beyond vacation so
+00:22:27.480 it could be
+00:22:28.679 you know some sort of construction so
+00:22:31.039 construction could be as simple as as
+00:22:32.840 like there's doors that normally are
+00:22:35.000 locked but now they're not locked
+00:22:36.919 because construction crews are going in
+00:22:38.240 and out uh and so the door is just held
+00:22:40.960 open right or you could think of a kind
+00:22:43.720 of emergency kind of scenario like say
+00:22:48.039 well very simply let's say you pull the
+00:22:50.120 fire alarm the adversary pulls the fire
+00:22:51.640 alarm now everyone's outside of the
+00:22:53.520 building the advisary kind of Blends in
+00:22:55.520 with the crowd and now everyone's going
+00:22:57.760 back back in the building and normally
+00:22:59.480 like people kind of go in one or two at
+00:23:01.320 a time but now you have 500 people that
+00:23:03.600 are all going into the building at the
+00:23:05.159 same time they're a lot more likely to
+00:23:07.440 hold a door that would normally be
+00:23:09.279 locked open for the person behind them
+00:23:12.120 so like not everyone's swiping on the
+00:23:13.840 way in um you know because it it would
+00:23:16.840 it would take too long and so that's a
+00:23:18.520 kind of scenario where it's kind of
+00:23:20.039 unusual it's out of the normal routine
+00:23:22.279 and so people kind of drop their
+00:23:23.640 diligence uh in terms of
+00:23:26.400 security uh another attack factor that
+00:23:29.279 was that most corporations know about
+00:23:31.960 now and so they're very very careful
+00:23:33.679 about uh but it used to be um it used to
+00:23:37.080 be a very profitable uh attack factor
+00:23:40.039 for for social Engineers is just going
+00:23:42.440 through garbage right so a lot of times
+00:23:44.559 garbage is is picked up by the
+00:23:46.919 municipality so it's it's on public
+00:23:50.039 streets uh you know it needs to be
+00:23:52.080 publicly accessible for the municipality
+00:23:53.840 to to to pick it up and there's all
+00:23:56.240 sorts of things that people throw out
+00:23:57.720 right so there's um you know pieces of
+00:24:00.159 paper uh that that could have data on it
+00:24:03.320 figures you know economic
+00:24:06.799 information um accounting information it
+00:24:10.480 could be bills it could tell you you
+00:24:11.960 know who this company has relationships
+00:24:14.159 with uh it could be it documents it
+00:24:16.440 could be like like say you get a new
+00:24:18.480 computer and uh they tape a piece of
+00:24:21.760 paper with the username and password on
+00:24:23.480 it they tell you to change the password
+00:24:25.440 but most people just not most but some
+00:24:27.880 people will will maybe just not change
+00:24:29.279 the password and they'll throw the piece
+00:24:30.799 of paper in the garbage and So
+00:24:31.919 eventually it ends up in the garbage and
+00:24:33.480 and now you have a username password uh
+00:24:35.559 for a machine um and then it it doesn't
+00:24:38.120 have to be paper it could be equipment
+00:24:39.760 like old computers and there could be
+00:24:42.000 hard drives and and and things like that
+00:24:43.880 right um so most corporations now are
+00:24:46.919 are more careful about what they throw
+00:24:48.720 out um they'll make sure that documents
+00:24:51.039 are shredded uh before they're thrown
+00:24:52.799 out they'll use private garbage
+00:24:55.679 companies to pick up their garbage
+00:24:58.320 uh and you need access to even access
+00:25:01.720 the garbage so it's not like it's just
+00:25:03.080 out on the curb of a public sidewalk uh
+00:25:06.720 yeah and and all equipment will be you
+00:25:09.120 know the the hard drives will be taken
+00:25:10.640 out and and things like that and then
+00:25:12.080 the equipment will be dis disposed of
+00:25:13.799 and the hard drives will be erased and
+00:25:15.159 things like that or recycled um so so
+00:25:17.760 anyway so so corporations are are more
+00:25:19.600 careful about this but but this is
+00:25:21.200 another example that that classically
+00:25:23.799 was was very important uh for social
+00:25:26.679 engineers
+00:25:29.760 okay the next thing is uh
+00:25:31.760 pretexting so very simply pretexting is
+00:25:35.799 um impersonating someone that you're
+00:25:39.480 not
+00:25:41.480 uh what a pretext does is it's not it's
+00:25:46.159 important to understand that the the
+00:25:47.760 goal of the social engineering attack is
+00:25:49.640 not the pretext okay the goal is the
+00:25:52.600 influence the the getting the person to
+00:25:54.640 do the thing that you want them to do or
+00:25:56.120 getting the information that you want
+00:25:57.440 from from the person that's the goal so
+00:26:00.000 pretext is a means to an end it's it's a
+00:26:02.440 way of trying to accomplish the goal or
+00:26:05.399 or kind of get you closer to the goal
+00:26:07.520 okay so specifically what a pretext does
+00:26:09.640 a good pretext is it gets you closer to
+00:26:13.880 the person that you're that you're
+00:26:15.320 targeting so if a social engineering is
+00:26:18.159 is is targeting a specific person
+00:26:20.760 they'll use a pretext basically to to to
+00:26:22.880 try try and get them in the same room as
+00:26:24.919 that person or try and get an email to
+00:26:27.159 that person to actually be read by that
+00:26:29.760 person you know pretext can can look
+00:26:31.919 different ways it it it's not always
+00:26:33.559 humans either like we saw in the
+00:26:34.880 automated robot system in in the uh
+00:26:37.480 previous video that that you know it it
+00:26:40.600 yeah pretex isn't necessarily human
+00:26:42.399 either um but anyway so the point is to
+00:26:45.880 get the social engineer in close
+00:26:49.000 proximity with the potential with the
+00:26:51.600 target uh that's what the pretext does
+00:26:54.440 and then once they're in close proximity
+00:26:56.480 then persuade
+00:26:58.120 elicitation as as a you know influence
+00:27:00.600 as the umbrella term um that's going to
+00:27:02.679 be used to actually achieve the attack
+00:27:04.640 itself okay so if if you just get them
+00:27:06.760 to believe that you're an IT person that
+00:27:08.640 in and of itself isn't useful okay so uh
+00:27:11.880 this is from a book uh a paper book that
+00:27:14.200 I have and unfortunately I lost it and I
+00:27:17.279 can't for the life of me I've Googled a
+00:27:19.679 lot to like uh to try and give credit to
+00:27:22.760 the author of this book um but but um I
+00:27:25.960 don't have the physical book before and
+00:27:27.200 I took the picture and I forgot to to
+00:27:28.919 note it or or it got lost or something
+00:27:30.640 like that so I don't unfortunately I I
+00:27:33.159 can't give credit to to where this came
+00:27:34.840 from but uh anyways it's a really nice
+00:27:37.559 list of uh some of the pretexts that
+00:27:40.200 that would be common in a social
+00:27:41.320 engineering attack so um I won't read
+00:27:43.679 all of them you can kind of look through
+00:27:45.000 them yourself but we've talked a lot
+00:27:47.000 about like sort of it support I usually
+00:27:49.799 frame it as external like you hire an
+00:27:52.000 external company but it can be internal
+00:27:53.519 as well so if it's a big enough
+00:27:54.840 corporation uh then it could be like
+00:27:57.279 some somebody comes they say they they
+00:27:59.000 work at the same company as you but
+00:28:00.880 they're from the it Division and and you
+00:28:03.279 don't because the company's so big you
+00:28:05.320 don't like Concordia is a good example
+00:28:07.080 like I I wouldn't know all the IT people
+00:28:09.919 uh based on on on you know personally
+00:28:12.080 knowing them recognizing them uh
+00:28:15.080 tourists is an example we saw in the
+00:28:16.919 video you know asking for for a picture
+00:28:19.760 there's all sorts of like kind of
+00:28:20.960 relationship based things like family
+00:28:22.880 members spouses girlfriends boyfriends
+00:28:26.159 Partners um that that kind of thing
+00:28:30.120 um okay uh you can
+00:28:33.320 impersonate uh um actual people with
+00:28:36.919 authority right so it could be police
+00:28:40.200 law enforcement uh fire ambulance
+00:28:43.600 emergency services that type of thing
+00:28:46.240 and just harking back to the very first
+00:28:48.159 slide where I said talked about legal
+00:28:49.600 and ethical issues uh I I just want to
+00:28:52.200 flag the fact that you know as as soon
+00:28:54.440 as you impersonate a law enforcement
+00:28:56.159 officer that's immediately illegal
+00:28:58.399 that's a crime uh period okay so a lot
+00:29:01.279 of these if if if somebody's doing it in
+00:29:04.120 order to attack someone else they're
+00:29:05.840 going to be crimes as well okay but the
+00:29:08.159 pretext of of of doing things like like
+00:29:10.440 pretending to be law enforcement is is
+00:29:12.000 just a crime so even if you're say
+00:29:13.919 you're at a like say you work for a
+00:29:15.840 security firm and someone hires you to
+00:29:17.480 test whether they they have good social
+00:29:19.919 engineering practices or not uh things
+00:29:22.799 like like dressing up like a police
+00:29:24.200 officer you you just can't do it's
+00:29:25.640 illegal even if if you have permit to to
+00:29:27.919 do it against the company um but anyways
+00:29:31.320 uh yeah so insect control is another
+00:29:33.360 thing where where it might be like where
+00:29:35.600 people would normally get access to a
+00:29:37.399 room that they they might not have
+00:29:38.720 access
+00:29:39.640 to
+00:29:41.159 delivery um you know cleaning
+00:29:44.200 maintenance that type of
+00:29:48.320 thing okay so what do social Engineers
+00:29:51.640 do in order to to do a good pretext Okay
+00:29:56.320 so the first thing is uh a social
+00:29:59.519 engineer will struggle with pretexting
+00:30:01.840 if they're pretexting say an IT worker
+00:30:04.200 and they don't know anything about it
+00:30:05.799 that's going to be a struggle because
+00:30:07.600 you know maybe they show up and they say
+00:30:10.760 I need access to the server room and the
+00:30:12.480 person says oh you're from it great I
+00:30:14.519 actually have a problem on my computer
+00:30:15.880 maybe you can fix it real quick and then
+00:30:17.480 and then you can go into the server room
+00:30:19.200 right and so that pretext might break
+00:30:21.039 down if they're unable to convincingly
+00:30:24.120 you know at least diagnose the problem
+00:30:26.399 or or or something like that right um so
+00:30:30.000 having some level of expertise uh is
+00:30:32.600 important and then confidence is also
+00:30:35.279 very important as well right so so
+00:30:37.760 social Engineers will will be very
+00:30:39.559 confident and um sort of try and use
+00:30:43.679 that also as as a form of influence uh
+00:30:46.480 because you wouldn't question someone
+00:30:48.360 that was so confident is is the idea um
+00:30:52.399 okay now pretexting is is a form of
+00:30:54.480 lying right and maintaining a Li is
+00:30:58.679 cognitively draining so you spend a lot
+00:31:01.919 of brain Cycles thinking
+00:31:05.159 about you know whether you're projecting
+00:31:08.799 correctly and um all the little details
+00:31:12.440 and and trying to find the right words
+00:31:15.120 and the right jargon and things like
+00:31:16.880 that so um social Engineers will find it
+00:31:20.480 difficult you know to just go in and and
+00:31:23.320 and just lie but then also pay attention
+00:31:26.720 because in order to use influence you
+00:31:29.600 need to sort of track the conversation
+00:31:31.639 and and try and think about okay what's
+00:31:33.760 what's a kind of tactic that would work
+00:31:36.120 with this individual and if they're
+00:31:38.159 telling you information because you're
+00:31:39.480 eliciting it you have to remember that
+00:31:41.240 information on top of lying and so
+00:31:44.360 anyway so so it's it's sort of harder
+00:31:46.639 than it seems right um so so anyway so
+00:31:50.000 what social Engineers will do is they'll
+00:31:51.360 do things like they'll record uh the
+00:31:53.320 information so they don't have to
+00:31:54.399 remember everything and and and things
+00:31:56.360 like that to try and reduce the
+00:31:57.559 cognitive uh
+00:31:58.960 burden um they'll also like sort of
+00:32:02.399 storyboard out the conversation so like
+00:32:05.240 I'm going to ask this they're they
+00:32:07.279 probably will say one of three things
+00:32:09.159 and so if they say the first thing then
+00:32:10.679 this is how I'm going to respond if they
+00:32:12.000 say the second thing this is how I'm
+00:32:13.279 going to respond and the idea of this is
+00:32:16.159 to just not get
+00:32:17.880 surprised um and be able to anticipate
+00:32:21.279 the kinds of things that that might be
+00:32:22.679 talked about but they also they don't
+00:32:25.720 want it to come off as script or
+00:32:27.519 memorized like they're just sort of you
+00:32:29.279 know they memorize the script and
+00:32:30.679 they're they're kind of going through it
+00:32:32.080 okay because they want it the social
+00:32:33.559 engineer wants it to be a very natural
+00:32:35.639 like kind of uh conversation right um
+00:32:39.080 and so anyway so so it's a fine line to
+00:32:41.320 walk uh but but social Engineers will
+00:32:43.760 usually spend some time anticipating
+00:32:46.279 where the conversation will go and
+00:32:47.960 thinking ahead about what they would say
+00:32:49.639 in response to certain types of um
+00:32:52.200 things uh and not memorize
+00:32:55.200 it okay uh I mentioned recording so
+00:32:58.360 that's a way of also sort of not having
+00:33:00.799 to remember so much
+00:33:02.600 information and then there's also it
+00:33:07.440 like it's it's really difficult to
+00:33:10.559 always put your finger on why a victim
+00:33:14.080 or a Target might think that there's
+00:33:17.120 something off about the person so in the
+00:33:20.279 the ideal the best world scenario is the
+00:33:22.760 target will realize oh this is someone
+00:33:24.600 that's impersonating it and not actually
+00:33:26.279 it okay and so there has to be something
+00:33:29.080 that that triggers that or actually
+00:33:31.120 maybe in the ideal world it's just that
+00:33:32.559 they have very strict policies and so
+00:33:34.399 they're like you you know you're not
+00:33:36.480 registered you don't have access or or
+00:33:38.159 whatever the case may be and then you
+00:33:39.360 don't have to rely on on people like
+00:33:42.039 ideally you don't want your employees to
+00:33:43.679 have to to to figure out whether someone
+00:33:45.559 actually works for who they say that
+00:33:47.279 they work for or not right so you have a
+00:33:49.159 bunch of rules and procedures that are
+00:33:50.519 meant to protect the organization okay
+00:33:52.880 but uh let's say in the in the fallback
+00:33:55.600 scenario the Target starts to recognize
+00:33:58.440 that oh maybe this person isn't who they
+00:34:00.360 are or they just something feels wrong
+00:34:02.519 about it it's hard to like put your
+00:34:04.080 finger on what it is about them okay
+00:34:06.559 what what is it about this person that
+00:34:07.880 just kind of feels off um but anyways it
+00:34:11.320 could come down to like small details uh
+00:34:13.839 being off uh so small details in how
+00:34:16.320 they look um by look I mean like how
+00:34:19.000 they're dressed or or like the equipment
+00:34:20.839 that they carry um the words that they
+00:34:23.079 use the jargon that they use how they
+00:34:25.040 talk uh that type of thing um so anyway
+00:34:28.719 those those details uh do they do they
+00:34:31.000 seem like um
+00:34:34.719 like uh if they work within the
+00:34:39.440 company uh yeah do do they know the
+00:34:41.879 lingo of the company itself um so like
+00:34:45.079 if they're saying I don't know product
+00:34:46.679 names or or things like that or it
+00:34:48.679 service names or things like that you
+00:34:50.719 know if if they mispronounce something
+00:34:53.679 uh like Anyway the these are like the
+00:34:55.760 like kind of subtle things that that
+00:34:57.680 that that you know a social engineer
+00:34:59.240 really has to prepare
+00:35:02.480 for okay then we move on to the forms of
+00:35:06.680 influence uh so influence is uh trying
+00:35:10.320 to to when the social engineer tries to
+00:35:12.520 get the target to do what the social
+00:35:14.480 engineer
+00:35:15.440 wants um they have to know what they
+00:35:19.119 want okay so it's not like you just sort
+00:35:20.960 of go in open-ended and and sort of
+00:35:23.760 see what happens right the social
+00:35:26.079 engineer usually has a specific outcome
+00:35:28.359 or it's better to plan an attack around
+00:35:30.839 a specific outcome
+00:35:33.560 um they as I mentioned with the
+00:35:36.359 conversations there's a lot of planning
+00:35:38.920 uh that would go into the attack and
+00:35:41.079 contingencies meaning like if the victim
+00:35:44.119 does this what am I going to do and and
+00:35:46.240 and that type of thing okay um so trying
+00:35:48.599 to think of all the different scenarios
+00:35:50.440 of of what might happen and and what the
+00:35:52.599 reaction would be okay now not every
+00:35:54.720 social engineering attack is going to
+00:35:56.160 work right right sometimes it's it's not
+00:35:57.760 going to work and so your contingency
+00:36:00.079 will be how do I you know how does a
+00:36:02.359 social engineer get out of the
+00:36:04.400 situation
+00:36:05.960 um without raising suspicion right how
+00:36:09.240 can how can they exit the situation um
+00:36:11.880 and so that that would be part of the
+00:36:13.520 concy as well and then any kind of
+00:36:16.680 disruption so like emergency
+00:36:18.720 construction people on vacation the
+00:36:20.440 things that we talked about earlier um
+00:36:22.839 you know that could that could influence
+00:36:26.240 when you choose to to do the attack uh
+00:36:29.079 and so so Engineers will will will try
+00:36:30.800 and time their attacks to to exploit any
+00:36:33.319 if any of this stuff happens to be
+00:36:34.839 available and it's exploitable then uh
+00:36:37.040 then that that's when the attack will
+00:36:39.560 happen okay now within influence there's
+00:36:42.359 there's two types so there's elicitation
+00:36:45.000 I want information from the Target and
+00:36:47.920 persuasion being I want the target to do
+00:36:51.800 something okay so elicitation the social
+00:36:54.680 engineer wants uh secret information
+00:36:57.680 uh so it's information that they
+00:36:59.079 couldn't otherwise obtain so they they
+00:37:01.040 need to interact with the Target in
+00:37:03.319 order to get this information and
+00:37:06.040 there's a couple of techniques that are
+00:37:07.640 used uh to make elicitation
+00:37:10.960 easier and they to some extent will
+00:37:14.440 overlap with uh with persuasion as well
+00:37:18.079 so the these aren't necessarily
+00:37:19.920 exclusive to just
+00:37:22.800 elicitation okay so the first thing we
+00:37:25.119 we we kind of mentioned in passing this
+00:37:26.400 IDE of a rapport which is sort of like
+00:37:28.440 how much do you like the other person
+00:37:30.040 that you're dealing with and so
+00:37:33.240 sometimes like if we go back to the
+00:37:34.640 video we watched the bank employee he
+00:37:38.000 didn't really build a rapport you know
+00:37:41.040 he he sort of went in and and was very
+00:37:43.000 authoritative like um I work at the bank
+00:37:45.480 I'm going to call them you're going to
+00:37:46.800 talk to them kind of thing okay and so
+00:37:49.200 that worked in that particular case Okay
+00:37:51.960 uh but other times you you you might
+00:37:54.400 especially if it's it's sort of um a
+00:37:56.200 longer interaction or if it's not this
+00:37:58.839 sort of time pressure kind of
+00:38:01.280 scenario uh then building a rapport
+00:38:04.319 might might make it easier for the
+00:38:06.400 social engineer to list at the
+00:38:07.640 information they want so being likable
+00:38:09.960 so the other person likes them uh being
+00:38:12.839 friendly uh trying to be funny making
+00:38:15.400 them laugh you know telling jokes uh
+00:38:17.800 that type of thing
+00:38:19.880 um based on the information gathering
+00:38:23.200 stage the social engineer might know
+00:38:25.680 things about
+00:38:27.119 the target for example I don't know you
+00:38:29.720 your favorite sports team for example
+00:38:32.200 and so they might somehow try to work
+00:38:34.760 that into the conversation and oh I like
+00:38:37.000 that sports team too and and and you
+00:38:38.760 know that type of thing and so the the
+00:38:40.960 idea is that you sort of are on
+00:38:44.040 friendlier terms and then you might be
+00:38:45.640 more likely to to to to give the social
+00:38:49.280 engineer what what they want right what
+00:38:51.000 they ask for um flattery works as well
+00:38:53.960 so complimenting uh the social engineer
+00:38:56.240 might complement the victim
+00:38:58.440 or um yeah that that type of
+00:39:01.560 thing um you can do preloading so
+00:39:05.359 pre-loading is when you try to subtly
+00:39:09.079 introduce a
+00:39:10.520 subject uh before you actually have a
+00:39:13.359 conversation about it okay so for
+00:39:16.200 example let's say that you
+00:39:19.200 um you're yeah so we'll use the example
+00:39:22.319 on the slide so so you're an IT your
+00:39:24.280 pretex is that your it support staff
+00:39:27.680 uh you want access to the server room
+00:39:30.240 because you have to perform an upgrade
+00:39:32.800 okay and you're showing up at exactly I
+00:39:35.680 don't know 2 p.m. in order to do this
+00:39:38.359 okay so you can do that you can show up
+00:39:40.599 out of the blue but what you could also
+00:39:42.720 do is you could send an email it would
+00:39:45.000 be a a a spear fishing email in the
+00:39:47.240 sense that it's it's fraudulent um and
+00:39:50.480 you would send it only to the victim but
+00:39:52.160 you might make it look like you send it
+00:39:53.560 to the whole company and it might just
+00:39:55.839 say like you know remember that there's
+00:39:58.240 going to be server downtime from 2: p.m.
+00:40:00.520 to 4 P.M today okay and so the victim
+00:40:04.720 reads it they don't really think much of
+00:40:06.480 it like like the ask in that
+00:40:09.880 information um isn't in it's not in the
+00:40:13.359 content of the email itself right it's
+00:40:15.000 just something that's sort of subtle
+00:40:17.040 it's there and then later when the
+00:40:19.280 social engineer shows up at 2m maybe
+00:40:21.920 maybe not the person just thinks back to
+00:40:23.680 that email right it's sort of oh yeah I
+00:40:25.640 think I I read something about that or
+00:40:28.119 you know and then it makes it more
+00:40:29.520 likely that they're accepting it okay
+00:40:31.839 now um I I realize now that that's a
+00:40:35.440 persuasion tactic because you're trying
+00:40:37.200 to get access to the room uh not an
+00:40:40.079 elicitation uh tactic so that example
+00:40:42.520 maybe should belong on the next slide
+00:40:44.119 but in any case the the the idea
+00:40:46.160 preloading overlaps uh between
+00:40:48.079 elicitation and and um
+00:40:52.680 persuasion um another thing that's
+00:40:54.760 actually very specific to elicit ation
+00:40:57.280 is you can purposely misstate something
+00:41:01.359 okay so so like say you don't know an
+00:41:02.920 information so like I don't know say
+00:41:04.680 it's like a sales figure right so you're
+00:41:07.240 like well you know profits and loss last
+00:41:10.200 year were were whatever 30 million right
+00:41:13.960 and you actually what you're trying to
+00:41:15.280 do is you're trying to get that right
+00:41:16.440 number you have no idea what the right
+00:41:18.240 number is so you say something that's on
+00:41:20.599 purpose that that that's wrong and it's
+00:41:23.040 kind of human nature for the person
+00:41:24.760 you're talking to to want to correct you
+00:41:26.480 and say oh no like actually you're wrong
+00:41:28.839 it wasn't 30 it was 15 or it was 60 or
+00:41:32.000 whatever whatever the correct
+00:41:33.480 information is okay so that's that's a a
+00:41:36.480 way of sort of eliciting information
+00:41:40.119 without explicitly asking for it okay
+00:41:43.160 and um yeah another thing you can do or
+00:41:46.599 a social engineer will do is is
+00:41:49.200 um is they'll try and demonstrate that
+00:41:52.480 they already know a lot uh so for
+00:41:55.319 example if it's sales figures or
+00:41:57.000 whatever in this case they they'll State
+00:41:59.160 the Right facts and in this case the the
+00:42:02.280 person that's interacting the victim
+00:42:04.680 they'll think oh this person knows a lot
+00:42:06.520 about it there's no way they would know
+00:42:08.800 this much unless if they like sort of
+00:42:11.280 you know are are kind of in the inside
+00:42:13.359 circle of of of information and so when
+00:42:17.160 they ask me about certain things and I
+00:42:19.880 really probably shouldn't be saying it
+00:42:21.280 to them but because they know so much
+00:42:22.960 already then it's probably safe they
+00:42:24.720 probably already know what they're
+00:42:25.640 asking about or um or you know they
+00:42:28.720 other people trust them with this
+00:42:30.040 information so I should trust them as
+00:42:31.559 well right um so so in the information
+00:42:34.960 gathering stage um and elicitation can
+00:42:37.720 also work like um sequentially so you
+00:42:41.520 might have one victim and the social
+00:42:44.720 engineer will lit as much information as
+00:42:46.440 they can then they build up their
+00:42:48.359 knowledge database then they go to a
+00:42:50.240 second V victim they repeat the stuff
+00:42:52.480 that they elicited from the first victim
+00:42:54.319 in order to build a rapport and build
+00:42:56.160 trust with the second victim and then
+00:42:58.640 they may be able to get a little more
+00:43:00.240 information and then they can sort of um
+00:43:02.680 ratchet up uh the amount of information
+00:43:05.720 okay
+00:43:07.839 um okay and then persuasion is like kind
+00:43:11.119 of trying to convince someone to do
+00:43:12.640 something that they that that they're
+00:43:15.079 not authorized to do it breaks the rules
+00:43:17.200 in order for them to
+00:43:19.240 allow the attacker to to do what the
+00:43:21.680 attacker is asking for okay um so the
+00:43:25.160 attacker can use
+00:43:27.800 uh like the social engineer you might
+00:43:30.079 use like emotional
+00:43:32.119 manipulation um so it could be empathy
+00:43:35.119 like making you feel sorry for the
+00:43:37.359 social engineer so they might say
+00:43:38.839 something like um you know hi I have a
+00:43:44.200 job interview uh it's you know in 30
+00:43:47.520 minutes and I'm just checking in for my
+00:43:49.800 job interview you know I I had a really
+00:43:52.839 awful morning you know all these things
+00:43:55.079 went wrong and you know I don't know my
+00:43:57.599 kids like did this and that and I had to
+00:43:59.640 do this and I had to do that and you
+00:44:01.640 know I just I didn't have time to print
+00:44:03.520 off my CV I I really need it for the
+00:44:06.319 interview um could you just do me a
+00:44:08.599 favor and just I have it on a thumb
+00:44:10.559 drive could you could you just plug it
+00:44:12.680 in and and print the PDF it it would be
+00:44:15.079 like a huge help uh to me right and so
+00:44:18.680 you ask that and then I don't know the
+00:44:20.880 thumb drive has malware on it or
+00:44:22.400 something like that and you know that's
+00:44:24.359 that's the attack vector okay uh it
+00:44:26.880 could be indebtedness as well so like um
+00:44:30.680 you know oh I I noticed you dropped this
+00:44:32.839 or oh I I notice your boss is coming and
+00:44:35.400 and you know I see you on social media
+00:44:37.079 maybe you should close that and then
+00:44:38.920 after you do the favor then you're like
+00:44:40.839 okay maybe you could do me a favor like
+00:44:43.119 you don't make it That explicit um like
+00:44:45.920 like I scratch your back you scratch
+00:44:47.880 mine but it's it's that sort of uh
+00:44:50.000 implication that that maybe the the
+00:44:52.200 target is more more willing to do you a
+00:44:54.200 favor if if the social engineer does
+00:44:56.280 does the favor for them um another
+00:44:59.319 tactic that you'll learn over in the
+00:45:00.920 business school is uh if if what you
+00:45:04.359 want is
+00:45:07.520 um is like this is I I can't think of a
+00:45:11.960 great example off the top of my head so
+00:45:13.680 I'll say a kind of dumb example but like
+00:45:15.880 say I want access to the server room so
+00:45:18.480 I could ask for more than what I want so
+00:45:20.440 I could be like hey I I'm here with my
+00:45:22.319 10 friends we all want to go in the
+00:45:23.760 server room and they'll be like oh
+00:45:25.000 you're you can't do that and then you
+00:45:27.480 might say well maybe just I could go in
+00:45:30.160 you know like that's a very unrealistic
+00:45:32.760 scenario right but but anyways that
+00:45:34.680 that's the idea the general principle of
+00:45:36.880 of you ask for more than you actually
+00:45:38.960 want at at the end of the day you
+00:45:40.200 actually just want one person so you you
+00:45:42.119 think of how could I ask for something
+00:45:43.880 that's more then they can have something
+00:45:46.280 to say no to and then we can sort of
+00:45:48.640 settle on what what what you know what
+00:45:51.680 the social engineer actually wants
+00:45:52.960 that's sort of the middle ground
+00:45:54.200 position so there's a kind of NE
+00:45:55.880 negotiation that goes back and forth and
+00:45:57.559 and it comes out where the social
+00:45:59.319 engineer wants it to come
+00:46:01.359 out um other emotions can be manipulated
+00:46:04.520 so fear anger coercion anxiety so this
+00:46:08.079 um you know social Engineers that are
+00:46:10.559 are are doing this like I keep saying
+00:46:14.319 you like I sort of put you the audience
+00:46:16.200 in the shoes of the social engineer
+00:46:17.680 because I'm thinking of you as students
+00:46:19.559 that graduate that maybe become uh
+00:46:22.040 penetration testers that are doing
+00:46:23.440 social engineering um but anyways if if
+00:46:26.319 if you've ever found yourself in a
+00:46:27.680 position uh with that job these are the
+00:46:29.720 kinds of things that might they're not
+00:46:31.200 against the law you can go in and get
+00:46:32.839 angry at someone it's not against the
+00:46:34.400 law uh but it it's unethical right um to
+00:46:38.680 to cause a lot of emotional dist you
+00:46:40.720 know distress in in people uh just
+00:46:43.040 because you're you're you're pentesting
+00:46:44.720 the organization or whatever so you know
+00:46:47.000 there's these are things that you would
+00:46:48.720 work out before you ever did the actual
+00:46:51.520 testing itself uh you would have clear
+00:46:54.040 guidelines for for what you're able to
+00:46:55.559 do were not able to do but in a real
+00:46:57.680 world scenario where you have a real
+00:46:59.160 attacker then yeah will they use fear
+00:47:01.119 anger coion anxiety yes
+00:47:05.800 absolutely okay so that's the sort of
+00:47:08.559 theory so that's the framework uh it's
+00:47:11.000 useful for for sort of classifying
+00:47:13.440 different social engineering attacks
+00:47:14.760 that we've seen and thinking about uh
+00:47:17.359 how how how you might modify social
+00:47:19.319 engineering attacks and things like that
+00:47:21.359 um now what I'm going to do is I'm just
+00:47:22.640 going to tell you a handful of stories
+00:47:25.200 of social engineering that happened and
+00:47:27.559 we can also use the framework as we go
+00:47:29.280 through them to think about how they
+00:47:30.760 line up with information gathering
+00:47:33.160 pretexting and uh
+00:47:37.040 influence okay so the first story has to
+00:47:40.119 do with RSA um RSA you might know as a
+00:47:44.240 you know a crypto algorithm uh which it
+00:47:47.440 is uh but the people who created the
+00:47:50.160 algorithm also started a security
+00:47:52.240 company um I guess maybe initially it
+00:47:55.160 was about monetizing that encryption
+00:47:57.160 algorithm but the the companies soon
+00:47:59.839 evolved to to just doing anything in the
+00:48:02.400 whole security realm and they're
+00:48:04.680 probably like maybe the number one
+00:48:07.319 biggest like security company in the
+00:48:09.440 world uh they have a big conference so
+00:48:11.920 probably one of the biggest security
+00:48:13.160 conferences in the world is this RSA
+00:48:15.040 conference that's sponsored by them uh
+00:48:17.839 and all all the other companies go to
+00:48:20.040 RSA like to the event space that they
+00:48:22.520 they put up every year and they you know
+00:48:24.920 sell their products and and things like
+00:48:26.960 that and they have speakers and
+00:48:29.440 cryptographers talk and the original R
+00:48:32.359 and the s in RSA you know we'll we'll
+00:48:35.359 get on stage every year and and have
+00:48:37.119 like kind of a round table with some
+00:48:38.359 other cryptographers and it's kind of a
+00:48:40.200 fun event um anyways so this this is RSA
+00:48:44.800 now one of rsa's Flagship products is a
+00:48:48.040 product that we already talked about uh
+00:48:50.440 when we did the password Alternatives uh
+00:48:53.559 evaluation framework and so it's this
+00:48:56.640 two- Factor authentication it looks like
+00:48:59.040 the key fob that's in the slide uh so
+00:49:01.880 you you attach it to your key ring and
+00:49:03.720 it just has this random number and when
+00:49:06.799 you log in you put your username you put
+00:49:08.640 your password and then it will challenge
+00:49:11.119 you to put in the number that's
+00:49:13.280 appearing on the fob and and you'll put
+00:49:15.599 it in and then uh it will either let you
+00:49:17.880 in or not depending on whether the
+00:49:19.359 number is correct or not okay now we can
+00:49:22.240 stop and think a bit about how does that
+00:49:24.160 work behind the scenes like like how
+00:49:25.960 does you have some number on a fob well
+00:49:28.400 how does a server decide whether that's
+00:49:30.200 right or wrong so the way it works
+00:49:34.079 essentially is uh so this first is
+00:49:36.599 describing what I just said in word so
+00:49:38.240 you you put your username password in
+00:49:40.599 say you're logging into Concordia
+00:49:42.440 Concordia themselves maintain just a
+00:49:44.480 straight password database so they they
+00:49:46.240 know my username and password or a hash
+00:49:48.079 of it um and so they can say whether my
+00:49:50.599 password's right or not but they don't
+00:49:52.400 necessarily know what's happening with
+00:49:53.880 my RSA token
+00:49:56.599 so then what will happen is they'll ask
+00:49:58.680 me uh what What's the number that's on
+00:50:01.720 the screen I'll type it in um and these
+00:50:05.559 devices work slightly differently so uh
+00:50:08.960 some of them just every 10 minutes or so
+00:50:11.079 it displays a new number so there's sort
+00:50:13.119 of a countdown and then it goes to the
+00:50:14.640 next one sometimes you press a button
+00:50:16.720 and then it gives you a fresh number uh
+00:50:18.599 so there's different designs it doesn't
+00:50:20.240 matter really for the purposes of
+00:50:21.799 anything so we'll just assume that it
+00:50:23.319 it's one of these ones that changes
+00:50:24.480 every 10 minutes
+00:50:26.079 and the idea is that if you use a weak
+00:50:28.599 password and I guess your password as an
+00:50:30.839 adversary then I would also have to get
+00:50:33.400 access to your token and because your
+00:50:36.200 token is on your person I would need
+00:50:37.960 physical access to you so think of an
+00:50:39.839 attacker that's Somewhere In Another
+00:50:41.760 Country maybe another continent um they
+00:50:44.559 could attack you they could attack your
+00:50:46.680 account by trying to guess your password
+00:50:49.839 right and they wouldn't have to be you
+00:50:51.880 know in Montreal in order to do that
+00:50:53.839 attack but the idea of this AR a token
+00:50:56.040 is is that you're forcing the adversary
+00:50:57.720 to also have to like physically steal
+00:51:00.240 this thing off of you uh off of your
+00:51:02.720 person uh in order to complete the
+00:51:04.599 authentication okay so it doesn't
+00:51:07.280 doesn't mean that it's impossible to
+00:51:08.839 break into the account but it limits the
+00:51:10.880 number of adversaries to uh adversaries
+00:51:13.880 that can access uh something that you
+00:51:16.200 know and also something that you have uh
+00:51:19.319 which is this
+00:51:21.240 token okay so there's different
+00:51:23.359 configurations so Concordia might
+00:51:25.559 maintain their own database but usually
+00:51:28.599 what happens is companies they're paying
+00:51:30.280 RSA to buy all these tokens and so RSA
+00:51:33.119 just sells them a service as well and
+00:51:34.599 says hey this is our specialty we're
+00:51:36.680 we're making these tokens we know how
+00:51:38.119 they work uh so what you'll do is you'll
+00:51:41.839 just ask the user for the number they'll
+00:51:44.400 pass it on to you this should all happen
+00:51:46.400 over
+00:51:47.240 https um so there's there's no problem
+00:51:49.920 here uh and then what you'll do is
+00:51:51.960 you'll pass it on to us okay and in
+00:51:55.880 order for this all to work you also have
+00:51:58.040 to register so you have to know which
+00:52:00.200 user has which actual token so so put it
+00:52:03.799 this way if if 10 people have a token
+00:52:05.599 they're not all displaying the same
+00:52:07.119 number so the the token and the number
+00:52:09.160 that's being displayed is specific to
+00:52:10.799 that device it's the only key fob that's
+00:52:12.839 going to have that exact number at that
+00:52:14.480 exact time um and so every user has a
+00:52:18.400 different fob so so the fobs will have
+00:52:20.240 like a serial number or something like
+00:52:21.680 that and so you'll register when you
+00:52:24.079 give this to Carol
+00:52:26.040 uh you'll register the fact that you
+00:52:27.599 gave her the fob with this serial number
+00:52:29.920 you'll tell that to RSA and then they'll
+00:52:33.000 keep track of of telling you whether the
+00:52:34.720 number that the user type in is actually
+00:52:36.640 correct or
+00:52:38.520 not okay so how does RSA work uh so what
+00:52:42.480 RSA will do is they'll have uh a use a
+00:52:45.960 list of
+00:52:48.720 um uh of all the users that are
+00:52:51.319 registered so I have them by name here
+00:52:53.400 but it might be by serial number
+00:52:55.880 and Concordia keeps track of of this
+00:52:58.040 username corresponds to the serial
+00:52:59.480 number and maybe they send the serial
+00:53:00.920 number to RSA as opposed to the username
+00:53:02.839 but it that's a small detail that
+00:53:05.000 doesn't matter okay um so what they have
+00:53:07.640 is they have a list of them and for
+00:53:10.960 every fob what happens cryptographically
+00:53:14.359 is there's a random number which is a
+00:53:16.160 starting number it's called a seed okay
+00:53:19.640 and you don't have to know the crypto
+00:53:21.160 details but uh this cryptographic seed
+00:53:24.040 there's a a cryptographic function
+00:53:25.680 called a pseudo random number generator
+00:53:27.839 and what it does is it starts with a
+00:53:29.319 seed and it it it spits out random
+00:53:32.960 looking numbers okay they're pseudo
+00:53:35.079 random because it's coming out of an
+00:53:36.640 algorithm but they look random okay but
+00:53:39.160 technically they're not random and if
+00:53:41.119 you start the pseudo random number
+00:53:42.760 generator with the same seed you'll get
+00:53:44.880 the same sequence of numbers if you
+00:53:46.280 change the seed even if it's just small
+00:53:47.720 thing like just a single bit different
+00:53:49.640 in the seed you'll get a completely
+00:53:51.040 different stream of random numbers okay
+00:53:53.760 so every user has this seed that's
+00:53:56.480 recorded and then there's an algorithm
+00:53:59.920 and the algorithm will expand the seed
+00:54:02.280 into the random numbers and that's
+00:54:04.480 what's being shown on the actual fob
+00:54:07.400 itself okay so the seed actually exists
+00:54:10.200 in two places so the fob itself has the
+00:54:14.000 key or sorry the seed inside of it and
+00:54:17.880 it has it like in Hardware like in the
+00:54:20.040 circuit uh of the fob itself the the
+00:54:22.480 seed is in there and it's running the
+00:54:24.559 pseudo Ren number generator and then
+00:54:26.400 displaying the output on the
+00:54:28.040 screen and then RSA the company they
+00:54:31.040 also have a copy of the seed in this uh
+00:54:34.799 file called the seed warehouse and they
+00:54:37.040 were storing it on one server uh and uh
+00:54:41.960 it's also has a seed and then they also
+00:54:44.000 know the algorithm so what they can do
+00:54:45.720 is they can uh the other thing you can
+00:54:48.480 do is you can fast forward in time so
+00:54:50.119 you don't have to generate it every 10
+00:54:51.480 minutes if you want to just jump to like
+00:54:53.280 hey given this seed what would be the
+00:54:55.079 the thing that's displayed one year
+00:54:56.599 later you can just jump quickly to it
+00:54:59.119 algorithmically okay so they um but but
+00:55:01.880 anyways with the seed they're able to
+00:55:03.599 generate the same stream of random
+00:55:05.160 numbers once they have the stream of
+00:55:06.960 random numbers then they can uh look at
+00:55:09.599 the clock figure out what time it is
+00:55:13.400 relative to when they started this so
+00:55:16.240 like when when they give the fob when
+00:55:18.599 they manufacture the fob what they'll do
+00:55:20.359 is they'll put the seed in and then
+00:55:22.240 they'll start the timer and then every
+00:55:23.559 10 minutes it will increment and so what
+00:55:25.799 they'll write down here is this was the
+00:55:27.559 seed this is like the time the the wall
+00:55:30.920 clock time of when we turned this on and
+00:55:33.599 it started running and uh and so then
+00:55:37.319 what they'll do is they'll they'll
+00:55:38.319 generate the full stream and then
+00:55:39.680 they'll Jump Ahead in 10 minute
+00:55:41.440 increments into the current time and
+00:55:43.240 then they'll figure out what the current
+00:55:44.400 random number is okay and it's sort of
+00:55:47.000 tolerant to slippage so like if you
+00:55:48.839 enter a number that's from 10 minutes
+00:55:50.640 ago or or even 20 or 30 minutes ago uh
+00:55:53.440 the server will will kind of look around
+00:55:55.559 this this number in the Stream and see
+00:55:58.119 you know if if if it doesn't match
+00:55:59.520 exactly it will say well maybe the
+00:56:01.480 clocks are are slightly off and out out
+00:56:03.480 of sync um and so they'll look to see if
+00:56:06.280 it's a nearby random number and if it's
+00:56:09.200 nearby it will still accept as
+00:56:10.599 authentication and then it will adjust
+00:56:12.119 its internal clock uh to to try and
+00:56:15.000 resynchronize uh with it
+00:56:17.480 okay all right so this this basically is
+00:56:20.599 is is how this works okay now this seed
+00:56:23.920 file first off is highly sensitive okay
+00:56:26.720 if you have the seed file for all the
+00:56:29.240 users you have the um you have the
+00:56:32.960 equivalent of the fob itself so let's go
+00:56:34.920 back to the motivating example the
+00:56:36.280 motivating example is you have an
+00:56:38.640 adversary they're not in Montreal
+00:56:40.200 they're somewhere else in the world they
+00:56:42.160 might be able to seal your password okay
+00:56:44.400 but they're not going to be able to seal
+00:56:45.799 this fob because this fob is physically
+00:56:48.240 on your body uh unless if they're here
+00:56:51.440 okay but if they're able to seal this
+00:56:53.440 file this file is equivalent to the fob
+00:56:57.319 they can generate what's on the fob
+00:56:58.920 based on what's inside the file okay and
+00:57:01.880 so if they're able to steal this file
+00:57:03.599 then they could attack you and stealing
+00:57:05.599 this file is a question of breaking into
+00:57:07.640 a server and you know you can do that
+00:57:10.520 from another country in the world right
+00:57:12.079 you can do that over the internet and
+00:57:14.280 you might say well this server it must
+00:57:16.240 be highly sensitive it's probably air
+00:57:18.160 gapped and things like that but think
+00:57:20.280 about it Concordia gets a number they
+00:57:24.240 send it to RSA RSA has to figure out
+00:57:26.799 whether that number is correct or not
+00:57:28.440 and tell Concordia yes yes it's right or
+00:57:31.480 no it's wrong and it has to do it in
+00:57:33.200 basically real time and so what that
+00:57:35.119 means is that you can't have this file
+00:57:36.880 sitting in a safe printed out on a piece
+00:57:39.280 of paper offline it needs to be in the
+00:57:42.400 server which is online that's responding
+00:57:45.319 to to you know millions of these
+00:57:47.720 requests every second uh and so it it it
+00:57:50.920 needs it at its fingertips so it's got
+00:57:52.599 to be loaded into RAM and it's looking
+00:57:54.280 at this file file um so it it can't be
+00:57:56.680 on some airga computer okay for this
+00:57:59.520 whole system to work okay so anyways so
+00:58:03.680 the uh so let's say that this code is
+00:58:05.599 correct we we we take the seed we expand
+00:58:08.839 it by a year because it's a year after
+00:58:11.520 the thing was manufactured uh the
+00:58:13.319 algorithm tells us that this is what
+00:58:14.799 should be displayed what the user typed
+00:58:17.039 in and was passed on to us matches what
+00:58:20.280 we determined should be displayed at
+00:58:21.880 this time and so then we say yes uh
+00:58:24.839 authenticate them and then Concordia
+00:58:26.720 passes that on to the user and now
+00:58:28.280 they've logged in and they're they're
+00:58:30.160 successfully
+00:58:33.400 in okay so this uh file is sensitive
+00:58:38.760 because it basically has every RSA token
+00:58:41.880 in the world in a single file uh and
+00:58:45.720 it's hot in the sense of having to be on
+00:58:50.079 an online server like it the server
+00:58:52.039 needs access to it's using it on a
+00:58:54.160 second byc basis it's not cold as in it
+00:58:57.920 could be put into Cold Storage where
+00:59:00.160 where you only have to look at it once a
+00:59:01.720 year or something like
+00:59:04.319 that okay so what happened so what
+00:59:06.760 happened is uh for RSA the company is
+00:59:12.039 that uh somehow this file that's very
+00:59:16.160 sensitive got stolen so someone was able
+00:59:18.200 to breach uh the server the the seed
+00:59:20.599 warehouse and they were able to actually
+00:59:22.920 steal uh to Ste the file and
+00:59:26.799 RSA realized that that you know these
+00:59:30.799 tokens are no longer secure and so we
+00:59:34.000 have to notify the public about it uh so
+00:59:36.400 they notified it and part of like this
+00:59:40.160 happened I I forget what year it
+00:59:41.839 happened in but um now two Factor
+00:59:44.480 authentication is is relatively common
+00:59:46.440 although we tend to use our phones or or
+00:59:48.319 other things rather than these fobs but
+00:59:50.839 at the time two Factor wasn't very
+00:59:53.640 common and and in fact the the kinds of
+00:59:56.799 companies that would use two Factor were
+00:59:59.240 ones that were very sensitive um so like
+01:00:02.079 a lot of US Government US military or
+01:00:05.640 other kinds of companies that had really
+01:00:07.319 high security um uh profiles they they
+01:00:10.839 were the ones that would tend to use
+01:00:12.280 these RSA fobs anyway so the fact that
+01:00:14.839 those were the companies that were
+01:00:15.960 breached uh was was was significant uh
+01:00:19.599 because they you know they were often
+01:00:22.079 protecting like information that that
+01:00:23.839 was highly class ified or highly
+01:00:25.680 sensitive uh information okay and so
+01:00:29.119 what this means is you still have the
+01:00:31.280 password that protects it so the the the
+01:00:33.359 adversary just can't log into everything
+01:00:35.559 now that they stole this file but what
+01:00:37.480 you've done is you've reduced the second
+01:00:40.160 factor of authentication and you've
+01:00:41.640 reduced it down to just one you've taken
+01:00:43.480 out completely that second factor of
+01:00:45.359 authentication now you just have usern
+01:00:47.240 names and passwords that are protecting
+01:00:49.200 uh the
+01:00:51.280 information okay and and so anyways in
+01:00:54.079 the open letter uh that they wrote they
+01:00:56.880 also wrote a bit about how it happened
+01:01:00.480 which was interesting okay um so so how
+01:01:03.039 is it that this like biggest security
+01:01:05.000 company in the world uh most sensitive
+01:01:08.079 like service server probably within the
+01:01:10.839 company how was it that it got breached
+01:01:13.799 okay and so it's sort of a long story
+01:01:15.880 that involves some technical attacks and
+01:01:18.799 not all the details are Spilled Out um
+01:01:21.760 but what was interesting to me and the
+01:01:23.119 reason I'm bringing up in this lecture
+01:01:24.880 is it actually all started with a social
+01:01:27.160 engineering attack so that was the first
+01:01:29.680 tow hold that the adversary had into the
+01:01:32.319 system and then they were able to to to
+01:01:34.839 to move around laterally within the
+01:01:36.880 system and compromise the server um so
+01:01:40.520 the social engineering attack worked
+01:01:42.799 with um it worked through spear fishing
+01:01:46.920 so I mentioned this earlier so spear
+01:01:48.480 fishing is
+01:01:49.760 where it's not just a fake
+01:01:52.599 email um that's kind of generic that you
+01:01:55.880 might send the same email to a million
+01:01:57.400 people and hope that some you know you
+01:01:59.599 get a hundred of them that click on it
+01:02:01.640 uh this is an email that's crafted very
+01:02:03.480 specifically for a very specific Target
+01:02:05.880 and every small detail that you try and
+01:02:08.359 get you try and get right uh in terms of
+01:02:10.799 the email which increases the
+01:02:12.279 probability that they would click on it
+01:02:14.200 and you have to believe at a company I
+01:02:15.960 think it was in the story itself that
+01:02:17.799 there is a general policy that you don't
+01:02:19.480 open attachments in emails um so this
+01:02:22.839 person um you have to make the the
+01:02:25.200 recipient of the email very comfortable
+01:02:26.720 with the idea of breaching policy in
+01:02:29.359 order to to open the attachment uh
+01:02:31.640 because they felt safe uh with it so
+01:02:34.240 what the email looked like we actually
+01:02:35.480 have a copy of so it looked like this
+01:02:40.279 um uh so it's uh it was sent to someone
+01:02:44.760 within the company uh they worked within
+01:02:48.240 HR within the HR department there was
+01:02:51.880 other company uh individuals that were
+01:02:54.559 in CC and these people all work together
+01:02:58.079 so like it would be very very common uh
+01:03:02.119 for uh for like an email that's
+01:03:05.079 circulated to to say the the recipient
+01:03:08.000 for these other people to be in CC okay
+01:03:10.799 so this is information that the
+01:03:12.480 adversary had the social engineer was
+01:03:14.559 able to gather through information
+01:03:16.039 gathering and they were able to to make
+01:03:18.000 this email look more right by having a a
+01:03:20.880 sensible set of recipients for it now it
+01:03:23.920 does come from a weird kind of fishing
+01:03:26.559 looking domain so you know this isn't so
+01:03:29.079 EMC is the parent company of RSA so this
+01:03:31.319 isn't coming from within their same
+01:03:32.960 domain okay so it's it's it is an
+01:03:35.240 outside email but if you're looking at
+01:03:37.039 it really quickly and you just sort of
+01:03:39.760 see uh who it's sent to who's in CC that
+01:03:42.839 all looks fine uh recruitment plan
+01:03:45.440 sounds like you know sounds like the
+01:03:48.000 kind of document that that might get
+01:03:49.839 circulated amongst a bunch of people
+01:03:51.760 that work in HR okay uh and then it's
+01:03:54.920 just you know I I forward this to you
+01:03:57.720 please open it and there's an attachment
+01:04:00.160 and it's a uh labeled 2011 recruitment
+01:04:03.960 plan. XS XLS okay and so it just takes
+01:04:07.720 one person of the people that are CC on
+01:04:11.039 this uh in order to to click on this uh
+01:04:14.960 that that that was the adversary's goal
+01:04:17.160 okay so
+01:04:18.760 um anyway so we we know that at least
+01:04:21.680 one of them uh clicked on it or at least
+01:04:23.799 that's that's suspected as as the attack
+01:04:28.400 Vector okay now notice that that
+01:04:32.240 because this uh came from an outside
+01:04:35.520 domain the common practice today is to
+01:04:37.680 to warn users of all emails that come
+01:04:40.279 from outside of the domain and you can
+01:04:42.799 to some extent spoof emails too so you
+01:04:44.720 could actually send an email that looks
+01:04:46.240 like it comes from emc.com but there's
+01:04:48.920 some cryptographic protections that
+01:04:50.839 aren't always used uh called dkm so it
+01:04:54.240 could have stopped that um that kind of
+01:04:57.160 spoofing as as well so so anyways the
+01:04:59.599 the the it was sort of I mean the victim
+01:05:03.760 could have done better uh with this
+01:05:05.599 email because there there was a hint in
+01:05:08.000 this from line okay but uh the rest of
+01:05:10.960 the email looks very sensible and it
+01:05:13.319 looks like something it's doesn't look
+01:05:15.160 like some generic like kind of fishing
+01:05:16.960 email that you normally
+01:05:19.279 see okay uh so the the file itself now
+01:05:23.400 what kind of file is this okay so this
+01:05:25.640 is an XLS file so what program is XLS
+01:05:29.640 you probably know the answer to that
+01:05:31.000 it's Excel okay now is an Excel file
+01:05:34.640 like okay to open like even if you don't
+01:05:36.400 trust the person that gave it to you and
+01:05:38.200 you're like oh maybe the maybe it's
+01:05:39.680 malicious or there's malware in it does
+01:05:42.200 it matter because it's just data anyways
+01:05:44.240 it's not like an executable file right
+01:05:46.119 you open it your spreadsheet displays
+01:05:48.319 some data and then that's it okay and so
+01:05:51.880 the answer to that question is is that
+01:05:53.640 actually Excel files are are dangerous
+01:05:55.920 because Excel is like one of those it's
+01:05:58.680 software that kind of you know became
+01:06:00.960 more and more powerful over time and
+01:06:02.559 Microsoft kept adding new features to it
+01:06:05.000 and so somewhere along the line they
+01:06:06.559 decided hey it would be really cool if
+01:06:08.160 you could run what's called Adobe Flash
+01:06:10.680 we don't really use that anymore um but
+01:06:12.880 if if you could run this Adobe Flash
+01:06:15.039 within Excel uh which is a scripting
+01:06:18.279 language uh then then you could do fancy
+01:06:22.599 things with your spreadsheet
+01:06:24.720 okay uh and so they added the feature
+01:06:27.079 probably not a lot of people actually
+01:06:28.400 used it but it was always kind of there
+01:06:30.760 uh in Excel uh the adversaries noticed
+01:06:33.359 it and they noticed that there was a a a
+01:06:37.000 implementation flaw not in Excel itself
+01:06:39.680 but in Flash okay and this was a
+01:06:42.640 high-profile attack and so the attack
+01:06:44.640 that they found in Flash wasn't an
+01:06:46.440 attack that someone else had found and
+01:06:48.559 they're just using it was an attack that
+01:06:50.240 they themselves had come up with uh no
+01:06:52.640 one knew the attack was there until this
+01:06:54.720 email started circulating um so we call
+01:06:58.319 that a zero day because there's no prior
+01:07:00.440 indication of of knowing about the
+01:07:02.319 vulnerability so they they came up with
+01:07:04.440 the vulnerability themselves uh and
+01:07:06.680 nobody knew about it so flash wasn't
+01:07:08.480 patched and Excel hadn't patched uh to
+01:07:11.160 the extent that that that Excel could do
+01:07:12.920 something about it um so so anyway so
+01:07:15.480 the the vulnerability was in flash flash
+01:07:17.880 was running in Excel and then this um
+01:07:22.200 this file had uh the V ability okay so
+01:07:25.480 someone looked at the email they they
+01:07:27.760 they looked you know at least surface
+01:07:30.799 level at it they decided it looked okay
+01:07:33.559 they clicked on the link uh when you
+01:07:35.880 actually click on the link this is what
+01:07:38.079 happens we we have a video of
+01:07:46.599 it so in this case they're they're going
+01:07:48.799 to actually click the file so you get a
+01:07:51.720 brief warning but that's sort of a
+01:07:53.960 standard warning that you always get on
+01:07:55.920 all email all emails anytime you want to
+01:07:58.480 open an attachment so this is the the a
+01:08:02.119 standard
+01:08:04.559 one and then when you open it it's going
+01:08:08.279 to open
+01:08:14.799 Excel the Excel sheet itself was blank
+01:08:18.238 okay and it just had this weird like
+01:08:20.000 kind of symbol in you can see in A1
+01:08:22.520 there's this weird thing and that's the
+01:08:23.880 embedded script and by this time it's
+01:08:25.960 too late so even if you're like this is
+01:08:27.319 a weird spreadsheet and you closed it
+01:08:29.799 it's it's too late right the exploit
+01:08:31.759 your your computer now has malware on it
+01:08:33.799 um so that's that's it that's all it
+01:08:36.080 that's all it
+01:08:38.640 took okay so the adversary was able to
+01:08:41.359 get this one employees computer uh
+01:08:45.080 compromised or breached uh and because
+01:08:48.719 it was uh in the HR department
+01:08:50.759 apparently this computer had uh some
+01:08:53.799 files that had login credentials and
+01:08:56.040 things like that for for other employees
+01:08:58.560 uh within the company and so they those
+01:09:00.759 those got stolen as well and then the
+01:09:02.799 adversary was able to kind of move uh
+01:09:05.198 from that computer to other computers
+01:09:07.679 and we don't know a lot like the the
+01:09:09.880 details aren't fully spelled out but
+01:09:11.799 essentially they were able to eventually
+01:09:14.120 move uh throughout the company's Network
+01:09:17.279 and eventually they reached the server
+01:09:19.719 that had the database of the seeds uh
+01:09:22.880 the seed Warehouse
+01:09:24.238 uh for for all these secure ID RSA
+01:09:27.319 tokens now another interesting aspect of
+01:09:30.520 this attack is okay now you're on the
+01:09:34.560 server and you have the file right
+01:09:36.799 you're you you've compromised the
+01:09:38.238 computer that has the file but you need
+01:09:40.839 to export that file somewhere you got to
+01:09:43.679 move it off of the network onto an
+01:09:46.799 adversar controlled machine right but in
+01:09:51.120 order to do that you need to for example
+01:09:53.799 let's say you just open an internet
+01:09:56.080 socket to the adversary does this uh to
+01:09:59.360 to to a machine that they control and
+01:10:02.120 they start pumping data out right
+01:10:04.840 there's there's a chance I mean networks
+01:10:07.040 have intrusion detection systems and
+01:10:09.040 other things like that and so this this
+01:10:10.880 would be anomalous Behavior right it
+01:10:13.600 would be unusual and so that's the kind
+01:10:15.600 of thing that would get flagged and so
+01:10:17.320 there's a chance that you know they
+01:10:20.120 might be able to to move some of the
+01:10:22.719 credentials out
+01:10:24.400 uh but uh you know they they
+01:10:28.840 uh you know they they might get caught
+01:10:31.719 you know half you know partway through
+01:10:34.040 or something like that so they not the
+01:10:35.560 they might not be able to get all of
+01:10:37.159 them um and so uh what the adversary did
+01:10:41.600 is they sort of disguised the traffic uh
+01:10:46.719 and and tried to make it look kind of
+01:10:48.600 benign they they took the time
+01:10:50.840 exfiltrating the data so so it took
+01:10:52.960 about 9 hours hours uh they sent it to
+01:10:55.159 Rackspace Rackspace is uh is is a major
+01:10:58.080 corporation if Rackspace knew it was
+01:11:00.040 being used by malicious actors they also
+01:11:02.000 would have shut it down um and so it's
+01:11:04.520 sort of risky but then uh it it also uh
+01:11:08.560 the traffic looks more benign because
+01:11:10.280 it's it's going somewhere where where
+01:11:12.400 you know probably traffic from RSA goes
+01:11:15.400 anyways um so anyway so so they were
+01:11:19.000 able to steal uh the entire seed
+01:11:21.080 warehouse and so essentially all RSA
+01:11:24.120 tokens with the exception of companies
+01:11:25.640 that run their own server uh they were
+01:11:28.199 compromised uh so they no longer uh
+01:11:31.640 worked um oh and uh I I forgot this
+01:11:35.040 detail but apparently even if you did
+01:11:37.320 host the server yourself uh you had the
+01:11:40.239 option of of having a backup uh with RSA
+01:11:43.360 just in case something happened to your
+01:11:44.600 server let's say there was a natural
+01:11:46.760 disaster or something like that and and
+01:11:48.480 you lost your server and then all of a
+01:11:49.960 sudden all your tokens don't work um so
+01:11:52.159 so yeah I I I correct myself and say
+01:11:55.159 that uh it turns out that all basically
+01:11:57.840 all RSA key fobs were um were
+01:12:01.679 compromised and so they decided Well we
+01:12:04.760 have to go public with this information
+01:12:07.080 and we'll of course replace all the RSA
+01:12:09.320 tokens for free uh but you know there's
+01:12:13.120 there were something like 40 million uh
+01:12:15.639 of these tokens uh in circulation and
+01:12:19.679 they didn't have 40 million of these
+01:12:21.320 tokens lying around right to to to just
+01:12:24.520 replace them all and so they had to you
+01:12:26.840 know they had to manufacture new ones
+01:12:28.760 and things like that and so it it was a
+01:12:30.639 big deal it wasn't just a quick fix like
+01:12:33.440 um so it ended up being very costly I'm
+01:12:35.880 sure for for RSA the company they did
+01:12:38.199 survive uh the this and people still use
+01:12:40.840 RSA tokens today and they still run the
+01:12:43.000 RSA conference every
+01:12:47.600 year okay uh Story number two so This
+01:12:51.080 concerns uh this guy uh honen who is a
+01:12:55.880 reporter freelance reporter he he writes
+01:12:58.239 for uh different magazines including
+01:13:00.320 Wired Magazine and so we know this story
+01:13:02.760 because he wrote about it uh he wrote a
+01:13:05.360 whole article about it uh for for Wired
+01:13:09.560 uh okay
+01:13:11.639 so uh Matt honin was a Twitter
+01:13:15.520 user and he had uh uh his Twitter handle
+01:13:20.280 was matat matat and it turns out
+01:13:24.159 uh especially in the earlier days of
+01:13:25.719 Twitter when they had strict character
+01:13:29.679 uh limits uh if you have a short
+01:13:32.000 username it's it's handy uh because it
+01:13:35.000 doesn't contribute as much to the
+01:13:36.520 character limits and it's just seen as
+01:13:38.280 sort of desirable right it's kind of
+01:13:40.040 like having a fancy car or something
+01:13:41.880 like that like it's a it's a sought
+01:13:44.000 after item uh to have a short uh
+01:13:46.800 username okay and so this attack was all
+01:13:51.080 about the the adversary trying to steal
+01:13:54.440 this handle the adversary wanted to get
+01:13:56.199 control of this handle and and take it
+01:13:58.679 for
+01:13:59.840 themselves so uh what they did is well
+01:14:04.080 think about it for yourself what what
+01:14:05.600 would you do so you uh you see this
+01:14:08.280 handle uh you want to get access to it
+01:14:11.360 um you know you can try and log in uh
+01:14:14.480 there's going to be a username and a
+01:14:15.880 password presumably uh the adversary is
+01:14:18.199 not going to know the password okay so
+01:14:20.719 then then what do you do and so the
+01:14:23.320 answer is well you probably try to do a
+01:14:25.280 password reset right you'd say I'm Matt
+01:14:27.440 honin I forgot my password can you give
+01:14:29.600 me a new
+01:14:31.040 one and so that's exactly what uh the
+01:14:34.400 advisary started off by
+01:14:36.960 doing and
+01:14:40.320 uh and so uh the way that Twitter works
+01:14:43.400 for password recovery at this time uh is
+01:14:46.639 if you had a email address uh that you
+01:14:49.120 use to register it uh and
+01:14:54.280 uh you uh sorry sorry yeah so so you
+01:14:58.199 when you sign up for Twitter you sign up
+01:15:00.159 with an email and so so it's just going
+01:15:01.600 to send the password reset to your email
+01:15:03.760 okay so uh Matt had a Gmail account uh
+01:15:07.679 and so that was his recovery email that
+01:15:09.679 was Set uh it was easily discoverable
+01:15:12.280 what this actual Gmail address was but
+01:15:15.000 the adversary doesn't have access to the
+01:15:17.239 Gmail account either okay so what are
+01:15:19.239 they going to do they're going to do the
+01:15:21.639 exact same thing right so the go over to
+01:15:24.000 Google and they'll say hi I'm soand so
+01:15:28.520 gmail.com I forgot my
+01:15:30.719 password right so what Google does is
+01:15:34.159 they also have some sort of password
+01:15:35.719 reset policy and so their policy is is
+01:15:38.199 actually the same uh so their policy is
+01:15:40.840 hey maybe you have a second email
+01:15:42.760 account uh you can leave that in your
+01:15:45.040 Gmail account uh and that will be used
+01:15:47.600 for recovering your
+01:15:49.880 password so Matt honin so so basically
+01:15:52.960 the error message came back and said uh
+01:15:54.800 or it wasn't an error message just a
+01:15:57.560 message but it it it came back saying
+01:15:59.280 okay we we sent the password reset to
+01:16:01.520 your email address at
+01:16:03.320 me.com now does anyone know what me.com
+01:16:07.480 is right you probably I'm guessing that
+01:16:10.679 that most of you probably don't know uh
+01:16:13.239 so this was Apple's short-lived attempt
+01:16:16.120 at trying to do a Twitter or a Facebook
+01:16:20.000 kind of product uh it was kind of like a
+01:16:22.239 social networking product uh it was uh
+01:16:25.320 it didn't catch on with users and and so
+01:16:27.480 so it doesn't really exist anymore uh
+01:16:29.840 but but anyways uh so it's it's an apple
+01:16:32.639 uh product okay so the adversary again
+01:16:36.199 doesn't know the Apple password for this
+01:16:38.080 me email address either uh and so
+01:16:40.719 they're but they can do the same trick
+01:16:42.199 anyway so they'll they'll go to Apple
+01:16:43.679 and they'll they'll say hi I forgot my
+01:16:46.719 password I'd like to reset it okay now
+01:16:49.960 there's one difference between apple
+01:16:51.560 Google and Twitter at least at this
+01:16:53.199 point in time uh Google and Twitter
+01:16:56.400 didn't really have you know the need for
+01:17:00.639 customer service and they weren't uh
+01:17:05.320 they they didn't have a lot of products
+01:17:06.760 that that required payment okay Apple
+01:17:09.480 did they had iTunes and your Apple
+01:17:12.800 account was sort of unified so so your
+01:17:14.800 your me email account and your Apple
+01:17:17.800 iTunes password and all that kind of
+01:17:19.400 stuff they were all kind of linked
+01:17:20.639 together so Apple was like um
+01:17:23.760 they were a commercial like they they
+01:17:25.320 were selling things online I know Google
+01:17:27.080 does now especially with Android and the
+01:17:29.080 Play Store and things like that and
+01:17:30.440 Twitter has like paid versions of
+01:17:32.120 Twitter now uh but Apple was sort of set
+01:17:34.560 up differently where uh because they
+01:17:37.480 moved more in the e-commerce Direction
+01:17:39.480 they felt it was important to have a
+01:17:41.719 phone line and like real human beings
+01:17:44.080 that you could you could go talk to if
+01:17:45.840 you if you have issues okay so uh and
+01:17:49.320 and they also had credit card
+01:17:50.600 information financial information that
+01:17:52.280 type of stuff on record uh for people so
+01:17:55.199 what happened is the adversary went to
+01:17:56.719 Apple and they said I want to reset my
+01:17:59.960 password uh and apple said okay great uh
+01:18:03.800 this is what we need from you we need
+01:18:05.080 your username we need the address that's
+01:18:08.400 associated with the credit card that we
+01:18:10.560 have on file with you and we need the
+01:18:12.440 last four digits of your credit card if
+01:18:14.280 you can give us that piece of
+01:18:15.440 information those pieces of information
+01:18:17.679 then I will reset your password for
+01:18:20.120 you okay so the adversary knew the
+01:18:22.440 username because Google said where it
+01:18:25.000 sent the email to or at least it was
+01:18:26.760 easily
+01:18:28.159 discoverable um because mat Honan also
+01:18:30.840 had a personal website there is a
+01:18:34.280 directory of everybody that owns a
+01:18:36.719 website called who is now it's common
+01:18:39.520 practice that you anonymize your who is
+01:18:41.960 record uh you pay a little bit extra
+01:18:44.239 when you register a domain and there's
+01:18:45.920 there's a company I think it's called
+01:18:48.080 privacy guard or something like that and
+01:18:49.639 it it will register it under its own
+01:18:52.000 name instead of register under your name
+01:18:54.679 um but but for a long time basically
+01:18:56.800 anyone who owned a website had to fill
+01:18:59.320 in a form with their name and their
+01:19:01.159 their real world address and so uh the
+01:19:04.360 adversary was able to get this
+01:19:05.600 information from uh the who is record
+01:19:07.800 for Matt H honen's website so he the
+01:19:10.679 adversary knew the the billing
+01:19:12.920 address the last four digits of the
+01:19:14.880 credit card however the adversary didn't
+01:19:16.760 know okay so now the advisary is stuck
+01:19:20.159 right they can't without those four
+01:19:21.920 digits they can't read reset Apple and
+01:19:24.320 without getting into the Apple email
+01:19:25.960 they can't reset Gmail and without
+01:19:27.719 getting into the Gmail account they
+01:19:29.040 can't reset
+01:19:30.760 Twitter so what they decided to do is
+01:19:34.679 kind of like the same attack but uh they
+01:19:38.320 they went around to other web services
+01:19:40.400 that Matt honed may or may not have had
+01:19:42.280 accounts with okay so they went over to
+01:19:45.480 Amazon and they said okay we're we'll
+01:19:47.800 we'll try Amazon now Amazon like apple I
+01:19:50.560 mean more even to a greater degree than
+01:19:53.000 Apple is an e-commerce site okay so
+01:19:55.120 Amazon has like phone numbers and things
+01:19:57.600 like that that you can call uh if you
+01:19:59.320 have help so the adversary switched over
+01:20:02.040 to the phone and uh said you know I'd
+01:20:05.600 like to I lost my password uh I'd like
+01:20:07.960 to reset it and the person on the other
+01:20:09.880 line of the phone basically said the
+01:20:11.400 same thing that Apple said they said you
+01:20:13.000 know what's your username uh what's your
+01:20:15.360 abing address and what's the last four
+01:20:16.800 digits of your credit card okay so the
+01:20:19.679 adversary doesn't have the last four
+01:20:21.520 digits of the credit card that's why
+01:20:22.920 they're they're trying to go uh to
+01:20:24.600 Amazon the idea was that if they could
+01:20:26.320 somehow get logged into Amazon then that
+01:20:28.840 credit card information would be saved
+01:20:31.040 and then they would be able to see what
+01:20:32.440 the the four digits were okay so anyway
+01:20:35.080 so so they they they're kind of at a
+01:20:37.360 standstill uh and maybe they tried other
+01:20:39.960 services but they sort of got nowhere it
+01:20:42.239 always came down to them not having
+01:20:44.520 access to the right email accounts or
+01:20:46.040 not having access to the last four
+01:20:47.440 digits of the credit
+01:20:49.159 card okay now this is where uh um the
+01:20:53.560 attack takes a kind of
+01:20:55.520 ingenuous turn um so what the adversary
+01:20:59.840 decides to do is they hang up with
+01:21:02.440 Amazon and then they call Amazon back
+01:21:05.880 and this time they have a different
+01:21:07.120 story right they say hi I'm Matt Honan
+01:21:11.480 um I have a new credit card and I want
+01:21:14.760 to add it to my
+01:21:16.840 account and so Amazon says you know what
+01:21:20.360 that that's great uh you know we we we
+01:21:23.400 like love when people add credit cards
+01:21:25.280 right that means they're going to buy
+01:21:26.280 stuff with us and and so that's
+01:21:27.639 something that that we're not going to
+01:21:29.000 give you a lot of difficulty if you
+01:21:30.199 phone up asking for your your resetting
+01:21:32.080 your password we're really scared that
+01:21:34.440 that you're not the person that you say
+01:21:36.000 you are and we're going to give you a
+01:21:37.440 hard time about it but if you call up
+01:21:39.360 just saying I want to add a new credit
+01:21:40.880 card right then that's great we'll we'll
+01:21:43.040 take that information um and so they
+01:21:45.159 basically just add some basic account
+01:21:47.080 information to authenticate the caller
+01:21:49.480 uh they didn't fully authenticate them
+01:21:51.120 so they didn't require that they knew
+01:21:53.000 other information beyond
+01:21:54.920 that so it was successful so the
+01:21:57.320 adversary uh was able to add Their Own
+01:21:59.600 Credit Card uh to Amazon now this seems
+01:22:02.280 like kind of a weird attack like why
+01:22:03.679 would you add your own credit card to
+01:22:06.199 Amazon right it doesn't seem like it's
+01:22:08.239 going to it's going to do much right but
+01:22:11.040 then what they do is so they hang up and
+01:22:13.040 then they call back again and they say
+01:22:16.480 hi I'm Matt hon and I forgot my
+01:22:19.719 password okay so Amazon says well we
+01:22:22.360 need need your username we need your
+01:22:23.760 billing address and we need the last
+01:22:25.159 four digits of your credit card so the
+01:22:27.280 adversary as we've established knows the
+01:22:28.960 username they know the billing address
+01:22:30.960 uh they don't know the last four digits
+01:22:32.360 of the credit card but because they just
+01:22:35.920 added a new credit card they do know the
+01:22:38.840 last four digits of the second credit
+01:22:40.719 card and that second credit card I mean
+01:22:42.560 there's no distinction it's it's in the
+01:22:44.760 account just like the other credit card
+01:22:46.760 so they say what the last four digits of
+01:22:48.920 the second credit card is and Amazon
+01:22:51.400 says great you must be Matt Honan uh
+01:22:54.239 we're going to reset your password and
+01:22:56.960 uh you know you can you
+01:22:58.880 can uh set it to whatever you want so
+01:23:02.040 then the adversary logs in and uh they
+01:23:06.239 they look through the uh the account uh
+01:23:09.560 and they see that there's a manage uh
+01:23:11.679 credit cards like screen where it has
+01:23:14.880 all the credit cards that were added to
+01:23:16.199 the account now helpfully Amazon doesn't
+01:23:19.000 display the number it stars them out but
+01:23:21.239 it leaves the last four digits visible
+01:23:23.520 uh so that that uh you can recognize
+01:23:25.480 which credit card is which credit card
+01:23:27.199 okay so they're able to see not just the
+01:23:28.920 credit card that they added but they're
+01:23:30.679 able to see the last four digits of the
+01:23:33.000 original credit
+01:23:34.639 card then they sort of go backwards uh
+01:23:38.199 through this process and so now they
+01:23:39.800 know the last four digits of the
+01:23:41.320 original credit card uh and so they're
+01:23:43.719 able to reset the Apple password they're
+01:23:46.600 able to get access to the me email
+01:23:48.800 account uh there's an email waiting for
+01:23:51.080 them to reset the password for Google uh
+01:23:53.840 so they reset the password for Google
+01:23:56.000 now they have access to the Gmail
+01:23:57.679 account and inside the Gmail account uh
+01:24:01.360 there's a a password that's uh or sorry
+01:24:04.360 there's an email sitting there that's
+01:24:05.880 about resetting the Twitter password and
+01:24:08.159 so they are able to reset the Twitter
+01:24:10.560 password and they're able to achieve
+01:24:12.480 their goal of of taking over uh at Matt
+01:24:16.040 uh the Twitter
+01:24:17.520 account okay now I wish this was the end
+01:24:21.440 of the story
+01:24:22.920 right um but it turns out that it was
+01:24:25.400 actually a little worse uh than than
+01:24:27.760 what I've depicted depicted so as the
+01:24:31.480 adversary kind of moved from these
+01:24:33.800 accounts they decided that they wanted
+01:24:36.560 to uh kind of remove all traces of
+01:24:40.760 themselves doing it and so what they did
+01:24:42.639 is they decided to delete things as they
+01:24:44.800 went through so for example uh when they
+01:24:47.440 got access to Gmail they deleted all the
+01:24:51.040 email uh that was in the Gmail account
+01:24:53.639 now I don't know about you but for me I
+01:24:56.360 have so much information in my old
+01:24:59.239 emails uh and you know this guy's a
+01:25:01.719 reporter a journalist and so all his
+01:25:04.040 contacts and drafts of stories that he's
+01:25:06.760 working on and and all of that stuff is
+01:25:09.000 is just
+01:25:10.840 gone okay but it gets worse uh at a
+01:25:14.159 certain point Matt Honan sort of in the
+01:25:16.719 middle of the attack he started
+01:25:18.040 realizing that things were weird and the
+01:25:20.239 reason he realized it was weird is he
+01:25:23.719 was looking at his phone and he picked
+01:25:25.480 it up and it was completely
+01:25:27.520 blank wouldn't turn on or when it turned
+01:25:29.960 on it would just go to the welcome
+01:25:31.280 screen uh as if it was a brand new phone
+01:25:33.800 out of the box and so uh what had
+01:25:37.600 happened is Apple had enabled this
+01:25:40.719 feature called find my iPhone so if you
+01:25:42.960 ever lose your iPhone you can you can if
+01:25:45.080 it has GPS which off phone stew or if
+01:25:47.040 it's on Wi-Fi uh it will try and locate
+01:25:49.280 it for you and if you're concerned that
+01:25:51.400 your phone is locked lost there's an
+01:25:53.719 option to remotely wipe it so you can
+01:25:55.800 press a button and then it will wipe the
+01:25:57.800 phone uh completely and so that happened
+01:26:01.119 uh and so the adversary when they were
+01:26:02.560 able to reset the Apple account to get
+01:26:05.719 access to the Mi account they also
+01:26:07.440 decided to to to wipe uh his phone
+01:26:10.480 completely so all the contacts on his
+01:26:12.480 phone photos you know what what whatever
+01:26:14.960 you have on your phone maybe to some
+01:26:16.760 extent it was saved in iCloud but
+01:26:18.119 basically that stuff was all was all
+01:26:20.239 gone now for a short short period of
+01:26:22.840 time Apple they really like this remote
+01:26:25.159 whitee feature they thought it was a
+01:26:26.520 great security feature uh and so not
+01:26:29.440 only did they enable it on phones but
+01:26:31.679 they enabled it on laptops
+01:26:33.679 too and so the adversary uh also in
+01:26:38.480 addition to wiping his phone wiped his
+01:26:40.880 laptop uh completely and so this is
+01:26:43.840 where he really lost a lot of data so
+01:26:46.840 you know he had all all think of all the
+01:26:49.560 files and you know the work stuff that
+01:26:51.760 you're doing do you know old tax
+01:26:54.320 documents uh all that kind of stuff
+01:26:56.960 personal stuff like pictures so all his
+01:26:59.639 wedding pictures were were on his laptop
+01:27:01.960 they're now gone right he had all these
+01:27:04.159 pictures of his kids as they were
+01:27:05.560 growing up up they're all gone right all
+01:27:08.679 because the adversary wanted this
+01:27:10.960 Twitter handle and what did the
+01:27:12.840 adversary do with the Twitter handle not
+01:27:15.199 much I mean they put on some like ad
+01:27:18.239 advertisements and things like that for
+01:27:19.920 people to click on and and that was it
+01:27:22.280 okay so his Digital Life basically got
+01:27:24.320 wiped out um just just over this Twitter
+01:27:29.239 handle now uh I should mention how do we
+01:27:31.920 know all of this um and so Matt Honan uh
+01:27:36.920 had uh when when the Twitter account got
+01:27:40.000 taken over he created a new Twitter
+01:27:41.600 account and then messaged uh his old
+01:27:44.080 account and the person was able was was
+01:27:46.719 willing to talk and they said I'll I'll
+01:27:48.600 tell you exactly how I did the attack
+01:27:50.880 and you can write it down and write a
+01:27:52.960 story about it and then and then other
+01:27:54.480 people won't you know will will take
+01:27:56.639 better measures to protect themselves
+01:27:58.520 but what's the real problem here in my
+01:28:00.280 in my mind the real problem is is Amazon
+01:28:02.320 right the the idea that they would add a
+01:28:04.000 credit card uh without authenticating
+01:28:07.480 the person adding the credit card that
+01:28:09.239 was the oversight in the policy the
+01:28:12.679 security policy of Amazon that created
+01:28:14.800 this this whole attack in the first
+01:28:16.440 place um and so because this ended up on
+01:28:20.000 like the cover page of Wired Magazine it
+01:28:21.679 was very high-profile and as a result of
+01:28:24.520 this incident uh lots of policies were
+01:28:27.400 changed so Amazon immediately changed
+01:28:29.000 their policy and people started
+01:28:30.600 re-evaluating how they they reset
+01:28:32.560 passwords and things like
+01:28:35.600 that okay this is a very very similar uh
+01:28:39.600 story uh so this is another story about
+01:28:41.920 someone that had a short Twitter handle
+01:28:44.760 uh ATN so this is a single character uh
+01:28:47.400 he said that that people had offered him
+01:28:49.000 $50,000 for it but he didn't want to
+01:28:51.080 sell it um so this is there there is a
+01:28:53.560 value for for for this kind of thing
+01:28:56.119 okay so this story starts the exact same
+01:28:58.719 way as at Matt uh the adversary goes and
+01:29:02.719 they say hi I forgot my password can you
+01:29:05.920 reset it and Twitter says no problem
+01:29:08.080 we'll send an email to your email
+01:29:09.520 account okay but the difference here is
+01:29:12.280 that the email was a custom domain so
+01:29:15.040 instead of using
+01:29:16.600 Gmail uh they had a custom domain set up
+01:29:20.199 you know n.com or whatever uh and and
+01:29:22.960 that's where the email was
+01:29:24.679 going okay now we we talked a little bit
+01:29:28.320 uh you'll recall when we talked about uh
+01:29:30.199 ssltls and certificate authorities and
+01:29:33.199 how do you figure out whether someone
+01:29:34.560 actually owns a domain or not well you
+01:29:36.040 can send an email to them and if they
+01:29:37.639 can respond um you know that then you'll
+01:29:41.440 accept that they own the domain and we
+01:29:43.199 pointed out that there's all sorts of
+01:29:44.920 attacks that are possible uh with that
+01:29:47.159 type of thing and so those types of
+01:29:48.760 attacks are are also applicable here um
+01:29:52.400 so in order to figure out
+01:29:56.880 um well first first off uh so the evary
+01:30:00.119 wanted to figure out okay who's the
+01:30:01.320 domain registar for this so they went to
+01:30:03.280 who is and who is said okay it was
+01:30:05.480 registered through GoDaddy and so then
+01:30:07.560 they said okay great we'll go over to
+01:30:09.000 GoDaddy and we'll do the same thing
+01:30:10.679 we'll we'll sort of say I forgot my
+01:30:12.360 password and we'll see where we get okay
+01:30:15.719 and this is where the story also takes a
+01:30:18.280 a slightly different turn so in the ATM
+01:30:21.000 story it's still social engineering
+01:30:23.679 because the adversary is pretending to
+01:30:26.000 be someone they're not okay so there is
+01:30:27.679 that pretext there okay but it's not
+01:30:30.800 like a super strong pretext uh because
+01:30:33.840 it's they're they're mostly like just
+01:30:36.000 you know there was a phone call I guess
+01:30:37.719 but a lot of it's just using web
+01:30:39.080 interfaces and things like that okay uh
+01:30:41.440 but in this case uh the adversary
+01:30:43.119 decided to uh use very strong uh social
+01:30:48.199 engineering okay um so I actually I I
+01:30:52.199 should correct myself I guess first off
+01:30:54.000 they said uh they just did the password
+01:30:55.880 reset and then uh it's the same kind of
+01:30:58.159 thing uh what's the username they knew
+01:31:00.320 it what's the biling address they could
+01:31:01.679 get it from who is and this time they
+01:31:03.440 want six digits instead of four digits
+01:31:05.440 and they didn't have it okay so then
+01:31:07.320 what they decided to do was was was a
+01:31:09.159 stronger social engineering attack and
+01:31:11.280 so they called GoDaddy but
+01:31:14.800 um oh sorry I I'm getting my story mixed
+01:31:17.920 up here okay uh so GoDaddy they kind of
+01:31:20.280 struck out okay then they decided okay
+01:31:23.159 let's go to a different company and try
+01:31:24.960 it someone else that might have credit
+01:31:26.440 card information on on on hand uh so
+01:31:29.080 they went over to PayPal and they knew
+01:31:31.760 the account name and the username uh for
+01:31:33.600 the login for PayPal they didn't know
+01:31:35.040 the password and they didn't know the
+01:31:36.760 the L four digits of the credit card but
+01:31:39.520 okay so as I was saying now they're
+01:31:41.520 they're going to do a proper social
+01:31:42.760 engineering attack so what they did is
+01:31:44.840 they called PayPal but instead of saying
+01:31:48.080 oh I'm I forgot my password what they
+01:31:50.679 said is I'm I work at PayPal right I am
+01:31:54.480 in a different division and they had
+01:31:57.199 some story and I don't think the details
+01:31:59.000 of the story were were outlined um again
+01:32:01.960 we know the details of the story because
+01:32:03.560 there was a conversation uh between the
+01:32:05.719 victim and the the attacker um but the
+01:32:10.199 uh but the pretext here was was that
+01:32:12.639 they were another employee of PayPal and
+01:32:14.280 so they had some reason like maybe it
+01:32:16.679 reason or something like that for for
+01:32:18.400 why they needed uh the last four digits
+01:32:20.520 of the account but they couldn't get uh
+01:32:22.920 it they didn't have access to it and so
+01:32:25.400 uh the other employee fell for it and
+01:32:28.719 they uh gave them uh the four digits
+01:32:32.199 okay so now they have the last four
+01:32:35.080 digits and so they go back to GoDaddy
+01:32:38.520 they say you know I lost I lost my um uh
+01:32:42.840 oh sorry they say I want to reset my
+01:32:44.119 password so they they say okay great
+01:32:45.600 what's your username what's your billing
+01:32:46.719 address uh what's the last six digits of
+01:32:49.000 your credit card and so then uh the
+01:32:51.440 person person and this is on the phone
+01:32:53.440 and so they say you know what I I lost
+01:32:55.920 that credit card I don't have it anymore
+01:32:58.320 I do have the last four digits written
+01:33:00.040 down uh because I I you know it's in
+01:33:02.880 another account or something like that
+01:33:04.360 like that basically proves that I I know
+01:33:07.760 who I am that that I have this credit
+01:33:10.000 card like can can you just you know can
+01:33:12.239 you just let me reset it with four
+01:33:14.000 digits instead of six and uh the person
+01:33:16.920 on the other line of the phone said you
+01:33:19.400 know I I believe you but I I literally
+01:33:22.679 can't like like I have this computer
+01:33:24.400 system and if I do not put the six
+01:33:26.239 digits in it won't issue the link in
+01:33:28.880 order for you to reset it so like it's I
+01:33:31.600 can't I can't override the system I mean
+01:33:34.400 I'm I I I'm locked out of the system uh
+01:33:36.880 but what I'll do for you is I will uh
+01:33:41.080 I'll help you guess those last two
+01:33:43.080 digits right so they they were literally
+01:33:45.480 like I guess my understanding is they
+01:33:47.239 were like 0 0 and then the actual four
+01:33:49.400 digits 0 1 the last four digit 0 0 to
+01:33:52.080 the last four digits and eventually
+01:33:54.040 after something like 10 tries they were
+01:33:55.639 able to find the those missing two
+01:33:57.880 digits and then the password was reset
+01:34:01.040 now if the social engineer wasn't so
+01:34:04.639 convincing on the phone right there is
+01:34:07.960 another path forward which is just that
+01:34:09.800 you make a 100 phone calls right you you
+01:34:12.040 call up the first time and you say the
+01:34:13.679 last six digits are 0 0 blah blah blah
+01:34:16.920 and then if it doesn't work you hang up
+01:34:19.239 you know you probably get two or three
+01:34:20.760 tries before the the person sort of
+01:34:23.040 stops letting you try uh then you you
+01:34:25.520 sort of hang up and you call back and
+01:34:27.520 usually these call centers are big so
+01:34:28.920 you're probably not going to get the
+01:34:29.840 same person and then you can try a
+01:34:31.679 couple more and you can maybe spread it
+01:34:33.119 out over a couple days and as long as
+01:34:34.920 there's no flag that's sort of put on
+01:34:36.800 that account that someone's trying this
+01:34:38.679 a lot uh you you could you could easily
+01:34:41.320 find those last two digits but in this
+01:34:43.159 case none of that was
+01:34:45.400 needed okay so with the last six digits
+01:34:48.119 they had uh access and then it was the
+01:34:50.800 same thing they
+01:34:52.800 um they were able to reset uh the the
+01:34:56.360 GoDaddy password then they were able to
+01:34:58.840 access the GoDaddy account then they
+01:35:01.440 were able to change the DNS record okay
+01:35:05.000 so what they did is they changed the MX
+01:35:07.440 server which is the mail server for that
+01:35:10.239 domain and uh they changed it the
+01:35:13.119 adversary changed it to a domain that
+01:35:14.520 they control or to an IP address that
+01:35:16.280 they control okay so now when the
+01:35:19.239 Twitter email uh is is uh sent the reset
+01:35:24.000 email it will get sent to the adversary
+01:35:26.840 as opposed to the the actual server uh
+01:35:29.920 that was was uh accepting email before
+01:35:33.400 okay now there's only one problem with
+01:35:35.400 this uh which is that DNS doesn't update
+01:35:39.159 instantly it's kind of a distributed
+01:35:40.880 system there's all these DNS servers all
+01:35:42.520 over the world and so when you change it
+01:35:45.199 and go ddy it takes a while for that
+01:35:47.199 information to propagate so it could
+01:35:48.719 take up to 3 days uh for example to to
+01:35:51.199 to reach all the servers and reaching
+01:35:53.719 Twitter's is is the main thing that that
+01:35:55.600 needs to happen so that Twitter sends
+01:35:57.159 the password to the new MX records
+01:35:58.960 server as opposed to the old one okay
+01:36:02.320 and because it hadn't update dated the
+01:36:07.480 email was still active Okay so the
+01:36:09.600 victim realized oh I
+01:36:12.679 uh I um uh I this this reset happened
+01:36:17.199 right he got an email basically saying
+01:36:18.800 that that oh we you know just letting
+01:36:20.840 you know that your register entry was
+01:36:22.960 was changed and this was actually right
+01:36:25.960 after the other story and it had been
+01:36:28.679 you know in Wired Magazine and things
+01:36:30.159 like that and so he knew this the other
+01:36:32.159 story and he said okay I know what's
+01:36:34.040 happening here they want my Twitter
+01:36:35.880 account and so he went and he changed
+01:36:38.639 the email on his Twitter account uh to
+01:36:41.480 to something like Gmail or something
+01:36:43.040 like that and so now even when the MX
+01:36:45.560 record changes uh the adversary is not
+01:36:48.239 going to get the the Twitter uh account
+01:36:51.719 okay then I can't remember exactly what
+01:36:54.560 happened but basically a a sort of
+01:36:56.400 Communication channel opened uh between
+01:36:59.760 the two of them and they started talking
+01:37:03.639 uh
+01:37:05.360 and the thing is that like even though
+01:37:08.440 the adversary is not going to get the
+01:37:10.960 Twitter account in the end they are
+01:37:13.320 still going to get all the email that's
+01:37:15.840 being sent to this person to the victim
+01:37:18.040 right uh at n and so all of that email
+01:37:21.920 you know and then who knows what the
+01:37:23.360 adversary is going to do with that email
+01:37:24.960 right they could send back other stuff
+01:37:26.800 or you know what I mean and so the
+01:37:29.480 person was like you know what it's not
+01:37:31.000 worth it it's not worth losing all my
+01:37:32.600 email and and having it go to an
+01:37:34.800 attacker who's mad at me because I won't
+01:37:36.840 get them my Twitter handle right and so
+01:37:39.280 they reach a kind of deal where uh uh
+01:37:42.840 where he would surrender the Twitter
+01:37:44.960 account if the adversary would reset the
+01:37:47.719 the GoDaddy back to the way it was uh
+01:37:50.679 and so that was the sort of negotiation
+01:37:52.960 uh that they
+01:37:56.800 had okay so here's another story so this
+01:38:00.199 story is kind of more local uh so this
+01:38:02.679 actually happened in Ottawa which is
+01:38:04.280 about an hour and a half from here and
+01:38:06.760 uh it concerns uh an exchange service
+01:38:10.000 for a cryptocurrency called Bitcoin so
+01:38:12.520 you probably have heard of Bitcoin in
+01:38:14.199 the in the news uh I work a lot on on
+01:38:16.960 the technology that underlies things
+01:38:18.560 like Bitcoin it's my my research areas
+01:38:20.840 but anyways uh what an exchange service
+01:38:24.199 is it's it's where you let's say you
+01:38:26.480 have some Bitcoin and you want to turn
+01:38:28.280 it into Canadian dollars or conversely
+01:38:30.840 let's say that you have some Canadian
+01:38:32.199 dollars and you want to buy some Bitcoin
+01:38:33.800 with it you'll go to a website like
+01:38:36.280 coinbase uh this story doesn't concern
+01:38:39.320 coinbase itself this is just a general
+01:38:40.880 example um and uh and they offer an
+01:38:45.040 exchange service okay so the idea is
+01:38:47.679 that you would transfer your Bitcoin to
+01:38:50.719 coin base themselves okay coinbase would
+01:38:55.679 have a Bitcoin account so now your
+01:38:57.760 account is like mixed in with all other
+01:38:59.880 coinbase's customers and then what they
+01:39:02.159 have is they just have like a internal
+01:39:04.599 spreadsheet that that you know it's more
+01:39:07.280 rigorous than that but they have like an
+01:39:08.639 internal database that maintains what
+01:39:11.000 the internal balances are uh for all of
+01:39:13.440 their users okay but the point is that
+01:39:15.840 if you want to change your Bitcoin into
+01:39:17.520 Canadian dollars you have to give
+01:39:19.520 possession of your Canadian to coinbase
+01:39:22.080 it's kind of like a bank like if you put
+01:39:23.760 money in the bank it's it's not in your
+01:39:25.599 pocket anymore if the bank disappeared
+01:39:27.760 with your money your your money's gone
+01:39:29.920 right and so you you have to give you
+01:39:32.800 have to actually give your Bitcoin to it
+01:39:35.159 and what does it mean to own Bitcoin uh
+01:39:38.840 so Bitcoin uses cryptography and so they
+01:39:41.480 use digital signatures and so the person
+01:39:43.960 who owns Bitcoin is effectively the
+01:39:45.920 person who can sign a transaction so we
+01:39:48.920 we talked about digital signatures a lot
+01:39:50.400 so there's a sort of public key and so
+01:39:52.599 what Bitcoin does is it maintains also
+01:39:54.960 kind of like a big database that says
+01:39:56.760 here's a bunch of public keys and here's
+01:39:58.320 how much Bitcoin they own and if you
+01:40:00.400 want to send Bitcoin from one person to
+01:40:02.080 another uh what you do is you just uh
+01:40:04.679 sign a message using the private key
+01:40:07.239 that's associated the signing key that's
+01:40:09.000 associated with that public key and then
+01:40:11.480 the Bitcoin network will check that that
+01:40:13.080 digital signature is correct and then
+01:40:14.560 they'll say okay you you're allowed to
+01:40:16.440 send that money uh because you you have
+01:40:18.760 the proper digital signature
+01:40:22.119 uh and then Canadian dollars work kind
+01:40:24.040 of the same way uh so if you want to
+01:40:26.560 move $100 into the um exchange you
+01:40:31.119 actually give the money to them so you
+01:40:33.040 use interact or a wire transfer or
+01:40:35.199 something like that you would uh give
+01:40:37.639 the the um the Canadian dollars so it's
+01:40:40.560 now in the possession of the exchange
+01:40:42.920 The Exchange will add your account uh to
+01:40:46.520 the um you know to to their database of
+01:40:49.440 of people that that have Canadian do and
+01:40:51.639 keep track of
+01:40:53.960 it then let's say you want to do an
+01:40:56.560 exchange so Alice wants to sell 0.1
+01:41:01.040 Bitcoin for
+01:41:02.119 $100 okay and so she kind of puts she
+01:41:05.960 registers that offer and what's called
+01:41:07.679 an order book uh and then Bob comes
+01:41:10.119 along and says oh I see that somebody is
+01:41:13.320 willing to uh is is is willing to sell
+01:41:17.400 their Bitcoin uh for $100 I actually
+01:41:20.159 have $100 it's on the exchange and so
+01:41:22.239 and I want Bitcoin so I'll buy that that
+01:41:24.280 that's a good deal that looks like a
+01:41:25.840 good deal for me so I'll buy that okay
+01:41:28.280 and so then what happens is the um the
+01:41:30.639 money doesn't actually move right
+01:41:32.679 because all the money both the Bitcoin
+01:41:34.239 and the can dollars are sitting on the
+01:41:35.719 exchange okay so there's no need for any
+01:41:38.679 actual payments to happen but what the
+01:41:41.599 exchange does is they just update their
+01:41:43.400 internal uh database and say okay Alice
+01:41:47.360 now instead of having 01 Bitcoin she has
+01:41:49.920 $100 and Bob instead of having $100 has
+01:41:52.440 0.01
+01:41:56.360 Bitcoin then at any time you can
+01:41:58.599 withdraw uh from it okay so uh Bob could
+01:42:02.040 say hey I I want my Bitcoin back and
+01:42:05.199 coinbase will say okay give us an
+01:42:06.880 address give this which is a public key
+01:42:09.239 and we'll send it uh to the address and
+01:42:11.320 then after it's sent and it's you know
+01:42:13.679 finalized on the blockchain then they'll
+01:42:15.440 zero out uh Bob's account in their
+01:42:17.719 internal uh database and say okay Bob
+01:42:20.080 doesn't have any Bitcoin
+01:42:22.599 anymore and in order to do this I should
+01:42:25.080 mention they have to use their own key
+01:42:27.800 so they uh because it was sitting in
+01:42:31.080 their account now they have to sign the
+01:42:33.159 transaction that moves it from their
+01:42:35.040 account to Bob okay so they're going to
+01:42:38.239 use uh their actual key in order to do
+01:42:40.880 that transaction and so what that means
+01:42:43.119 is that their key needs to be and that
+01:42:45.560 that transaction is sent to the internet
+01:42:47.560 and everyone expects that it's going to
+01:42:49.360 happen in seconds you know it's not
+01:42:51.280 going to be like okay we'll send it
+01:42:52.400 tomorrow it's not like traditional
+01:42:53.719 banking okay and so what that means is
+01:42:56.119 that key to sign the transaction that
+01:42:58.800 belongs to the exchange it has to be on
+01:43:02.400 a server that's connected to the
+01:43:03.960 internet in order for this to work
+01:43:06.360 efficiently okay so we call it a hot uh
+01:43:09.400 file or hot wallet uh wallet is is the
+01:43:12.040 term that's used to to represent the
+01:43:13.880 file that stores a key um but but the
+01:43:17.159 main thing is that that it it needs to
+01:43:19.080 be there now if you could break into the
+01:43:21.320 server and steal the key then you're
+01:43:22.679 going to steal all the exchanges money
+01:43:25.639 okay so that key is is both super
+01:43:28.880 sensitive uh but it also can't be it
+01:43:31.840 can't be like locked up in a safe right
+01:43:33.880 it has to be sort of present because
+01:43:36.040 people are withdrawing all the time and
+01:43:37.840 you need to be able to sign things okay
+01:43:40.159 so what exchanges
+01:43:41.840 do is they take all the Bitcoin that
+01:43:44.719 they hold and they sort of split it
+01:43:48.480 where they they'll keep about 5% of
+01:43:50.280 their bit coin uh under one key a key
+01:43:54.040 that's on a server so they call it a hot
+01:43:56.520 wallet and then they'll take you know 90
+01:43:59.000 95% of their Holdings and they'll put it
+01:44:01.880 on a computer that's completely offline
+01:44:04.480 or they'll put it on a USB like a thumb
+01:44:06.679 drive kind of device called a hardware
+01:44:11.080 wallet and they you know that could
+01:44:13.719 actually go into a safe
+01:44:16.880 or there's ways to set it up so that you
+01:44:20.440 know there might be 10 people that have
+01:44:22.159 these things and you know you need any
+01:44:25.000 seven of them in order to come together
+01:44:27.400 and move money from the cold wallet to
+01:44:30.080 wherever it's going usually to the hot
+01:44:33.639 wallet okay so but but the point is that
+01:44:36.840 um for any exchange that's in operation
+01:44:40.040 there is some substantial amount of
+01:44:42.040 money that's sitting on a server and if
+01:44:45.560 you can break into the server you can
+01:44:46.880 seal you can seal the Bitcoin okay um
+01:44:50.719 the other thing I should mention is that
+01:44:52.599 you might think that people you know
+01:44:54.360 they move their Bitcoin onto the
+01:44:55.880 exchange they do their trade and then
+01:44:57.800 they move it off right away and they try
+01:44:59.280 and keep it on the exchange for the
+01:45:01.599 least amount of time possible because if
+01:45:03.599 the exchange gets attacked or something
+01:45:05.480 like that then their money's gone right
+01:45:07.199 so it's risky to use an exchange but the
+01:45:10.920 actually the exact opposite is true a
+01:45:13.520 lot of people like keeping their money
+01:45:15.719 on the exchange because now they don't
+01:45:18.280 have to worry about protecting their key
+01:45:20.280 if if you keep the money for yourself
+01:45:22.480 you have to protect your key so you have
+01:45:24.239 a file on your computer you lose your
+01:45:26.639 computer all your Bitcoin is gone right
+01:45:28.719 so you get malware and the malware grabs
+01:45:30.800 that that file usually it's password
+01:45:32.880 wrapped or something like that but but
+01:45:34.320 you know there there's lots of ways that
+01:45:36.080 that you could lose your Bitcoin
+01:45:37.679 alternatively you could just move your
+01:45:39.920 money onto an exchange now you have a
+01:45:42.040 username you have a password you can
+01:45:43.520 reset your password if you forget your
+01:45:45.040 password you know they're professionals
+01:45:47.599 they they you know let them worry about
+01:45:49.719 the security of it it's it's better um
+01:45:53.159 you know it's better than me trying to
+01:45:54.400 manage my own uh security and so what
+01:45:56.719 ends up happening is people treat
+01:45:58.480 exchanges kind of like Banks and so they
+01:46:00.599 actually end up accumulating a lot of a
+01:46:02.719 lot of Bitcoin uh for their customers
+01:46:04.719 and and people just let it sit on the
+01:46:07.400 exchange okay so that's just a sort of
+01:46:09.599 backgrounder on on how these exchanges
+01:46:12.480 work um so the story I wanted to tell
+01:46:15.239 the social engineering
+01:46:16.880 story as I mentioned happened to Ottawa
+01:46:19.320 so it's not coinbase it was another
+01:46:20.840 exchange I I forget the name of it um I
+01:46:23.880 don't see it written down here uh but
+01:46:26.679 but anyways it was a smaller exchange
+01:46:28.320 based in Canada um in Ottawa and what
+01:46:32.679 this exchange decided to do is instead
+01:46:35.239 of maintaining servers you know because
+01:46:38.360 you have to think of the physical
+01:46:39.679 security as well of the servers right if
+01:46:41.560 someone is able to walk up to the server
+01:46:43.920 right then they could pull the Bitcoin
+01:46:45.320 off and and things like that so what
+01:46:47.199 they decided is we're going to pay
+01:46:49.520 someone else that specializes in hosting
+01:46:52.679 Services uh we're going to pay them to M
+01:46:55.159 maintain our servers for us so they
+01:46:56.719 chose a company called Granite networks
+01:46:59.159 which is a subsidiary of of Rogers I
+01:47:01.440 believe uh in
+01:47:03.520 Ottawa and so anyway so uh the the
+01:47:09.040 adversary in this case somehow figured
+01:47:11.639 out it pro it might not have been that
+01:47:13.760 hard to figure out based on IP addresses
+01:47:15.599 and things like that but they they
+01:47:17.000 figured out that this server was was uh
+01:47:19.599 at this granite networks place okay so
+01:47:23.440 we know this because there's a news
+01:47:24.920 article about it and so these are
+01:47:26.719 actually just direct quotes from the
+01:47:28.440 article and they don't all like cohere
+01:47:30.960 exactly but it gives you kind of the
+01:47:32.440 rough story of of what happened so uh
+01:47:35.040 the article mentions that the Bitcoin
+01:47:36.679 Thief started a customer service chat
+01:47:38.679 session so they're not even calling them
+01:47:40.920 or anything like that it's just like one
+01:47:42.159 of those chat Windows uh so they go to
+01:47:44.520 Granite networks and they they open up
+01:47:46.400 help um
+01:47:49.080 and they said oh you know we we work at
+01:47:52.719 this exchange or or we we own the
+01:47:54.800 exchange and you have our servers and we
+01:47:56.360 need some updates done to the server and
+01:47:59.199 at no point during the the nearly
+01:48:01.080 two-hour long conversation was the
+01:48:03.159 caller asked to verify their identity uh
+01:48:07.280 then we don't know exactly what happened
+01:48:09.000 but they asked for some maintenance to
+01:48:10.280 be performed and the people working at
+01:48:12.040 Granite networks they had physical
+01:48:13.199 access like they were on premises and so
+01:48:15.480 they were they were they were willing to
+01:48:17.360 do it so they went they rebooted the Ser
+01:48:20.480 in safe mode that usually disables a lot
+01:48:23.400 of security features uh that that
+01:48:25.320 normally would run um so now that it's
+01:48:27.360 in safe mode and we also know that at
+01:48:29.639 some point uh they asked the adversary
+01:48:32.800 asked the employees uh to um plug a
+01:48:37.119 laptop into it and and basically allow
+01:48:40.159 them to sort of SSH into the laptop and
+01:48:42.599 then into the server um and so between
+01:48:46.400 all of that they were basically able to
+01:48:48.840 um they were able to steal all of the
+01:48:51.840 Bitcoin that was in the hot wallet so it
+01:48:53.719 wasn't 100% of of the exchanges it was
+01:48:55.679 just you know 5% or 10% of of what they
+01:48:58.080 own but it was still $100,000 so it was
+01:49:00.159 is a fair amount uh of
+01:49:05.800 money okay here's another story that I
+01:49:08.199 really like uh this was uh a a story I
+01:49:11.840 heard a while ago from someone named cor
+01:49:14.320 Curley who works at Microsoft research
+01:49:16.599 and uh has written a bunch of papers and
+01:49:19.400 just has of interesting things to say uh
+01:49:22.159 about security and so he was giving a
+01:49:24.320 talk and this was the example that he
+01:49:27.560 gave he said okay imagine that uh you
+01:49:31.239 want to you know well first off what
+01:49:34.599 what happens uh with uh sort of
+01:49:37.320 financial fraud is people steal people's
+01:49:41.360 bank accounts they steal their credit
+01:49:43.000 card numbers and things like that um a
+01:49:46.560 simple story would be someone seals it
+01:49:48.480 and then uses it but you usually what
+01:49:50.800 happens is it's kind of more industrial
+01:49:52.880 so what will happen is some you know
+01:49:55.360 hacker group will steal a whole bunch of
+01:49:57.360 credentials because they'll they'll
+01:49:58.840 breach a website that has a database of
+01:50:00.920 of credit card numbers or something like
+01:50:02.400 that and so they'll they'll have like
+01:50:04.159 10,000 of these credit card numbers okay
+01:50:07.119 and then instead of trying to use them
+01:50:08.920 themselves what they do is they just
+01:50:10.040 sell them so they go in they breach the
+01:50:12.239 web server they uh steal the credit card
+01:50:15.159 numbers then they put it on a
+01:50:16.880 Marketplace and so other people will
+01:50:19.000 come along and say I want to buy the
+01:50:20.599 credit card numbers or yeah all the
+01:50:23.000 credit card information and then the
+01:50:25.280 person that did the hack will say okay
+01:50:27.520 here's two or three just to prove that
+01:50:29.560 that that they all kind of work go go
+01:50:31.760 try these two or three out try and buy
+01:50:33.880 something with them you'll see that they
+01:50:35.400 that they're good and then um and then
+01:50:37.920 you know then we'll I'll sell you the
+01:50:39.400 rest okay all right so imagine that you
+01:50:43.360 went on one of these marketplaces and
+01:50:45.800 let's say there was a credit card and it
+01:50:48.079 its balance was $110,000 okay so there's
+01:50:50.040 there's $110,000 that's available for
+01:50:52.119 you to spend off of this credit card
+01:50:54.520 you're going to get the credit card
+01:50:55.639 you're going to get the number you're
+01:50:56.760 going to get the username password for
+01:50:58.599 the online banking the expiry date
+01:51:00.719 everything you need okay so you you
+01:51:02.960 basically will become this person uh
+01:51:05.079 once you you purchase this information
+01:51:07.119 okay so the question that Cormac asked
+01:51:09.000 was how much would you pay what what do
+01:51:10.679 you think the going price is for a
+01:51:14.159 credit card or banking information uh
+01:51:17.199 for for that that would have $10,000
+01:51:19.639 worth
+01:51:20.719 uh that that you'll be able to
+01:51:22.639 spend all right so initially I I you
+01:51:25.599 know this is my thought process you can
+01:51:27.679 you can think of it uh through yourself
+01:51:29.679 and so I thought well you're you're not
+01:51:32.440 going to pay exactly
+01:51:33.800 $10,000 right because you uh I mean
+01:51:38.760 there's there's a bit of friction you
+01:51:40.000 have to take it over it's kind of
+01:51:41.119 awkward to use there's also a big risk
+01:51:43.520 that it just doesn't work right and so
+01:51:46.239 you're probably going to pay something
+01:51:47.800 less than $10,000 so there's going to be
+01:51:49.719 a
+01:51:50.520 discount um uh just based on on on the
+01:51:54.199 the chances that you're you're not able
+01:51:55.520 to extract the full $10,000 from this so
+01:51:57.960 I thought well you know maybe it it
+01:52:00.239 might be 8,000 of of $10,000 or um it it
+01:52:05.000 depends on the seller and their
+01:52:06.239 reputation and things like that and and
+01:52:08.119 and how you know the person might
+01:52:09.719 discover that this is this has been
+01:52:11.040 stolen they might cancel it so that's
+01:52:12.719 another risk that's not the seller it's
+01:52:15.000 not in the seller's control you know so
+01:52:17.480 so maybe like like 5,000 that would be
+01:52:20.199 kind of the minimum that you would pay
+01:52:21.679 and that's that's like a pretty safe
+01:52:23.480 you're basically saying there's a 50/50
+01:52:25.040 chance that this isn't going to work
+01:52:27.040 right and so anyway so so he gave us
+01:52:29.239 talk and then he said okay this is the
+01:52:31.239 the
+01:52:32.440 answer so the answer is 30 bucks and I
+01:52:35.880 was shocked I was just like how could
+01:52:38.400 that be that's that's not possible Right
+01:52:40.280 like like you're you're paying $30 for1
+01:52:43.239 for $110,000 right like how is this
+01:52:45.840 stuff uh so cheap and so the answer to
+01:52:49.560 the
+01:52:50.760 question is um you have to think about
+01:52:54.239 how you're going to try and use this
+01:52:56.159 okay so let's say the adversary steals
+01:53:00.480 $100,000 okay
+01:53:03.400 um every transaction that they do with
+01:53:06.960 this is because the banking system has
+01:53:09.599 identities you can't open a bank account
+01:53:11.800 like say you want to move the $10,000 to
+01:53:13.560 your your bank account that's fine but
+01:53:17.040 in order to open that bank account you
+01:53:18.960 have to show government ID okay so now
+01:53:22.800 you know the the person who got their
+01:53:24.760 money stolen is going to report it
+01:53:26.040 stolen and then the investigation is
+01:53:28.079 going to come to you because the money
+01:53:29.800 ended up in your account okay so you
+01:53:32.119 can't just move money around the
+01:53:34.880 financial service in a way that's that's
+01:53:36.840 Anonymous right everyone is sort of um
+01:53:40.440 uh is is identifiable okay so it's
+01:53:43.040 traceable and the second thing is that
+01:53:45.639 if you know if the money is stolen and
+01:53:48.520 it's it's pretty easily established that
+01:53:50.560 it's stolen what the banking system can
+01:53:52.560 do is they can reverse the transaction
+01:53:54.840 right so let's say that you moved it
+01:53:56.159 into your account the bank says oh that
+01:53:58.400 was stolen so they move the $10,000 back
+01:54:01.199 now what if you already spent it right
+01:54:04.440 doesn't matter now you have a negative
+01:54:06.000 $10,000 balance like you you know that
+01:54:08.719 money you're it's going to have to get
+01:54:10.239 paid back right um and so it turns out
+01:54:13.000 that it's it's really hard to move money
+01:54:15.119 around within the banking system and
+01:54:16.880 that's the main reason why um why you
+01:54:20.440 know something that's that's uh you know
+01:54:23.040 enormous amount of money like $100,000
+01:54:26.000 or uh I guess I I I switched as side I
+01:54:30.920 should say 10K but um but anyway that's
+01:54:33.280 why 10K would sell for $30 or something
+01:54:35.159 or 100K would sell for $300 okay so what
+01:54:38.480 the adversary does is uh in order to
+01:54:40.400 move this money around they they use a a
+01:54:42.800 slightly different kind of scheme or
+01:54:44.639 scam okay so what they'll do is they'll
+01:54:46.920 steal the financial
+01:54:48.679 data
+01:54:50.199 and then they'll uh email someone random
+01:54:53.320 and you've seen these emails before you
+01:54:54.920 probably just don't know what they what
+01:54:56.679 what the scam is behind it you know that
+01:54:58.320 there there's some sort of scam behind
+01:54:59.560 it but you might not know exactly what
+01:55:01.119 it is okay so you get these emails and
+01:55:03.199 it's like oh I you know dear respected
+01:55:06.800 sir or Madame I you know I'm from
+01:55:10.920 another country and I have all this
+01:55:13.040 money and I need to move it but you know
+01:55:16.560 I I can't do it for whatever reason and
+01:55:18.679 so basically the the bottom of line of
+01:55:21.440 the story is I'm going to send the money
+01:55:22.960 to you and you're going to send it to me
+01:55:26.960 okay uh and for your trouble you're
+01:55:30.199 going to keep a cut of the money right
+01:55:32.560 so you know maybe we're going to move
+01:55:34.280 around $100,000 you know you can keep
+01:55:36.760 20,000 of it and I'm going to keep the
+01:55:39.079 other 80 okay uh and so this is the the
+01:55:43.400 scam you get now most people think like
+01:55:45.880 like eventually they're going to ask for
+01:55:47.639 some money like there are a lot scams
+01:55:49.920 like this too where they'll just be like
+01:55:51.239 okay before we do the trade you have to
+01:55:53.079 pay me a bit in order to do some
+01:55:54.599 paperwork and that's a scam they just
+01:55:56.040 steal the money but this particular scam
+01:55:58.599 if you went through with it the money
+01:56:00.079 would actually show up okay no joke like
+01:56:02.599 so what would happen is um they would
+01:56:05.880 give the money from the stolen
+01:56:07.480 credential to you and your account would
+01:56:09.679 actually go up uh by
+01:56:11.760 $100,000 and then the adversary is going
+01:56:13.840 to be really on your case breathing down
+01:56:15.800 your neck trying to get you to send them
+01:56:17.639 the $80,000 they're going to ask you to
+01:56:20.119 do it through some untraceable mechanism
+01:56:23.760 um you know you know something like um
+01:56:26.280 money gram or um you know these these
+01:56:31.000 these anyways or maybe Bitcoin or
+01:56:32.599 cryptocurrency or something like that um
+01:56:35.000 so they'll say okay uh you know uh I
+01:56:39.400 guess I set it up where you actually
+01:56:40.639 keep 80 of the K and you only give 20 so
+01:56:43.239 it depends on on what the ratio is or
+01:56:45.400 the ratio could be anyways but anyways
+01:56:47.159 you're going to send some fraction of
+01:56:48.280 the money to the adversary uh it's going
+01:56:50.199 to be through an untraceable mechanism
+01:56:52.760 and so the adversary will end up with
+01:56:54.639 that money and they'll be able to hang
+01:56:56.000 on to it okay what's going to happen for
+01:56:58.400 you is let's say you have 80k left in
+01:57:00.480 your bank account is uh some days will
+01:57:03.560 go by and all of a sudden you'll get a
+01:57:05.440 notice from the bank that that money was
+01:57:08.000 stolen and they're sending it back to
+01:57:10.639 the person it was stolen from and the
+01:57:12.800 person it was stolen from you know they
+01:57:14.480 had $100,000 stolen and you know too bad
+01:57:18.040 for you you know we're we're going take
+01:57:19.760 the 80k back but your short 20K the 20K
+01:57:22.760 that you sent and now you're on the hook
+01:57:25.599 for that 20K okay so the person that
+01:57:28.800 actually did the bad thing of having
+01:57:30.920 their credentials stolen it's not always
+01:57:32.480 their fault like it it could be on a
+01:57:33.880 website or something like that but it
+01:57:35.679 could also just be that they um you know
+01:57:39.639 but but anyways the the the Vic the
+01:57:41.520 person you might say the victim is is
+01:57:43.079 the person over on the right uh because
+01:57:45.599 their money was stolen but at the end of
+01:57:47.560 the story they actually get all their
+01:57:48.840 money back
+01:57:49.960 okay so they're they're fine right the
+01:57:52.280 real victim was the person who got
+01:57:54.280 scammed in the middle uh because now
+01:57:56.560 whatever percentage of the money they
+01:57:58.840 received they sent to the adversary
+01:58:00.199 they're short that amount of money and
+01:58:02.440 so they're the ones it's almost as if
+01:58:04.280 it's it is as if the avastor stole the
+01:58:06.119 money from them rather than the avastor
+01:58:08.480 stealing it from the person who they
+01:58:10.520 stole the banking credentials from okay
+01:58:12.800 so this person it's called the they're
+01:58:15.040 called The Mule uh you know in sort of
+01:58:18.560 this crime link go uh so they're they're
+01:58:20.800 the ones that end up
+01:58:25.239 sure okay uh the next uh uh the next
+01:58:30.679 video uh sorry the next story I'll I'll
+01:58:33.079 tell you is another video so this one's
+01:58:35.159 uh a little bit longer uh than the other
+01:58:37.280 video that we saw and uh but it's it's
+01:58:40.239 kind of fun um so the YouTube link is
+01:58:43.159 here again I'll put in the show notes I
+01:58:45.719 did I now know that uh the previous
+01:58:47.960 video didn't work so I I'm not going to
+01:58:50.480 show it in this video what's going to
+01:58:52.360 happen is I'm going to end this video uh
+01:58:54.960 then this will be the next video in the
+01:58:56.480 playlist and then you can come back and
+01:58:58.599 and I'll finish the
+01:59:05.360 lecture

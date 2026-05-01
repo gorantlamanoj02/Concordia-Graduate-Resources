@@ -1,0 +1,803 @@
+# tactiq.io free youtube transcript
+# No title found
+# https://www.youtube.com/watch/9HG8uuNOBEc
+
+00:00:01.360 All right, we'll uh get started. So, uh welcome everyone to 6150 security
+00:00:06.720 evaluation methodologies. Uh today we'll just go over the course outline and then we'll go into the first
+00:00:13.200 lecture as well. So, there will be a lecture uh associated with it. Uh one thing I'll mention up front is I do
+00:00:20.240 record uh the lecture. So, it's recording right now. Uh when I'm done uh recording it, I will put it on YouTube.
+00:00:27.519 uh the link uh to it will be on Moodle and so uh if you ever have to miss a
+00:00:32.960 lecture or something like that you can catch up uh just by by watching the uh video from YouTube.
+00:00:41.920 Okay. So I'll go through the course outline and then uh we'll uh and then we'll get into the content itself. Um so
+00:00:49.200 my name's Jeremy. Uh you can call me that. You can call me Jeremy. You can call me Professor Clark if that's more
+00:00:54.719 comfortable for you. Uh my email and website are here. Uh there will be
+00:01:00.559 office hours for the class. Uh they'll be virtual on Zoom. They'll be every Thursday at 2. It's a drop in, so you
+00:01:07.040 don't uh have to tell me that you're coming or email me ahead of time or anything like that. If you have a question, uh you just join the Zoom call
+00:01:14.320 and uh it's a one-on-one. Uh so you'll either be put into the call if you're
+00:01:19.360 the first one or you'll be put into a waiting room. Uh and then you can just wait and then eventually I'll I'll get
+00:01:24.880 to you. Um, outside of office hours, uh, I can
+00:01:30.080 answer questions by email. It's probably faster, uh, to just ask me by email. Uh, during class, we'll have breaks halfway
+00:01:37.119 through. Lots of people use that time to ask me questions. And after class or before class, uh, you can ask me as
+00:01:43.520 well. So, there's a lot of opportunity to ask questions. To be honest with you, almost no one goes to office hours
+00:01:49.200 usually because they just would rather email me uh, their question. But, the office hours are there. It's sort of a
+00:01:54.799 conventional thing uh that that the university likes to see. Uh in terms of
+00:01:59.840 what we'll cover in the course, you can read it. Um I'll talk a bit more about that uh in the second half of of today's
+00:02:06.479 lecture. Uh this course doesn't have any prerequisites. Uh so you can uh take it.
+00:02:12.959 Uh usually students that take it are in security uh because it's a security
+00:02:18.000 course as you can tell by the title. uh but it is open uh to you know students who are in quality engineering or
+00:02:24.720 students that are in computer science for example or other uh faculties uh or
+00:02:31.520 departments in our faculty. Uh students are sometimes concerned about like is
+00:02:37.519 there a lot of math? No. Is there a lot of coding? No. Uh the coding is might be
+00:02:43.040 like reading like some pseudo code and understanding the flow. Uh but there's no actual programming itself. Um so it's
+00:02:49.680 not like a deeply technical course. Uh it gives you more of a an area like a
+00:02:55.120 sort of survey of of a bunch of topics. Uh the topics of the course are more or less things that don't get covered in
+00:03:01.519 what used to be our four core courses. Although now some of them are electives but uh lots of students will take uh
+00:03:08.560 cryptography, you'll take network security, you'll take software operating system security. Um and so this tries to
+00:03:15.440 cover some of the topics that aren't covered there. So, we'll look at sort of weirder things like social engineering.
+00:03:21.360 We'll look at um usable security. Uh we'll look at policies, how policies and
+00:03:28.239 procedures play a role in security, that that type of thing.
+00:03:33.680 Um, if you're in quality, you might have to at most like like read a bit more about uh things or or like there might
+00:03:40.400 be terminology that that you aren't immediately comfortable with and so you might have to do a bit of background reading or talk to chatbt about it,
+00:03:46.879 whatever. Um, so but but anyways, it it's I we've had students from quality a
+00:03:52.080 lot and they we've had A+ students uh from from quality that have taken this course.
+00:03:58.080 uh there's no textbook. All the uh exams, assignments, uh it's all going to
+00:04:04.239 be based on uh the course lecture notes themselves. I should say the course lectures themselves. Um so you have the
+00:04:10.640 slides, they'll be on Moodle for you to download. You'll have the videos of the lectures. Um sometimes I'll say
+00:04:16.720 something, it won't necessarily be written on the slide. You're still responsible for that. So you're responsible for understanding the
+00:04:23.040 content. Uh which may include my explanations of it. uh not it's not just limited to what's on the slide, but
+00:04:29.520 obviously I I try and put the most important stuff on the slides themselves. Um so that's that's it.
+00:04:35.440 There are some textbooks and other resources that are optional. So you'll see them on Moodle. Uh usually what I
+00:04:42.320 did was I would for example I might read an entire textbook on social engineering but instead of giving you a course on it
+00:04:48.880 I'll give you two lectures. So it'll be just sort of the the most important parts but in that case the textbook will
+00:04:54.240 be on Moodle. it's there as a secondary reference. If you don't understand how I'm explaining it, you want to go into
+00:05:00.800 more detail because you're interested in it for a project, something like that, uh the the textbook is there, but I'm
+00:05:05.919 not expecting you to read it. Okay? So, I'll if I if I don't explicitly say to read something, uh you don't have to
+00:05:11.919 read it. It's just there as a kind of like a reference. Um so, the uh there will be no midterm.
+00:05:19.680 So, that's maybe the only deviation from some uh courses. Uh but there will be a final uh there'll be a project and
+00:05:26.880 there'll be some number of assignments. So this one I'm not sure about uh uh
+00:05:32.000 usually it's two assignments. I may do only one. Uh the main factor is that I don't have enough students enrolled to
+00:05:38.400 have a TA. So I have to mark all the assignments myself. So I might um I might give you like one kind of larger
+00:05:44.080 assignment instead of two. I I haven't decided yet, but I'll I'll tell you in like a week or two what I decide for the
+00:05:49.520 assignment. But any number whatever number of assignments they are, they'll uh make up uh 20% of your grade.
+00:05:57.919 Um while we're talking about the final exam, I'll just give you some information about that.
+00:06:06.000 Okay, so the final exam is uh it will be after classes end. It's not going to be in class. So classes will end. There's
+00:06:12.560 an examination period. The examination period you can see here. And this
+00:06:18.000 website is good in general if you want to know like the dates of anything. Um
+00:06:23.039 so it's something you should be familiar with. But uh you'll see that for this term uh exams begin December 3rd and
+00:06:30.080 they they end December 18th. So technically our exam could be any day
+00:06:35.199 between those two days. So, if you plan on doing any travel uh after uh the the
+00:06:41.039 semester ends, wait until you know when the final exam is before you go, you know, booking tickets and and things
+00:06:46.800 like that. Uh typically, they will put it the first week on the same day. So, like it would be like the Wednesday
+00:06:53.120 after. uh that's this normal pattern that covers maybe like 80 or 90% of
+00:06:58.240 cases but but every now and then it might be on a completely different day or a completely different time uh
+00:07:03.520 depending on like if someone has a conflict or those types of things. So that's it's kind of a heristic but it's
+00:07:08.720 not guaranteed there's no guarantee that it's going to be on that particular day. Um so yeah the exam schedule itself when
+00:07:15.680 it's out will be published on the second link. So this link you can see it's there for
+00:07:22.560 the summer term but the fall one isn't settled yet. Um usually it comes out
+00:07:27.840 like midocctober I would say. Um so it it's not like something that's coming out in a week or two. It's going to be
+00:07:33.680 like a month or or probably hopefully less than two months. Uh and then there'll be a schedule uh that's posted.
+00:07:40.240 Uh and then once you once the the exam is final essentially then you can book travel uh if if there's extra days that
+00:07:47.360 that you don't have exams. The exam itself I'll talk about closer
+00:07:52.800 to the exam but since I'm talking about it anyways you can sort of read the information. So it's uh it will be a
+00:07:59.120 written exam. You have three hours available to you to write it. But I don't try to write a three-hour exam. I
+00:08:05.440 try to write something that's maybe an hour and an hour and a half. Uh most students leave long before the three
+00:08:10.800 hours are are up. Um short answer, multiple choice, true false. Uh part of
+00:08:17.759 it will be done on a scantron. Uh so that's like where you fill in the bubbles and then it's marked by a
+00:08:23.120 scanner and then some of it will be you'll hand write out uh your short answers and I'll mark those.
+00:08:30.080 Um and you the other thing is you get a cheat sheet as well. So you can bring one piece of paper with anything you
+00:08:35.760 want written on it. So the exam will not have any memorization questions. It's
+00:08:40.880 not going to be like oh what you know today we'll talk about something called stride why what what does each letter in
+00:08:46.480 stride stand for or something like that like those those are not the kinds of questions that I'll ask. All the questions will be conceptual and if
+00:08:53.120 you're concerned that you might not remember something for the exam that's fine. You just write it down on your sheet and then you can bring it uh with
+00:08:59.519 you and uh yeah.
+00:09:04.880 Okay,
+00:09:10.800 me go back to the outline.
+00:09:20.480 The assignments or assignment will be done individually uh as well. The project I'll talk about after I'm done
+00:09:27.040 the course outline. I'll I'll I'll talk about it. Uh so this is an overview. It's actually out of order, but uh
+00:09:33.760 everything's on Moodle. So, the order that we flow through it's slightly different than this. Uh but it's all on
+00:09:38.800 Moodle. It's there to go, ready to go. If you're really really curious, you can watch the videos from last term. They're
+00:09:44.720 not linked to on Moodle, but if you go to YouTube and search me, you can find those videos pretty easily. Uh if you
+00:09:50.560 wanted to to watch ahead, that's available to you. And then, um there's
+00:09:55.600 some information here about uh different services that Concordia University provides to you.
+00:10:02.800 Okay. Any questions about this course outline stuff except for the project.
+00:10:12.080 No. Okay.
+00:10:21.200 Okay. So, I'll talk about the project then. Um, so the project itself will be a written
+00:10:26.959 report. Uh, that's what you'll hand in. uh you'll submit it through Moodle itself. It will accept it. Uh you'll
+00:10:33.120 upload it as a PDF. Um and there's a bit of stuff about it. Um
+00:10:41.120 the project's very open so you can pick more or less any topic. Uh the topic has
+00:10:46.399 to be relevant to security and it also has to be relevant to security evaluation. So that's like what the sub
+00:10:53.760 section of this course is. Um security evaluation though is very natural like almost any security paper that you would
+00:11:01.040 want to write is going to have a component of evaluation. Evaluation very simply means how do you know it's
+00:11:07.680 secure? So I can say oh it's secure. This is what it's supposed to be. It's supposed to be secure. It's supposed to
+00:11:13.200 be private. It's supposed to be encrypted. But the question is why? Like why why would I believe that that it
+00:11:19.440 actually is secure? And however you arrive at that answer that's a methodology. Okay, so you might say,
+00:11:25.440 well, you know, this cryptography is secure because there's some math formulas that say it's secure or you know, this system is secure because it's
+00:11:32.000 code and we know about 50 vulnerabilities and we checked to make sure that those 50 vulnerabilities
+00:11:37.279 aren't there, right? So those are all different methodologies. So, as long as you uh consider what security means and
+00:11:45.519 how you would declare whether something's secure or not, as long as that's a component of your report, then
+00:11:50.800 it satisfies the requirements uh for the course.
+00:11:59.600 Okay. So, it's yeah, it's probably harder to write one a security paper that doesn't include evaluation than one that does.
+00:12:07.680 Um there's two kinds of projects that you can do. Uh so one is it's usually more targeted for people who are in like
+00:12:14.240 a thesis based program like a PhD or a master's. You can try and do original research something that you would turn
+00:12:20.079 into a paper uh that would be published. Uh so that's option one. Uh option two
+00:12:25.360 which most students do especially coursebased students is what I call a systemization of knowledge. You pick a
+00:12:30.880 topic and you basically write you can think of kind of like a chapter of a textbook or something like that. Uh that
+00:12:38.000 just describes what the topic is and basically everything that you need to know uh about that particular topic. Um
+00:12:45.200 a systemization of knowledge is not a survey. I'll get to that. That's a little later. Okay. More logistics
+00:12:51.839 stuff. Uh you can do it individually or you can do it with other people. Uh,
+00:12:56.959 groups up to four are acceptable. If you want something more than four, that's fine probably, but come and talk to me
+00:13:03.920 and I'll just make sure that that um that you need uh more. That said, I do
+00:13:09.519 expect more from a group of four than a group of one. So, I explicitly look at that when I look at a project report and
+00:13:15.360 I consider how many people are on the project. Um, you'll all get the same mark. So, the project is marked. It's
+00:13:22.079 not there's no like I don't care about who did what. You know, if if your name's on it, then you you're gaining the same mark as everyone else. Uh but I
+00:13:28.880 do take into account uh how many people there are. Okay. Now, that's not an advantage or a disadvantage necessarily.
+00:13:36.480 Every year, like the very best projects, some of them are from individuals that worked alone and some of them are from
+00:13:42.160 groups of four or three or two. So, there's I don't really see a pattern where it's like it's harder to get a
+00:13:48.399 good mark if you work alone or if you work with other people. Um, the only kind of place where it gets you in
+00:13:54.880 trouble is if I see a say a project and there's three names on it, but it looks like something that could have been
+00:14:01.199 written by one person. It's sort of at the same level as as the individual reports I'm getting, then that group is
+00:14:06.959 not getting uh uh full marks because of uh because the work isn't there. Okay.
+00:14:12.480 So, if you the basically the the main thing that we're trying to deter is like one person writes the report and you put
+00:14:18.160 your three friends names on it. Um, if three people contribute, then it's good.
+00:14:23.760 Sometimes it works very naturally in a group because different people have different talents. Maybe someone wants to to code something and do
+00:14:29.839 implementation, they're good at that and someone else is good at writing and someone else is good at math. I don't know. But like different people with
+00:14:36.079 different skills. Sometimes it's just nice to have someone to bounce ideas off and make sure that, you know, the the
+00:14:41.519 ideas make sense. Um, so you know, groups can work well together. Uh, and so yeah, so group projects are are fine,
+00:14:48.000 but just keep that in mind. Uh the report should be eight pages or less. Uh it can be any template. I don't
+00:14:56.880 care. Uh just normal sizes, margins, nothing weird. Uh you don't have to have
+00:15:01.920 a cover page. Uh just you know the title of the report. Uh make sure you have the names of all the group members and the
+00:15:08.320 student numbers and then you can just go straight into the report itself. Um the
+00:15:13.600 layout of the paper you again can do whatever you want. Uh but there you academic papers you'll find follow like
+00:15:20.800 more or less the same sort of template where there's some sort of introduction at the start there's a conclusion at the
+00:15:26.320 end there's usually a kind of related work section where you talk about like what people have done and then you have
+00:15:31.680 kind of the main content of the paper uh in the middle.
+00:15:36.880 Um plagiarism is something that you'll have to uh you'll hear about in all of your classes I'm sure. Um, so plagiarism
+00:15:44.959 includes first off, plagiarism you cannot do. So it's something that's disallowed. Um, the most obvious case
+00:15:50.959 would be that you copy and paste text from somewhere that you did not write and you present it as if you wrote it.
+00:15:57.680 Uh, and so that's not allowed. Uh, a more subtle form of plagiarism that's still considered plagiarism is if you
+00:16:04.480 copy and paste text, but then you rewrite it. So maybe you change some words or you change the grammar a bit,
+00:16:10.160 but the meaning is still the same. the logic and the flow of the sentence and the way that it introduces ideas is
+00:16:16.160 exactly the same. You just did some changes to the um to the like the language itself. Uh so that's also
+00:16:22.480 considered uh plagiarism as well. Mosaic plagiarism. Um my advice to you is uh if you read
+00:16:29.440 something uh first off when you write a report most of the ideas that are in the
+00:16:35.040 report didn't come from your own head. They came because you read something right? So you are writing a report that
+00:16:40.639 is based on people other people things that they've written. Um so what you want to do is you want to reference
+00:16:46.720 where you got the information from. Uh it's it's perfectly okay if your paper is very dense in terms of references
+00:16:53.680 like sentence citation sentence citation like that doesn't look weird. It doesn't look like you're lazy because you know
+00:16:59.360 you're getting all these ideas from from elsewhere. It just looks like you're doing a good job of documenting where
+00:17:04.799 you got your ideas from. Okay. So it's you can't site too much, right? So so uh
+00:17:10.000 cite everything. Uh if if you can also use a sort of conversational style. Uh
+00:17:16.799 so if you for example, let's say I took a list, there's a list of five things. I read it from a paper. It's not my list.
+00:17:23.520 I didn't make it up. Okay? So I want to give reference to the fact that this is a list that I thought was good. I found
+00:17:28.960 it. It looks good. But I also I don't want to change the words because like
+00:17:34.240 the person you know they came up with those five words that describe the five things in the list very carefully with
+00:17:40.400 like some deliberation right so I want to use I don't want to change it just so it doesn't look like plagiarism right so
+00:17:46.320 in that case you would just tell me in a conversational style in the paper what you did so I would just say you know
+00:17:52.720 there's this paper by these authors and they present a list of five items and
+00:17:57.919 these these are the five items on the Right? So I just write that into the paper itself. Now it's very clear to me
+00:18:03.840 that this list isn't your own. You got it from somewhere else and the words are going to be the same as in the other
+00:18:09.679 source. Uh so you can just you can just sort of like say where you're pulling information from in a in a
+00:18:15.679 conversational way. Okay. So it doesn't have to be like very formal.
+00:18:21.200 Um okay. Uh generative AI tools. Uh so different professors will handle this
+00:18:27.360 differently. So the policy for this course, it applies only to this course. It doesn't apply to any of your other
+00:18:33.200 courses. Uh so you can't go to another course and say, well, you know, Jeremy does it this way in his course. Uh uh
+00:18:38.960 most of them will probably uh ban it. Um in my case, I don't mind if you use it. Uh I use it a lot myself. And so you can
+00:18:46.720 use it in any fashion that you want. Uh but there are a few constraints around it. So the first thing I want to know is
+00:18:54.000 whether you use it or not. Um, so you can just include uh you must include a paragraph at the end of your report that
+00:19:00.160 basically says either I didn't use chat GPT at all. I didn't use any LLMs or genai at all. Or you can say I used it.
+00:19:07.919 If you use it, tell me a little bit about how you used it like I used it to
+00:19:13.039 proofread the paper. I used it to help me find, you know, papers that are on this topic. Um, I didn't really
+00:19:19.919 understand it so I asked it to explain it to me. You know, whatever. However you used it, uh you can include it. And
+00:19:26.320 then um I'm going to restrict you to only using AI tools that are capable of creating a transcript. So chat GBT is
+00:19:33.440 one that I use. Uh so there's a way to create a transcript and then I want that transcript included. So try and do
+00:19:40.240 everything in one window, but if it splits across different windows, you can include multiple transcripts and include
+00:19:45.440 that in the report. Okay? So if I want to see exactly how you used it, I can look at it and I can see it. Um, there's
+00:19:53.200 no, you won't get in trouble for using chat GPT. Even if you, you know, if I
+00:19:58.559 look at your transcript and it's one sentence prompt that says, "Write me an eight-page report on this topic." Okay?
+00:20:05.120 You will not get a good mark. Okay? But you're not going to get in trouble. It's not going to be considered plagiarism or
+00:20:10.559 anything like that. Okay? You disclose it to me. I gave you permission to do it. Um, so then that's fine. But when I
+00:20:16.960 mark it, I do want to know I want to understand that you learned something during the project. Okay. And so if you
+00:20:22.799 lean too heavily on uh AI, then you're not really like, you know, it's not
+00:20:29.600 you're not demonstrating that you learned something in the project. You're just demonstrating that you were able to ask the right prompts and and generate
+00:20:36.080 some text that uh that you may not even understand what the text means. Okay? So I consider that in your mark. Um but
+00:20:43.520 beyond that, there's no like there's no lines in terms of like what you can or cannot use it for. Okay?
+00:20:53.760 All right. So, here's some tips on the project itself. Um,
+00:20:59.280 okay. What I don't want is a survey. So, survey is like, okay, I pick a topic. Now, I'm going to go find five papers on
+00:21:06.559 that topic. And now in my report, I'm just going to say paper A talks about this, paper B talks about this, paper C
+00:21:13.760 talks about that. Okay? I don't want that. I don't care what each paper talks about individually. What I want to know
+00:21:19.919 is I want to know about the topic itself. Okay? And if you learned about the topic from papers A and B, then
+00:21:26.559 that's fine. You'll include them. You'll be citing them as you're explaining the topic to me. But I don't want like a playbyplay of of like what paper said
+00:21:33.760 what. Okay? So, one thing you can think is pretend I already read the papers. Okay? So, I I've read those papers. I
+00:21:39.919 don't need the summary of what they're in. Tell me what you think of the papers or or how they relate together or how
+00:21:46.400 they relate to the topic as a whole. Okay. So that we call a systemization of
+00:21:52.159 knowledge as opposed to a survey. Um so SOS they start with a topic then you use
+00:21:58.880 what other people have have written about that topic and you try to present like an interesting sort of perspective
+00:22:05.039 on that topic.
+00:22:14.880 Um, another thing uh you can do it's sort of let me get to it later. Um,
+00:22:23.200 okay. So, there's no requirements. I do want you to read papers. So, one of the goals is to get you reading academic uh
+00:22:29.440 papers and so uh I do want you to read them but there's no requirement. It's not like you have to have read three
+00:22:35.840 papers or have to have cited at least two papers or something like that. And that's sort of topic dependent as well.
+00:22:41.520 So sometimes people do things that like there's no papers on because it was something that happened last month and
+00:22:47.120 usually academic papers take six months or a year before it kind of filters into a paper. Okay? Then you're relying on
+00:22:52.799 blogs, you're relying on, you know, whatever like technical information that you can find online. Um so it doesn't
+00:22:59.840 have to be academic papers. You can base your knowledge on whatever. But whatever you do choose, if there are relevant
+00:23:06.240 academic papers, I want you to find them. Okay. So, I don't want you to to submit something where you miss like the
+00:23:11.760 most obvious academic papers on it. Okay? So, you don't have to include them, but you shouldn't purposely
+00:23:16.799 exclude academic papers. Um, academic papers will try and sell you on the
+00:23:23.039 contributions of the paper and sometimes authors oversell the paper, right? They don't tell you what the weaknesses are
+00:23:28.960 or they kind of hide them or they gloss them over. Uh, and so when you read an academic paper, you need to think
+00:23:34.720 critically about it. Okay? Don't just accept that because it's in a paper uh that it's correct even right or you know
+00:23:42.720 that that the way it's pitched is exactly correct. Okay? So you need to think critically for yourself. Another
+00:23:48.640 thing uh especially when you're using tools like Google Scholar, Google Scholar will index anything that looks
+00:23:54.000 like an academic paper but they aren't necessarily peer-reviewed. Like maybe nobody's looked at it. Like someone
+00:24:00.000 wrote it, they wrote it and they posted it on archive or something like that. Now it gets indexed by Google Scholar.
+00:24:06.480 It's placed side by side with a paper that's been peer- reviewviewed maybe at the very top conference and you can't
+00:24:11.840 really tell looking at the two titles like which one is which unless if you're like deep into research and you kind of
+00:24:17.919 know what venues are and things like that. Sometimes things are published but like the conferences are just like you
+00:24:23.360 basically anyone who pays $200 can have their paper published there. Uh there's no like meaningful peer review and so
+00:24:29.360 just because something's on Google Scholar doesn't again make it right. Okay. So you want to look for, you know,
+00:24:35.279 you want to be very skeptical of of the things that you find there and not just assume that that it's correct.
+00:24:46.240 Okay. Uh now the topic itself is hard. Um
+00:24:52.080 so I I'll go to 0.9. Um you know a lot of the work of the project will be
+00:24:57.760 coming up with a good topic. So if you're struggling with a topic then that's normal. It's natural most
+00:25:03.600 students do. Uh so you wanna you want to try and find a good topic. Security
+00:25:08.799 touches lots of different areas of our lives, right? Security is like everywhere. And so it might be helpful
+00:25:14.880 to you to think about things that you like or are passionate about and then try and think about, okay, is there any
+00:25:20.559 security implications in that particular realm, right? Like maybe you're into video games, right? Then like what what
+00:25:26.880 are the security implications for video games? There's a lot, right? And then hopefully the idea is that the project will be more fun to write about uh
+00:25:33.679 because you're doing something that that that is interesting. Um so try and find something interesting. If you want ideas
+00:25:40.720 uh a good way of doing it is just take a look at like the security papers that people are writing every year. So
+00:25:46.960 there's four major security conferences. There's more than that. Uh they're listed here. And every year a lot of
+00:25:54.080 these conferences publish maybe 200 papers a year. And so uh there's a lot
+00:25:59.360 of papers there. And so what you can do is just like look at the titles of the papers, you know, just go to the
+00:26:05.440 conference, find the website, uh you know, look at the last three years, just look through all the titles. Might take
+00:26:11.760 you an hour to like go through all those titles, but hopefully one of them or a couple of them will jump out at you and say, "Oh, that's really cool that like
+00:26:18.400 I'm interested in that." Uh and then if you're interested in it, then you can read the abstract, uh which is kind of
+00:26:24.080 like a summary of the paper. And then if you're really interested, you can look at the paper itself. And then if you decide that, oh, that's something I want
+00:26:30.240 to work on. Can I find other papers about it, uh, what you can do is you can look at the papers that that paper
+00:26:37.120 cites. So it'll have citations and that will be all the work leading up to the paper that's relevant to that paper. And
+00:26:44.159 then you can search for it on Google Scholar. And on Google Scholar, it will show you every other paper that's been
+00:26:49.520 written since that have cited that paper. And so then you can get a list of of basically papers that have been
+00:26:55.360 written since. And so then you have a kind of full view. Now people miss things. People miss citations. They
+00:27:01.360 don't always site things. So it's not necessarily 100% complete, but you're like a really strong, you know, strongly
+00:27:07.600 on your way to to having a complete view of of all the literature that's been written if you just do those two tricks.
+00:27:14.000 Okay? And then you might find other papers that are variations, but they're a little more interesting. uh or you
+00:27:19.760 might find variations that are less interesting. And sometimes people site a paper not in a meaningful way. They're
+00:27:24.799 just like, "Oh, there's this paper on whatever." And then that's it. It's just one sentence in a paper. It's not really a followup, but uh you can um you can
+00:27:34.000 look at that. Another thing, too, when you're on Google Scholar, the number of times a paper's been cited is one
+00:27:39.520 measure of quality, but it's not definitive. So, you might have papers that haven't been cited a lot, but they're still good quality. uh or like
+00:27:46.720 maybe they're too new to have gotten a lot of citations. So, it's it's not strictly the case, but if you see a
+00:27:52.559 paper that has a hundred citations or over a 100 citations, that's a pretty good it's probably not a junk paper,
+00:27:58.480 okay? It's not going to be some garbage paper at that point.
+00:28:07.279 Um I'm here to help. So, uh, the requirements for you are, uh, you choose
+00:28:13.120 your own topic, you choose your own groups. When the project is due, you put a PDF on Moodle and then that's like
+00:28:20.559 that's all I need from you. So, you don't have to talk to me about your project beyond just submitting that PDF.
+00:28:26.000 Okay? Uh, but I am here to help. So, if you have ideas, you're like, I kind of want to work on this project. Is it
+00:28:31.760 good? Uh, you know, do you know any papers about this topic? do you um you
+00:28:37.440 know what whatever your question is like between in class during the break or after class or by email or office hours.
+00:28:43.600 Those are all places where you can uh ask me those questions. Uh and I'm happy to help. Uh one thing I won't do though
+00:28:50.159 is I can't review a draft of your paper. So if you're like here's here's what I've got so far. Can you read it and
+00:28:55.760 tell me what my mark would be? I can't do that. It's too much work uh to do for every student. Uh, and so I can look at
+00:29:01.919 it for 30 seconds and if I see something in 30 seconds, I can tell you, but uh, I won't I won't review things. Uh, but I'm
+00:29:09.039 happy to like have a conversation about your papers. Uh, what else? References in any format.
+00:29:16.080 Same with the paper itself. Uh, as long as I can find what you're talking about,
+00:29:21.600 uh, that's fine. And uh another thing too is this might not mean a much yet but later in the
+00:29:28.799 class you're going to see some methodologies like you'll see today we'll talk about stride uh next class I
+00:29:34.640 think we'll talk about evaluation frameworks a little later we'll talk about attack trees um you don't have to
+00:29:39.919 use one of those things in your project so some people think that oh I have to take something from the course and use
+00:29:44.960 it you do not have to do that okay and if you decide to do that like you really like one of these methodologies from
+00:29:51.360 class and you want to use it some people also think I have to do all of them. So, it's like I'm going to take this topic
+00:29:56.880 and I'm going to do stride on it and an attack tree and an evaluation framework. That's usually a bad idea. Uh it's
+00:30:03.279 better to just choose one and do a really really good job of one rather
+00:30:08.559 than trying to do multiple different things. Okay? Particularly when you have groups. It's sort of like, okay, you do the attack tree, you do the evaluation
+00:30:15.120 framework or whatever. And those projects don't like they're not they never really turn out that well. it
+00:30:20.320 looks like like a bunch of things that just kind of got glued together as opposed to a comprehensive view. So in
+00:30:26.320 general too with your project topics the narrower is better. Okay. So whatever you're thinking of ask yourself can I
+00:30:31.919 make it narrower? Can I consider some subset smaller subset? Then I can go a lot deeper on that like smaller part of
+00:30:39.279 the project. So don't try and do something that's too broad. Uh try and try and keep narrowing it down uh to to
+00:30:46.159 you know the most the most narrow that you can do. Um, another thing, another sort of tip
+00:30:53.200 too is that uh you might think of your uh your project as a question. Uh, so
+00:30:59.919 like the title of your project, think of it as a question. That is helpful in keeping you sort of on track in the
+00:31:05.760 project itself. So when you're uh writing the project report and you're like what do I talk about like do I
+00:31:11.279 include this or do I not include this? Well, you just ask like does it answer the question? If it helps answer the question, uh, then it's on topic and if
+00:31:18.559 it doesn't, then, uh, should be something that should be left out.
+00:31:24.399 Uh, things I'm looking for when I mark. So, scope and execution means like your
+00:31:29.520 topic is really well defined. I understand what it is. It's not too broad. Uh, the paper flows nicely
+00:31:36.480 through it. Uh, you're not including uh like um you're not including a bunch of
+00:31:42.399 irrelevant things. uh you're you know you're very focused in your paper. So it's it's focused on the actual topic
+00:31:49.279 itself. Uh interpretation is me trying to put myself in your shoes reading it
+00:31:54.799 and saying okay does this person really understand what they're talking about. It's easy to repeat things like you
+00:32:00.240 could read something. An easy example to pick on would be like some kind of math like say it was like some crypto
+00:32:06.000 formula. There's an algorithm. You can repeat the algorithm in the paper, right? But do you understand the
+00:32:11.279 algorithm? I don't know. like it's easy to you know just repeat it without understanding it right and so through
+00:32:16.799 your writing you want to demonstrate that you understand it so if you explained it to me line by line and you
+00:32:22.559 explain like sort of yeah things like that then then I get a sense uh that you understand things uh technicality means
+00:32:30.000 you know it's a grad course it should be technical technical doesn't mean anything strict in terms of like it has
+00:32:35.039 to have math or it has to have code or it has to have this or that uh technical just means that you don't shy away from
+00:32:41.440 details when details are necessary. So if you're going to explain something, sometimes things get complicated to
+00:32:46.559 explain. You don't just like start glossing over because it's complicated. Okay, you sweat the details. You go through all the details and and explain
+00:32:53.120 it. So that would be uh something that's technical. Uh it should also be even in terms of technicalness. So like uh some
+00:33:00.159 mistakes that students will do is they'll they'll talk at a really high level and then for whatever reason they
+00:33:05.279 there'll be like one small part of it and they'll go into a lot of detail like excruciating detail about this one part
+00:33:10.799 and then they'll kind of jump back up to like kind of a high level uh understanding. Uh so try and keep it
+00:33:16.799 like kind of even um across uh the manuscript itself is fine just
+00:33:23.039 like you know organize it well. uh you know if you're using figures or tables things like that they should be helping
+00:33:30.159 they're not just sort of there for eye candy they're they're uh actually doing something useful uh you're citing as
+00:33:36.240 appropriate that kind of thing and then uh I'll I'll also consider the number of team members when I mark
+00:33:45.440 okay so that's what I want to say about the project uh are there any questions about either anything anything about the
+00:33:52.320 course itself or the projects
+00:34:01.600 Someone want to break the ice?
+00:34:10.000 Everything is clear. Okay, good.
+00:34:16.800 Uh, let me just sprint through this quickly and make sure there's nothing else.
+00:34:24.879 Okay. All right. Then we'll jump into the first lecture. So, normally uh most classes uh we'll use like the full class
+00:34:31.599 period. So, I'll talk for a bit. We'll have a break in the middle and then uh I'll talk for a bit after the break. Uh
+00:34:38.079 today, because uh the first lecture is kind of small. It's not like a full lecture. It's just like sort of a
+00:34:43.199 warm-up. Uh I'm just going to go straight into it instead of taking a break, but then we'll end class uh early. It's not going to take the the
+00:34:49.359 full class.
+00:35:13.280 Okay. So, again, just to reiterate, uh the slides that you'll see are on Moodle, uh so you don't have to take
+00:35:19.520 notes. And uh there will be a recording of this put on YouTube. The recording isn't me. It's just my voice. And it's
+00:35:26.000 the slides. Basically, whatever you see on the screen, that's what's going to be in the recording itself.
+00:35:36.160 Okay. So, what's this course about? So, pretend you uh get a job and uh it's in
+00:35:41.599 the security domain and you show up on the first day of the job and someone's like, "Okay, great. You're the security
+00:35:46.960 person." Uh they hand you something and they say, "Okay, your job is to basically figure out whether this is
+00:35:52.960 secure or not." Okay. How do you go about it? what's like your starting point, how are you going to figure out
+00:35:58.560 whether it's secure or not? Those are security methodologies, evaluation methodologies because you're evaluating
+00:36:04.480 the security of it. And so that's essentially what the course is about is any answer to that question is something
+00:36:10.240 that would fit under the umbrella of this course.
+00:36:15.440 So the first thing that makes this course a little complicated to teach is that um there's a lot of different
+00:36:21.920 things that you might be handed. Okay? So you could be handed a piece of software that's obvious, you know, is
+00:36:27.520 this secure. Uh it could be an application. It could be an operating system, a driver, whatever. Uh it could
+00:36:33.599 be like more a piece of hardware like a router or IoT device or something like that. So those are two things. What are
+00:36:40.400 some other things that you could be handed that's not hardware or software that people might be concerned about the
+00:36:45.520 security of? Shopping mall. Okay. So it could be shopping mall would
+00:36:51.920 be like kind of physical security. So uh you can think of like uh well it could be e-commerce so that would be like kind
+00:36:58.000 of web domain kind of stuff but physical security is also another thing locks cameras that kind of stuff
+00:37:06.079 just shout out don't you don't have to raise your hand data. Okay, so data. So that's more at the information level, right? So it's
+00:37:12.480 not software or hardware per se. It's like the data itself. So you could think of things like encryption, uh privacy
+00:37:20.160 enhancing technologies, that kind of stuff that could be applied to data.
+00:37:28.400 Other ideas? Say it louder. Okay. So like that that would fall under
+00:37:34.720 like physical protection and stuff too, but yeah. organizational.
+00:37:41.599 Okay. So it could be like policies, procedures, uh like that sort of organizational
+00:37:46.880 level uh kinds of things. Uh so that's another domain as well.
+00:37:55.359 Could be people. It's kind of weird to think of them as an object, but you know a lot of security comes along down to
+00:38:01.119 like are these people properly trained? Are they going to make mistakes uh when they are asked to use security software
+00:38:07.760 or follow security procedures? Uh do they follow the procedure? Do they make shortcuts for people that they know that
+00:38:13.040 type of stuff? Okay, so we did pretty well. Here's what I had. And this isn't meant to be like every example. It's
+00:38:20.320 just a bunch to show you how diverse it is. Um so there's network kind of stuff.
+00:38:25.680 Uh protocols. Um data we mentioned. uh physical security, we mentioned
+00:38:32.000 organizational uh humans, and so there's lots of things.
+00:38:37.920 Okay. Now, let's say that somebody hands you a policy
+00:38:42.960 and says, "Is this policy right? Is it secure? Does it actually achieve our security goals?" So, that's in world A.
+00:38:48.640 In world B, they hand you an IoT device and ask you, "Is this secure?" Do you think you're going to use the same
+00:38:54.240 methodology on the IoT device as you do on a policy? Probably not, right? everyone shaking their heads. Okay, so
+00:39:01.040 in this course it's like it's actually really impossible to teach you proper
+00:39:06.640 evaluation methodologies because before you can look at software and whether it's secure or not, you have to
+00:39:12.480 understand software, right? You have to understand it like at a functional level and what it is before you can think
+00:39:18.240 about security. So security is usually always your second concern. And you know, you might use static analysis
+00:39:24.320 tools on software, but there's no static analysis for physical security or there isn't for cryptography or something like
+00:39:30.960 that. Cryptography, you're going to use math proofs, right? But you can't do math proofs on humans, right? So, every
+00:39:37.599 domain has its own evaluation methodologies. Okay? So, what we're going to do is we're going to look at some highlevel methodologies that do
+00:39:44.880 apply to lots of different domains, but because they're so broad, they cannot go deep. That's kind of the rule. Like if
+00:39:50.880 you want a deep analysis, you have to use something that's specialized. If you're okay with just a high surface
+00:39:57.040 level uh uh understanding, then you can use general methodologies. So we're
+00:40:02.079 going to see both in this course. So I'll show you some uh high level uh policies that or sorry methodologies
+00:40:08.400 that sort of apply to lots of different things and then every now and then we'll do a deep dive on a particular topic and
+00:40:13.760 the topic isn't important. For example, we'll look at something called HTTPS. Okay, that falls under protocols. Okay,
+00:40:21.359 why we look at that as opposed to anything else doesn't matter. Okay, but that's going to illustrate the
+00:40:26.400 methodology which is called an attack tree. And then you'll see like you'll see the attack tree in action. And then
+00:40:32.240 before we think of the security of HTTPS, you have to understand how it works functionally, right? So you know,
+00:40:38.079 you can expect like say three lectures where you know a lot of it's just like what is this protocol? What does it do?
+00:40:43.839 That type of thing and then okay, how do we attack it? Okay. So there's no single methodology
+00:40:50.320 that works for everything. Uh generally you have to to to know the domain very
+00:40:55.760 well before analyzing it. Security. The example here is just of like this is like something that people say. I don't
+00:41:01.920 know if it's actually true but they say that like there's people that are trained to identify uh counterfeit money
+00:41:08.640 and they don't spend all their time looking at counterfeit money. They spend all their time looking at the real money
+00:41:14.480 so that when they see something that's counterfeit, it doesn't look right. Right? So, they study the real thing first. But the point is they know a lot
+00:41:21.040 about what a real bill looks like before they even start considering what does a counterfeit bill look like.
+00:41:30.160 Another thing that makes security tricky is that usually this is the case. It always kind of reduces to um you you
+00:41:38.480 can't actually ever say that something is secure. What you can say is that I protected it against something that I
+00:41:45.599 know would make it insecure. Okay? So, it's sort of a weird way of saying it, but but what you're doing is you're kind
+00:41:51.119 of proving a negative as opposed to proving a positive. You're not proving that it's secure. You're just proving that there was this vulnerability that I
+00:41:57.760 know about and I made sure that this vulnerability does not apply using this following method. Then there's this
+00:42:03.760 other vulnerability. I made sure that that one doesn't apply. Okay? And so, at the end of the day, you say there were
+00:42:08.800 10 vulnerabilities that we know about. None of those apply to this software or
+00:42:13.839 hardware or whatever it is. That's what it means for it to be secure. Okay. Does that mean it's actually secure? Does
+00:42:20.400 that mean that there won't be an 11th vulnerability that nobody's thought of yet that's coming two years down the
+00:42:27.040 line and and you know this software is going to be secure against that? Not necessarily. Right? You have no way of
+00:42:32.560 knowing. Okay? So there's always new vulnerabilities, right? And then that questions the security of things. So
+00:42:39.040 security, it's good for you guys because you're, you know, in a domain that's always changing. There's always new
+00:42:44.319 vulnerabilities and, you know, you you always have to kind of retest the old stuff against the new knowledge.
+00:42:55.280 Okay. Uh, this is sort of saying the same thing, but there's no like there there are very few universal evaluation
+00:43:02.400 frameworks that are going to work on humans and policies and hardware and software. Okay. The ones that do exist
+00:43:07.520 are high level. So they're not going to go into to a lot of depth. We will look at three of them in this course. So that
+00:43:13.920 will be the first three things that we do is we're going to look at three highle methodologies. Then we'll look at like domain specific things.
+00:43:22.640 Um so high level methodologies the the pro of using one the plus of it is you
+00:43:28.480 can apply it to any domain that you want. Okay works on anything. Uh the downfall or the con of it is that it
+00:43:35.440 doesn't go deep. Sort of by definition. If it if it can apply to everything, it's not going to go very deep. Um but
+00:43:41.040 what it is is usually a good way to start thinking about security. So on day one, you're not going to like do a full
+00:43:47.599 analysis of something. You need to start somewhere. Where do I even start? Right? So these highle meth methodologies are
+00:43:53.839 actually really great place as a starting point. Okay? They're a way to kind of get your thoughts organized. Um,
+00:43:59.920 they also are a good way of presenting. Usually when you do security, at some point you're going to have to report
+00:44:05.359 what you did to someone else. They're not going to be a security expert. That's why you're doing the work. And so
+00:44:10.400 they also give you a nice way to structure the information that you uh create.
+00:44:16.640 So the three examples we'll look at are Stride, which we'll look at today. Uh, next class we'll look at evaluation
+00:44:22.720 frameworks. Uh, then in a few classes down the line we'll look at attack trees.
+00:44:31.280 Okay, so stride is something that you might be familiar with already. Um, in a
+00:44:37.200 lot of security courses, you know, the first slide is this thing called CIA where they're like, "What is security?"
+00:44:42.800 Well, security is these three things. Uh, confidentiality, integrity, and availability. Uh the problem with CIA is
+00:44:50.880 that it doesn't there's a there's a lot of things that you can think of that don't really cleanly fit into one of
+00:44:56.720 those three things. Okay. So confidentiality is basically keeping secrets secret. Integrity is that like
+00:45:03.680 things don't change or if you want something if you want to be sure of something you can be assure of it. And
+00:45:09.119 availability just means that it's you know it's available when you need it kind of thing. Okay. But if you think of
+00:45:14.800 like authentication, how do I know who you are? Right? That's important to security. A
+00:45:21.599 lot of security is tied to authentication. Okay. But is that it's not really confidentiality. It's maybe
+00:45:27.760 it's kind of integrity, but it's not like what we traditionally think of integrity, which would be like making sure my computer doesn't have malware on
+00:45:34.240 it. Um, so it doesn't really cleanly fit. It's not availability. Um so what stride does is it basically just expands
+00:45:41.440 CIA to add some extra categories. So the three properties it adds are
+00:45:47.920 authentication authorization is like any permission like do you need permission to do something? Who manages those
+00:45:54.560 permissions? Do you have permission? Yes or no? Is there any way to do it if you don't have permission? Is there some way
+00:45:59.920 that you can sort of get around like they'll find a loophole where you could do something that you're not supposed to
+00:46:05.040 even though you don't have permission to do it? And then the third one is uh something called non-repudiation which
+00:46:10.560 we'll we'll talk about in the next slide. By the way, there are some people
+00:46:15.680 like expand CIA too. So there'll be like CIAA or CIAA where they add
+00:46:21.359 authentication and authorization to it. So I've I've seen that done as well. Uh Stride is from Microsoft Research. Uh
+00:46:29.119 there's a book on it. You don't this is one of those things you don't have to read it. I read the book. I put what I
+00:46:34.319 thought were the most important parts into the next couple slides. Uh but if you wanted more detail on it, you can
+00:46:39.440 certainly read the entire book. This book, by the way, it introduces stride, but it also talks about other
+00:46:44.560 methodologies. So attack trees is another thing we'll talk about that's covered uh in this book as well.
+00:46:53.119 Okay. So what stride stands for it's an acronym. So it stands for these six properties. And unlike CIA, it's kind of
+00:47:00.800 the flip. So take C. C and CIA is confidentiality. That's a property you want. Okay. You want confidentiality.
+00:47:08.480 Okay. If you don't have confidentiality, then the attacker did something. So they
+00:47:14.319 did something that they call information disclosure. Okay. So the the the threat or the attack is information disclosure
+00:47:20.960 and the property that protects against the attack is confidentiality. Okay. So
+00:47:26.079 in stride not only does it add three categories but it also kind of flips uh
+00:47:31.440 it flips from you know the security property to the security attack or threat. So it's defined in terms of the
+00:47:37.920 the threat itself. Okay. So it stands for uh spoofing, tampering, repudiation,
+00:47:44.560 information disclosure, denial of service and elevation or I sometimes say escalation uh of privilege.
+00:47:53.520 All right. So I'll talk about each of these uh one by one.
+00:47:59.839 Okay. Uh so and then I'll try and give you an example for each of them. Okay. So spoofing has to do with
+00:48:05.920 identification. So do you know who someone is uh if you uh if I trick you
+00:48:11.760 like say I walk into your business and I'm dressed in an IT person's uniform. I
+00:48:17.920 have the belt and I have like some device for like checking network connections and things like that. and I
+00:48:23.200 say, "Where's the problem? Where's your server room?" You know, you might think, "Oh, that person actually works, you know, for the IT company that that does
+00:48:30.240 consulting for us and they're here to fix something in the server room. I'm going to let them in the server room." Okay? But maybe I'm just an
+00:48:36.319 impersonator. Okay? I'm an attacker and I'm just trying to get into the server. And once I'm into the server room, then
+00:48:41.680 I'm going to put malware on your machines or whatever, right? Uh so in that case, I spoofed that identity.
+00:48:47.520 Okay? I wasn't who I said I was. Uh, and so that would be considered a spoofing attack. Now, people aren't the only
+00:48:54.319 things that can get spoofed. Uh, and so any like kind of technical thing, you
+00:49:00.240 usually always have a destination uh that you're going to, but the destination isn't always a person. It's
+00:49:06.640 usually never a person, right? It could be like a process. It could be a file. I have to load this file or a library. Uh,
+00:49:12.880 so I have a path to it, so I'm following that path. Uh it could be some data that
+00:49:18.319 I have to go and grab. Um a lot of times there's things that get like sort of complicated is redirections. So I I go
+00:49:25.920 here, they don't have it, so they I get redirected. So those are like places where you might get redirected to the
+00:49:31.680 wrong thing. Um sometimes the the name that you give something expires. So it's
+00:49:36.960 not always that name. Like for example, let's say I link to a website. Well, today that website does belong to the
+00:49:43.200 bank, but you know, in 10 years maybe it goes bankrupt. And now that uh now someone else buys that domain, they put
+00:49:49.359 something else like a fishing site up on that website, but because I link to it and I haven't changed my link in 10
+00:49:55.119 years, now I'm linking to something that's completely different. Okay? So names like kind of change over time. Um
+00:50:02.319 you can squat on names that are very similar. So like Google with three O's.
+00:50:07.520 uh if you um for example people who uh install things through package managers
+00:50:13.520 like say you're on Linux or or on Apple uh you know you might make a package that that is like a typo of a very
+00:50:20.720 famous pack package right and then now you have the malware version of it and and people grab the malware version um
+00:50:28.240 another kind of vulnerability this one I'll I'll give you an example of uh this is what we see most today I would say so
+00:50:33.359 most of them they they usually usually attacks combine a lot of different things. Uh but the kind of attack that
+00:50:39.760 that usually is somewhere in the attack somewhere is what we call time of check
+00:50:44.800 uh versus time of use. So to to illustrate this, pretend that you uh are
+00:50:50.640 going with your friends to a club or a bar in Montreal. Now, you're probably all old enough uh to go to a bar because
+00:50:56.880 our age is low in Quebec compared to lots of other places. Um, but uh let's
+00:51:02.480 say that you have a a friend who's underageed and you want to you want to bring them into the bar with you. Okay.
+00:51:08.079 So, what prevents you from doing that? Well, usually there's someone outside called a bouncer and they're going to
+00:51:14.640 demand that you have a driver's license or some form of ID and you're going to show that form of ID to them and they're
+00:51:20.720 going to check it. Okay. Now, if we break that process down, it's sort of
+00:51:25.760 trivial, but like what are they doing? What does it mean to check an ID? Right? So, they're going to take this card from
+00:51:31.280 you. They're going to look at it and they basically are going to look at two things. One thing is they're going to look at the birth date that's on the
+00:51:38.079 card. They're going to do some mental math and make sure that that makes you over 18 or whatever you have to be. Okay? And then the second thing is
+00:51:44.400 they're going to look at the picture. Then they're going to look at your face, right? Does your face match the picture?
+00:51:50.800 And if it does, then those checks are complete and then you're uh granted access. Okay? Uh time of check versus
+00:51:57.520 time of use would be something like this. This isn't physically possible, but pretend that this were possible. Uh,
+00:52:03.520 so you have your underage friend and you uh you give them your ID and so they
+00:52:09.359 walk up to the bouncer, they show the bouncer the ID. Uh, the bouncer starts uh by looking at the face. So they look
+00:52:15.359 at the face or sorry, they start by looking at the birthday. So they look at the birthday and they decide that that according to the ID, the person with
+00:52:21.680 this ID uh is the right age. Okay, so they are uh over the age uh that they
+00:52:28.480 need to be. Okay, then they look at the face on the card and now they're going to look up at the face of your friend uh
+00:52:34.720 but you have a problem uh which is that that person's face doesn't match your face. Okay, so here's what you could do
+00:52:41.599 instead. What you could do is I explained it slightly wrong. What I'll do is I'll show them my I'll be the person with my ID. I'm of age. I'll show
+00:52:47.760 it to the bouncer. They'll check my birth date. It's good. They'll check the face. The face matches mine. Then as
+00:52:53.280 they're handing the card back to me, imagine I had my underage friend like switch places with me so that they hand
+00:53:00.480 the card back to the underage friend and then the underage friend goes into the into the bar. Okay. So at the last
+00:53:06.400 minute they do a swap. So the there was the check the time of the check was looking at the cards looking at the
+00:53:11.680 faces and then the use was going into the bar. Okay. And the swap happened
+00:53:17.119 after the check but before the use. Now does that work in real life? Obviously
+00:53:23.200 not, right? It's not going to you can't be fast enough. You can't switch positions fast enough. Okay. Would it
+00:53:28.319 work in a computer? Say it's a process or a file or something that's getting loaded. So the
+00:53:34.720 code grabs it. It does whatever checks it needs to do. It checks the signature. Is it properly signed or whatever. Could
+00:53:41.040 a computer swap out that once it's like this is okay. Now go load it right in
+00:53:47.920 that little time window, you know, before it gets loaded. Could it swap it out?
+00:53:52.960 It could, right? Computers are instant. Processes get interrupted, they get suspended all the time, right? And so
+00:53:59.440 you actually have a lot of opportunity to do that type of thing. Okay? So someone can grab a file, you downloaded
+00:54:04.800 it, they check it, they check the hash of it, they check the signature on it, they're like, it's good. They give it
+00:54:10.800 back to the the calling process and they say, okay, now I want you to open this file, right? Here's the path name. And
+00:54:17.920 then that gets interrupted because the operating get system gets up interrupted all the time. And then what the malware
+00:54:23.920 does is it just replaces that file with a malicious version. Then it throws control back to the process and the
+00:54:30.400 process like what was I doing? Oh yeah, I was trying to open this file. So it goes to that path name. It opens the file and then now it's the malicious
+00:54:36.960 version. Okay. So you want to um the what's the defense against it is you
+00:54:42.240 want to lock things. So, uh, when you check something, you need to say, "Okay, nobody can modify this until I'm done my
+00:54:49.200 check and and I'm I'm at my use stage." Okay. So, if it gets interrupted and
+00:54:55.040 someone tries to change it, they're denied the ability to change it because it's being locked for that duration of
+00:55:00.160 both the check and the and the first use kind of thing. Okay. So, that's like sort of the defense against it.
+00:55:06.640 So, anyways, that's spoofing. Is that clear? Any questions about spoofing?
+00:55:13.680 Okay, next one is tampering. Uh so tampering is like you basically just go in and change something uh to make it
+00:55:19.760 malicious. Okay, so you could modify code, right? If you add malware to code
+00:55:25.119 uh then you're you're modifying it. Uh you could do that while the code is running like some sort of runtime
+00:55:30.720 vulnerability. It could be while it's you know at rest at storage and then the next time someone loads it uh then the
+00:55:36.160 malicious thing runs. Uh you can modify data. Uh again, you could modify it as
+00:55:42.240 it's being transmitted. You could modify it when it's at rest, when it's being stored. Uh and then the next time it's
+00:55:48.559 transmitted or someone uses the data, then it's it's been poisoned. Um a subset of data that's very relevant
+00:55:55.839 today would be something like machine learning models. Uh so they consume a lot of data. Uh they simplify the things
+00:56:01.920 that they learn. They simplify the data into like rules. If you're able to corrupt the data before it goes through
+00:56:07.920 the training stage, then you can do all sorts of things. Um so for example one
+00:56:13.520 thing would be uh this is a picture uh from an academic paper and you can see these people are wearing kind of weird
+00:56:20.480 looking sunglasses and so what they did is they uh took facial recognition software and they were able to in a very
+00:56:28.480 minor way moderate way uh they were able to corrupt uh the data that it was trained on. And after they corrupted it,
+00:56:35.440 what they could do is they could wear these glasses. And the glasses have like a weird kind of pattern. And based on
+00:56:41.520 the pattern that they wear, they can basically the machine will recognize them as someone completely different. So
+00:56:47.440 when this person's wearing this particular glasses, the machine algorithm sees this face. Or when this
+00:56:53.359 person wears this glasses, it's seeing these faces of like famous celebrities or whatever. And so you could choose,
+00:56:59.440 you know, to impersonate anyone. And all you have to do is wear these goggles. Okay. And uh why why was that possible?
+00:57:07.680 Well, because of a tampering attack. Okay. So they were able to corrupt uh the the data that the machine learning
+00:57:13.359 was the facial recognition was trained on. Um and then that was enough uh to
+00:57:18.480 completely like completely deride it. Uh you can also modify functionality of
+00:57:24.319 things like picking a lock that kind of stuff is also considered tampering. uh if you open a computer up and you add
+00:57:30.400 new circuits on top or you rip out one circuit and put something else or you
+00:57:35.599 put I don't know like a tracking device in it or something like that a keystroke logger those are all examples of tampering
+00:57:44.640 uh okay the next one's called repudiation the opposite of it is non-repudiation this is a word that you
+00:57:49.920 might not be familiar with so it's I'll I'll explain it nonrepudiation that the positive property the property
+00:57:56.559 you want is basically that something you can't deny having done something. So for
+00:58:02.319 example, if you do something uh maybe it gets logged or something like that, you can't later say, "Oh, I didn't do that."
+00:58:09.040 Okay? So if a system provides non-repudiation, it means that that's possible. So the the way that this shows
+00:58:15.520 up sometimes is in cryptography, uh I might make you digitally sign things. So you send me an email, you digitally sign
+00:58:21.839 it. Then later you can't say, "Oh, I didn't send that email." Right? Right? I'll be like, "Well, you you have your digital signature is on it." Okay? Now,
+00:58:28.880 you could say, "Well, I was hacked. Someone stole my key." Right? If I get control of your social media account, you see this all the time, right?
+00:58:34.559 Celebrities post things and then the next day they say, "Oh, I was hacked." If it if it turns out to be
+00:58:39.920 controversial, nobody really knows. Maybe maybe they did actually post that and now they're trying to save face by
+00:58:45.599 saying they were hacked or maybe they were actually hacked. Okay? So, that's an example where there is no repudiation. You can't decide one way or
+00:58:52.400 another. Um, another example would be like Amazon, like you order something off of Amazon and you say it never
+00:58:58.799 showed up. Okay? And so, previously Amazon would say, "You know what? We
+00:59:04.400 believe you. You're the customer. Customers always right. We'll send you a new one free of charge." And then you
+00:59:09.680 think, "Oh, that's great. I can get everything for free off Amazon. I'll just say I never received it." But then you do it two or three times and then
+00:59:16.799 their answer changes, right? When you do it the third time, they're like, "Oh, wait. We we know who you are. you're the person that always claims to not be
+00:59:23.119 receiving packages. We don't believe you anymore. You know, maybe we'll escalate it to a police investigation or
+00:59:28.319 something like that. Okay. Um so that in that case um uh there that's a system where there is
+00:59:34.799 no repudiation. Uh but the repudiation kind of comes based on someone's history, right? So if you know if you if
+00:59:40.960 you spent thousands of dollars on Amazon and never reported something missing and now this one time you report something
+00:59:46.720 missing, I probably believe that it actually is missing, right? But if you're always reporting it missing, then I don't believe it. Um, you can take a
+00:59:53.839 picture, too. So, Amazon delivery people will now take a picture of it sitting at your doorstep. Why is that? That's
+00:59:58.960 creating a log. It's creating non-repudiation. Okay? So, it proves that the package at least was sitting at
+01:00:05.760 your doorstep at a certain point. Okay? Doesn't mean the delivery person couldn't take a picture and then pick it
+01:00:11.200 up and walk off with it. You know, sometimes you see that on social media. People have Ring cameras and things like
+01:00:16.319 that. So, there is fraud. That's possible. people can can steal it off of your porch. Um, but anyways, trying to
+01:00:22.880 add non-repudiation to these processes at least adds a layer of security if it even if it doesn't completely solve the
+01:00:28.160 problem. So things like logs, digital signatures, those are the kinds of things that you see uh in uh
+01:00:35.520 non-repudiation systems. Uh the next one is information
+01:00:40.720 disclosure. Um so this is basically you know secrets not staying secret. Okay.
+01:00:45.920 So everyone has data they want to keep confidential they want to keep private and then there's ways that uh people
+01:00:51.520 could extract it. So ways to protect your data would be like things like encryption using encryption uh for data
+01:00:57.920 at rest using encryption for data uh in transit. You might do some anonymity uh
+01:01:04.000 so anonymizing your data so your data is not encrypted it's not confidential but it's been anonymized all the personal
+01:01:09.680 details have been removed uh before it. Um, there's all sorts of credentials uh
+01:01:15.680 that you want to keep secret. So, it could be your passwords, it could be your cryptographic keys, it could be cookies or session IDs, which are
+01:01:22.400 usually embedded in cookies. We'll see lots of examples of all of these things throughout the course. Um, and different
+01:01:28.960 ways of extracting those in in kind of unexpected ways uh that you might not
+01:01:34.799 expect. Uh, the picture here is of a military base. I forget where it is. And
+01:01:40.640 uh the data was gathered by uh people who soldiers uh who were wearing fitness
+01:01:46.480 tracking devices. So they had uh uh they were wearing it just because they were
+01:01:51.599 interested in tracking their own fitness. And uh the fitness company could create a heat map of basically
+01:01:58.240 where everyone is at any particular time. And when you look at a military site where it's confidential and you
+01:02:05.200 know there's not like good satellite imagery or anything of it, you can very clearly see that oh there's a building,
+01:02:10.480 you can kind of see where the halls are in the building just by looking at kind of where the bright marks are. You can
+01:02:16.240 kind of see the roads in and out. And that's just because somebody walked along the road or someone drove along
+01:02:21.280 their car uh in the road. Okay. So that was like an unintentional uh leak of personal information or
+01:02:28.319 confidential information. Um, so privacy is it's really hard uh to create systems that don't accidentally leak data that
+01:02:35.680 you don't want leaked. And it's always it's another thing that's always continuing. Uh, so you always see new privacy attacks and new measures to
+01:02:42.480 prevent it. And then the D uh in stride stands for
+01:02:48.319 denial of service. Uh, so denial of service is basically like preventing something from running. So when you see
+01:02:55.359 the term DOS, you probably think of websites. So I'm going to do your website. I'm going to take it down. So when people try and visit your website,
+01:03:01.440 they can't reach it. That is like the most common or that's like a very common form of denial service, but it's not
+01:03:07.119 limited to that. So it can be anything else where I'm just trying to disrupt the system. So maybe I like force your
+01:03:13.839 computer to reset or it's a server and I force it to reset. That would be considered a denial of service property.
+01:03:19.599 Maybe just to grief you, I steal your debit card and I don't know your PIN,
+01:03:25.839 but what I do is I go up to the ATM and I put in the PIN three times wrong. Okay? Then you get locked out of your
+01:03:32.400 bank account. You can't use it, right? Or I go to Facebook, I put your email in, I try and guess your password three
+01:03:38.240 times wrong, and then it locks your account down for 12 hours, and you can't use Facebook. Haha. Okay, so that would
+01:03:43.520 be an example of kind of denial of service attack. Um, another kind of attack that goes more back to like the
+01:03:49.920 90s or 2000s is SQL injection. So here you would uh you would ask for a query
+01:03:57.200 and in the query you would embed code and the code would basically like like delete the database and so if the system
+01:04:04.079 that was processing your query misinterpreted your query as actual code that it should execute um then it would
+01:04:11.039 um then it would drop the whole thing. Uh there's a good cartoon that I'll put I should have in the lecture notes but I
+01:04:17.039 I don't of someone who's named like drop table which is like the SQL command with
+01:04:22.240 like some weird syntax or whatever. And um it's like a kid at school and they're like that's a really weird name like
+01:04:27.839 drop table blah blah blah. But uh you can just imagine that when that school programs that name into their database
+01:04:34.559 then it could uh dump the whole database.
+01:04:39.839 Uh denial service. I'll I'll just give you a few more details of how it's done today. Um, so the traditional denial of
+01:04:45.920 service is uh you have an adversary, they want to take down a website like Concordia. What do they do? They just
+01:04:50.960 spam it with as much traffic as possible. And now it's sort of an arms race. So if Concordia has more bandwidth
+01:04:57.039 than the attacker can throw at it, then Concordia survives. And if the attacker has more bandwidth, then the attacker
+01:05:03.520 wins. um today because we have like lots of infrastructure and we have uh you know
+01:05:11.680 CDNs and all sorts of things that will protect you from these types of attacks. It's really more or less impossible to
+01:05:17.920 do this attack. Uh you'll almost never have more bandwidth than the site that you're trying to take down unless if
+01:05:23.680 it's like someone who's running a website from a server that's in their closet and they're running on their home
+01:05:28.880 internet or something like that. You're basically not going to be able to do this. So what do we do instead? Well, we
+01:05:33.920 get a bunch of friends to do it at the same time. Uh, where do the friends come from? Well, I I can maybe just rent
+01:05:39.200 them, right? So, there's lots of people that have malware on their machines. They don't know that they have malware on their machines. The people that put
+01:05:45.119 malware on the machines, they'll rent out their computers. Uh, you can rent them for 15 minutes. You can rent them
+01:05:50.400 for 1 hour. They're all over the world, okay? And so once you have it in your
+01:05:56.240 possession, then you can program them all to start spamming a particular website. it's going to be hard to block the traffic because it's not all coming
+01:06:02.319 from one place. And uh they are everyday computers. They're not like weird computers in any way. They're just like
+01:06:08.240 normal computers that people have. But because they're rented out, they might eventually figure out that oh this this
+01:06:13.680 looks like something that's part of a botnet. Uh and so we're going to block this IP address or whatever. But anyway,
+01:06:19.520 so this is called distributed denial service or DDoS. Um so that's a better way. Now there's an even better way of
+01:06:26.480 doing it. uh which is now the more common way more common than DOS
+01:06:31.839 uh and before we talk about it uh let's just uh think about something else. So
+01:06:37.680 let's say I go to a web service and I ask like I'm like give me index html. Okay, so I go to Concordia. That's what
+01:06:44.079 I'm saying. I'm saying give me the page that's called index.html and Concordia sends me back index.html.
+01:06:50.960 Okay, now my request for index.html it has a certain length, right? like I have
+01:06:57.359 to write down like exactly what I want and you know where where the IP address of the server is and the port number and
+01:07:02.720 a bunch of stuff. Okay, so think of my request as having a certain length and then when I download index.html that
+01:07:08.880 comes back to me and that has a certain length as well. Okay, now in this case
+01:07:14.160 uh the request length and the response length are kind of the same. The response is uh just plain text. So it's
+01:07:21.200 even though it's a full website it's it's not like huge compared to the to the request itself. It's definitely
+01:07:26.559 longer uh than the request, but we might think about is is there places on the internet where uh you can ask a very
+01:07:34.000 short your request can be very very short and the response that you get back can be really big relative uh to the
+01:07:40.319 request. Okay. Then the idea I have is the following. What I'm going to do is I'm
+01:07:46.480 going to walk up to the server and I'm going to give it I'm going to request something that's very short for me to
+01:07:51.599 do. Give me index.html. And how does the server know who's asking it for the information? Well,
+01:07:58.559 when you send a packet on the internet, you just include your IP address. It never goes directly from your IP address
+01:08:04.480 to the server's IP address. There's always routers and things in between, right? The whole internet is between
+01:08:10.480 you. It could take lots of hops. It could take 10 hops, 20 hops to get there. Okay? So, it doesn't know who
+01:08:16.319 it's talking to, who it's requested from. And so, the way it figures it out is basically you self-report it. So you
+01:08:22.560 just say, "Hey, I'm IP address blah blah blah blah. I want index.html."
+01:08:28.560 You drop that packet on the wire. Eventually the routing system takes it to that server. The server takes
+01:08:34.960 index.html. They take the IP address that's in the request and then they send h or
+01:08:40.719 index.html back to that IP address. Okay. So what if you put someone else's
+01:08:45.839 IP address in? What happens? Well, then the packet, the
+01:08:51.120 response goes to them. It doesn't go back to you, it goes to them because the server doesn't know any better. Okay?
+01:08:56.960 So, my idea is if I have a short request and I want to spam Concordia.ca,
+01:09:03.520 what I'll do is I'll be like, "Give me index.html. Give me HTMX. Give me index. Give me index. Give me index." I'm going
+01:09:09.120 to say that as fast as I can, and then Concordia is going to take this bigger index.html, and it's going to send it
+01:09:15.120 just as fast off to, you know, Concordia.ca. Okay? And so what I'm doing is I'm
+01:09:21.120 amplifying my traffic. So I'm I'm creating a traffic of this much and the
+01:09:27.040 server is turning my traffic of this much into something that's much bigger, maybe 10 times bigger, maybe a hundred times bigger. Okay? Uh and that that is
+01:09:36.080 a way of of increasing my bandwidth if I want to attack a website. Okay? So these are called amplification attacks. Now
+01:09:43.040 there's one big problem with this picture. Okay? One reason why this attack
+01:09:48.640 actually doesn't work. Okay, the reason it doesn't work is most of the web runs
+01:09:54.480 on what we call TCP. So that's a protocol that just governs how things uh run. And before you're allowed to ask
+01:10:02.480 for index.html, what you have to do is called a handshake. So a handshake is basically
+01:10:08.400 you say hi to the server, the server says hi back. Now you both said hi to each other. And now you can say, okay,
+01:10:14.880 give me index.html. Okay, if you say give me index.html, but you haven't said
+01:10:20.159 hi first and I haven't got a high back, I'm going to ignore it. I'm just going to drop it. Okay, so that's called a
+01:10:26.400 three-way handshake. So, I do that first. Why is that break? Well, it breaks because if I spoof the IP
+01:10:32.560 address, I'll say hello to the server. The server will say hi back, but they're going to say hi back to Concordia, and
+01:10:39.520 Concordia is going to be like, I never said hi to you. Why are you saying hi back to me? I never said hi to you. I
+01:10:44.800 don't know what this is. In fact, we know what it is. It's an attack, right? It's IP spoofing attack and it's just
+01:10:50.320 going to drop it. Okay. So, I'll never get to ask it for this long response. Uh
+01:10:56.719 because I'll never get past the the TCP handshake. And saying hi, the length of that and saying hi back is basically the
+01:11:04.080 same length. There's no amplification there to take advantage of. Okay. So, the best I could do is say hi. Hi, hi hi
+01:11:10.880 hi to the server. the server is going to say, "Hi, back. Hi, back. Hi back, hi back to Concordia." But they're basically the same length, and so I'm
+01:11:16.880 just hitting it with the same amount of bandwidth. Okay, so TCP uh basically
+01:11:22.400 isn't going to uh isn't going to make it work. But does the whole web run on TCP?
+01:11:29.360 No. So there's UDP. So UDP is an alternative to TCP. What is UDP?
+01:11:36.880 Okay, not what it stands for, but why do we have two protocols? Why don't we just use TCP for everything?
+01:11:45.520 Okay. Okay. So, UDP is like a lighterw weight version of TCP. We use it for two
+01:11:51.520 reasons. One is actually we don't want the handshake because that's a waste of time. Okay. So, we want to skip the handshake handshake uh step. The other
+01:12:00.000 thing that TCP does is it will make sure that you get everything that the server
+01:12:05.600 is trying to send it to you. Okay. So, what it's going to do is it's going to include packet numbers and things like that. And when your browser receives it,
+01:12:12.560 you're going to order them. And if there's packets missing, you're going to say, "I know it's missing because I'm missing this packet with this number."
+01:12:19.120 Then you'll go back to the server and say, "I'm missing packet 37. Can you send it again?" Okay. So, TCP does this
+01:12:25.199 quality control to make sure that you get everything. Okay. Now sometimes quality control that's the thing that
+01:12:30.640 adds a lot of overhead because you might not get packets might get dropped and then now you're going back to the server
+01:12:36.960 to get it. Okay, there's certain scenarios where you don't care about quality of service. One would be like
+01:12:42.640 you're streaming a a movie. Okay, you're streaming a movie, packets are getting
+01:12:47.679 dropped. So what's happening? Well, it's getting pixelated. You're watching the movie, it's getting pixelated or it's
+01:12:52.960 getting fuzzy. Okay, but by the time you notice that they're missing and you go back to the server and you get the
+01:12:59.120 missing data, the movie's already moved on from that frame to the next frame. Okay, so it comes too late anyways,
+01:13:06.000 right? So what do we do instead? We just say we'll do our best effort. Send it to me as best as you can. If packets get
+01:13:13.199 dropped, that's at the like movie file level. So like it will have some control for that. If things are missing, it will
+01:13:19.440 have a way of blurring it without like just completely, you know, blocking the picture. Movies weren't always like
+01:13:24.800 this. There was a time where when you received a movie, you watched it online, you got every packet and if you were
+01:13:30.880 missing packet, it paused and it will not play until you get the next packet. Okay? But now we have like streaming. So
+01:13:36.960 streaming basically means it more or less means like we'll give it to you as fast as we can but if things disappear
+01:13:42.880 then it's going to make it a little blurry but your video is just going to keep playing even though things are are disappearing. So it's just sort of a
+01:13:48.880 best effort type of thing. Okay. So UDP is used a lot in that. So if it's a very short interaction just like I want to
+01:13:55.280 get one little thing from you and I'm never going to talk to you again then doing a whole handshake doesn't make
+01:14:01.360 sense. So that's where UDP might be used or in things like streaming and things like that. That's also where UDP is
+01:14:06.800 used. Okay. So the next question is well are
+01:14:13.120 there UDP kind of protocols where we want a couple things. One thing is I
+01:14:19.520 want to be able to h you know give it a short request and get a long response.
+01:14:25.920 The second thing is because I want to use this for denial of service. What I want is I want whatever the server is in
+01:14:32.640 the middle, the UDP server, I want it to have a lot of bandwidth, more bandwidth than the server that I'm attacking.
+01:14:38.080 Okay? So, I want like some like real backbone internet protocol like some
+01:14:43.120 server that's put up by Rogers or Bell, that would be perfect. If they do some UDP thing where I can ask, give a short
+01:14:49.760 request and it will amplify it into a long large response. Uh, then I can use that server. I can hit it with as much
+01:14:56.080 bandwidth as I want and it's going to be able to keep up with it and it's going to put all that bandwidth onto Concordia
+01:15:01.600 which I'm trying to take down. Okay, so there are protocols like that. Uh the one that was abused for a long time but
+01:15:07.360 now like it's basically been turned off was called NTP, network time protocol. And so you could basically walk up to
+01:15:13.679 any server and say, "Hey, what time is it?" And it would give you the time. So you can imagine why that's useful. But
+01:15:19.199 what NTP would allow you to do is it would allow you to do other things. So, one thing it would do is you could say,
+01:15:24.560 "Give me the list of all the other all the like the past people who have asked you for the time." And that's a request
+01:15:30.960 that's very small. It looks like this. And then what it's going to give you back is it's going to give you back a
+01:15:36.000 whole bunch of IP addresses of all the people that have asked for its time. It will have some limit on it. Might give
+01:15:41.040 you the last 10 or 20 or 100. I'm not sure exactly, but it will give you a big long response. Response is maybe 100
+01:15:46.800 times 10 to 100 times bigger than the request itself. Okay? And so that's
+01:15:52.400 great. You can hammer these servers and you don't have to pick one server. Every server supports NTP. It's like one of
+01:15:58.159 the most basic things. Okay? And so you can find any backbone server. You can split your traffic up amongst a bunch of
+01:16:04.320 them. Uh they're Bell machines, Roger machines. You can hit them with as much traffic as you can and they're going
+01:16:10.080 forward all that traffic and keep up and it's going to bombard Concordia with traffic that's 10 times or 100 times
+01:16:15.840 bigger uh than than what you're putting out. Okay. Now you can still combine this with denial of service, distributed
+01:16:22.080 denial of service. Okay, so you can also run a botnet and you can do this as well. Okay, so you can have your whole
+01:16:27.679 botnet do an amplification as well. And now you have a lot of a lot of power. So
+01:16:33.440 NTP uh DNS is another thing that runs over uh uh UDP. We'll talk about DNS in
+01:16:40.159 detail later. There's a variant of DNS called DNSC. And DNSC is is very easy to
+01:16:46.080 abuse for amplification because you basically say what's what's the IP address for www.google.com
+01:16:52.960 and normally it would send you back an IP address and that's going to be like more or less the same length as as the domain that you're asking for. But with
+01:16:59.040 DNSE, what it's going to send instead is a bunch of certificates. It's going to say the IP address is this and here's a
+01:17:04.960 certificate that Google signed saying that that is their proper IP address. And by the way, this certificate was
+01:17:10.080 signed by the authority that's authoritative over all.com domains and
+01:17:15.600 they're signing that that that that it's correct. And uh there's two certificates like one from Verasign and one from uh
+01:17:22.800 the internet people. I forget what they're called. Uh and they they sign all of it saying that you know the
+01:17:28.800 certificates that are signing this whole chain, they're all correct. All the keys are correct and things like that. And so
+01:17:33.920 you end up with this huge packet uh that comes back to you. So uh so yeah, so now anyway, so there's
+01:17:41.040 a lot of interest in like finding UDP things to abuse uh in order to do
+01:17:46.239 amplification based denial of service attacks.
+01:17:51.600 Okay, the final category back to stride is escalation of privilege or elevation
+01:17:56.880 of privilege. Uh the idea here is it's the flip side of authorization. So authorization is about setting rules for
+01:18:03.920 not everyone is equally permissioned. So like in a course like say mood I have in
+01:18:09.040 a min view I can change the moodle. You can look at mood but we don't have the same permissions. Okay. So authorization
+01:18:15.600 is about having those permissions written down somewhere and then doing checks. It ties into spoofing uh because
+01:18:21.760 you're doing the checks against someone. Okay. But there's two ways to get past the check. One is you could pretend to
+01:18:27.360 be someone you're not. So you could spoof, you know, being me, then you could access Moodle and then you could
+01:18:32.960 change the Moodle page. Okay, so that would be a spoofing attack. But an escalation of privilege is somehow you get around the authorization rules
+01:18:39.280 themselves. Okay, you find a loophole that lets you do something even though you're not allowed to do it. So a a
+01:18:46.239 common way of it happening would be in the setting of um a lot of operating
+01:18:51.360 every operating system now uh you know you don't when you log into your operating system you don't have root
+01:18:56.719 access to your own laptop right you have a password or something like that that gives you root access that wasn't always
+01:19:02.320 the case right usually you know when you logged into your computer you were the root user any malware that started
+01:19:08.400 running uh that you accidentally installed had root access you didn't have to put in a password you didn't
+01:19:13.600 have to authorize it Okay, now we have lots of sandboxing and so if you go to a
+01:19:19.199 malicious website, it would have to somehow break out of the browser, right? And then it would get into the operating
+01:19:25.360 system, but now it's like it's not even a root user on the operating system. So, it can't really change anything substantial and then it would have to
+01:19:32.000 break out of that uh in order to get super user rights and then it could change your kernel and then now you have
+01:19:37.520 a big problem uh with your laptop. Okay. Um and so a lot of attacks are finding
+01:19:43.199 escalation of privileges uh vulnerabilities. Uh and it's not the the
+01:19:48.560 whole attack. It's just one one of the puzzle pieces of the attack is you know we we managed to get like the malware to
+01:19:56.159 this stage but we needed to be at a bigger stage and so we exploited something about the way that
+01:20:01.360 authorization was done. Okay. So we have lots of containers and sandboxes on computers to prevent this. Um and uh
+01:20:09.840 yeah, there's there's access even on like memory like down to the like RAM level like who's allowed to read and
+01:20:14.960 write uh to to memory and things like that. It's all uh there's a lot of access control on on all sorts of
+01:20:20.800 things. So it's a lot harder to write uh malware that's going to change your kernel uh than it was 25 years ago.
+01:20:31.040 Okay. Uh so that's stride. I'll just go back to the big picture. So
+01:20:36.560 this is uh the six elements of stride. So you can expect maybe on an exam I might give you a scenario and say okay
+01:20:42.880 is this is this an S, a T, an R, I a D, E, that kind of thing. Um so you will
+01:20:48.320 see it again. Uh it won't show up on any of the assignments later when we walk through different attacks. We'll revisit
+01:20:54.800 stride. So when we talk about social engineering, it's going to be all about spoofing. When we talk about that HTTPS
+01:21:00.320 protocol, I'll show you, oh, there's tampering attacks, but there's also spoofing attacks, but there's also
+01:21:05.520 information disclosure attacks. We'll we'll see like uh different ways. Again, because it's a highle methodology, it's
+01:21:12.560 not going to you're not going to find vulnerabilities that no one knew existed using stride probably. Okay, but what it
+01:21:19.520 does is it gets you at least thinking about what are all the different ways that I could attack a system. Okay, a
+01:21:25.040 lot of times we in courses we focus on tampering, right? Most most of what you
+01:21:30.320 learn in security is directly about tampering and the other stuff, you know,
+01:21:35.760 is just as important. And the adversary doesn't care how they attack the system. If there's five ways of attacking it, they're going to choose the easiest way
+01:21:42.159 or the way that's the least protected, right? And so they're not necessarily going to go straight for a tampering attack. They might try and attack it a
+01:21:48.960 different way. Okay. Any questions about stride or anything that's not clear about it?
+01:22:01.040 Okay, good.
+01:22:07.280 Okay, so the pro is it applies you can apply to anything. Uh con, it doesn't go deep. Uh it's useful as a starting
+01:22:14.159 point. You can brainstorm and organize ideas. All right. So, next class what we'll do is we're going to look at
+01:22:19.920 another uh kind of thing like this called an evaluation framework. It's
+01:22:25.120 slightly different than stride. It's more focused on comparing two things to each other. So, if you have two options for doing something, how do you choose
+01:22:31.760 the one that's more secure, understand the trade-offs between them. Um, so that will be another highlevel methodology
+01:22:37.920 that you could apply to hardware or software or to people or to policies. uh you can apply it to anything you want
+01:22:43.600 and again it won't go very deep sort of as a out of necessity. Uh and then we'll
+01:22:50.080 uh later we'll talk about attack trees. Attack trees are nice because they they strike a good balance where um they are
+01:22:57.920 high level. You can apply them. They can use stride but you can also go very deep. And to prove that point, we'll
+01:23:04.159 spend like three lectures on on looking doing an attack tree just for one thing, breaking one security property of one uh
+01:23:10.639 particular protocol. All right, so that's all I have uh for today. So uh we'll end a bit early and
+01:23:17.199 then I'll see you all next week. So thanks.

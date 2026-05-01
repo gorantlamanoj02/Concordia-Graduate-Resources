@@ -1,0 +1,764 @@
+# tactiq.io free youtube transcript
+# Lecture 06 & 07: Social Engineering I
+# https://www.youtube.com/watch/-8pZa2QTHao
+
+00:00:02.200 all right hi everyone so we're going to
+00:00:04.920 continue the course uh we're going to
+00:00:07.319 switch gears completely uh so the next
+00:00:09.840 section will be on social engineering um
+00:00:12.799 social engineering something we've seen
+00:00:15.240 uh we've talked a bit about it in the
+00:00:16.960 context of attacks on
+00:00:19.279 https uh but in this case we're going to
+00:00:21.720 do a deeper dive uh so this will'll kind
+00:00:24.199 of span two lectures we'll go through
+00:00:26.439 kind of the background material and the
+00:00:27.880 theory of it and then um tell you lots
+00:00:30.519 of stories about examples uh from real
+00:00:33.640 life examples of of social
+00:00:39.120 engineering okay so social engineering
+00:00:41.840 if we want to put a definition on it uh
+00:00:45.000 you can think of it as trying to gain
+00:00:47.960 access uh to something um it might be
+00:00:52.039 information like something digital it
+00:00:54.160 might be something physical like access
+00:00:56.280 to a specific room um so so we're being
+00:00:59.320 very general
+00:01:00.760 uh when we when we talk about access and
+00:01:04.159 uh specifically in order one one way to
+00:01:07.040 get access would be to go through a
+00:01:08.920 human so there's a human and their job
+00:01:13.040 or for for whatever reason they find
+00:01:15.720 themselves in this position they're
+00:01:17.200 they're the ones that are going to
+00:01:18.360 screen access and say yes you you have
+00:01:20.799 access no you do not have access okay
+00:01:23.600 and sometimes this is explicit like it's
+00:01:25.759 part of their job they know that they're
+00:01:27.200 doing it sometimes it's more implicit
+00:01:29.520 like it's sort of in the background you
+00:01:31.680 don't really think of it as your
+00:01:32.840 day-to-day job but you have the power to
+00:01:37.200 override certain things and that would
+00:01:39.880 ultimately allow people to have access
+00:01:42.159 even though you don't really necessarily
+00:01:44.040 think about it in those terms okay so
+00:01:47.040 for example um maybe you work in key
+00:01:50.520 control at a a corporation like say
+00:01:53.159 Concordia right and so
+00:01:56.439 um you uh you know implicitly have the
+00:02:03.280 ability to Grant people access to
+00:02:05.759 certain rooms or not depending on what
+00:02:07.280 key you cut uh for for for that person
+00:02:09.720 but you're not necessarily thinking
+00:02:10.800 about what those rooms are and what's
+00:02:12.120 inside those rooms and things like that
+00:02:13.800 that's actually that's maybe more
+00:02:15.200 explicit of an example um implicit would
+00:02:19.080 be like like even more kind of in the
+00:02:21.879 background like um maybe maybe you have
+00:02:25.200 the ability to reset someone's password
+00:02:28.000 uh but you're not thinking about all the
+00:02:29.840 things that are attached to that
+00:02:31.239 password like like when that person has
+00:02:33.239 that password then they can send an
+00:02:34.720 email uh and the email will look like it
+00:02:37.080 comes from them and then that email
+00:02:39.239 could ask key control to give them
+00:02:40.920 access to a room because they lost their
+00:02:42.480 key or to get a backup key or something
+00:02:44.239 like that and so like all of this kind
+00:02:46.280 of traces back to the idea that that you
+00:02:48.560 reset their password even though you're
+00:02:49.840 not really thinking about it as
+00:02:51.720 something that that you know you're
+00:02:54.200 you're not thinking through the the
+00:02:55.560 whole attack so so think of a tree
+00:02:57.519 attack tree and there's lots of branches
+00:02:59.000 leading up uh to the attack anyways
+00:03:02.159 social engineering is is is a very
+00:03:04.040 prevalent uh Vector of attack today um
+00:03:07.159 so it sometimes it's the entire attack
+00:03:11.560 sometimes it's just a piece of the
+00:03:13.519 attack but uh attackers have sort of
+00:03:16.319 woken up to the idea that sometimes it's
+00:03:18.200 a lot easier to just get on the phone
+00:03:19.799 with someone and and try and you know
+00:03:21.680 maybe pretend to be someone that works
+00:03:23.319 there and and get access that way rather
+00:03:25.799 than doing some sophisticated technical
+00:03:28.159 hack uh of of the company so uh social
+00:03:32.599 engineering it's it's very prevalent and
+00:03:36.599 um you know one time I went to a bank
+00:03:38.519 and the people at the bank said you know
+00:03:40.040 we have um I don't know like a couple
+00:03:43.720 hundred people that work on security on
+00:03:46.319 the infrastructure side we have about
+00:03:48.560 two people who kind of deal with social
+00:03:50.760 engineering although it's not like a
+00:03:52.239 well- defined role it's just sort of
+00:03:53.720 something that that happens to come
+00:03:55.239 across you know in in the job that they
+00:03:57.280 do and you know but 90 95% of the
+00:04:01.680 attacks that we see are social
+00:04:02.879 engineering attacks someone trying to
+00:04:04.239 reset a bank password or get access or
+00:04:06.640 or calling up and claiming to be someone
+00:04:08.280 that they're not right and and only 5%
+00:04:11.040 are attempts you know at the networking
+00:04:13.519 level to breach the server or attack the
+00:04:15.879 infrastructure or that type of thing um
+00:04:19.120 so anyway so the idea is that social
+00:04:21.238 engineering is sort of
+00:04:22.800 disproportionately used compared to how
+00:04:26.199 well you know how many people a
+00:04:28.040 corporation will hire um in order to
+00:04:30.440 prevent it and then from an academic
+00:04:32.720 perspective right if there's so much
+00:04:34.960 Social Engineering attacks why don't we
+00:04:36.479 have courses on social engineering so
+00:04:38.440 it's it's this sort of thing that it's
+00:04:40.479 harder to study it's harder to write an
+00:04:42.759 exam question about social engineering
+00:04:45.400 um and so it tends to not get very well
+00:04:48.440 coverage from within Academia even
+00:04:50.560 though it you know even though it's it's
+00:04:53.240 maybe the most prevalent uh attack
+00:04:55.160 Vector today so anyways that's that's
+00:04:57.240 why it's in this course is uh we're
+00:04:59.240 we're trying to cover maybe some of the
+00:05:01.199 things that fall through the cracks of
+00:05:02.639 of the other traditional security uh
+00:05:05.120 subjects that you would study like
+00:05:06.720 network security operating system
+00:05:08.400 security crypto uh that type of
+00:05:11.600 thing okay now this is a methodologies
+00:05:14.479 class okay so we would like to know okay
+00:05:17.400 what's the methodology for determining
+00:05:19.560 let's say you're a company you want to
+00:05:20.919 decide whether you're vulnerable to
+00:05:22.160 social engineering or not uh so what's
+00:05:24.199 the methodology that you use okay and
+00:05:26.840 the answer unfortunately for this course
+00:05:29.280 is that there is no methodology so the
+00:05:32.479 theory of social engineering is sort of
+00:05:34.240 way behind uh you know its prevalence
+00:05:37.880 and so at the end I'll I'll suggest a
+00:05:39.440 few methodologies that that might be
+00:05:41.000 interesting to look at um but we're
+00:05:43.720 still going to study it from a
+00:05:45.720 methodological perspective in the sense
+00:05:47.440 that we're going to think about what
+00:05:48.560 does it mean to be secure and we're
+00:05:50.840 going to do the sort of the background
+00:05:53.280 work so before you start applying
+00:05:55.639 methodologies I've I've emphasized this
+00:05:57.800 many times in the course you you need to
+00:05:59.479 to understand what you're analyzing
+00:06:01.600 before you you actually do the security
+00:06:03.880 analysis of it so uh for social
+00:06:06.039 engineering it's going to be less about
+00:06:07.319 the methodologies but more about just
+00:06:09.039 that that sort of General understanding
+00:06:11.240 and we're still going to apply
+00:06:12.680 Frameworks and we're going to try and
+00:06:13.960 break the problem down and we're going
+00:06:15.280 to try and C categorize uh the kinds of
+00:06:17.639 things that we see we're going to look
+00:06:18.800 for patterns so we're going to do a lot
+00:06:20.680 of the things that we do in methodology
+00:06:22.280 even though it's not explicitly like it
+00:06:24.599 doesn't have a name like evaluation
+00:06:26.840 framework or uh attack tree or um stride
+00:06:32.800 or or whatever okay so that that will be
+00:06:35.280 the focus uh social engineering is also
+00:06:38.000 interesting uh because now it's becoming
+00:06:41.639 you you can get a job like basically
+00:06:43.599 being a penetration tester but but you
+00:06:45.560 do it from more of a social engineering
+00:06:47.280 perspective um a lot of hacker
+00:06:49.120 conferences have like social engineering
+00:06:51.280 challenges and things like that and so
+00:06:53.720 it's um you know the industry even even
+00:06:56.800 though they may be lagged uh they are
+00:06:58.720 waking up to to the idea that this is
+00:07:00.400 important and you need expertise within
+00:07:02.759 your company or your firm uh in order in
+00:07:05.120 this issue um another thing I'll
+00:07:07.599 emphasize is that uh ethical issues so
+00:07:11.360 eth ethics means sort of what's right
+00:07:12.960 and what's wrong and legal issues are
+00:07:15.199 are also important so a lot of the
+00:07:17.400 attacks that we'll look at just like har
+00:07:19.199 bed we we mentioned that you know this
+00:07:21.440 was an attack it was a technical attack
+00:07:23.280 and somebody got criminally charged you
+00:07:25.599 know for for for trying to see whether
+00:07:28.120 Revenue Canada was want able to this
+00:07:29.960 attack or not social engineering is the
+00:07:31.680 same idea okay so a lot of the attacks
+00:07:34.000 and things that we'll talk about uh in
+00:07:36.319 in the coming uh you know in the coming
+00:07:39.160 lecture will be um some of them will be
+00:07:41.560 illegal uh for you to do so these These
+00:07:43.400 are done by black hat hackers uh and
+00:07:46.440 sometimes they might be legally legal
+00:07:48.599 strictly but there there's some ethical
+00:07:50.639 issues that you have to think about
+00:07:51.879 especially if you're one of the white
+00:07:53.759 hats meaning the the people who work for
+00:07:55.800 the company you're just trying to test
+00:07:57.759 your own organization you don't want to
+00:08:00.199 go around getting people fired and and
+00:08:02.000 and things like that and so um you have
+00:08:04.240 to think through the
+00:08:07.000 ethics okay so here's some just quick
+00:08:10.360 examples uh just so that we sort of get
+00:08:12.360 a flavor of what we're talking about
+00:08:16.000 so one example that we saw already is uh
+00:08:20.360 when we were talking about certificate
+00:08:21.919 issuing uh for htps this example
+00:08:25.080 actually had to do with code signing
+00:08:26.599 certificates but it's the same idea you
+00:08:28.400 you get a certificate
+00:08:29.800 and there's a chain that chains back to
+00:08:31.520 some root certificate that's in your
+00:08:32.880 computer in this case it's for knowing
+00:08:34.958 whether a software update actually comes
+00:08:36.640 from the the manufacturer of the
+00:08:38.519 software as opposed to knowing whether
+00:08:40.440 you have a secure tunnel between your
+00:08:42.080 website and and a company's or like the
+00:08:45.320 website that you're trying to visit um
+00:08:47.680 and so what happened in this case is
+00:08:49.360 there was someone who used to work at
+00:08:52.200 Microsoft uh they still had some
+00:08:54.839 credentials like maybe a an employee
+00:08:57.160 card or things like that they they
+00:08:59.440 basically they had enough so that when
+00:09:01.240 they went to the certificate Authority
+00:09:02.839 and my understanding is this might have
+00:09:04.920 been an inperson interaction or or at
+00:09:06.839 least on the phone or something like
+00:09:08.200 that um they were credentialed enough
+00:09:10.480 and they they they told enough of a good
+00:09:13.279 story uh that that certificate Authority
+00:09:15.519 believed that they they actually worked
+00:09:16.959 at Microsoft uh and so then they issued
+00:09:19.120 them a certificate as if it you know
+00:09:21.200 they they gave them the certificate that
+00:09:23.760 that included their own uh private key
+00:09:26.440 uh that corresponded to the public key
+00:09:27.959 in the certificate and
+00:09:29.640 uh it they they gave it to
+00:09:31.640 them okay uh another thing that I I
+00:09:34.560 mentioned already as as a sort of
+00:09:36.519 example is is like you might want access
+00:09:38.839 to a server room so that you can do a
+00:09:41.120 technical attack once you're in the
+00:09:42.680 server room so you have physical access
+00:09:44.440 to the computer it's going to turn into
+00:09:46.200 a technical attack at that point but you
+00:09:47.920 need access first uh and so one way you
+00:09:50.560 might do it is is you might you know for
+00:09:53.880 example if the company outsources their
+00:09:56.360 it to someone else you might figure out
+00:09:58.360 okay who's that company
+00:09:59.920 you might put on the uniform of that
+00:10:01.959 company or or something that looks like
+00:10:04.200 it you know you you'll walk in looking
+00:10:06.200 like a sort of IT person where you have
+00:10:08.959 I don't know like a toolbox or Tools
+00:10:10.959 around your belt or whatever that that
+00:10:12.720 would typically look like something that
+00:10:14.640 an IT person would have and then you're
+00:10:16.680 going to impersonate them you're going
+00:10:17.920 to tell them oh I'm I'm from this
+00:10:19.360 company I need access for for whatever
+00:10:21.959 reason and then and then you're going to
+00:10:23.440 hope that you get through okay and it
+00:10:25.519 isn't the only thing it could be you
+00:10:27.680 know janitor staff like cleaning staff
+00:10:29.959 that type of thing basically anyone that
+00:10:31.519 might have access to that room for any
+00:10:33.160 reason uh that that's a vector that you
+00:10:35.760 could use okay and usually I guess
+00:10:39.000 sometimes they might have credentials
+00:10:40.440 already so they don't have to ask
+00:10:41.560 someone but I'm envisioning a
+00:10:42.920 corporation where it's set up like
+00:10:44.160 there's a sort of desk uh that that you
+00:10:46.440 would have to go to and ask someone to
+00:10:47.959 to let you into the
+00:10:49.600 room another example are called road
+00:10:53.440 apples um so road apples are uh well
+00:10:57.560 it's an attack anyway that that involves
+00:10:59.360 a USB stick so that's what's the piture
+00:11:01.399 is uh so a USB stick um is a dangerous
+00:11:05.519 thing to plug into your computer uh and
+00:11:07.959 it used to be more dangerous I mean
+00:11:09.600 operating systems are sort of uh waking
+00:11:11.320 up to the fact that this is dangerous
+00:11:13.160 but um in order to to make them
+00:11:16.560 work um like in a plug-and-play
+00:11:19.760 fashion uh what would happen is is that
+00:11:22.320 your operating system might start
+00:11:24.600 executing code that's on the USB stick
+00:11:27.720 okay and sometimes even if the operating
+00:11:29.800 system is not going to do this or it's
+00:11:31.120 going to ask user permission before it
+00:11:32.639 does it uh there might be an exploit or
+00:11:34.760 something like that in the in the
+00:11:35.920 operating system that that could get
+00:11:37.360 around it okay so if you plug in one of
+00:11:40.320 these USB drives into your computer
+00:11:42.720 there's there's the chance uh that that
+00:11:45.000 software starts executing that software
+00:11:46.639 could be malware okay and so what people
+00:11:49.440 would do the social engineering aspect
+00:11:51.600 is okay you you need someone to run one
+00:11:53.680 of these USB drives uh so you would go
+00:11:56.560 to a corporation you would just sprinkle
+00:11:59.600 them around the the parking lot like
+00:12:01.440 maybe drop uh five or 10 of them around
+00:12:03.880 the parking lot and your hope is that
+00:12:06.200 somebody comes and they uh plug it into
+00:12:09.440 their computer they find it they're like
+00:12:11.120 I don't know this it's probably one of
+00:12:12.920 my friends or someone that works at the
+00:12:14.440 company maybe if I plug it in there'll
+00:12:16.399 be you know some a document with their
+00:12:18.800 name on it or something like that and I
+00:12:20.480 have a chance of returning it to the
+00:12:22.079 right person right so they'll just carry
+00:12:24.199 it into the corporation they'll plug it
+00:12:25.880 into a computer uh and then the malware
+00:12:28.680 will will infect the
+00:12:30.480 computer so an example of road apples
+00:12:35.199 that's uh um I it's partially
+00:12:38.839 speculation like no one I don't think
+00:12:40.360 knows for sure but but this is the sort
+00:12:42.160 of the going Theory um is there was
+00:12:45.279 there was a very high-profile nation
+00:12:47.519 state attack so this is like governments
+00:12:50.199 doing Espionage against other
+00:12:52.160 governments and operations and so this
+00:12:54.360 one concerned Iran uh who were they had
+00:12:58.360 like a new nuclear facility they claimed
+00:13:00.639 it was for energy uh other countries
+00:13:03.040 thought that they were uh using it to
+00:13:05.000 manufacture uh nuclear weapons and two
+00:13:08.160 of those countries happen to be the
+00:13:09.519 United States and Israel and so they had
+00:13:12.320 this joint operation where they uh were
+00:13:15.160 going to infect the computers that were
+00:13:17.959 running the Reactor with malware and the
+00:13:21.720 malware was called stuck net and it's
+00:13:24.360 became a very famous piece of of malware
+00:13:26.320 once it was discovered uh and it would B
+00:13:28.800 basically make subtle changes to how the
+00:13:30.440 reactor would work and uh those subtle
+00:13:33.240 changes uh would would cause the reactor
+00:13:36.320 to break down but the monitoring tools
+00:13:39.399 that you would use to monitor the the
+00:13:41.040 reactor would would basically display
+00:13:43.920 information that would be consistent
+00:13:45.320 with the idea that it was operating
+00:13:46.880 correctly um and so they were able to
+00:13:49.160 sabotage uh this this reactor just using
+00:13:51.839 malware essentially um the problem is
+00:13:55.880 that the reactor was air gapped so air
+00:13:58.839 gapy meaning that the computers were not
+00:14:00.480 connected to the internet they weren't
+00:14:01.720 connected to a network so the only way
+00:14:03.839 that you could get malware on these in
+00:14:05.519 in this network would be to um to
+00:14:09.399 physically access get physical access uh
+00:14:11.959 to the servers and so no one knows I I
+00:14:14.839 don't know if people know exactly how
+00:14:16.600 stuck net itself worked but the
+00:14:18.839 understanding is that there were a
+00:14:20.600 couple pieces of malware that were
+00:14:22.160 installed first that just sort of
+00:14:23.759 gathered information about what was
+00:14:25.480 running and then suet was tailor made
+00:14:27.959 for for information that they were
+00:14:29.600 getting from this this predecessor
+00:14:31.360 malware um I think I think it was called
+00:14:33.440 Flame I the details slips my mind at the
+00:14:35.880 moment but um but but anyways that
+00:14:38.639 original piece of malware was thought
+00:14:40.279 that it was carried across using an
+00:14:42.759 attack something like this it was on a
+00:14:44.279 USB stick uh and somebody brought it in
+00:14:47.519 from the outside and they they weren't
+00:14:50.320 an attacker they weren't they weren't
+00:14:52.079 trying to break the system uh they
+00:14:54.120 weren't a double agent or anything like
+00:14:55.600 that they just they just it was just
+00:14:57.320 human error uh they plugged it in and it
+00:14:59.639 had this sophisticated piece of malware
+00:15:01.600 because it was developed by a nation
+00:15:02.880 state it exploited all sorts of things
+00:15:05.399 in the operating system that that no one
+00:15:07.040 even knew about even the manufacturers
+00:15:08.959 of of of the operating systems so anyway
+00:15:11.839 so that's an example of of this road
+00:15:14.040 Apple
+00:15:16.000 attack um so yeah so sorry I I have a
+00:15:18.839 little uh news article here uh that
+00:15:21.199 describes the connection uh between them
+00:15:23.639 and then the quote is uh the primary
+00:15:25.839 functionality of stuent resource 207
+00:15:28.199 module was Distributing the infection
+00:15:31.040 from one machine to another using
+00:15:32.720 removable USB drives and exploiting
+00:15:35.000 vulnerabilities in Windows kernel to
+00:15:37.319 obtain escalation of privilege within
+00:15:39.120 the
+00:15:44.519 system okay another thing is uh
+00:15:48.240 sometimes with companies you can
+00:15:50.440 actually call them um so so you know
+00:15:52.639 think of a bank or something like that
+00:15:54.079 so you can get on the phone and they
+00:15:56.880 have no idea who they're talking to
+00:15:59.040 right there's no authentication on on
+00:16:00.600 phone lines and you can spoof phone
+00:16:03.120 numbers and things like that and uh and
+00:16:06.040 so they're going to ask you some
+00:16:07.279 authentication questions but at the end
+00:16:10.000 of the day there there they're questions
+00:16:11.800 that that somebody might know the answer
+00:16:13.399 to even though they aren't the actual
+00:16:15.000 person themselves and you can also try
+00:16:18.000 and be very persuasive the the attacker
+00:16:20.519 that's that's calling uh in you know
+00:16:23.440 they can manufacture some emergency
+00:16:25.319 situation where they really need the
+00:16:26.800 access or they can tell some of story
+00:16:29.480 about why they don't have the answers to
+00:16:31.480 the authentication questions and things
+00:16:32.920 like that um and so this is something
+00:16:35.560 that's tightened security has tightened
+00:16:37.800 around this a lot um but but you know 10
+00:16:40.759 20 years ago it was it was a lot easier
+00:16:43.040 uh people were more believing of of the
+00:16:45.040 people that called uh and so this was a
+00:16:47.319 was a a major attack Factor but it still
+00:16:49.920 exists
+00:16:51.480 today uh another way of spreading
+00:16:54.480 malware is through emails uh so you
+00:16:57.240 could have malware in an attachment in a
+00:16:59.959 file um you know the the file could
+00:17:03.560 actually be just executable code usually
+00:17:06.439 most email clients aren't going to be
+00:17:07.880 okay with you downloading that um but it
+00:17:10.480 could be in some sort of passive file
+00:17:12.280 like a PDF which normally you display
+00:17:14.760 but PDFs are very they're very powerful
+00:17:16.880 like they're they're capable of of
+00:17:18.119 running script and executing code and
+00:17:20.359 there there could always be
+00:17:21.240 vulnerabilities in the reader of the PDF
+00:17:24.119 and there there are known
+00:17:25.039 vulnerabilities right so if you're if I
+00:17:27.160 know that this organization is a little
+00:17:28.960 bit behind in which version of Adobe
+00:17:31.480 Reader they're using right and I know
+00:17:33.799 that there's some vulnerability that was
+00:17:35.520 discovered in the latest you know two or
+00:17:37.520 three versions uh then I might craft
+00:17:39.960 malware that specifically targets a
+00:17:42.480 version that's two or three things old
+00:17:44.440 and a lot of times it's hard in a
+00:17:45.720 company because you have hundreds of
+00:17:47.000 computers and to upgrade them all at the
+00:17:49.360 same time every time new software comes
+00:17:51.120 out without breaking things you know it
+00:17:53.360 it it's a whole task in and of itself
+00:17:56.440 so anyway so so so malware uh in an
+00:18:00.320 attachment uh is is one way of of
+00:18:03.080 spreading it um you might also link to a
+00:18:06.039 website if you can get them to click on
+00:18:07.799 it maybe there's a problem again in the
+00:18:09.600 browser the specific version of the
+00:18:11.159 browser they're using or something like
+00:18:13.120 that and so far this isn't really social
+00:18:17.080 engineering um the social engineering
+00:18:19.720 aspect is how do I get you to click on
+00:18:21.559 that email how do I get you to click on
+00:18:23.960 downloading that attachment and so what
+00:18:26.400 I want to do is I want to disguise it as
+00:18:28.679 an email that sort of entices you or um
+00:18:32.360 sometimes I might impersonate someone in
+00:18:34.080 your business so like I get emails that
+00:18:35.840 are supposedly from our Dean or our
+00:18:39.120 director uh and they're asking for help
+00:18:42.240 and ultimately they want you to like
+00:18:44.039 give them money by buying like a gift
+00:18:45.880 card and sending them a code or
+00:18:47.840 something like that um so it's it's a
+00:18:50.080 scam uh but but that's where the social
+00:18:52.039 engineering part comes in okay now where
+00:18:54.679 social
+00:18:55.559 engineering you know you know we all see
+00:18:58.919 these emails probably I mean if you have
+00:19:00.679 a an email address that's listed on the
+00:19:02.640 web you Auto you basically automatically
+00:19:04.559 start getting spam and lots of you know
+00:19:07.159 fishing emails and and those kinds of
+00:19:09.159 things and a lot of them like don't look
+00:19:11.679 very well okay uh so so you can quickly
+00:19:14.799 determine that oh this is a scam and and
+00:19:17.000 and you won't fall for it but there's a
+00:19:19.960 specific subset of fishing called Spar
+00:19:22.000 fishing where the person really has
+00:19:25.159 identified you as the person that's
+00:19:27.559 screening ACC access to the resource
+00:19:29.159 they want to to reflect back on the
+00:19:30.799 definition of social engineering so
+00:19:32.159 they're targeting you specifically and
+00:19:34.840 they've done research on you and they
+00:19:37.080 know where you work they know who your
+00:19:38.960 bosses are they know who the other
+00:19:41.520 people you email with frequently are
+00:19:44.080 they know what you like they like they
+00:19:46.200 know what you post on social media
+00:19:48.120 whatever right and so they're going to
+00:19:50.120 craft an email and that email is
+00:19:51.559 specifically for you it's going to be
+00:19:53.440 spoofed so it's going to look like it
+00:19:54.840 came from one of your colleagues uh it
+00:19:57.120 might entice you based on your interests
+00:19:59.120 it might just be disguised as a kind of
+00:20:02.080 business email like like here's here's
+00:20:04.520 my students thesis proposal like like uh
+00:20:07.600 can you can you look it over or whatever
+00:20:09.440 and and it's exactly the kind of email
+00:20:11.440 that you would expect from exactly that
+00:20:12.960 kind of person and those are a lot more
+00:20:15.320 difficult uh especially if you go
+00:20:16.640 through your email very quickly to to
+00:20:18.280 ENT identify as being uh fishing
+00:20:21.039 emails okay so like
+00:20:23.600 one uh noticeable change that happened
+00:20:26.840 you know for example not just within
+00:20:28.840 Concordia I see it in almost all emails
+00:20:30.880 uh because it gets kind of reflected
+00:20:32.360 back in in the replies to emails but a
+00:20:34.520 lot of organizations now will start
+00:20:36.159 labeling emails with a warning like this
+00:20:39.640 email comes from outside of of your
+00:20:42.000 corporation uh and that really happened
+00:20:44.280 in response to people impersonating
+00:20:47.679 people like for example someone
+00:20:49.080 impersonating the dean of engineering
+00:20:51.159 but they send it from say a Gmail
+00:20:53.280 account okay and and so that warning is
+00:20:57.120 a is it's a very easy thing for a
+00:20:59.000 software to pick up on right and it just
+00:21:01.480 says that oh this this is not coming
+00:21:03.919 from a Concordia account and then if
+00:21:05.360 you're thinking oh is this actually the
+00:21:06.640 dean or not well he's going to use his
+00:21:09.159 Concordia account to send the email
+00:21:11.120 right and so so that's the idea now the
+00:21:13.320 problem is you you get it on you know I
+00:21:15.279 get it on 50% of the emails because most
+00:21:17.080 emails come from outside of Concordia
+00:21:19.120 and so I stopped kind of paying
+00:21:20.400 attention to it and I've I've fatigued
+00:21:23.000 to that warning and and so now it's like
+00:21:25.440 I I don't even really see it um and so
+00:21:28.679 anyway that that that idea of fatiguing
+00:21:30.760 to warning is something that we'll we'll
+00:21:32.320 also come back to uh in the next section
+00:21:34.919 of the course where we talk about
+00:21:39.960 usability okay so in order to think
+00:21:43.600 about social engineering in a more
+00:21:46.159 formal way uh what we'll do is we'll
+00:21:48.640 kind of break it down into we'll break
+00:21:51.200 the attacks down into a kind of
+00:21:52.760 framework okay um and then we can think
+00:21:56.000 about all the different variations
+00:21:57.600 within a framework so I read this book
+00:22:01.039 uh uh social engineering uh by
+00:22:03.480 Christopher
+00:22:04.559 hegy heg Nagy sorry uh
+00:22:07.880 and uh this is linked to on Moodle and
+00:22:11.480 you can read it if you want to read it
+00:22:14.679 um but but anyways he he presents a
+00:22:17.240 framework uh in the textbook I didn't
+00:22:19.720 quite like his framework I felt like
+00:22:22.200 there it was kind of it included some
+00:22:24.880 extra stuff that that weren't really
+00:22:26.760 necessary and and there was a whole
+00:22:29.039 bunch on like I I forget what he called
+00:22:31.840 it like cognitive programming or
+00:22:34.159 something like that and and you know I'm
+00:22:36.880 not an expert in that area but but based
+00:22:39.080 on what other you know the scientific
+00:22:41.400 literature was saying it it seemed kind
+00:22:42.919 of like pseudo science and things like
+00:22:44.320 that so anyway so I I kind of went in
+00:22:46.440 and and kind of stripped out the things
+00:22:48.320 that that I thought were sort of
+00:22:50.720 controversial or or or not 100% like
+00:22:53.279 based in science uh and uh and but it
+00:22:56.840 still leaves you with a a super useful
+00:22:58.640 framework so it's it's a little simpler
+00:23:00.840 uh it basically has
+00:23:02.520 three um three categorizations and and
+00:23:06.520 then and the third you can you can
+00:23:08.200 subcategorize okay so the first
+00:23:10.720 categorization is information gathering
+00:23:12.880 so before you do a social engineering
+00:23:14.799 attack you you you're targeting usually
+00:23:17.760 a specific person even if you don't know
+00:23:19.440 their name you're targeting them at some
+00:23:21.200 level right so like for example let's
+00:23:23.720 say you're pretending to be it uh
+00:23:26.919 knowing that the company outsources the
+00:23:29.840 it what company they it to sorry they
+00:23:32.679 Outsource their it to uh what an IT
+00:23:35.440 person looks like you know how they talk
+00:23:37.760 that kind of thing um that that would
+00:23:39.960 all be part of an information gathering
+00:23:41.840 stage okay uh the second part is the
+00:23:44.799 pretext so pretext is just a fancy word
+00:23:47.720 for pretending to be someone that you're
+00:23:50.159 not okay so that's a flavor that almost
+00:23:53.360 all social engineering attacks have if
+00:23:55.360 they don't have that flavor it's
+00:23:56.720 probably not social engineering so not
+00:23:59.159 all social engineering attacks are going
+00:24:00.480 to have all all of these things uh but
+00:24:02.799 pretexting is sort of the def definitive
+00:24:05.039 feature of it being social engineering
+00:24:07.120 so it's just you're pretending to be
+00:24:08.600 someone you're not so you're saying I'm
+00:24:09.960 an IT person but you're not actually an
+00:24:11.640 IT person you're you're someone that's
+00:24:13.520 attacking uh the
+00:24:15.559 organization and then the third thing is
+00:24:17.400 sort of what's your goal what do you
+00:24:18.799 want to get out of it and uh so this is
+00:24:22.360 your influence uh and you can
+00:24:24.840 subcategorize it even though there's a
+00:24:26.279 lot of overlap between the two
+00:24:28.480 into what I call or what it's called in
+00:24:31.240 the book uh persuasion and elicitation
+00:24:33.399 so persuasion is I want the victim to do
+00:24:36.679 something so the attacker is trying to
+00:24:38.480 get them to open the door okay so that
+00:24:40.840 would be persuasion and then a variation
+00:24:43.279 on it is elicitation which is you're
+00:24:44.960 trying to get information from the
+00:24:47.399 victim so the attacker is trying to get
+00:24:49.200 the victim to disclose something that
+00:24:51.360 they're not supposed to disclose okay
+00:24:53.880 and so the techniques that an attacker
+00:24:56.640 might use there there could be some
+00:24:59.320 difference between whether they're doing
+00:25:01.080 persuasion or elicitation which is why
+00:25:02.640 we split them into subcategories but
+00:25:04.919 there's there's a lot of overlap as well
+00:25:06.440 it doesn't for a lot of things it
+00:25:07.880 doesn't really matter whether I'm
+00:25:09.640 whether the attacker is trying to get
+00:25:10.760 information or if the attacker is trying
+00:25:12.120 to get you to do
+00:25:16.240 something okay so I'm we're going to I'm
+00:25:19.080 going to show you an example so this um
+00:25:22.559 actually comes from so the author of
+00:25:25.240 this book uh
+00:25:28.360 uh did a TV series in in England uh it
+00:25:32.919 might have been on the BBC or Channel 4
+00:25:34.399 I forget where it is um so they had this
+00:25:36.679 kind of like reality show where they
+00:25:38.320 would do some scams on people and it was
+00:25:41.799 supposed as real as reality T TV is you
+00:25:44.360 know this was was real life scenarios
+00:25:46.240 and so they would actually go out and
+00:25:47.679 and do this in real life uh they would
+00:25:50.000 have hidden cameras and capture it and
+00:25:52.039 then they would reveal uh what they did
+00:25:54.720 okay and so there's there's one example
+00:25:57.159 that he himself I think in the forward
+00:25:59.000 to the book he he kind of holds up as a
+00:26:01.480 a good example of of illustrating this
+00:26:03.600 kind of framework uh in terms of
+00:26:05.440 thinking um so the uh the example is or
+00:26:10.799 the scam that they want to do is they
+00:26:13.360 basically want to find a
+00:26:15.960 victim they want to steal their bank
+00:26:19.320 card so that doesn't necessarily require
+00:26:23.120 social engineering right like if
+00:26:24.919 someone's not if they have their bank
+00:26:26.760 card in a bag and they're not looking at
+00:26:28.279 their bag and you walk by and grab their
+00:26:29.760 bag then that's that's fine but where
+00:26:31.799 the social engineering really comes in
+00:26:33.600 is in addition they want to persuade the
+00:26:36.640 victim in order to reveal uh their pin
+00:26:40.240 so like the four or six-digit pin uh
+00:26:42.760 that protects the bank card so once the
+00:26:45.799 attacker has the bank card and they also
+00:26:47.760 have the pin then they can they can
+00:26:49.399 start using the bank card or they could
+00:26:51.279 sell it off uh to someone else that
+00:26:53.120 would would use it and we'll talk about
+00:26:54.840 the differences uh there in in a couple
+00:26:58.240 stories you know later in this lecture
+00:27:00.520 okay
+00:27:01.520 now I'm going pause for two reasons here
+00:27:04.440 so the first reason is I want to pause
+00:27:07.159 and have you actually think about how
+00:27:09.120 you're going to do this okay and the
+00:27:11.360 condition is that you're not going to
+00:27:13.480 use coercion or violence or anything
+00:27:17.000 like that okay so um the victim will
+00:27:21.039 actually be happy to reveal this
+00:27:23.440 information willing to reveal this
+00:27:26.039 information and
+00:27:28.360 furthermore whether you can you can try
+00:27:30.120 and achieve this or not um when the
+00:27:32.399 victim walks out of that situation like
+00:27:34.360 when it's over the attack is over they
+00:27:37.120 actually don't know that they were
+00:27:38.320 attacked at least not not right away
+00:27:40.799 okay so that that actually is is a
+00:27:42.960 pretty hard attack to think of uh trying
+00:27:46.080 to pull off so just pause this video hit
+00:27:49.480 the space
+00:27:50.559 bar take take a minute or two or and and
+00:27:53.760 and just think think about how you would
+00:27:55.559 do it uh it's a little fun to to try and
+00:27:58.080 think about these things first and then
+00:27:59.799 when you watch the video then you can
+00:28:01.240 you can think about how they actually
+00:28:02.880 did it okay so hit the pause button
+00:28:09.919 now okay so I'm going to say that you've
+00:28:13.120 unpause the video now okay so we're
+00:28:15.039 going to watch this video now um I'm
+00:28:18.919 going to try and do this one of two ways
+00:28:21.080 this is an experiment uh because I'm
+00:28:23.120 recording this and I'm putting on
+00:28:25.200 YouTube YouTube might
+00:28:28.120 decide that this content is in violation
+00:28:30.000 of copyright it actually isn't because
+00:28:31.880 I'm using it for educational purposes uh
+00:28:34.080 but they have these automated tools and
+00:28:35.600 things like that so um I'm going to just
+00:28:38.559 try and play the video I'm also hoping
+00:28:40.000 the audio routes through uh to the video
+00:28:42.720 um so I'm just going to try and play it
+00:28:44.000 and keep it as part of this video uh but
+00:28:46.559 there's also a chance that that I have
+00:28:48.360 to edit the video out in which case
+00:28:50.519 you're going to see that that that that
+00:28:52.320 this video is going to end in a second
+00:28:55.000 and then because it's on YouTube I'll
+00:28:56.480 just put it as the next next uh video in
+00:28:58.679 the playlist I'll put the link in the
+00:29:00.159 show notes as well

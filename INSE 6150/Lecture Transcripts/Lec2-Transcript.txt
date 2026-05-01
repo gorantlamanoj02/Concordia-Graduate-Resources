@@ -1,0 +1,929 @@
+# tactiq.io free youtube transcript
+# No title found
+# https://www.youtube.com/watch/-8rEtvjW9-U
+
+00:00:00.000 Uh is there any questions about anything from last class?
+00:00:06.240 Okay, seeing none. Uh the uh Concordia research uh was going to come the
+00:00:13.360 research office was going to come and give a presentation. Uh they couldn't come in the last minute. Uh so I'll just
+00:00:18.560 show you the slides that they sent me. I don't know any of the details about this but uh it's just something for your
+00:00:24.400 information for students. Uh so there's an innovation fund within the faculty.
+00:00:30.320 Uh it's I guess it helps fund like startups. So if you have an idea uh for a business idea for a startup or you're
+00:00:36.960 already running something uh then they have money uh that's available. Uh
+00:00:43.600 they have kind of like two phases. So, in the phase one, uh it's like kind of pre uh pre-eployment and it's up to
+00:00:52.480 $10,000 and then uh they have up to $50,000 for kind of building out an MEV
+00:00:59.120 prototype. Uh there's a couple examples. I'm sure the people that would have come would
+00:01:04.879 have told you the full story behind these. I don't know what the full story is but there I guess uh companies that
+00:01:10.720 were started within the faculty that use this fund uh in the in the first days to get started. So, if you're interested in
+00:01:17.600 learning more about it, uh I'll just leave this up on the screen for a minute and of course it'll be in the recording
+00:01:23.680 as well. So, you can go back and find uh the contact information, but uh they will have two question and answers with
+00:01:30.560 pizza and uh also you can email any of the three people there to ask them
+00:01:35.759 questions about it. Uh Pascal was the one who was going to come uh to class but couldn't.
+00:01:42.720 Okay.
+00:02:06.640 Okay. So in today's class we'll uh continue looking at highlevel security evaluation methodologies. Last class we
+00:02:14.000 looked at stride. This class we're going to look at something called evaluation frameworks.
+00:02:23.680 So evaluation frameworks again are high level. High level just means that uh it's not limited to software or
+00:02:29.760 hardware. You can use it for pretty much anything. Uh but of course with that
+00:02:35.200 breadth that you get, you probably don't get a lot of depth at the same time. Uh
+00:02:40.879 stride and later we'll talk about attack trees. Uh stride is really about evaluating the security of one thing in
+00:02:47.599 particular. Evaluation frameworks are about comparing the security between different alternatives. So that's mainly
+00:02:53.760 how they differ. Attack trees are even more narrow. It's not just you're evaluating one thing. You're evaluating
+00:03:01.360 one potential attack or one security property that it should hold on one thing. So if you have one thing, you
+00:03:08.480 might have 10 attack trees for it. You would have one stride analysis. And then if you had 10 things, then you could do
+00:03:15.040 an evaluation framework. Uh the main idea of an evaluation
+00:03:20.480 framework is to sort of illustrate what economists like to say, which is that there's no solutions, only trade-offs.
+00:03:25.840 Um so generally, if there's competing ways of doing something, it's probably because there's not one way that's like
+00:03:32.480 strictly better than every other way. It's probably the case that they have pros and cons, and depending on what you
+00:03:38.640 want, you might prefer one uh over the other.
+00:03:43.680 And the deliverable of an evaluation framework is a chart, a comparison chart. And it's basically, you'll see
+00:03:51.840 it, you'll see it a lot. Um, but it basically like compares uh all the different alternatives. And then you
+00:03:58.000 have a set of properties or criteria uh that you compare it to. Okay. The deliverable is not anything
+00:04:05.599 that you have never seen before. Uh if you you know, you see comparison charts
+00:04:11.280 all of the time, right? If you buy a car, it's kind of like, okay, here's three different cars and then here's a
+00:04:16.560 bunch of comparisons between them along a whole bunch of different specifications or you know there's
+00:04:21.600 different kinds of bank accounts or different banks and here's the properties that they have. Okay, so an evaluation framework is just that but
+00:04:28.240 it's for security.
+00:04:33.520 Uh it gives a it tries we try to use it to give a neutral presentation of information which means we're not trying
+00:04:40.080 to convince you. So a lot of these are trying to convince you that their thing is better than the other. Uh the way
+00:04:46.400 they convince you is they have all the dots and nobody else has all the dots for example. Okay. Uh what we try and do
+00:04:52.479 with evaluation frameworks is it's more neutral. We don't try to sell it's not like a sales pitch kind of thing. It's
+00:04:58.880 just sort of like here's you know 10 different ways of doing something. Here's a bunch of things that you might
+00:05:04.160 want from a system that does this and here's like which ones achieve which
+00:05:09.600 properties. Um, the other thing we try and do with
+00:05:15.440 an evaluation framework is we care more about security than just security itself. So, you're going to have a bunch
+00:05:21.759 of properties that are relevant to security, but there's other things that people factor in when they make
+00:05:26.880 decisions that are not necessarily strictly about security. A great example would be cost, right? I can give you a
+00:05:33.520 super secure solution, but it costs a million dollars. And then I have one that's pretty good, maybe not as secure,
+00:05:39.680 but you know, it only costs $10 per user. Which are you going to go with, right? Um, so cost is a factor. But
+00:05:45.360 there's other things too like deployability. Like how easy is it to roll the system out? Do you have to do I
+00:05:50.560 have to install something on everyone's computer, right? I'm Concordia. I'm implementing some software security
+00:05:57.759 solution. It gives me security, so that's the pro, but every single computer on Concordia has to update.
+00:06:03.120 Every phone has to update, right? So that's like a hidden cost. Uh you can think about the usability now that this
+00:06:09.120 thing is installed. Everyone has to have this extra app and they have to put an extra pin in and they have to link their
+00:06:14.400 apps together and they have to do that every time they log into the system or something like that. Okay. So that's going to be a usability burden. So what
+00:06:20.720 we try to do in evaluation framework is we try to uh take a holistic basically anything you can think of that would
+00:06:27.360 impact someone's decision you're going to try and include it.
+00:06:34.479 So the rows of the table will be the different alternatives that you're uh comparing.
+00:06:40.319 Um the rows should actually be alternatives not sort of complimentary
+00:06:45.440 mechanisms like uh you might have rows like I don't know I'm going to use intrusion detection or I'm going to use
+00:06:52.240 personal firewalls or I'm going to use antivirus. Well the fact is you could use all three of them, right? So they're
+00:06:57.759 not really alternative ways of doing something. Um, so we like to do evaluation frameworks where they're
+00:07:03.120 truly alternatives. Uh, and you you usually are just choosing if you're doing X, you're not doing Y. If you're
+00:07:09.520 doing Y, then you're probably not doing X. Uh, generally we also exclude from
+00:07:17.039 evaluation frameworks things that are just like strict improvements over something else. Okay? So like we
+00:07:23.280 generally don't evaluate like version one of something and version two unless if version two like creates new problems
+00:07:30.560 as well as new solutions. If version two is strictly better then there's no point of doing an evaluation framework. So for
+00:07:36.880 example for Wi-Fi you wouldn't compare the web protocol to the WPA protocol to
+00:07:42.720 the WPA2 protocol because everyone would use WPA2 instead of web. you know, there's
+00:07:48.880 basically no reason to use the old generation.
+00:07:55.120 Uh, we try and do apples to apples comparison. So, we're we're trying to compare things that are solving the same
+00:08:00.160 problem, not things that are slightly different. So, like a a firewall and intrusion detection are different. They
+00:08:06.400 they kind of they have to do with network security, but they're not really solving the same problem. Um, so we try
+00:08:12.160 to compare things that are are basically solving the same problem. And we like to compare approaches as
+00:08:20.960 opposed to the brand names of doing certain things, right? So, for example, if I was comparing, let's say I want to
+00:08:27.039 buy a little car, um, instead of comparing the Tesla Model C to the Prius
+00:08:32.719 to the Gulf specifically, I might compare them as a category. I might say, okay, you have one's electric, one's
+00:08:38.640 hybrid, one's gas. The electric, it doesn't matter that it's a Tesla as opposed to a Hyundai or whatever. you
+00:08:44.800 know, we're comparing that as a category of solutions, but sometimes you'll give brands as examples. So, you'll be like,
+00:08:51.440 here's the category, and then, you know, for example, like a Tesla or something like that.
+00:08:58.560 Yeah. Yeah. Silly questions are welcomed at all times.
+00:09:12.800 when the regulation starts when we start this
+00:09:18.720 section needs to be more. Okay, so this isn't about necessarily
+00:09:23.920 finding like where to secure things. It's more like if you have a bunch of transport layer protocols and you want
+00:09:30.959 to compare them, right? Then they're all the same. They're all doing the same thing. They're all in the same layer.
+00:09:36.560 And this is just strictly about comparing which one's better than which. Yeah. So it's not going to help you find
+00:09:42.560 problems. It's not like stride. It's strictly just a comparison between existing options.
+00:09:49.600 Other questions? Okay. Uh so those are the rows. So the
+00:09:55.040 rows are the systems or approaches and then the columns are like what what does it mean to be secure? What does it mean
+00:10:00.800 to be useful to someone in terms of other properties beyond security? Um,
+00:10:06.399 this sounds really easy making these charts. It is like conceptually it's super easy. The hard part is when you
+00:10:12.720 sit down and you have to try and figure out what's good criteria and what are all the different approaches and things
+00:10:18.000 like that. It it actually is a lot harder than it seems. But we'll try and make it look easy at least for the
+00:10:23.440 lecture. Um, so if you have to come up with columns for things, uh, so usually in
+00:10:30.880 assignment one, so I'm not sure about the assignments yet. I haven't I have to check one thing with the office but um
+00:10:37.680 usually uh assignment one would be to create an evaluation framework. That's usually what we do. Um so it's something
+00:10:43.600 that you may have to do. Um so uh sometimes it takes a lot of
+00:10:49.360 iteration. So you sort of pencil in columns maybe you evaluate the system you realize oh these two columns are
+00:10:54.399 really measuring the same thing and so we don't really need both of them. um or this column really should get split into
+00:11:00.560 two different columns because it's kind of measuring two things at once. Uh that type of thing.
+00:11:06.079 What we do is we always phrase the column positively which means that you
+00:11:11.120 want it. So for example, let's say there's an attack. I could have a column here's five systems and I could have a
+00:11:17.680 column that's like it's vulnerable to this attack. Yes, yes, no. Yes, no kind of thing. Okay. Uh the problem when I
+00:11:24.800 read that chart is uh I don't know like is it good to get a yes or is it good to
+00:11:30.320 get a no. I would have to read the column title. So the column title is like it's vulnerable to this attack. So
+00:11:35.360 in that case a no you don't want to be vulnerable to the attack. So a no is a good thing. Okay as opposed to a yes. So
+00:11:41.200 what we do is we try to change the wording of all the columns so that yes is always good. Okay. So instead of
+00:11:48.079 saying it's vulnerable to the attack, we'll say it's resilient to the attack. And then if I just sort of glance at the
+00:11:54.240 table, if I see a lot of yeses, I'm like, "Okay, that's doing well." If I see a lot of nos, I'm like, "That's that's not doing so well."
+00:12:02.320 And instead of yeses and nos, we usually use dots. Like a dot, you get it or you don't.
+00:12:09.200 Okay. So then in each cell, we we kind of use like a full dot, which means it fully satisfies it. We can leave it
+00:12:15.519 empty or have an empty dot, which means it doesn't satisfy it. And then uh I like to sometimes give myself the
+00:12:22.079 ability to have a half dot um because sometimes you know there's things that kind of fall between where it's better
+00:12:27.920 than doing nothing but it's still not as good as as the best thing. Um this is not strict. You can use any metric
+00:12:34.240 itself. You don't have to use dots you know anything an evaluation framework encompasses any kind of thing. But most
+00:12:41.040 problems can get simplified to to this metric. Okay. You can usually simplify
+00:12:46.160 every problem down to something that's simple as yeah full partial or or none.
+00:12:53.680 You also don't necessarily need a partial for every single column. So it depends on the column itself. Some of
+00:12:58.959 them are very clearcut. Some of them are are a little more uh there's different ways of of doing things.
+00:13:08.079 Okay. If you write an evaluation framework and give it to someone, you're going to give them the chart. So they're going to look at the chart, but they
+00:13:14.800 also need to know what does every column mean? And for every column, what does it
+00:13:20.079 mean to get a full dot? Like exactly what does it mean? What exactly is a partial dot mean for this particular
+00:13:26.079 column? So you basically have to walk through every column. You have to say what a full partial no dot means for
+00:13:32.320 every single column. And then when you actually do your evaluation, you also need to say why you gave a system a full
+00:13:39.040 dot as opposed to a half dot. Okay? So evaluation frameworks have a lot of explanation. Basically every column is
+00:13:45.920 explained and then every cell in the table is also explained somewhere and so someone can look it up and understand
+00:13:52.399 why it it looks the way it does. Um the other thing I'll mention is that
+00:13:59.600 uh different people doing the same evaluation framework will not necessarily come up with the exact same
+00:14:05.920 table. Okay? So your columns could be different depending on what you think of. Uh even if you come up with the same
+00:14:12.240 columns, you might differ a bit between what's a half dot, what's a full dot. Uh or you might differ in deciding whether
+00:14:18.639 a system, you know, achieves that dot or not. Okay? So there is some room. It's
+00:14:23.920 not like a exact science where you know a student a room full of 30 people are all going to do it exactly the same and
+00:14:30.320 produce the exact same table. Okay? And that's fine. That's acceptable. Um, but what should be the case is that whatever
+00:14:36.320 systems are kind of dominant or doing better, they should generally be doing better across everyone's tables even though their tables are slightly
+00:14:42.639 different. Okay. Any questions so far about this?
+00:14:51.040 Okay. All right. So, we'll come back to this in a second. Um, and when we come back to it, I'm going to do an example
+00:14:57.040 that's related to passwords just so that we can see what it looks like. Uh before I give the example though, I want to
+00:15:02.320 tell you a bit about passwords just so that everyone's sort of on the same page in terms of how passwords work.
+00:15:10.000 Okay. So a password is something that you use to lock your account to you. Uh
+00:15:16.800 so generally if you go to a website, you're going to sign up for a server service, you're going to have some sort of unique identifier for you, a username
+00:15:23.839 or an email address, and then you'll have your password. Okay? And the way it
+00:15:29.199 works is when you register a password, you send your password to the website,
+00:15:34.959 you send it over a channel that's secure. Okay? And the website though once once
+00:15:41.440 it reaches the website, it drops out of the secure channel. So the secure channel is just between you and the
+00:15:46.880 website. And so the website does see your password in plain text. They know exactly what your password is. Okay?
+00:15:54.000 Then what they'll do is they'll take your password and in attempt one, not the most secure way, but one way of
+00:15:59.759 doing it is they'll just drop it in a file. Okay? So they have some file that's sitting on the server. It has
+00:16:05.279 every username and it has every password. Then later uh what will happen
+00:16:11.279 is uh you'll come back to the website, you'll put your password in and then it
+00:16:17.120 will go into the database. It will say, "Okay, Alice is trying to to log in. This is the password Alice is sending
+00:16:22.880 me. This is the password I have stored. Are they the same? Yes. Then it's the
+00:16:28.639 same user. Are they not the same? No. Then you get an invalid password. Okay. So it's
+00:16:34.720 so we'll get there eventually. Yeah. Okay. So this is the basic uh kind of
+00:16:41.120 approach. Okay. So what are all the security vulnerabilities? So yeah, the server gets hacked.
+00:16:49.519 Okay. Okay. So if someone breaks into the server, password file is leaked, right?
+00:16:56.399 Uh so every all the accounts are compromised. Any the attacker can log into any account. Plus if you use that
+00:17:02.399 same password on other websites, which lots of people do, right? Then someone might take the password that got leaked
+00:17:08.640 from site A and try it with the same usernames or emails on site B, C, and D and they may be able to get access as
+00:17:15.199 well. Okay. Do password leaks ever happen? All the time, right? You hear about it in the news. Now your operating system
+00:17:21.280 warns you Apple like every time I set a password it warns me and says you know you've used that password on 10 sites
+00:17:27.599 you shouldn't do that or we've seen that password in one of the leaks you know that that kind of thing. Okay so that's
+00:17:34.080 one vulnerability. What's another vulnerability in this scheme if you can see any
+00:17:43.440 the connection between okay
+00:17:48.480 they will be able to know the password. Okay, so let's say someone's in the middle here, right? Uh, and the password, remember, the server needs to
+00:17:55.360 get it in clear text, right? So, if someone's in the middle, they might be able to just reach in and grab the
+00:18:01.200 password off the wire and then read it. Now, they know the password.
+00:18:06.320 Any other ideas? Third party sites.
+00:18:11.520 Okay, so a third party site. Now, in this case, we'll we'll spend a lot of time on like third party sites a little
+00:18:17.039 later because we're going to look at weaving content from multiple sites. In this case, you are sending your password
+00:18:22.400 directly to the site itself. So, even if the web page is weaving stuff together,
+00:18:27.760 uh they won't get a copy of your password, but if they're running say some JavaScript or something on the
+00:18:33.360 site, there are ways that they could potentially get it. Yeah. So, cross- sight scripting type of vulnerabilities.
+00:18:40.559 other ideas. Okay. So, let's uh just we'll kind of walk through it from the user all the
+00:18:46.960 way to the server and look at what's the vulnerabilities are. So, even before the user types the password in, right, uh or
+00:18:55.280 as they're typing the password in, there is a chance that someone surveills that. Okay? So, someone might see uh it get
+00:19:02.080 passed in. Um so, that's called shoulder surfing. Uh there's this video uh
+00:19:08.720 there's a whistleblower I'm sure you've heard the name Edward Snowden and uh he
+00:19:14.240 sorry from the movie. Yeah it's from uh the movie. Yeah. So he um there's there's two movies. So
+00:19:19.760 there's a documentary and then there's a uh like a liveaction movie uh starring
+00:19:25.440 an actor uh a Canadian I forget his name who plays him. Um and uh one thing he
+00:19:32.320 does at one point is he's in a hotel room and he wants to put his password in. So he has this big elaborate like
+00:19:38.320 contraption that's kind of like a quilt and he puts his head in one end and he has his computer in the other end and
+00:19:43.679 then he types his password in. So I have a clip from the movie. You can kind of see him do it.
+00:19:50.400 Yeah. And this clip kind of weaves the documentary from the uh other one. So he is concerned about the journalists that
+00:19:56.640 are there with him. Uh Joseph Gordon Levit Levit is the actor by the way. Um
+00:20:01.840 but he's also concerned about surveillance. Right. There could be video cameras anywhere and it's top
+00:20:07.360 secret like highly classified documents and things like that. So, it's not something that you would maybe do, you
+00:20:12.400 know, when you're putting your your password in for Instagram or something, but um but for extreme cir
+00:20:18.080 circumstances, you might do that kind of thing. Okay. So, that's uh shoulder surfing.
+00:20:24.320 So, that's on the wire between not on the wire per se, but like between the user and the uh actual computer itself.
+00:20:32.799 Now when your password goes into your computer, right, you typically are going to put it in through the keyboard, okay,
+00:20:39.840 the keyboard then passes it to the operating system to the kernel and then it goes to the application uh that needs
+00:20:46.640 it. Then it's going to drop out on the network and then it's going to send across the network. Okay, so there's a
+00:20:52.559 lot of places in your computer as well uh where there might be potential uh if you have malware, it might potentially
+00:20:59.360 lift your password off. Okay. So, one example would be keystroke logging. So,
+00:21:04.559 this was an example actually from Concordia itself. Uh, so in Concordia in the library, uh, one day they walked
+00:21:11.440 around or someone reported, I'm not sure how they found it, but they saw that there was all these like dongles, uh,
+00:21:17.120 that sit between the keyboard, which is these aren't laptops, so there's a physical keyboard, there's a wire that
+00:21:22.960 connects to the computer, and then in between it there's a little dongle, and that dongle was a key stroke logger. So
+00:21:29.600 every key that was pressed on the keyboard was being recorded by that device. Then the device may if it has
+00:21:35.919 Wi-Fi, it might like just email it or drop it in a in a location or maybe the attacker comes back a week later and
+00:21:42.240 then they just put it in their pocket and and leave with it. So there's different ways they work, but every single password, you know, is getting
+00:21:49.280 logged. Now it is a raw text file, right? Because it's before the computer. So like even if someone went up and
+00:21:55.520 pounded on all the keyboard, like all that stuff would get recorded. doesn't know what is a password. It just knows
+00:22:00.799 about text. But if you see someone type blah blah blah@conordia.ca
+00:22:05.840 enter, then the next thing is probably a password, you know, enter. And you can easily write a script to to test that
+00:22:12.400 out kind of thing. Okay. Then you can malware anywhere in the stack. So it could be on your
+00:22:18.559 computer. Uh hopefully not at the kernel level, but it could be it could be in the application that's using it. Um it
+00:22:24.240 could be on the network interface, anything like that. Then we drop the password on the secure
+00:22:31.280 channel and in this case uh we we are saved by the fact that we do have pretty
+00:22:36.640 good secure channels. Okay. So generally we're going to use a protocol called HTTPS. This is something that is not
+00:22:42.960 bulletproof and we'll spend three lectures a little bit later talking about this protocol and all the different ways that you can defeat it.
+00:22:48.880 But for now we'll just assume that it's pretty good if you use HTTPS. HTTPS gives you endtoend security. So that
+00:22:55.360 means that the lock starts at the computer, it ends at the server, and if
+00:23:01.360 there's people in between, which there are, there's always, you know, routing uh machines and things like that,
+00:23:06.799 middleware boxes, uh they're always in the middle, uh they just see encrypted data. So they do see it, but it's an
+00:23:12.960 encrypted form and it doesn't get decrypted until it makes it all the way to the server. At least that's what
+00:23:18.240 HTTPS promises. Okay? So they call it endto-end encryption.
+00:23:24.320 And then the last thing is you could dump the database if you can breach the server.
+00:23:31.039 Now there's a few things we can do about the last one. So one thing we can do is instead of storing everyone's passwords
+00:23:37.600 in plain text, what we could do is we could use a tool from cryptography called a hash function. A hash function
+00:23:44.000 is kind of like a one-way mapping. So it turns some an input into a random looking output. You can't go backwards.
+00:23:50.159 So once you have the output, you can't go back to what the input was. Um but if
+00:23:56.080 you have the same input, it will always give you the same output. Okay. So the way it works here, just to confirm that
+00:24:02.720 it works is the server the first time Alice logs in and send sets like
+00:24:08.240 registers for the website, they do see it in plain text. Okay, so the server sees it in plain text, but then the
+00:24:14.320 server very quickly hashes it. They store the hash output and then they delete the input. So they never look at
+00:24:21.039 the input again. Okay. Yeah. Better if the one.
+00:24:26.799 Okay. So let's save that question. Let me explain this and then that's a great follow-up question. Okay. Um then Alice
+00:24:33.679 comes back and she logs in a second time again. She sends it in plain text. The server sees what she's alleging is her
+00:24:40.480 password in plain text. the server computes the hash of what she sent and
+00:24:46.400 because if you have a hash and the same inputs mapped to the same output, right? Then uh then it will produce the same
+00:24:52.799 result. Okay? So even though it just has a hash of it in the password, it will hash whatever she gave it. And if it
+00:24:58.960 matches, then she'll they'll assume it's the same password. If it doesn't match, it has no idea what her actual password
+00:25:04.400 is. She just it just knows that this isn't whatever she's telling them is not the actual password. Okay. All right.
+00:25:10.559 Now, here's an idea. So what if Alice hashes it instead? Then the server never sees it in plain text. So Alice sends
+00:25:17.840 the hash of her password. The server records the hash of her password. Then later she comes back with the hash of
+00:25:24.159 the password. The server stores the hash of the password. In this case, it's actually exactly the same as this
+00:25:29.600 scenario where the hash of the password is the password effectively. And the
+00:25:35.360 hash of the password would be sitting here in this database file. So even if someone grabbed the file, they would
+00:25:41.039 still get they would get what's effectively the hash or the password itself. So it's a great idea, but it
+00:25:46.240 doesn't work. Uh it doesn't actually do anything. Now the advantage of this is
+00:25:51.279 what happens if the database gets dumped? They could analyze the frequency of the passwords to try and guess if there's a
+00:25:58.880 password. Okay. Okay. So before we get there first, can they just read out everyone's
+00:26:04.080 password? No. Okay. Okay. So that's the the most obvious thing. Okay. So they can't just read everyone's password out. Okay.
+00:26:09.360 More users use the same password, they're going to have the same hash. Okay. So the there's frequency type of
+00:26:14.640 analysis. If two users have the same password, it will show up as the same hash. Yeah.
+00:26:20.159 If you do this, you can also that each batch is unique to its own user.
+00:26:25.600 Yeah. Okay. We'll get to that too. Yeah. So that's a good idea. That's a countermeasure. But we can use the rainbow table.
+00:26:31.600 Okay. So that's another problem too. Yeah. So salts and rainbow tables, they're coming in a second. Um well
+00:26:37.360 actually explain a rainbow table. That's actually what I want to say next if you know what it is. Can you explain it or
+00:26:47.120 so basically in the table we've got a base password and then we get the hash of it and then we get the hash for that
+00:26:53.120 hash and whenever someone is able to crack a certain cell in that table then
+00:26:58.559 they know they could go backwards and crack the initial password. Okay. So that's a little more sophisticated. It's a little simpler
+00:27:04.480 than that. So preconuted hashes like
+00:27:09.679 of what though? Okay. Okay. Okay. So yeah.
+00:27:17.760 Okay. Sure. Sure. Sure. Okay. So remember if you hash the same thing twice, you get the same hash output. So
+00:27:24.559 if you have a guess, I can't reverse the hash. So I'm looking at this hash. I have no I can't go backwards. But if I
+00:27:30.960 have a guess at what it is, can I check whether my guess is correct or not? Yes. Okay. If I'm wrong, it doesn't help
+00:27:37.919 other than it wasn't that password. But if it's right, then I've cracked the password. Okay. So, what I can do is I
+00:27:44.559 can just guess every word in a dictionary. Or I can get lots of common passwords where passwords got leaked
+00:27:51.279 without being hashed. I could say, "Oh, those are the types of passwords that people use." And I can guess all of
+00:27:56.399 those. Or what I could do is I could say, you know, a lot of times people will like replace an I with like a Yeah,
+00:28:03.760 because it like requires one number and one special character or whatever. So I'll take my dictionary of English words
+00:28:10.080 and then I'll just replace, you know, symbols or or things. It's called lit speech. And so I'll make a whole bunch
+00:28:15.360 of variants. Okay, how fast can I do this? Hashes are like nearly instant.
+00:28:20.480 Okay, computers can do hashes, you know, like like I forget what the hash rates are. Bitcoin like does tons of hashes
+00:28:27.279 like every second, but you can hash really really fast and you can guess and create guesses really really fast. Okay.
+00:28:33.679 And the the next thing is uh let's say I do it. So that's what a rainbow table is. A rainbow table is just a a bunch of
+00:28:40.080 guesses and what their hashes are. And the nice thing about it is if I do it
+00:28:45.760 for my dictionary, you don't have to do it. I can just give you my rainbow table
+00:28:50.880 and then it you don't even have to do the work of of hashing all your guesses. you just look up the thing that you're
+00:28:56.480 trying to crack into my dick rainbow table. Okay, so different people can can keep adding to a rainbow table as long
+00:29:02.960 as the hash function is the same. And most people use the same hash function they'll use or a couple from a small set
+00:29:08.720 of hash functions MD5, Shaw 3 or SHA 256.
+00:29:13.840 Okay, so rainbow tables. So, so hashing the password is strictly strictly better
+00:29:19.120 than not hashing it, but at the same time it's not that secure. uh if people
+00:29:24.640 are choosing simple passwords then you're going to be able to guess it and rainbow tables is the ability of one
+00:29:30.880 person to do it do all the work of all the hashing they have a computer with a bunch of GPUs then they just put it as a
+00:29:37.279 bit torrent file and then everyone can download it and they can do it nearly instantly and there's also the issue of like if
+00:29:42.720 there's a weak hash being used then they could probably do some collision okay yeah so weak hashes also are
+00:29:49.760 relevant uh because I'm do crypto I'll tell you But um you're right that that
+00:29:55.840 when a hash function breaks, hashes usually have two properties. So one property is that you can't go backwards and then collisions is the other one.
+00:30:02.720 The property that breaks first is collisions and collisions doesn't help you here actually. So you would have to
+00:30:08.240 break the other property which is that to go back and even old hash functions like MD4 and MD5 people haven't broken
+00:30:16.880 that pre-image resistant yet. They've only broken collision resistance. So yeah, even an insecure hash function is
+00:30:22.320 still safe for this kind of application. But yeah, but it's a good point.
+00:30:27.360 Okay, then what we can do as well, this is just another like tweak that we can do is so it was mentioned that we could
+00:30:33.600 add salt. What's salt? Salt is just a random number. Okay. Uh we add it to
+00:30:39.360 every password and we write we write the salt down. I wish I had a slide that showed it, but we write the salt down
+00:30:44.960 into the file itself. So if you go and look at Alice, you'll see the hash of it
+00:30:51.039 and you'll see her salt sitting there as well. It's stored. Okay. So the attacker can still do a rainbow table, but the
+00:30:57.919 difference is I can't use a rainbow table that someone else made. I have to do it from scratch myself. Okay. So salt
+00:31:04.559 don't solve rainbow tables per se, but what they do is they force you to do all the work yourself. the hashes unique
+00:31:11.600 even though the password so because the salt is stored here and
+00:31:16.720 when they breach the database they get the salt it's not unique anymore because
+00:31:22.240 you have the salt. Yeah. But but what it does is it it just means that I I can't
+00:31:27.360 use someone else's rainbow table because they didn't have that salt value. And then what the the website should do is
+00:31:33.200 they should use a different salt for every user. So I also can't crack all users at the same time, right? I have to
+00:31:40.080 really target. I have to say I'm attacking Alice now and then I have to do the full rainbow table for that value
+00:31:45.840 of the salt. And then if I want to crack David later, I have to use his salt value and I have to start all over
+00:31:51.200 again. Okay. And then another thing you can do is instead of storing the hash output, you could make them hash it a
+00:31:58.399 thousand times and then store it. And so this takes a little more time to compute. So it slows it down. Now the
+00:32:04.880 the the problem here is it also slows it down for the website just when they're checking passwords. So someone puts
+00:32:11.440 their password in now it has to hash it a thousand times and then check it. Okay. But if you're doing a rainbow
+00:32:17.279 attack, right, you're guessing faster than most websites are handling passwords and so it's probably going to
+00:32:24.000 hurt the adversary more than it's going to hurt you as a website. So it's it's hurting both of you. slowing that
+00:32:30.080 process down, but you're really really slowing it down for the adversary that has to to do a rainbow table uh by by um
+00:32:37.600 doing iterated hashing. So there are standards like PB KDF2
+00:32:43.919 uh that that have all this kind of stuff worked in to it and that's how now people will store passwords.
+00:32:52.640 Okay. All right. Any questions about that?
+00:32:58.799 Yeah or just use which
+00:33:04.399 uh I don't know I don't know that algorithm. Yeah.
+00:33:12.320 Okay. All right. Now let's talk about passwords themselves. So we'll take a step back. Uh so the vision for
+00:33:19.519 passwords uh first off way way way back in the day computers didn't have passwords and actually computers were
+00:33:26.480 just used by one person. And so that's like the original and then people started sharing computers but there was
+00:33:31.760 no users or accounts and you know if I sat down at a computer I could access all of your files and vice versa. So
+00:33:37.440 people said we need accounts we need passwords and the vision was that you would have a different password for
+00:33:43.919 every computer that you used and uh that you would remember it in your head.
+00:33:49.760 You'd never write it down or anything like that. Okay. So that was the original model. Then when we moved to the web, it just sort of got moved from
+00:33:56.799 computers to websites. So now there's lots of different websites. You have a password for each website. They're different and you memorize it and keep
+00:34:03.600 it in your head. But then the web exploded and now we have accounts at a thousand different websites and it's
+00:34:09.040 impossible now. Okay, there's no way that you can memorize a thousand unique passwords and actually remember which
+00:34:14.480 one's which unless if you have some sort of system, you know, for for for doing it. Okay, so passwords sort of became
+00:34:22.480 untenable and so what people said is well can we do better? Is there anything we could use instead of password? So you
+00:34:28.800 want to log into a computer or a website instead of using a password what could you use?
+00:34:34.079 Something that you are or something that you have. Okay, so the broad categories of of um
+00:34:40.560 authentication are broken into something you know which would be like a password, something you have and then something
+00:34:46.879 that you are. Yeah. So what are some examples of halves or ours?
+00:34:52.560 Biometric. Okay. Okay. So biometric would be one. Okay. So biometrics would be, you know,
+00:34:57.599 face, iris, fingerprint. My computer has a fingerprint reader on it. I can log in
+00:35:03.200 uh or give system permission roots. Yep. Secure. Okay. So then hardware would be like something you have. So
+00:35:09.839 like some sort of like token that you walk around with like secure key or an RSA token or something like that.
+00:35:16.560 Okay. Onetime codes. So some sort of thing where you put the phone in the loop. Uh so you have a username, you
+00:35:23.200 have a password. Uh two-factor authentication also would fall under that. We we send a code to your phone or
+00:35:30.000 to an authenticator app or something like that and then you put in the code as well.
+00:35:35.280 So fingerprints two factor uh secure like secure tokens
+00:35:45.359 like single Okay, single sign on. So instead of logging, instead of me creating a
+00:35:51.520 username password for this website, I'll just use my existing Facebook, Google, Apple, whatever
+00:35:57.839 account, other ideas.
+00:36:03.119 What about passwords themselves? So passwords, you know, you're probably thinking like alpha numerical. Is that the only kind of password?
+00:36:11.119 Anyone use Android? What do you do to unlock it?
+00:36:16.720 Yeah. So, you have a pattern or you draw. There's some research that shows that patterns are easier to remember
+00:36:21.920 than um other things. And there's a bunch of experiments with like could you show someone a picture and ask them to
+00:36:27.680 click and that's where they click is kind of like their password and then they come back later and they click on the same things. So, those are called
+00:36:33.520 graphical passwords. Uh any other things,
+00:36:38.640 sorry, fingerprint. Okay. So, fingerprint. Yeah. Biometrics,
+00:36:44.240 face ID as well. So computer, my computer has a fingerprint and my phone has Face ID and
+00:36:52.320 Okay, so I think we did pretty good. There's a few I can think of, but let's go through them. Okay, so two-factor
+00:36:57.680 authentication. So this could be based on on text message, but there's other ways of doing it as well. Uh graphical
+00:37:05.040 password, so like a swipe pattern. Biometrics, so face ID, fingerprints,
+00:37:10.240 that type of thing. Another one's crypto keys. So you could just have like something that's stored on your computer
+00:37:16.320 like a secret key. And the advantage here is there's no user interface where you have to type anything in. Your
+00:37:21.680 computer just goes, they grab it and then boom, you're in. So if you use SSH,
+00:37:26.800 for example, that's it just logs you in once you set your keys up. If you use like Bitcoin blockchain kind of stuff,
+00:37:32.480 you uh usually have a password that locks the key. So you can have a key that's locked with a password, but once
+00:37:37.599 you unlock the key, then it just it does things with your key.
+00:37:43.520 Um, okay. Another one is password manager. So in this case, we do passwords, but instead of me remembering
+00:37:48.800 them in my head, my computer remembers them for me. It generates them for me, so they're really random and secure, and
+00:37:55.280 they have special characters and all of that type of stuff. And maybe I have a master password or something that that
+00:38:00.480 like gets me into the password manager, but other than that, I don't have to type passwords in all the time. So,
+00:38:05.839 personally, this is what I use. This is the solution that I like. Sometimes I'm forced to use one of the others.
+00:38:12.079 Uh hardware tokens. Uh so, this is like an RSA token. There's other ways of doing it. Uh this one is kind of like a
+00:38:18.880 two-factor authentication where there's a code, you type the code into your computer as long with your uh username
+00:38:23.920 and password, and it lets you in. uh single sign on
+00:38:29.839 and there's other things too that are related to passwords that we won't consider. So like like personal
+00:38:35.680 verification questions. So usually that's for like resetting a password as opposed to authenticating. Although of
+00:38:41.359 course if you can reset a password you can also authenticate with it. So it's sort of relevant but we won't consider
+00:38:47.040 it. And then there's things like captures or if you put your password in three times it locks you out.
+00:38:53.920 Yeah. Yeah. to prevent like exhaustive search attacks, brute force attacks, uh geoloccation. So like if I uh am logged
+00:39:00.800 into Gmail, I say keep me logged in, but then I fly to Europe or Asia or Africa or somewhere and then it's like oh you
+00:39:06.960 are somewhere completely different. I'm going to make you log in again even though you have the secure session already.
+00:39:13.839 Okay. So what we're going to do is we'll take these eight and we'll put them into an evaluation framework. Okay. Okay. So
+00:39:20.240 in evaluation framework we have our rows and now what we want to do is we want to come up with columns uh for them.
+00:39:29.599 Okay. So to come up with columns uh what we'll do is we're going to look at
+00:39:34.640 properties that have to do with security. And then like I said we want to consider other kinds of things like
+00:39:40.720 cost and how many servers do we have to change and things like that. And so uh other categories will kind of lump into
+00:39:47.680 deployability meaning how hard is it to roll the system out and then usability is like the human factor. So with
+00:39:54.160 passwords you know the human factor is like one of the the key aspects. Okay. And so we'll try to come up with columns
+00:40:01.359 uh in usability in deployability and in security. Uh sometimes we call this a
+00:40:06.640 UDS framework for usability deployability and security. uh it comes from this paper and this
+00:40:13.440 paper uh has an evaluation framework for password alternatives. I'll show you
+00:40:18.720 their evaluation framework at the end. It's going to be a lot more detailed than what we're doing uh in the lecture,
+00:40:25.440 but we'll we'll try and do it ourselves first and then I'll show you what it looks like, you know, if you go to a
+00:40:30.560 real academic paper because it's obviously going to be a little more sophisticated and detailed.
+00:40:38.560 Okay. So the first thing we'll start with is usability. Um so usability is we're going to do two
+00:40:45.520 lectures on usability next I think. Um and so we'll I'll give you some methodologies where you can uh uh
+00:40:54.240 evaluate usability very thoroughly. Um but for now it just has to do with how
+00:40:59.599 easy is it for the system for the user to use. And the idea is that if you have a system that's not easy to use, users a
+00:41:06.960 won't use it. They'll make mistakes which will slow them down or cost money. Uh they may try and find ways to
+00:41:13.520 circumvent it. So they might try alternative ways. So instead of doing the secure way, they'll do an insecure
+00:41:18.720 way just because they don't have to do that authentication step. Um so these are all drawbacks to usability. So if
+00:41:24.960 you have a system that's very secure, but it's weak on usability, it might not actually be beneficial. it might not
+00:41:31.119 actually increase your security to deploy it because if everyone hates it and they try to avoid using it, you
+00:41:36.800 might end up less secure than you were before. Okay. And then uh deployability will be like cost and and things like
+00:41:43.119 that. Okay. So from a usability perspective, let's go back to this list here.
+00:41:51.359 Are they kind of all the same in terms of usability or can you see some differences where some of them feel like
+00:41:57.280 they they maybe are easier to use and some of them are maybe harder to use and what are those differences?
+00:42:05.119 Okay, so biometrics are easier than a password. Why? It's an obvious thing but just say why?
+00:42:10.720 Because uh you always have it. Okay, you don't need to remember it. Yeah. Also
+00:42:16.960 uh in any scenarios you can use it. For example, your screen. Okay. Okay. So, we it was nice. You
+00:42:23.599 broke it down to two things. So, with a password, you have to remember it. So, biometrics solves the memory part. So,
+00:42:29.680 now I don't have to remember it anymore. Uh, and then there's the actual using it. So, when I put a password in, I have
+00:42:35.920 to type it out. It takes a few seconds. Uh, if I have some sort of disability, maybe I broke my hand, I have a cast or
+00:42:41.520 something, it could take a lot longer. But with a fingerprint, it's easier. Now, of course, if I have a did
+00:42:47.839 something to my finger, right, then you have the flip problem, right, where it's it's harder to do. Um, but anyways, it's
+00:42:55.680 effortless to authenticate with a fingerprint. It's not 100% effortless
+00:43:02.240 because I still have to put my finger down. Is there anything on this list that's actually 100% effortless?
+00:43:10.079 Okay, so password manager, yes. Especially if you don't have the master password or you just put it in once, it
+00:43:15.280 just automatically does it. Single sign on if you're already signed in, then it's all good. And then cryptographic
+00:43:21.760 keys would be another one. So keys are just even if you're not signed in, even if you don't have a master password, it
+00:43:27.359 just it grabs the key and it's done. Like you don't have to do anything. You mean like security keys?
+00:43:33.040 Uh so cryptographic keys, I mean a file that's on your computer. If by security keys, you mean like like the USB things.
+00:43:42.480 on something. Oh, sorry. I know what you're saying. Yeah. Yeah. So, secure keys are are
+00:43:47.760 that. Yeah. So, they're cryptographic keys usually wrapped with a biometric though. So, it's
+00:43:53.200 like it's the same as biometric, but you still have to put the finger down. Correct. Correct. Yeah.
+00:43:58.400 Yeah. So, it's actually a combination. So, it's a cryptographic key with a biometric to access the key. So, the key
+00:44:04.240 is stored in a way that the operating system can't see it until you authenticate. Yeah.
+00:44:10.480 Okay. Uh, so that's that's one. So, how many times do I have to remember it? Uh, what do I have to do to actually
+00:44:16.720 authenticate? So, there's going to be some differences here. Any other differences that you can spot in terms
+00:44:21.920 of usability? Some of them still have an object.
+00:44:32.160 Okay. So, I have to carry around this token. If I lose the token, then I can't
+00:44:37.359 authenticate. If I lose my phone or my kids playing with my phone, then you know I have to go and grab it out of
+00:44:42.400 their hands and they're screaming at me because they want to play Roblox. Never happened. Um but uh yeah, so that that's
+00:44:48.640 the kind of uh thing. So it's that's a usability concern. Anything else? Also two factor authentification maybe
+00:44:55.599 the sending server is down. So you may not receive the pass for something.
+00:45:02.720 Okay. Okay. So there could be some sort of so that might go more to deployability, but it could also go to usability. So if there's some sort of
+00:45:08.240 disruption, it's easier to to so you could think of the disruption of all of them. So passwords, it's in my head, so
+00:45:14.560 there's not a lot to disrupt it. Um, tooth factor, I'm dependent on a server.
+00:45:20.079 Uh, graphical, it's kind of like passwords. Biometrics, it's kind of with me. Keys, if I if I'm not on the device
+00:45:27.119 that I stored my key, I sit down to a new device, can I log in? No. So that's another usability property
+00:45:32.480 that's sort of related. Um, password manager again it's tied to my specific
+00:45:37.839 computer. Uh, hardware token is something that I could lose. And uh,
+00:45:43.520 single sign on is is um, yeah. So, it also has a server in the
+00:45:48.800 loop. So, I have to ping off Facebook server. If it's down, then I'm not going to I'm not going to get the answer.
+00:45:56.240 What about two-factor authentication versus a password? Which would you rather put in? If you had a choice, you
+00:46:01.680 didn't care about security. Would you rather just put your password in and be into your account or would you rather have to or would you want to copy a code
+00:46:09.040 out of your text messages and put it into the website? Okay, only password, right? Um, so it's
+00:46:15.280 you you going to copy something out of a text. It's some like long random thing. It's kind of like hard to remember what
+00:46:20.960 it is. You're kind of like looking back and forth. Do you make mistakes or there's usually like the magic links
+00:46:27.040 where you just have to click on it and you sign into your account? Yep. Exactly. Yeah. So there are ways of polishing all of these as well. So the
+00:46:34.560 when we rank them, we can take that into account as well. So like two factor like one thing that I love is that my phone
+00:46:41.359 is an iPhone and my computer is a MacBook. I have iCloud. So I can copy and paste from my phone. I can copy on
+00:46:48.000 my phone and paste on my computer. So I can just copy it on my phone and then paste it. So it has a shared clipboard. But like those are the kinds of things
+00:46:54.000 that you don't always have. Okay. other usability things that you
+00:47:00.079 can spot. So I think we did probably pretty good. Let's uh see what we came up with. Oh,
+00:47:07.920 sorry. I guess I have uh some points, high level points about each of them and then we'll go through them. Um okay,
+00:47:14.319 deployability. So this is basically how easy is the system to set up? What are the barriers or frictions uh to setting
+00:47:21.760 it up? And then security is uh how secure the system is. So we'll do the same exercise for deployability and
+00:47:28.000 security a second but for now let's uh look at usability. Okay. So nothing to
+00:47:33.440 memorize. So do I have to memorize something or not? Easy to learn was something else that that was suggested
+00:47:39.040 in the paper like how easy how cognitively demanding is it uh to try and figure out what's going on? Uh can
+00:47:45.440 you use it? So when you're typing the thing in or you're swiping your fingerprint or whatever it is, how easy
+00:47:50.800 is it at that point? Nothing new to carry. meaning like do you have to carry a token around and it could be something
+00:47:56.480 old to carry like you're probably carrying your phone anyway so two factor is a little better than RSA but it's
+00:48:02.160 still worse than not having to carry anything at all right so that's where if I have nothing new to carry um I give a
+00:48:09.280 full dot if I have to carry around this RSA token it's not getting the dot but if I have to carry my phone around I
+00:48:14.960 might give a half dot because you know it it is something I have to carry around but I'm also probably carrying
+00:48:20.400 around anyways um scales to thousands of passwords. So the the the ones that don't would be
+00:48:26.800 like you memorize your passwords or you memorize your graphical passwords or whatever. You're not going to memorize a
+00:48:32.720 thousand different things. Uh errors we talk about and then uh recovery from
+00:48:37.839 loss is the idea that like can I lose things or can servers go down and things like that and I can't authenticate as a
+00:48:43.920 result. So how resilient is the system to those kinds of things.
+00:48:49.280 Okay, next is deployability. So let's just go back to the list. So you're Concordia
+00:48:55.280 and you decide that hey instead of everyone using passwords we're now going to use
+00:49:00.880 single sign on. We're now going to use fingerprints. We're now going to use whatever. Okay. So from an IT
+00:49:06.240 perspective, are there ones that you like or you don't like? And then also from the user's perspective, right? I'm
+00:49:13.599 a user and I'm being forced to now use one of these things. Are there deployability concerns for me? So either
+00:49:20.640 of them are acceptable, but what are your ideas? Are they all kind of the same if you want to roll these out or do some of them have a bigger impact than
+00:49:27.359 others? Single sign on is easy and manageable. Okay, the hardware tokens are that expensive.
+00:49:34.000 Okay, the token for each person. Okay, so hardware tokens are in terms of cost probably one of the worst ideas
+00:49:39.599 because you know you have to give every Concordia person a hardware token. They have to come in person. They have to get
+00:49:45.440 it. you have to like you have to link the token to their account. uh they lose
+00:49:51.119 it then they're coming back for a new one you know so it's just like a deployability nightmare right manager is going to require subscription
+00:49:59.680 okay so possibly yeah depending if it's a third party or what it is yeah
+00:50:07.359 so single sign on all it also depends on where the signin is but one thing it does require is a new server so you're
+00:50:14.160 going to have a server that has to handle all this sign on stuff and it's going to have to handle it for all the
+00:50:19.599 services that people are using and so that server is going to get hammered. So that it's another infrastructure cost.
+00:50:26.240 Yeah. What about biometrics? Could could to get into Moodle can we just switch to to
+00:50:32.720 fingerprints? No. Okay. Why not? It should be fine because every person
+00:50:38.720 has a device and their device already has a biometric which is
+00:50:43.760 do they do they though? We couldn't because there would be no
+00:50:50.319 way for the biometric solid.
+00:50:58.800 Okay. Okay. So, there's a couple of problems here. So, the first is do users have devices capable of reading fingerprints. Maybe, maybe not. But even
+00:51:06.880 if I have a MacBook that has it, does Apple give Concordia the right to read a fingerprint through its fingerprint
+00:51:12.800 reader? It doesn't, right? It could probably do the verification on it side and then just get the answer.
+00:51:18.480 So potentially potentially something like for example Apple Pay you're using the Apple service to pay
+00:51:24.240 them but the verification is being done by Apple. Yeah. So that actually is exactly what secure keys is is it's basically like
+00:51:31.359 because this person authenticated with their biometric I'm now going to give you a cryptographic attestation that
+00:51:37.680 they are that they did do that and then you can accept that as authentication. Yeah. The problem is I don't have
+00:51:43.359 fingerprint on my phone. So now I can't do Moodle on my phone. And not everyone, despite what you say, not everyone's
+00:51:48.960 going to have a laptop that has a fingerprint reader. Not everyone will have a laptop. Period necessarily. Yeah.
+00:51:54.480 If you're on a desktop, you won't. So yeah. Then the other question is like, how do you get everyone's fingerprint,
+00:52:01.280 you know? So now when we get our student cards or whatever, we also have to scan our fingerprints. Do we like that? Do we
+00:52:06.800 like Concordia having our fingerprints? Maybe, maybe not. I went to Disney World. We had to use our fingerprints to
+00:52:12.800 get in. It was like kind of sketchy. But also, there's a side cost to restore all
+00:52:19.040 the data. Sure. On a new server. Yeah. Exactly. Yeah. So, you have to
+00:52:24.800 store it. And uh now it's like images. So maybe it's takes a little more students. Yeah. And a lot of students as well.
+00:52:31.040 Yeah. Say it louder. The
+00:52:36.480 database could get leaked. Yeah. The database could get leaked too. And then uh again you have this sort of
+00:52:41.520 hash problem but but yeah then now people's biometrics are floating around the internet instead of just their passwords. You can't change your
+00:52:48.240 biometric. I mean you have 10 chances I guess but uh once you once you've used
+00:52:53.520 all 10 fingers you're not going to be able to change it again. Uh anyways. Okay. Um let's see what I had for my
+00:53:02.160 list. Okay. So we talked about the expense. uh do we need new servers to put up? Uh do
+00:53:09.680 we have to change the client side? So like do we have to change how their browser works? Do we have to put an app
+00:53:15.280 on their phone or on their device? Uh that kind of thing. Do they need a password manager now? Um other things
+00:53:21.440 they consider in the paper is like has the technology been around for a while or is it something that like someone
+00:53:27.040 thought of last year and uh how open is the protocol so that other people can kind of plug into it and you could have
+00:53:33.440 some transparency in terms of what's going on. Okay. And then the reason we're all
+00:53:38.880 here, security. Are these all would you say equally secure or are some of them
+00:53:44.400 more secure than others? So just set aside who cares about usability even if it's worse on usability, even if it's
+00:53:49.839 super expensive. Just set that aside just purely on security terms. Which of these are are better than others and
+00:53:56.559 why? Password is weak. Okay, passwords are weak. Why are passwords weak?
+00:54:02.559 stolen by many points before it access
+00:54:08.880 the server is not handling them properly or they get broken at some point. Okay, so there's the whole governance of
+00:54:15.359 the password itself from the user all the way to the server and where the server is storing it. So that is weak
+00:54:21.760 but most of these have a similar property. Usually you have to store something to recognize the user. So I
+00:54:26.960 don't know that you get away. We could go through them but I'm not sure you get away. The reason I would think you passwords are weak is because they're
+00:54:32.960 human chosen. They're easy to guess usually. Yeah. Or low entropy. Yeah.
+00:54:40.160 Depends on the form that we're going to use. So some forms are weaker than others. Like we're going to use some
+00:54:46.400 authenticator app on the mobile phone. It's better than using something that's related to the SIM card which can be
+00:54:52.640 stolen or maybe a copy of.
+00:54:58.160 Sure. Sure. Yeah. So, we'll talk about SIM swapping attacks much later. Um, but
+00:55:03.359 definitely like the reason we have authenticator apps now is because if you're text messages get routed to
+00:55:08.800 someone else's number, then they you've broken two factor authentication for them. Biometric is stronger.
+00:55:17.440 So, it's usually around.
+00:55:22.640 Okay. Yeah. Yeah. Yeah. So, biometrics, uh, well, I have a slide about it a little later, but they tend to be not as
+00:55:27.839 random. You you basically can live in three worlds. There's like a user chooses a secret. They're not going to
+00:55:33.839 do a good job of it. Um, in the middle, you have like uh a human is born with a
+00:55:40.400 certain random pattern on their body. And that's usually a little bit better than something they would choose themselves. And then you have like a
+00:55:47.040 machine chose it and it's 100% random as as in so far as a machine can generate randomness. And then that's like very
+00:55:53.520 very strong kind of thing. Yeah. So the ones that have that have uh machine generated randomness would be two-factor
+00:56:00.160 authentication because that code that you get is random, right? So that's why it's augmenting your password with true
+00:56:06.640 randomness. It's not forcing you to memorize it, right? That's why it's serving it up to you, but the adversary
+00:56:12.960 still needs it and the adversary is going to have a hard time guessing it even if they can guess your password. So that's like the whole motivation behind
+00:56:19.200 two-factor authentication. Um, cryptographic keys are random, like as random as you can get. Password managers
+00:56:26.559 will choose, if you let them choose the password, not just store it. They'll choose a random password for you. And so
+00:56:32.400 if, in my opinion, if you have a password manager, you don't need two-factor authentication really. Um, at
+00:56:38.160 least from a randomness perspective. Uh, hardware tokens will have randomness and single sign on will be as strong as your
+00:56:44.799 master password on your account, which is probably human chosen, therefore not strong.
+00:56:51.280 Okay, so that's like sort of the strength of them from a guessability perspective. Uh, are there other
+00:56:58.000 security considerations beside that? What if an attacker wants to keep you
+00:57:03.599 out of like lock you out? So remember stride. So we have like denial of service. Are they all equal? Do you
+00:57:09.520 think in terms of denial of service?
+00:57:14.640 password.
+00:57:22.880 Yep. Sure. So, you could I could log in with your account 10 times with the wrong password and then lock you out for
+00:57:28.319 30 days or 30 minutes or something.
+00:57:35.920 Okay. So, I think where someone sending to someone
+00:57:43.599 and the person had enough and just accepted the point
+00:57:53.119 of service. Okay, that's interesting. Yeah. So, you could uh annoy the user enough that they just try and get rid of it. Um, but you
+00:58:00.319 can any anything that has a server in the middle as well, you could try to attack that server and take it down.
+00:58:08.000 Fishing. Okay, fishing is another great uh uh example. So, is there a difference
+00:58:14.880 in terms of fishing between these? Are some of these easier to fish than others? Let me put that way.
+00:58:24.799 Okay, so password you can fish. You go to the wrong website, you put the password in, you get fished,
+00:58:30.160 right?
+00:58:41.839 factor. Okay. Okay. Uh so two factor this is how I would fish with two-factor. Um I would
+00:58:50.160 the user would come to my fake website. They'd say this is my username password. I would take their username password and
+00:58:55.760 submit it to the real site. The real site would say you need to enter your two-factor authentication. Then I would
+00:59:01.440 go back to the user and say okay you have to enter your two-factor authentication. they give it to me in the middle and then I just give it back
+00:59:07.680 to the website. So if I'm storing passwords passively, it won't work because I won't get their two-factor.
+00:59:14.480 But or I'll store it, but then by the time I try to break into their account, then it's already expired.
+00:59:21.119 Yeah, I could steal the session, but the session won't live long enough for me to steal it. But if I'm in the middle and
+00:59:26.480 I'm stealing it, if I'm getting access at the same time that they're actually authenticating, like it's a real time active attack, then two-factor won't
+00:59:34.240 save it. Yeah. Targeted fishing. Yeah. So for targeting fishing, I'd
+00:59:39.599 probably be real time in the middle and then uh but even for like just fishing everyone. Um yeah, so targeting fishing
+00:59:46.799 we sometimes call spear fishing. And we'll talk about that as well when we talk about social engineering. But is
+00:59:52.640 there any of these that are resistant out of the box to fishing?
+00:59:58.079 So yeah, sort of. If if you install the mailware in the
+01:00:03.119 kernel level, you can access the cryptographic. Sure. Sure. Sure. But what about just a fishing website? So I lure you to my
+01:00:09.119 website. So with cryptographic keys, it depends on how it works. But if I'm just like, "What's your key then?" And the
+01:00:14.480 user says, "Okay, send the key." Then it's not going to help. There is one that actually helps. So you might not
+01:00:19.680 think about why it helps but it it does. So the one that helps is password
+01:00:25.920 managers. Why does that help? Because you have to explicitly specify
+01:00:31.359 the website and it won't prompt you to enter unless exact. Exactly. Exactly. Yeah. So a fishing
+01:00:37.119 website is a website that looks like my real bank thing, but it's not actually my real bank website. It's not at that
+01:00:42.400 URL. My password manager will be like, I've never seen this website before. You don't have a password that's saved for
+01:00:47.680 it. It doesn't stop me from like d being like, "Oh, no. I'm sure I have it." I open the password manager up. I look for
+01:00:53.280 RBC and then I copy paste it. But at least out of the box, it's not going to just paste my password into a fishing
+01:00:59.119 website. The thing is that sometimes you have
+01:01:04.160 names
+01:01:09.200 get used to having not name. So you just get it.
+01:01:19.760 protection. Okay. So, that's possible, too. Yeah. So, I you sound like someone that uses a password manager a lot. So, a lot of
+01:01:25.599 times you'll be logging into RBC, but they're they'll have like a different server that does their login
+01:01:31.119 authentication and then passes it back to RBC. And so, my my website was saved or like I'm logging into TSN or Bell or
+01:01:38.960 Crave. They're all owned by the same server, but like my Bell password doesn't copy over to my TSN password
+01:01:44.799 even though they're all the same kind of thing. And so you as a user you often are going into your password manager and
+01:01:51.040 taking a a password that you have saved for one website and using it on a different website.
+01:01:56.960 Subdomains. Yeah. So subdomains usually the password manager doesn't care about because the assumption is that the top if it has the
+01:02:03.599 same like uh domain not top level domain but the same domain then it will uh it's
+01:02:08.640 owned by the same people even if they're different subdomains. But yeah.
+01:02:14.000 Okay. Let's see how we did. All right. So, we talked about guessing.
+01:02:19.680 Another thing we didn't talk about is impersonation. So, like pretend I'm pretending to be you. Um, how easy or
+01:02:26.160 hard is that? So, if it's a password that you chose, maybe I could guess it if I know a lot about you, right? But if
+01:02:32.240 it's your fingerprint, I don't know it any more than anyone else's. Um, we can
+01:02:37.680 think about malware. Uh, so if there's malware on the machine, uh, does that does that impact things? if there's a
+01:02:44.160 keystroke logger um or someone's looking over your shoulder like the Edward Snowden thing uh you know if it's if
+01:02:51.440 it's a password manager someone looking over your shoulder doesn't matter right because the website your browser just
+01:02:56.559 puts it or your operating system puts it directly in the website but if I'm typing it in then I care about whether
+01:03:02.000 people are watching um fishing we talked about theft can I steal something if I
+01:03:08.720 steal your RSA token what does that mean doesn't necessarily mean they get into the accounts But we can think about
+01:03:14.160 that. Um, and then another one too is um, we didn't talk at all about privacy,
+01:03:19.839 but uh, what why is it that I sort of gave the answer before the question, I should have asked the question first.
+01:03:26.079 Why is it that Facebook is so generous that they let you, you know, you start a a game and you release it and instead of
+01:03:32.720 you having to deal with usernames and passwords, you know, Facebook's going to do that for free? Advertising.
+01:03:38.160 Yeah. So advertising and also just data, right? So they know every time someone
+01:03:43.920 plays that game, Facebook knows what game they're playing. They know who they are and every other thing that someone's
+01:03:50.000 used single sign on with, they can triangulate all that data. So they get a much richer profile of what the user is.
+01:03:56.079 Okay? So single sign on, it's a nice solution, but it's not always benevolent, right? Like Google's not
+01:04:02.880 doing it because they're, you know, they they care about security necessarily. I mean, they do care about security, but
+01:04:09.359 uh that's that's not like their primary motivation. uh for doing it. Uh they want that data right that comes with uh
+01:04:16.000 single sign on. So single sign on uh you have a trusted party and then you also
+01:04:21.359 uh have a privacy uh consideration as well.
+01:04:28.640 Okay. So now what we'll do is we'll kind of walk through uh it one by one. By the
+01:04:35.520 way, I usually have a break in class but this today's lecture is also shorter than the full thing. uh and so we we'll
+01:04:41.599 just go through the break if anyone needs to use a washroom or something go ahead but we don't have like a lot of content left uh as well and then I think
+01:04:49.200 next lecture we start doing like full lectures but anyways I I thought I just mentioned that um okay so now we can
+01:04:55.839 think about uh each property one by one so I'm not going to do all the properties but we'll do a couple of them
+01:05:01.119 just so that we get a feel for it so let's start with easy to use you can also define it as physically effortless
+01:05:08.960 um so It's it's easy. Easy is kind of vague. What does easy mean? Well, we're talking about the physical like doing it
+01:05:15.440 physically kind of thing. Okay. So, what we need to do for every column is first off, it needs to be worded positively.
+01:05:21.920 Do you want your system to be easy to use? Yes. Right. So, if you get a full
+01:05:27.359 dot, you're happy, right? So, as opposed to I wouldn't call the column hard to use. It would still measure the same
+01:05:33.599 thing. Right? a system that's hard to use and a system that's easy to use, you would just flip the dots around, right?
+01:05:39.599 So, it would convey the same information, but it will make the table harder to read because now the person
+01:05:44.640 reading the paper has or the table has to think about, okay, is this a is this one of the columns I want or is it a
+01:05:49.920 column I don't want, right? Like I want the full dot or I don't want the full dot. So, what we do is we we always make
+01:05:55.440 it so you always want the full dot. Okay, so the full dot is always the thing that you want. Okay. So it's easy
+01:06:01.440 to use and then we can define the criteria itself. Okay. So this is an
+01:06:07.440 example. If I have to type something, draw something or copy and paste something,
+01:06:14.720 we'll say that that's some amount of physical effort. And if I have let's say a thousand
+01:06:21.359 websites and I log into all of them one after another. Okay, there's a world
+01:06:26.559 where I have to do a thousand. I have to type a thousand passwords in or I have to draw a thousand passwords or copy a
+01:06:32.079 thousand factor two factor codes. Okay, so in that case uh we're going to give it no dot. We're gonna say you don't get
+01:06:38.240 the property. Okay, the flip side is I never have to type anything ever. So I can go to those thousand websites and I
+01:06:44.240 never had to type anything once. Okay, so that's the best world. So we'll give it the full dot. And then sometimes in
+01:06:50.240 the middle I have a middle category would be like I have to put one password in once. So, for example, if I have a
+01:06:56.720 password manager, I put my master password in, I unlock it, but then when I go to the thousand websites, I don't
+01:07:01.920 have to type anything in again. Or with single sign on, I type my one password into Facebook. Now that I'm logged into
+01:07:07.760 Facebook, then I can log into the other thousand things without having to log in again. Okay, so that gets the half dot.
+01:07:14.000 Now, you might argue that that's as good as a whole dot, but then you might also argue that most people aren't logging
+01:07:19.520 into a thousand websites. They're only logging into three. And the difference between zero and one when you're only logging into three things is more
+01:07:26.480 significant. Right? So how you define half dots again it's kind of an art not
+01:07:31.599 a science. So different people may do it slightly different. Uh but this is something that we can pencil in and then
+01:07:37.920 uh try and play around with uh for nothing to memorize. Uh again
+01:07:44.240 we'll just do like no memorization. You have to memorize one thing. Uh but if
+01:07:49.280 you memorize that one thing, you can use lots of different accounts for it or you have to memorize basically one thing for
+01:07:55.039 every every account.
+01:08:00.720 Uh for something to carry if I don't have to carry anything um again I I call it nothing to carry as opposed to
+01:08:06.720 something to carry because I want to carry nothing. I want the full dot. So the full dot is the thing I want as a
+01:08:12.160 user. Um so nothing to carry that's fine. Full dot. If I have to carry
+01:08:17.279 something, I'm not getting the full dot. But I might distinguish here between like is it something new that I wouldn't
+01:08:23.520 normally be carrying around like a token or is it something that I'm carrying around anyways like my phone? Okay. So I
+01:08:29.600 might decide if I have to carry something that I'm usually carrying around like my phone, it's still not as good as not carrying anything. So I'll
+01:08:35.920 give it a half dot. Yeah. But again, you may come up with different versions of what a half dot is for you.
+01:08:44.399 Okay. We can think about uh guessing attacks. Um so is it resilient to
+01:08:50.000 guessing attacks or is it vulnerable to guessing attacks. So guessing would be the adversary tries to you know just
+01:08:57.120 tries every combination until they get the right one. And this one's sort of a complicated
+01:09:04.479 sort of scenario to decide which is which. So I'm just going to spend a little time talking about guessing attacks.
+01:09:10.640 Um, so first off, we we the terminology that's used in the paper is online versus offline guessing attacks. So an
+01:09:17.839 online guessing attack is when you have to go through the server itself in order to guess. So example would be um let's
+01:09:26.319 say I'm trying to log into your bank account. So I go to the banking website, I put in the username password, it says
+01:09:32.960 it's the wrong password. Then I try a different password and then I try a different password. But in every case, the bank is between me and your
+01:09:40.080 guessing. Okay? So they're servicing all the guesses. Okay? So first off, I can't go super fast because the bank needs to
+01:09:46.960 be able to keep up. Secondly, once the bank sees that I guess wrong three times, then they might lock me out of
+01:09:53.520 the account and so I have to stop guessing at least for a period of time. And if I'm hitting it with a lot of
+01:09:59.120 traffic, they might look at my IP address and just block it. Or they might have intrusion detection systems that
+01:10:04.159 that try and block it even without anyone looking at it. Um, and so
+01:10:09.360 basically, uh, I'm not going to get a lot of guesses with an online attack. Okay.
+01:10:15.040 Now, I can still probably crack some passwords. There's some certain categories of human chosen passwords
+01:10:20.480 that I could probably do a pretty good job with, even if I can only guess 10 passwords a day or something like that.
+01:10:25.600 Okay, I'll give you an example in a second, which would be like a four-digit PIN. Um, so we I'm not comfortable
+01:10:32.640 saying that even that passwords even resist online guessing attacks. I think they don't necessarily. Okay, but
+01:10:39.199 something like a biometric probably would. Okay, so it's probably random enough that if someone's slowed down by
+01:10:46.480 just guessing and guessing and guessing, they probably won't get it. And they're definitely not guessing a cryptographic key, even if they could guess a lot
+01:10:52.560 faster than that. Okay, an offline guessing is when you have access to the back end of the system. So you're not
+01:10:58.480 going through the bank, no one's slowing you down. The example that would be nice would be you grab that hashed password
+01:11:04.159 list. So you have the hash of it and you're just guessing your hashing and matching and you're doing that all from
+01:11:09.440 your own computer. You're not talking to anyone. You're not going out on the network. As fast as your computer can do it or you have GPUs, you're
+01:11:15.920 parallelizing it. That's as fast as you can guess. Okay, so that's an offline system. Now we need a lot more
+01:11:22.320 randomness in the password because we can guess a lot faster. Okay. And so
+01:11:28.080 things like biometrics probably don't have enough randomness to resist an offline guessing attack. But something
+01:11:34.560 like a cryptographic key that's 256 bits of pure randomness is still resilient uh
+01:11:39.840 to an offline guessing attack. Okay. So if you want to think numbers,
+01:11:45.440 you can think of like if there's over two to the 64 combinations
+01:11:50.560 uh then uh then we'll say it's uh sort of online guessing. So I think like fingerprints and things like that have
+01:11:56.480 about 2 to the 40 combinations and then uh cryptographic keys are things that have like like up to about 200 2 to the
+01:12:04.239 112 or 128 uh different combinations.
+01:12:10.800 Okay. Now I want to show you one other thing uh to motivate that human chosen secrets are unlikely uh to resist even
+01:12:17.520 online guessing where you only get a few uh guessing attacks. And so this is something from a paper um that studies
+01:12:25.920 uh pins. And so what this paper is pretty old um but uh the the story
+01:12:32.239 behind the paper is that there was a website it was called Rocku. It was like a social media website um but like a
+01:12:39.920 really long time ago and it specialized in music or it sort of appealed to like fans of music and it had a bunch of
+01:12:45.600 music stuff on it. That's why it's called Rocku. And they had no password policy, meaning you could pick any
+01:12:53.040 password you wanted. You could press the space bar once and that could be your password. Okay? No minimal characters,
+01:12:59.040 no uh special characters, capital letters, numbers, none of that type of stuff. Okay? So what a lot of people did
+01:13:06.000 and it got dumped so we can see all of the passwords that were registered. Okay, a lot of people what they did
+01:13:11.280 because there was no restriction is they chose a four-digit PIN. Okay, probably because it matched their banking pin or
+01:13:17.360 whatever. It was something they could remember anyways. All right. Um and so uh what this paper did is it just took
+01:13:24.320 all the passwords of people who picked a four-digit pin. it ignored everything else and it just said how secure is
+01:13:29.920 four-digit pins because whatever we can learn from this data leak could apply to other systems like banking passwords and
+01:13:35.520 things like that. Okay, so what they did is they created this picture which just
+01:13:40.800 looks kind of like noise, but this is like absolutely one of my favorite pictures in all of computer science and
+01:13:46.800 you're going to love it by the time we're done when I explain to you what it is. Okay, so first off, a four-digit
+01:13:52.080 pin. How many four-digit pins are there?
+01:13:58.719 Okay. So, sorry. You're you're so close.
+01:14:08.800 How many one digit? Yeah. So, so uh sorry. Uh 10 to the^ four.
+01:14:15.440 Yeah. But what is that? It's it's a number that we all know that we could say 10,000. Yeah. 10,000. Right. So, it's going to
+01:14:21.199 be between 0000 up to 99999. So, that's 10,000 uh different pins.
+01:14:27.840 Okay. Could you could I possibly show you 10,000 things? Yeah. Could I fit it on a screen? Could this
+01:14:35.440 have 10,000 little squares in it? It could. Okay. So, that's exactly what this is. So, this is a visualization of
+01:14:42.480 all the 10,000 possible pins. There's only 10,000 of them. They do fit on a screen. It's kind of small, but you can
+01:14:47.840 see them. Okay. and they're organized where the first two digits are in the x- axis and the last two digits are in the
+01:14:55.600 y- axis. Okay? And so if you want to read out a password like say 1 2 3 4,
+01:15:02.800 what you would do is you would find one two along the x axis. So you go to 12 here and then you would go up to 34 and
+01:15:09.440 then um you'll find the digit 1 2 3 4 right there. Okay. Now 1 2 3 4 is really
+01:15:17.840 dark. Okay, so you notice the colors are different. All right, what do colors mean?
+01:15:23.280 Most common. Okay, most common. So the more someone chooses someone, the darker this cell
+01:15:28.640 is, it's on a logarithmic scale if that means anything to you. So it means that like if it's really dark, like lots and
+01:15:35.120 lots and lots of people chose it relative to almost no one. Okay, so when you look at this picture, uh let's say
+01:15:42.080 that everyone chose uh pins at random. Say the system just assigned them pins
+01:15:47.440 at random. What would you expect the color of this picture to look like? Okay, so it would be like a midb blue,
+01:15:54.800 but would there be like patterns or dark squares or anything? Okay, it's going to be uniform, right? It's basically just
+01:16:00.000 going to look like a wash out. It might be a little staticky or whatever, but it's just going to look like a wash.
+01:16:05.199 Does this look like that? Absolutely not. Right? There's patterns, there's lines, there's streaks. What
+01:16:11.040 does that mean? That means that there's passwords that are more common that people like to choose than other types
+01:16:17.360 of passwords. Okay. So, what are some fourdigit pins that people might want to
+01:16:22.800 choose? Birthday. Okay. So, a birthday is a good example. So, what's your birthday and what's your
+01:16:28.880 four-digit pin? You can make it up if you don't want to reveal your real birthday.
+01:16:37.199 0406. All right. And is that March 6 or is that June 4th?
+01:16:44.000 Okay. So let's say it's March 6th. Uh so date month or sorry we'll say it's month
+01:16:49.280 month date day. So that's exactly the kind of thing that would uh get popularized. Okay. So where would we
+01:16:55.199 find these passwords in this table? Okay. So the beginning um
+01:17:01.760 okay so where does month month what what's the range for month?
+01:17:07.520 Okay. 1 to 12. 1 to 12. Right. And for days,
+01:17:13.679 yeah, it's kind of variable. So if I look here, I see there is a square like here that goes from 1 to 12. It's kind
+01:17:20.000 of darker. And then if I read off, you can see there's kind of it looks like a castle or something like the moes of a
+01:17:26.159 castle. And uh if I read it off, moes is the wrong word. I forget what they call it. But um this it for one it goes up to
+01:17:33.679 31. Then it goes up to 28 29 then it goes back to 31. Then it goes to 30.
+01:17:39.760 then it goes to 31. So what is that? So those are the the days in the month kind
+01:17:45.760 of thing, right? Okay. And then you'll notice here I have the exact same pattern kind of flipped. And that's
+01:17:51.920 because not everyone does month month day day. Some people do day day month month. Okay. And so what's kind of cool
+01:17:58.239 about this is say you're an alien and you you know don't know anything about
+01:18:03.679 human society and all you know is the four-digit pins that people tend to to choose. then you would know the George
+01:18:11.040 at least the one kind of calendar that people tend to use. Uh you could read it out of the passwords uh that they chose.
+01:18:18.239 Okay. What are some other fourdigit things that people might like to choose?
+01:18:23.920 Okay. Okay. So I heard years and some other stuff. Let's go. I think yours is next in the slide anyway. Okay. So what
+01:18:29.360 are some years that people would like to choose? I mean any four digits could be a year technically.
+01:18:35.840 Okay. Okay. So, they're probably going to pick a year like that they were born or at least were alive or that type of stuff. So, if we try and find the 19s,
+01:18:43.360 you'll see 19 is here. And so, you'll see this line here and it gets darker
+01:18:48.640 and darker the higher you go. So, this is like kind of 1960, 1970, it gets
+01:18:53.840 darker, 1980, 1990, 95. Then it flips
+01:18:58.880 down to the 2000s and then it's pretty dark and it goes up to about 2010 which
+01:19:03.920 is 2015 which is kind of when the site was broken uh at that particular time.
+01:19:10.960 Okay. Other lines that you can see or patterns or or things? Okay. So there's a diagonal line across
+01:19:17.360 the middle. What is the diagonal line? Okay. So it's like a repeated digits.
+01:19:23.600 Um, so for example, uh, 444, it would be
+01:19:28.880 this one. 777 is this one. 6969, don't know why. It's very popular. Uh, there's
+01:19:36.320 things like 1 2 3 4. So that's an example. 2468
+01:19:41.360 is another example. 976. And so like anything you can think of, you could probably find on this picture and you
+01:19:48.320 could find like a dot for it. uh then there's other references to uh
+01:19:54.800 things like so I can't explain this properly but uh
+01:20:01.760 believe it or not there was a time when phones didn't have touchcreens and so if you want to send a text message to
+01:20:07.679 someone like if you have A you type like the number one if you want b you type it twice so like ABC you could type with
+01:20:13.920 the number one so anyways if you type out 5683 it spells out love in SMS uh
+01:20:19.760 because it's a uh music website. Sometimes bands have uh albums that have
+01:20:25.280 like four digits and so these tend to be popular. So Usher has an album, Van Halen has an album. And anyways, these
+01:20:31.520 these are just some of the things that are here. Uh if you wanted to, you could spend some time like looking at it and
+01:20:36.960 being like, "Oh, this dot is like really dark." Like figure out what the number is and then Google it and or ask Chat
+01:20:43.280 GPT like why why is this a significant number? And there's usually some reason behind it. Uh yeah. So anyways, you can
+01:20:50.080 spend a lot of time looking at this. Okay. Uh we'll go back to the security
+01:20:56.960 properties. So shoulder surfing, it's either resilient or not. Uh physical
+01:21:02.239 theft, either resilient or not. Uh cost. Uh so if it doesn't cost anything,
+01:21:07.679 that's good. If I have to pay, if I have 10,000 users, I have to pay 10,000 times, that's going to be expensive. If
+01:21:13.600 I have to pay once, like say I set up a new server, but it doesn't matter if I have 10 user or 10,000 users, then
+01:21:18.880 that's a cost. It's better. It's worse than not paying at all, but at the same time, it's not like buying everybody an
+01:21:24.400 RSA token or buying everyone a fingerprint reader that they can plug into their computer.
+01:21:30.080 Okay. So then uh the evaluation framework would look like this. Okay. So we can just sort of walk through it
+01:21:36.239 column by column. Um so usability one is easy to use. So the ones that are easy
+01:21:42.719 to use don't require you to ever type anything in ever. So biometrics would get that in cryptographic keys. They
+01:21:49.440 just happen. Now you might argue well with biometrics you have to put your finger down. So if you want to consider
+01:21:54.880 that a half dot that's fine too. Different people like I say will define dots differently. Um managers and single
+01:22:01.600 sign on I gave half a dot because you usually have to sign in once to unlock it or to to log into Facebook. But then
+01:22:07.600 once you're logged in once then it's okay. And then everything else is sort of one password or password plus
+01:22:15.520 authentication token per account. Okay. And because I did a good job of really
+01:22:21.360 crisply defining what it means to get a full dot, a half dot, and a half dot, it's more or less obvious why a system
+01:22:27.920 gets a dot or not a dot kind of thing, right? So, uh if you spend a lot of time like writing really crisp definitions,
+01:22:35.280 then it makes it a lot more readable. It's less controversial, like, oh, why are you punishing graphical passwords?
+01:22:40.880 Like, they they look terrible in this table because they they don't get a lot of dots or whatever, but everything's very objective. It's neutral. Um,
+01:22:49.040 anyways, okay, let's keep going. Nothing to memorize. So, this actually mirrors this column. Uh, which is the same like
+01:22:56.560 if you have a fingerprint or a key, you don't have to memorize it. For these ones, you have to memorize one thing and
+01:23:02.000 then for the other ones, you don't have to memorize it. Now another thing that will come up when you do these evaluation frameworks is if you ever get
+01:23:08.880 two columns and they look identical. So here these two columns look identical. You have to ask yourself am I actually
+01:23:15.679 are they actually different properties or am I just measuring the same thing twice using different words. Okay so you
+01:23:22.480 don't ever want to measure things differently right uh or you don't want to have multiple columns. The other type
+01:23:28.880 of pattern you might see is a flip. So you might have one column and another column is exactly the flip. Every time it gets a half dot it gets a half dot.
+01:23:35.199 If it gets a full the other one gets an empty and vice versa. Okay. Now, the reason why these two are the same is
+01:23:42.960 because if you have zero passwords, you know, you get the dot. If you have one
+01:23:48.320 password, you don't. And if you get uh if you have 10,000 passwords, uh you you
+01:23:54.480 uh don't get the dot. Okay. But are they actually the same property? They're not. Okay. Then you could ask yourself, is
+01:23:59.920 there something that would be like easy to use but would require more memorization or vice versa that requires
+01:24:07.360 a lot of memorization but is is uh not easy to use. And you can try and come up with examples of things that would split
+01:24:13.600 it even if they're not in your table. And if you can do that, then that also indicates to you that there are different actual properties and they
+01:24:19.679 belong together in a table. Uh nothing to carry is pretty straightforward. So tokens you have to
+01:24:26.639 carry something so they don't get the dot. Two-factor authentication you have to carry your phone which you're probably carrying anyway so we give it a
+01:24:32.639 half dot. Everything else is fine. Uh it gets the full dot.
+01:24:38.080 Uh guessing it's basically just comes down to how random things are. So if it's human chosen I don't give it the
+01:24:43.920 dot on either. If it's some sort of natural phenomena like your fingerprint I give it the dot where it's resilient
+01:24:51.040 to online guessing but not offline guessing. And then if it's some sort of machine generated randomness then I'll
+01:24:57.520 consider it resilient to even to offline guessing. Um so that's sort of the
+01:25:02.560 pattern that's there. So biometrics gets a half dot and then the machine generated ones would be like the RSA
+01:25:08.560 tokens always giving you a random number. Uh two-factor authentications always a random number and cryptographic
+01:25:14.560 keys are random numbers as well.
+01:25:21.760 Why is Sorry. Oh, just because I can guess your uh
+01:25:27.760 master password. So the master password. Yeah. And same
+01:25:32.960 with uh password manager. So password managers also generate random uh random
+01:25:38.080 passwords and so the per site passwords are resilient to
+01:25:44.560 offline guessing. But the master is not but the master is not then you have to decide what to do with that. So how do
+01:25:50.639 you want to reflect that in your table? So you might invent other columns that are slightly different to try and get
+01:25:55.760 that point across.
+01:26:04.400 So the idea is that I could guess it's just simple like I guess your Facebook password. So I think you're using your
+01:26:10.800 dog's name and your birthday or something like that. If I'm right, I guess it now I get compromised all your websites.
+01:26:21.360 Exactly. So it doesn't get the dot. So it doesn't get either dot. I think
+01:26:26.560 what's tricking you up is the um like the phrasing of it, right? So full dot
+01:26:32.159 means it's it does resist. It's secure and no dot means it's not secure in this
+01:26:37.600 case. Okay. Does that make sense?
+01:26:45.440 Oh, so if you can break online guessing, you can also break offline. So like also
+01:26:51.199 notice that there's no uh you can't get not get the dot. Whoops. There's a
+01:26:56.400 combination missing which is that you don't get the dot here and you get the dot here. And that's because it's strictly harder to uh do an offline
+01:27:05.199 guessing attack. So if you easier to like try on the site instead of database.
+01:27:12.080 Yeah, I see. I see. I see. So, this is um Yeah. So, so this would require further phrasing, but the assumption I
+01:27:18.639 would make is I'm assuming you already have the database. So, I'm not accounting for that factor itself. Yeah.
+01:27:25.280 So, yeah. Okay. Okay. Uh shoulder surfing. Um so, passwords,
+01:27:33.760 you type in a token, you're pass typing it in, and two-factor, you're typing it in. graphical, you're swiping it in or
+01:27:40.320 whatever, but you're still someone that's looking over shoulder can get it. Uh biometrics, there's nothing to see.
+01:27:45.679 Keys, there's nothing to see. Password managers and single sign on. Um you have
+01:27:50.960 a small window of time when they're putting that master password in. If you could shoulder surf them then then you
+01:27:56.000 could get it. But if you don't get it then and then they're walking around signed in, then you're not going to get anything else from it. So that could be
+01:28:01.920 a half dot. Physical theft. So, kind of morbid to
+01:28:09.199 think about, but I can seal your finger, right? And I can sign in for you. You see it on lots of spy movies and things
+01:28:15.040 like that. Um, actually doesn't have to be that morbid. I could actually lift it off like a a glass or something like
+01:28:20.880 that. Or I could steal your physical finger. Um, and keys also are something that are sitting on your computer. If I
+01:28:26.639 get access to your computer, I just copy the file or I get malware on your machine or something like that. The first thing malware does now is it looks
+01:28:32.719 for Bitcoin keys uh on your computer. And so, um, generally you you would wrap
+01:28:37.840 the key in some other thing, but but anyways, uh, if it's just a naked key that's sitting there in plain text, it
+01:28:43.280 could be stolen. And then, uh, in terms of cost, uh,
+01:28:49.199 biometrics cost something if you assume that people don't have readers already and tokens cost something because you
+01:28:55.440 have to give them out. and single sign on I gave it a half cost because you have to put a server up in order to to
+01:29:01.760 handle that traffic and or get Facebook or someone to do it for you. Um so there's there's a one-time cost and then
+01:29:08.080 everything else is is just it costs the same as passwords not anymore or less.
+01:29:14.239 Okay. So you look at this table and you ask yourself which one's best. So which is the best password alternative?
+01:29:19.920 Keys and Okay. So you might be tempted to say keys and biometrics. Why? Why do you
+01:29:26.800 like those? It's sort of obvious, but just
+01:29:33.360 Okay. They had the most thoughts. Yeah. Okay. Okay. But first off, yeah,
+01:29:42.400 yeah, 100%. Thank you. So, the most Does the most dots mean that it's the best?
+01:29:48.400 Not necessarily. Right. What if S4 is the most important property for me? It's the only thing I care about. I don't
+01:29:54.159 care about anything else. I only care about S4 then is cryptographic keys going to be the best? It won't be for
+01:30:00.480 me. Okay. So the point of an evaluation framework is actually not to sell you and say it's the best and uh we don't
+01:30:07.760 put like numbers here like three, five and count up like the number of dots and say this one got the most kind of thing.
+01:30:14.080 It's really about again presenting the tradeoff, right? So different people will care about different properties
+01:30:19.440 more or like cost might be like one that that you really care about or you don't care about at all depending um and so um
+01:30:26.639 like military use RSA tokens. Do they care about the cost? They don't care.
+01:30:32.000 It's top secret. They want the highest security. They don't care if it's not that deployable or it's not that usable.
+01:30:37.840 As long as the security properties are looking good, that's like what they care about the most, right? And they don't
+01:30:43.120 use it for everything, right? They're not you're not using it for your social media or whatever. you're just using it for classified files or or whatever,
+01:30:49.120 right? And then a university is going to be somewhere in between. And then uh and then there might be different systems
+01:30:54.960 too, right? So like, you know, for the long time Moodle didn't have two-factor authentication because it's just Moodle. Who cares, right? It's not your student
+01:31:02.560 account where your banking information and your social insurance number and stuff like that is sitting. There we'll use two-factor, but for Moodle, we
+01:31:08.400 won't. Um now it's like I think they rolled it out everywhere. But uh yeah so so the point is that uh you try and uh
+01:31:15.520 evaluate trade-offs. Now as I mentioned uh I drew this out of
+01:31:21.120 a paper the idea for this and so I just want to show you a bit of the paper itself. So it's a little small to see
+01:31:26.880 but the first thing I want to impress on you is that they evaluate a lot of systems beyond what we did in class.
+01:31:32.880 They also kind of break them down. So instead of like like for example we just said biometrics broadly but they compare
+01:31:39.280 fingerprints to iris to voice and then you know instead of RSA being the only hardware token there's UB key and iron
+01:31:45.840 key and this paper is a little old now I think it's about 10 years old and or even older and um so it's some of the
+01:31:53.679 newer stuff won't be on here exactly um so they they have different open ID
+01:31:59.360 federated is what they call single sign on so you know Microsoft Facebook browser ID was something that Misilla
+01:32:05.520 did for a while and uh yeah anyways there's a bunch of different uh kinds of systems you can see they have a bunch of
+01:32:11.760 different properties so I tried to choose a subset of the properties that they use but they have a lot more uh
+01:32:17.360 than what we talked about so I I can actually just read them off so for usability memory wise effortless we had
+01:32:23.920 scalable for users is sort of a different property nothing to carry physically effortless easy to learn
+01:32:30.480 efficient to use infrequent errors easy recovery from loss. Uh deployability
+01:32:36.320 would be accessible. So it's something we didn't talk about, but users have disabilities and so that may prevent them uh from using particular systems
+01:32:43.520 depending on what the disability is. Uh so that's another um consideration. Uh
+01:32:49.199 cost, we talked about server compatible, browser compatible, meaning you don't really need to change the server
+01:32:54.560 browser. Mature, non-proprietary, and then security. Uh so physical
+01:33:00.159 observation would be like like shoulder surfing. Targeted impersonation would be
+01:33:05.920 like can I guess your password if I know a lot about you or guess can I authenticate as you if I know a lot about you. Throttled and unthrottle
+01:33:12.800 guessing is what they call what we called online and offline guessing. Um
+01:33:17.920 internal observation is malware. So if there's some observation within the machine internal to the machine uh does
+01:33:23.760 it does it uh get leaked? uh leaks from other verifiers would be like like third
+01:33:29.520 parties, that kind of thing. Uh fishing, theft, uh trusted parties, so the
+01:33:36.239 privacy consideration. Uh requiring explicit consent, I forget exactly what that meant. And then unlinkability is
+01:33:42.960 another thing where it's like can you figure out it's the same user on multiple websites. Uh so some of them
+01:33:48.480 are purposely unlinkable so that you can have different accounts. And if say like Facebook goes and buys a company and
+01:33:55.440 you're a user of that like say it's a game and you used that game before, they don't necessarily strictly know that it's that it's you even though you have
+01:34:02.320 a Facebook account as well. Okay. So, uh
+01:34:07.440 in an assignment kind of thing, you would probably do something a lot more complicated or like a little more
+01:34:12.480 detailed than what we did in class, but it wouldn't necessarily have to be as detailed as this. This is a paper at
+01:34:17.679 like the very top conference in security. If you want to do a class project and you're like, I like this
+01:34:23.199 evaluation framework, you could do that as well. And uh in that that case, you'd want something that's like maybe not at
+01:34:30.400 the level, it wouldn't probably reach the level of this, but you want something that looks a lot more like that than it looks like this kind of
+01:34:36.480 thing, right? So, a lot more detail uh about a lot of different systems and and different properties uh that you could
+01:34:43.840 come up with. Okay, questions about evaluation frameworks?
+01:34:54.560 Okay. Um, oh yeah, one thing I'll read as a quote from the paper. Um, so if you
+01:34:59.679 look at this again, like which system is best, you could ask that question again for this. Again, there's not a clear
+01:35:05.760 answer. Even if you count the dots up, it's probably not going to be that informative. And what they say at the
+01:35:10.800 end of the paper is not only does no known scheme come close to providing all the desired benefits meaning they don't
+01:35:16.239 no scheme gets dots all the way along um none of them even retain a full set of
+01:35:23.040 benefits that legacy passwords already provide. So um everywhere there's a red
+01:35:29.199 cell it means that it's missing a property that just normal passwords have. And every time there's a green
+01:35:34.800 cell it means they get a property that normal passwords don't. So you can see there's a lot of red cells. There's also a lot of green cells. So everything like
+01:35:41.360 makes something better, but it makes something else worse. Is there's trade-offs. Yeah. So in particular,
+01:35:47.440 there's a wide range uh from schemes offering minor security benefits uh to those offering significant
+01:35:54.480 security benefits, but in return being more costly to deploy or more difficult to use. So there's a trade-off
+01:36:00.480 essentially between security, usability, and deployability. And an evaluation
+01:36:05.520 framework is a good way to get that across. Uh because you a lot of times you're just trying to evaluate things.
+01:36:11.199 You're trying to be neutral. It's it's not your job to pick what we use. It's your job just to lay out what the
+01:36:16.800 alternatives are. Someone else is going to do the picking uh for it. And so this is a good approach uh for for any
+01:36:23.040 scenario where you find yourself like that. Okay. And then uh assignments I'm not
+01:36:30.239 going to talk about because I haven't figured out the assignments quite yet. So, uh, when I when I release the
+01:36:35.679 assignments, I'll come back and I'll I'll talk about it then. Okay. Any, uh, final questions?
+01:36:42.800 Okay, sounds good. So, I'll see you all next week.

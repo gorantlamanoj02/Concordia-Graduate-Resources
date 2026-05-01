@@ -1,0 +1,30 @@
+Mar 13 06:48:51 inse-6610 update-notifier[4502]: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+Mar 13 06:54:51 inse-6610 dbus-daemon[481]: [system] Activating via systemd: service name='net.reactivated.Fprint' unit='fprintd.service' requested by ':1.83' (uid=1000 pid=3273 comm="/usr/bin/gnome-shell " label="unconfined")
+Mar 13 06:54:51 inse-6610 systemd[1]: Starting Fingerprint Authentication Daemon...
+Mar 13 06:54:51 inse-6610 dbus-daemon[481]: [system] Successfully activated service 'net.reactivated.Fprint'
+Mar 13 06:54:51 inse-6610 systemd[1]: Started Fingerprint Authentication Daemon.
+Mar 13 06:54:51 inse-6610 gnome-shell[3273]: JS ERROR: Failed to initialize fprintd service: Gio.IOErrorEnum: GDBus.Error:net.reactivated.Fprint.Error.NoSuchDevice: No devices available#012asyncCallback@resource:///org/gnome/gjs/modules/core/overrides/Gio.js:114:23
+Mar 13 06:55:00 inse-6610 NetworkManager[482]: <info>  [1773399300.9878] agent-manager: agent[5a68294dd4e2b7b1,:1.83/org.gnome.Shell.NetworkAgent/1000]: agent registered
+Mar 13 06:55:01 inse-6610 ubuntu-appindicators@ubuntu.com[3273]: unable to update icon for software-update-available
+Mar 13 06:55:01 inse-6610 ubuntu-appindicators@ubuntu.com[3273]: unable to update icon for livepatch
+Mar 13 06:55:01 inse-6610 dbus-daemon[3122]: [session uid=1000 pid=3122] Activating service name='org.gnome.ArchiveManager1' requested by ':1.160' (uid=1000 pid=11871 comm="gjs /usr/share/gnome-shell/extensions/ding@rasters" label="unconfined")
+Mar 13 06:55:01 inse-6610 gnome-shell[3273]: Window manager warning: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+Mar 13 06:55:01 inse-6610 gnome-shell[3273]: Window manager warning: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+Mar 13 06:55:01 inse-6610 gnome-shell[3273]: Window manager warning: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+Mar 13 06:55:01 inse-6610 gnome-shell[3273]: Window manager warning: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+Mar 13 06:55:01 inse-6610 gnome-shell[3273]: Window manager warning: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+Mar 13 06:55:01 inse-6610 gnome-shell[3273]: Window manager warning: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+Mar 13 06:55:01 inse-6610 gnome-shell[3273]: Window manager warning: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+Mar 13 06:55:01 inse-6610 gnome-shell[3273]: Window manager warning: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+Mar 13 06:55:01 inse-6610 gnome-shell[3273]: Window manager warning: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+Mar 13 06:55:02 inse-6610 dbus-daemon[3122]: [session uid=1000 pid=3122] Successfully activated service 'org.gnome.ArchiveManager1'
+Mar 13 06:55:02 inse-6610 gnome-shell[3273]: DING: Detected async api for thumbnails
+Mar 13 06:55:03 inse-6610 gnome-shell[3273]: DING: GNOME nautilus 42.6
+Mar 13 06:55:22 inse-6610 systemd[1]: fprintd.service: Deactivated successfully.
+Mar 13 06:57:49 inse-6610 systemd[3103]: gnome-terminal-server.service: Consumed 2.591s CPU time.
+Mar 13 06:57:54 inse-6610 systemd[3103]: Started Application launched by gnome-shell.
+Mar 13 06:57:54 inse-6610 dbus-daemon[3122]: [session uid=1000 pid=3122] Activating via systemd: service name='org.gnome.Terminal' unit='gnome-terminal-server.service' requested by ':1.165' (uid=1000 pid=11932 comm="/usr/bin/gnome-terminal.real " label="unconfined")
+Mar 13 06:57:54 inse-6610 systemd[3103]: Starting GNOME Terminal Server...
+Mar 13 06:57:54 inse-6610 dbus-daemon[3122]: [session uid=1000 pid=3122] Successfully activated service 'org.gnome.Terminal'
+Mar 13 06:57:54 inse-6610 systemd[3103]: Started GNOME Terminal Server.
+Mar 13 06:57:55 inse-6610 systemd[3103]: Started VTE child process 11955 launched by gnome-terminal-server process 11937.

@@ -1,0 +1,901 @@
+# tactiq.io free youtube transcript
+# No title found
+# https://www.youtube.com/watch/WYS0mhnuZOs
+
+00:00:08.000 Okay. Uh we'll start. So thank you for making the journey over
+00:00:13.599 here. Uh last time there was a time uh maybe 10 years ago where I had an exam
+00:00:19.279 in Falberg and it was for this course actually and there were three different classrooms. So all the students were
+00:00:25.199 split across three. So, I had like proctors in each room and I was kind of like going back and forth between them
+00:00:30.720 and then one of the proctors grabbed me and said, "You have to come to this room. It's an emergency." So, I went and
+00:00:36.480 uh there had been a student sitting at a desk, but they had just left. And there was like just a trickle of water. It was
+00:00:41.680 like coming from the ceiling onto like where they were sitting exactly. And so, we we kind of like looked at it for
+00:00:48.079 about five minutes and then all of a sudden there was like a bang and it just started pouring down. And then the water
+00:00:54.399 at the front like because it's all the rooms are on a slant and so the uh podium is like at the front and like the
+00:01:01.120 water was up to like three inches and so I made everyone like go to a different room thankfully because we had three
+00:01:06.640 rooms they just went to like some other room to finish their exam and it was almost the exam was almost done anyways
+00:01:12.400 but uh and then Fberg was closed like completely for I don't know like six
+00:01:18.080 months or a year and then uh yeah so anyways water stuff happens there all
+00:01:23.200 the time. It's nothing new. Okay. Uh
+00:01:28.960 All right. So, the assignments I'll post uh maybe I'll do it in the break or I'll
+00:01:35.119 I'll post it soon. I'll give it to you next week or maybe even today if I I just have to go through and edit the
+00:01:40.960 dates and things like that. Um so, we will do two assignments. It will be like normal. Uh we have enough now for a
+00:01:47.759 marker in the course and so we won't make any changes to it. All right. Before I jump into the lecture, is there
+00:01:53.840 any questions about anything else? Okay. So,
+00:02:01.520 we're going to do two lectures on uh usability. So, we saw usability as one of the features of the UDS framework or
+00:02:08.318 the evaluation frameworks. And so, now we're going to take a pause and we're going to look at if there's a more
+00:02:14.879 formal way uh that you could uh like address usability. So we kind of did it
+00:02:20.480 in a hand wavy way where like well if you have to put a password in every time that's strictly worse than not at all.
+00:02:26.879 Uh but it's um you know we were just differentiating between like a empty dot
+00:02:32.720 half dot full dot. What we'll look at in the next two lectures is how you might really go through the usability of a
+00:02:38.400 system and try and analyze it. And uh yeah. Yeah. And the focus will be on
+00:02:45.040 security obviously. Uh but I'll I'll get to that in a second.
+00:02:51.040 Okay. Let me uh just trigger one other thing.
+00:03:05.360 Okay. So we sort of sketched this idea out last time, but imagine that I come to you. I have a new security tool and
+00:03:11.040 it actually is strictly more secure uh than what you're currently using. However, it's very hard to use. Okay. Is
+00:03:20.400 that going to be a net benefit for security or not? So, it might not be a net benefit for security even though I
+00:03:26.720 increase the security. Uh users might be make a lot of errors trying to use it.
+00:03:31.760 Sorry. Circumvent it. Yeah. And to circumvent it as well. Yeah. So they might try to avoid it and
+00:03:37.680 avoiding it might be uh using a less secure alternative right. So uh you know
+00:03:45.280 it's hard to think of examples like Concordia has done a lot in the last 3 years about using two-factor
+00:03:51.120 authentication and Microsoft authenticator app and all that type of stuff and uh now for faculty if you
+00:03:57.760 check your email or sign into teams you have to like install this other app or whatever but if you just use the website
+00:04:04.720 it just works. So if you have like Outlook the app, you have extra authentication steps. But if you just
+00:04:10.480 use the website, then you don't have those extra authentication steps. Okay. So what are people going to do? Are they
+00:04:16.079 going to install the extra app which increases security, has the extra authentication app uh steps? Probably
+00:04:21.918 not. They'll probably just start using the website instead of the app itself because it's simpler. So that's an idea
+00:04:27.199 of circumvention. So users like to take the path of least resistance.
+00:04:33.520 uh security is never someone's goal as a user. So users always they want to do
+00:04:39.199 the thing that they want to do. They want to send the email, they want to check the email, they want to you know use the application or whatever. If they
+00:04:45.919 can do it in a secure way, they do care about it. So I'm not saying that people don't care about security. It's just you
+00:04:51.759 don't wake up in the morning and think today I'm going to be secure. Like that's my goal. My goal is to be secure.
+00:04:57.199 Your your goal is to get your work done. And if you can get it done in a secure way, then that's that's good for
+00:05:02.560 everyone. So the primary goal is to to to actually do the task and then security is going
+00:05:09.600 to be a secondary goal. Okay. Now, thinking about users doing tasks, that's
+00:05:15.120 something that we're going to circle back on uh because that's how we evaluate uh security or at least the
+00:05:21.199 method that we'll spend the most time with. There will be an assignment, not your first but your second assignment that will have you use this methodology
+00:05:27.440 that's sort of a task oriented methodology. It's called a cognitive walkthrough. It will be coming in a couple slides.
+00:05:34.880 Okay. Another thing is that uh if you uh a lot of security like one thing that
+00:05:40.639 often it's not always the case but often uh with security kind of tools you get a
+00:05:45.919 lot of warnings or errors about doing things right and so eventually users
+00:05:51.120 will like the first time they see that warning they might read it they might try to understand it uh but other than
+00:05:57.120 that they're going to fatigue and uh they'll yeah eventually they're just
+00:06:02.720 going to swat it away right get rid of it as fast as possible. Allow, allow, allow, uh, that type of thing.
+00:06:10.479 So, security is better when it's in the background, uh, and the user isn't
+00:06:15.840 having to make a lot of decisions. It just makes the decisions for the user. Maybe there's defaults that you can
+00:06:21.759 override in settings and things like that. Uh, but but it works better than than constantly going to the user and
+00:06:27.600 asking them questions. Uh, software should guide the user and
+00:06:32.639 provide feedback. So, this is something that's sort of changed, I think, over the years. Um, it used to be the case
+00:06:39.440 that, let's say you bought a piece of software. First off, it would come on a physical disc like a CDROM or like a a
+00:06:46.720 floppy disc or something like that. And then it would come with a manual. Manual meaning like an instruction guide. And
+00:06:53.039 the assumption was that people would actually read the manual. So you were supposed to like if you got Microsoft
+00:06:58.720 Office, you were supposed to read the manual and then try and use Office, right? And if you didn't know how to do
+00:07:04.720 something, then you know, go read the manual, right? RTFM.
+00:07:10.080 So it uh it uh yeah so so anyways, but now like for
+00:07:16.800 example with the web, we just download software, right? And we expect the software will kind of teach us how to
+00:07:22.560 use it. It should be intuitive, right? The flow should be intuitive. Maybe there's like little wizards like, "Hey, is this is your first time here? Do you
+00:07:29.120 want a tour of the software?" You know, if I hover over like the tool uh kit,
+00:07:34.639 whatever it's called, like the tip uh tool tip, it uh will like say what that function is in the user interface and
+00:07:41.120 things like that. So now software is set up so that you can just start using it and kind of feel your way around and
+00:07:47.440 figure out what's going on. Okay, so that's an improvement in terms of usability.
+00:07:54.319 Uh the final thing is that the people developing software. So so far we we have sort of zeroed in on software
+00:08:00.240 usability is more general than software. You can think about the usability of anything. But for the purposes of these
+00:08:06.240 two lectures, we'll focus more on software. Um the people developing the software, they know it inside and out.
+00:08:13.599 They will tell you that it's usable. Uh but it's usable to them because they have that knowledge, right? They're the
+00:08:19.440 developers. They developed it. They know how it works. And so it's usable to them, but it's not necessarily going to
+00:08:24.960 be usable to someone who's not a developer. Okay? So if you really want to test the usability of something, you
+00:08:30.879 can't just go to the developers and or have them tell you that yeah, it's usable. You need to test it with real
+00:08:36.799 users or at the very least like get an expert in usability to look at it and and try and figure out whether it works.
+00:08:46.080 Uh defaults are important. So, a lot of people will not change uh the default setting uh for things. They'll just go
+00:08:52.080 with it. Uh and so if you think, well, there's a setting for that, that's fine,
+00:08:58.480 but only advanced users are going to find that setting and change it. Okay? So, whatever the default is is is very
+00:09:04.560 very important. Um and when we when you use a piece of
+00:09:11.279 software, uh we talk a little bit about uh like your understanding of the software. We call that your mental
+00:09:17.600 model. So users have a mental model of how the software works. It's not strictly necessary that they they have
+00:09:25.200 to know everything about the software to use it. You can use software without knowing how it works. Okay? So they
+00:09:30.640 don't necessarily need a perfect mental model, but they need a mental model that will cause them to make the right
+00:09:35.760 decisions and use it in the right way. So I have some examples of these points here. Um so the first is uh concerns
+00:09:44.480 defaults. Uh, so this has nothing to do with security. I thought it was just a fun example. It's from this book called
+00:09:49.680 Nudge, which was pretty popular. Uh, there's a graph here, and you'll see on the x-axis there's a bunch of countries.
+00:09:56.240 On the y-axis, it measures, it's kind of morbid, but it's uh how many people
+00:10:01.360 would be willing to donate their organs uh if they died, say, in a car crash. Okay? And uh you can see that country, a
+00:10:10.000 country like Austria, almost 100% of people agree. Okay? across these sort of blue countries very close the lowest is
+00:10:16.959 85 all the way up to 99%. If you go from Austria to Germany uh which is close by
+00:10:23.279 right it drops from 99.98 to 12%. Right?
+00:10:28.720 So you might ask yourself well why is that? Are are Austrians really different from Germans? Is it a different culture?
+00:10:36.480 You know is there like different attitudes towards organ donation? Right? And you might think, well, they're
+00:10:41.920 pretty they're pretty similar countries, right? Like in terms of their demographics, it probably isn't enough
+00:10:47.680 to explain that leap. Okay. And so the answer is yeah, that's not or the answer
+00:10:54.160 is not in case of uh the actual population itself. The differences between the two countries have to do
+00:11:00.160 with the default. So the default in Austria is you're an or organ donor. You
+00:11:07.200 have a form to opt out, but you have to fill it out. So, if you just go in, you get your driver's license, and you don't
+00:11:13.120 fill it out, you do the easy route, then you're an organ donor by default. If you go over to Germany, it's the opposite.
+00:11:18.880 Anyone can be an organ donor, but by default, you are not. And if you want to be, you have to fill out an extra form
+00:11:25.120 and then you can opt in to being uh an organ donor. Okay.
+00:11:30.240 Yeah. Yeah. Yeah. Exactly. So, so first off, what do people do? They obviously they do the
+00:11:36.560 lazy thing, right? But the the good news is from designers, if you're a policy maker, and the point of this book is
+00:11:43.120 what if you notice this and you just flipped it, right? That's all you have to do. Then you can get people to do
+00:11:48.720 something that has a societal benefit. So you can look at that from a security perspective of maybe we can go in and
+00:11:54.640 change defaults. We're not taking the choice away from people, right? They still have the choice to either do it or not, but we can maybe like flip their
+00:12:02.240 behavior uh to something that's more positive uh from from a security perspective. So there is a bunch of
+00:12:08.480 academic re research on nudging in uh within security.
+00:12:14.880 Another thing has to do with mental models. So here's a steering wheel of a car. Now let's say that for example I
+00:12:21.680 turn the steering wheel to the right. My right right. What does that do in terms
+00:12:27.600 of the car? What what does that cause to have happen?
+00:12:34.240 Okay. Okay, so the axis or simple terms the wheels the wheels turn or I just I go in that
+00:12:40.560 direction. That's maybe the simplest. Okay, so I turn this way I go start going that way. But if you want to think about it like a at a deeper mental model
+00:12:47.680 then I turn the car wheel sorry the steering wheel and then the wheels of the car tilt, right?
+00:12:53.680 Same direction. Yeah. And then in the other direction too. So it's in the Yeah. Same direction as it Okay. Um, is the steering wheel
+00:13:02.240 actually physically turning the wheels? No. Okay. No. Anyone think? Yes.
+00:13:08.800 Depends on systems, I guess. Okay. Yeah. So, it sort of depends on the age of the car, I'd say. So,
+00:13:13.839 uh, like a drive by wire where you can turn but without actually mechanically
+00:13:19.360 turning the axis. Yeah. Exactly. Yeah. Yeah. So, uh, so originally like cars like maybe in the
+00:13:24.720 80s, '9s, maybe not even the '9s, maybe like the 80s or or before phys turning
+00:13:30.880 the wheel, it was mechanical and it would like go and it would actually turn uh the wheels of the car. And when you
+00:13:36.720 see these like car racing movies like from the 70s or something like that, it's actually physically hard to like or
+00:13:42.560 car racing like to get your car to turn. Right now, it's a computer. Okay, so I turn
+00:13:47.760 the steering wheel. I might as well have a joystick or a mouse or a keyboard or something like that. It's all the same
+00:13:52.880 thing. It's an electronic signal. It sends it to the wheels, then the wheels turn. Okay. All right. Now, does that
+00:13:59.680 mental model matter? Does it matter that you know that it's electronic as opposed to mechanical? It doesn't matter, right?
+00:14:06.320 You're still going to you just want to drive. You just want to move the car in a certain way. Okay? So, you don't need a perfect mental model of how a car
+00:14:12.720 works in order to use it. All right? Now, here's a further thing. Let's say I turn the the uh steering wheel to the
+00:14:19.519 right. We're going to say the wheels move to the right. Is there any circumstance where I might turn the
+00:14:25.120 steering wheel to the right and the wheels would turn to the left? No. No. Why not? Besides the fact that it
+00:14:33.279 sounds dumb. Yeah. Let's say it's working fine. No
+00:14:38.560 problems with the car. It's working exactly as intended. So the signal to the car when I turn the
+00:14:45.040 steering wheel, I'm actually not telling the car, I want you to turn the wheels like this. I'm I'm just saying I want to
+00:14:50.399 go in that direction, right? And the car is deciding, well, in order to get you to go in this direction, it's going to
+00:14:55.920 turn the wheels like this. Okay? Now, there is one circumstance where to get going in that direction, you might
+00:15:02.320 actually turn the wheels in the opposite direction. And that's if you lose traction. So, if you're in a skid or
+00:15:07.760 you're on ice or something like that, sometimes you need to turn the wheels opposite to the direction that you're skidding, get traction and then once you
+00:15:15.199 regain traction, then you can ease in the direction that you want to go. Okay? So, cars now have traction control and
+00:15:22.079 the car is going to do that for you. Okay? So, when I turn the wheel to the right, I'm telling the car, I want to go
+00:15:27.120 this way, but the car's smart enough. It's like, well, I don't have traction because the the wheels are spinning too fast, right? And so I'm gonna I'm
+00:15:34.560 actually I'm gonna get you to go in that direction, but I'm not going to listen to you about, you know, you want to turn
+00:15:39.680 the wheels this way. I'm actually going to turn them this way first and then and then move it over. Is this related to ABS?
+00:15:45.440 Yeah. Yeah. So sort of different. So um ABS and traction control are both part
+00:15:51.600 of like when you lose traction. ABS is just about slowing down. So ABS is like
+00:15:56.800 if you It's another thing too. If you hit, you could ask the same question about the brake pedal, right? You hit
+00:16:01.839 the brake pedal, what happens? Well, the car tries to make the the wheel stop, right? Is there ever a case where you
+00:16:07.680 hit the brake and it decides that it doesn't want to break you? Yeah. Like a slippery road on ice. That
+00:16:13.519 that would be ABS. So, it will it will still try to break you, but it will do like like short bursts of braking as opposed
+00:16:20.880 to just continual braking. It won't lock the wheels up. Um, yeah. So, anyway, so sometimes your car is like smarter than
+00:16:27.279 you and it doesn't matter as a driver, right? the driver is just telling the car, I want to slow down or I want to go
+00:16:33.120 to the right and then the car is figuring it out. Okay, so security software can be the same. You don't have to users don't have to know all the
+00:16:39.920 inner details of security and things like that. You just have to understand what the user wants to do and then you
+00:16:46.240 have to do it in a secure way for the user without exposing them to all the details.
+00:16:52.880 Okay. So, we're going to look at three different methods, formal methods for uh
+00:16:58.959 evaluating the usability of uh something software or it could be other things.
+00:17:04.720 And so, we'll go through all three of them in some level of detail. So, the first is what we call an expert
+00:17:11.119 review. In an expert review, you just have one expert and they're going to review the software. So, it's sort of
+00:17:16.640 the easiest, lightest weight. And this is what you'll do in assignment two. Uh the second way is you would do a user
+00:17:23.280 study. So you're going to bring 20 people or more into a lab. You're going to make them use the software and then
+00:17:28.960 you're going to write down what they did and things like that. And then the most extreme would be a
+00:17:35.200 field study. So a field study is you have your software, you're ready to deploy it. So you go to the workforce
+00:17:41.440 that's going to use it and you give it to maybe half of the workers. So half of them get it, half of them don't. And
+00:17:47.360 then or maybe you give it to all of them. there's different ways of doing it. Uh and then you just sort of sit back and as they're using the software,
+00:17:53.760 you're collecting some data and statistics about it. Okay? So, we'll go through them one by
+00:18:00.080 one. So, expert review, uh we say one reviewer, it could be more than one. Sometimes you do it with two or three
+00:18:05.600 and then you try and make sure they agree on whatever they're finding, but it's a small number of experts.
+00:18:12.480 Expert here means that uh what you're looking for is we call them a dual expert. So we want someone that does
+00:18:18.720 have the proper mental model of the system that they're evaluating. So they're an expert in the system that
+00:18:24.640 that's being evaluated in security and we also want them to be an expert in terms of usability and what to look for
+00:18:31.840 in how to do a usability evaluation. Okay. So they're experts both in terms
+00:18:37.440 of usability and then they're an expert in the tool that they're studying the usability of.
+00:18:45.440 So the first way of doing it is uh or the one main way of doing it is called a
+00:18:50.720 cognitive walkthrough. Uh so it's a specific kind of expert review. There are other kinds of expert reviews that
+00:18:58.240 are not cognitive walkthroughs. Um so the other major ones called heruristic evaluation. So they're the two forms of
+00:19:04.640 expert review. Really quickly, the difference would be um actually I'll
+00:19:10.720 just go through it because I have slides about it. Okay. So, let's say you have a car manual and uh you start reading the
+00:19:17.679 manual. It's like, okay, here's your dashboard. Here's all the buttons. If you press this button, it will do this.
+00:19:23.120 If you press this button, it will do this. If you press this button, you do this. If you, you know, move the gear like this, this is what it does. Okay,
+00:19:29.440 that's a heristic evaluation. You can do the same with software where you're like, this icon does this, this icon
+00:19:34.799 does this. If you go through the menu options, this menu option does this and this menu option does this. So it's kind
+00:19:40.320 of like a systematic review of the user interface. Every button that you could press it like tries to understand. Okay.
+00:19:47.039 But what it isn't is it's not task based. So if I want to go and do a certain task with the software, the
+00:19:53.520 heristic evaluation, I'd have to figure out which buttons I have to press and then I could look at the heristic
+00:19:58.640 evaluation to figure out what the usability of it would look like. So cognitive walkthrough is the opposite
+00:20:03.760 where you start with the task. You know, the user wants to change the tire, right? So you go to page 43 and then
+00:20:10.400 it's like okay this is how you change the tire or you know the car isn't starting okay so this is what I do you
+00:20:16.880 know and you'll notice that car manuals are a mix of both right there is a lot of uh cognitive walkthroughs as well as
+00:20:24.240 uh heristic evaluation so both of them are there similar to like furniture when you get a guide on how to like set up something
+00:20:30.960 from IKEA for example you get like all the steps what to do and then you also got the components
+00:20:36.720 right right yeah exactly so the one page that shows you like you should have 20 of these screws and 10 of these screws
+00:20:42.880 and things like that. That's important but it's also not telling you how to build it whereas the yeah the steps are
+00:20:49.039 telling you okay so the cognitive walkthrough is the second kind and that's the kind that
+00:20:54.799 we'll focus on. Yeah. Uh is it different with human computer interaction or
+00:21:00.080 so it's a subset. So HCI human computer interaction includes usability.
+00:21:05.440 Usability is like getting users to use a system correctly and it cares. It has a goal which is to get users to use it
+00:21:11.679 correctly, right? HCI though might encompass other things like um there's
+00:21:17.039 new user interfaces, right? Like like we have AR goggles or something like that
+00:21:22.320 and it might just study that. It's not necessarily like we're going to make email better for the user through AR.
+00:21:28.320 It's just like here's some cool way or I hook up like dodes to my brain and I can control my computer and things like
+00:21:33.919 that. So HCI explores all aspects of interaction and then usability is kind
+00:21:39.600 of like the practical it's kind of like the engineering of HCI where you you start caring about
+00:21:46.559 yeah you care about evaluating whether it's going well or not kind of thing. Yeah. So it's a subset of HCI but like a
+00:21:52.799 a pretty big subset of it.
+00:21:58.400 Okay. So what the expert will do is they'll start by saying this is what I'm assuming about the user that I'm
+00:22:04.799 evaluating the usability for. So um not not all software is meant to be used by
+00:22:10.000 like people off the street, right? Some of them are for experts or whatever. So what they'll do is they'll try to like
+00:22:15.360 figure out what's the level that I need to evaluate this at. Okay. Then what
+00:22:20.640 they'll do is they'll say okay a user like at that level what are the like core tasks that they would want to do
+00:22:26.880 with this software? Okay. So like a core task would be like like I want to install the software. I want to
+00:22:32.400 configure it. I want to open it. I want to let's say it's like encrypted email. So I'm going to write my email and then
+00:22:38.480 I want to send it encrypted instead of not sending it not encrypted. I want to know that it went encrypted. When I
+00:22:44.960 receive an email, I want to be able to decrypt it. Uh that that kind of stuff. Okay. So those are like the little core
+00:22:51.039 tasks uh that you do and uh they're the things that the user wants to accomplish. And then what the expert
+00:22:57.039 will do is basically just walk through the process of completing that task. Okay. But as they do it, they're going
+00:23:02.559 to have a set of guidelines. And the guidelines are going to tell them what the software should be doing from a
+00:23:09.039 usability perspective. And so at all p at all points they're going to ask
+00:23:14.159 themselves, okay, is the software doing well in terms of these guidelines or is it not doing well? So guidelines, uh,
+00:23:20.559 they're usually phrased positively. So it's what you want from good usability as opposed to what you don't want. And
+00:23:26.880 uh it might be like okay the interface is guiding the user. Uh the language that's being used is easy to understand.
+00:23:33.120 There's not a lot of jargon and things like that. Okay. So a set of guidelines. I'll give you eight uh we'll talk about
+00:23:40.240 them next lecture I think. uh but I'll give you eight concrete guidelines that work very well for security and we'll do
+00:23:46.960 in class a cognitive walkthrough of tour which is software for browsing the internet anonymously. Uh so we'll do
+00:23:53.600 that next class. Uh but yeah but for now this is just sort of a highle idea of what guidelines are.
+00:24:03.760 Okay. So the pros of a sort of expert review or cognitive walkthrough is it's fast and cheap because you just have one
+00:24:10.400 expert that does it. Uh you can cover a lot of ground. Uh so you know they can
+00:24:15.840 spend the whole day, they can spend a week, they can spend a month going through the software. So you can explore every aspect of the software. Uh the
+00:24:23.200 cons are just that the experts can make mistakes. Mistakes always come in two flavors. Always like not just in usable
+00:24:30.640 security but there's always like type one and type two errors. false positives or false negatives. Um, so the ex there
+00:24:36.960 might be a a real security usability issue in the software and the expert misses it, right? But the opposite can
+00:24:44.080 be dangerous as well, which is the expert thinks that, oh, this is going to be a problem, but then when real users
+00:24:49.360 sit down, it's not a problem at all. Okay? And the reason that's dangerous is because you spend a lot of time fixing
+00:24:54.720 things that don't need to be fixed. Uh, so it's kind of more of a waste of time as opposed to it. So you have false
+00:25:00.960 positives and false negatives.
+00:25:06.559 Okay. Uh, next is a user study. So, for a user study, what we do is we
+00:25:13.520 grab a bunch of people and we bring them in to use the software. Okay? Uh, it
+00:25:19.440 could be somewhere between 20. 20 is sort of like the minimum that you need. And then if you do 100 or 200, it's just
+00:25:26.559 going to be really hard to manage. Maybe a company could do it at that scale, but like smaller companies or in an in an
+00:25:32.320 academic setting, it would probably become too unruly at that point.
+00:25:38.159 So, I'm going to walk through step by step what you would do in a user study. Uh, and I'll focus more on like the
+00:25:44.720 academic setting, but in companies it some of the steps might be slightly different. Um, but in an academic
+00:25:50.000 setting, one step that you need to do is get what's called ethics clearance. So, you have to submit uh a description of
+00:25:56.559 what you're going to do to a board at the university. They review it. They suggest changes and ultimately uh
+00:26:04.080 they'll either approve it or or they'll suggest changes uh to it. You need to do this with any study that
+00:26:10.960 involves humans. It doesn't have to be like like drug studies where you're injecting people with medications and
+00:26:16.640 things like that. It can be like you're asking people to use software. It still involves human subjects. So, you have to
+00:26:22.000 do the review. Uh, if you're working for a company, you wouldn't necessarily have to do that.
+00:26:27.600 They might have some review process internal if it's like a large company, but if it's a smaller company, you're
+00:26:32.720 probably free to just do it without clearance, but you should still think through the ethical issues. Uh, even if
+00:26:38.320 you don't have to formally get clearance.
+00:26:44.000 Uh so you describe what happens uh during the study and then uh there's two
+00:26:50.080 areas probably that show up the most for something simple like you're evaluating the software or something. There's not
+00:26:55.520 going to be like huge ethical hurdles that you have to uh get over in order to get your study approved. Uh but usually
+00:27:02.240 they're concerned about two things. So the first thing is that if you're studying the security of software, you
+00:27:08.080 normally won't sit a user down and say we're studying the security of this software. If you do that, then the user
+00:27:13.679 is going to think, "Oh, I have to like I have to behave in the most secure way possible. Someone's watching me from a
+00:27:19.600 security perspective." That type of thing, right? So, what you do is you usually lie to them and tell them the study's about something else, right? So,
+00:27:26.799 you're like, "Uh, we have a study. It's a new game and we're trying to figure out whether the game is fun or not."
+00:27:32.240 Okay? So, you're going to go to this website. Okay? Now, you're at this website. You know, create a username and
+00:27:37.679 password, right? And then they create a username, password. Then you're like, "Okay, let's play the game." and they play the game, but all you cared about
+00:27:43.760 was the password. Was the password secure? Was it, you know, whatever type of thing. Okay? So, we call that
+00:27:49.440 deception uh because the study deceives the user. And that's fine. You can use deception in studies. Uh but normally
+00:27:56.320 there's guidelines like at the end of the study, you have to tell them what it was really about. So, you have to say actually we deceived you. It wasn't
+00:28:02.880 about the game. Game had nothing to do with it. we just cared about the password or whether you noticed the lock
+00:28:09.440 when you went to the website or whatever whatever you're trying to measure. Okay. And then the second component has to do
+00:28:15.520 with the user data. So you usually collect people's names or demographics, maybe information to pay them. That data
+00:28:22.159 has to be somewhere. It's on someone's computer or a thumb drive. What's happening with the data? Is it secure?
+00:28:27.760 Are you going in five years is that data still going to be sitting on the same computer or you going to delete it at some point? And so you have to have some
+00:28:34.240 sort of data policy in place. Who has access? Do all the grad students in the
+00:28:39.279 lab have access to the data? That that kind of thing. So the ethics board will review it and
+00:28:44.720 then you know three months later they'll say yes or no. So if you want to do user study as a
+00:28:51.200 project, it's a good idea, but uh you won't get it through ethics in time. So it's too late to do that.
+00:28:58.880 Okay. Then we want to recruit users for the study. Um, so we're going to advertise it. Where you advertise it
+00:29:05.600 will influence the kind of users that you get, right? So in a university setting, you might have there might be
+00:29:12.159 actual like ads on a wall. Uh people will post on Concordia's Reddit or
+00:29:17.360 somewhere like that and uh they'll try and reach students. Maybe they'll send an email, mass email to students. That's
+00:29:22.880 fine, but you're going to get a lot of students because you're advertising it in a university setting. Uh students are
+00:29:28.399 a very common like a lot of usability studies uses a lot of students because a lot of research happens at universities
+00:29:34.960 and students are available. Um so uh students you have to understand the demographics of students too. So they're
+00:29:41.120 they don't you don't look like the average person but you do in a lot of regards. So there's some regards where
+00:29:46.559 you do and there's some regards where you don't right. The ed level of education is obviously like one where
+00:29:52.159 you are going to be a lot higher than the average person. Um, so you have to think about whether you care about that
+00:29:57.679 and then you might have to advertise it differently to try and get uh other types of people. Students tend to be
+00:30:02.720 younger as well. So that demographically uh and and not too young though like there's no university students shouldn't
+00:30:09.200 say there's no university students but generally you know most university students would be at least teenagers um
+00:30:15.440 or like in their 20s that kind of thing. Universities sometimes have lists that they use. So, you can grab the list and
+00:30:22.240 it has people in the community. We know about the demographics. They participated in past studies. They're eager to participate in studies and
+00:30:29.840 things like that. Um, and then another option too is you could just do the study online. If you do it online, uh,
+00:30:37.679 then first off, you don't have the limit of like 200 participants. You can do it with 2,000 or 5,000 or whatever. Uh and
+00:30:44.559 so there are platforms uh that let you give users small tasks to do. You usually pay them uh like a small amount
+00:30:51.760 for for per user for completing the task and then uh then you can do that as well. So it's almost like a different
+00:30:58.640 branch of user studies but but anyways uh the good news is that uh we know a lot about the demographics of major
+00:31:05.440 websites for doing this. So for example, Mechanical Turk which is now owned by Amazon I believe and uh it's one of the
+00:31:12.000 biggest platforms and uh people because so many research studies use it people
+00:31:17.840 spend a lot of time researching the people who are on the site and so you can sort of understand what their
+00:31:22.880 demographics are and then try and decide if they look like the target users or if they don't then you're going to have to
+00:31:29.279 do something about that which we'll get to in the next step.
+00:31:34.320 Okay. Then what you do is you send a questionnaire uh to all the people who might be in the um study. You ask them
+00:31:41.679 demographic is a word I've been throwing around, but it's just like your age, your education level, maybe your income
+00:31:47.519 level, what expertise you have, that type of thing. And then you have who you think what the
+00:31:54.320 demographic looks like for the target users. And then you have the demographics of who's showing up willing
+00:32:00.320 to participate in your study. and you have to try and figure out if they're close enough or not. Okay? If they're um
+00:32:07.919 if they're not close, first off, you don't have to use everything. So, everyone, so what you'd like to do is
+00:32:13.039 say you're running a study with 20 people, you might give pre-questnaires to 200 people and then you'll pick the
+00:32:18.559 20 that are closest to like across the 20 that form the closest to your
+00:32:23.600 demographic. And if you can't do that, like you just can't find people who are willing to take your study uh that have
+00:32:30.559 say a certain level of experience that you really want uh represented, then you could do statistical waiting where like
+00:32:36.960 this person's, you know, measurements count twice as much as this other person because they're under represented in the
+00:32:43.919 um in the group that are being tested as opposed to the group that uh will use
+00:32:49.519 the software at the end. Okay, now you're ready to do the actual
+00:32:54.720 user study itself. So, what you do is you usually pay the participant. You often pay them for the
+00:33:00.960 pre-questnire as well. Um, but uh you're going to pay them upfront. Why would you
+00:33:06.399 pay them? You're going to pay them even if they don't complete the study. Okay. So, the very first thing you do is pay
+00:33:12.640 them or you tell them that the payment isn't contingent on completing the study. Why do you think that is? That
+00:33:18.000 seems seems like Okay. Okay. So, it could be for motivation, not so much because it's actually the opposite because you know
+00:33:24.240 you're getting paid either way. So, um to clarify, you you pay them something
+00:33:29.840 to motivate them period, but if you're willing to pay them whether they complete it or not, right? Then they
+00:33:36.399 don't have the motivation to complete the study necessarily. They would want to I guess they would
+00:33:42.399 want to do it. Okay. So, you're going to filter out the people that don't want to do it, right? So there's the people that want to do
+00:33:48.960 it. The people who don't want to do it, they'll just say, "I'll just take the money and leave, right?" Why do you want to filter out the people who don't want
+00:33:55.279 to do it? You have best results on people that really are really interested in study. Okay. Yeah. So it's it's
+00:34:01.120 creates like a good face thing where they know that you're paying them whether they're going to do it or not.
+00:34:06.240 Then they'll be like, "Okay, then these guys are good. They're going to Yeah. Yeah. So, it could be that that
+00:34:12.000 you don't actually want to sort of bribe them or or like get them to like like to do it, but it's
+00:34:17.679 more about if they don't want to be there, right? Then like say you're
+00:34:22.960 giving them a questionnaire, they're just going to be like, "I agree. I agree. I agree." Or whatever, like, you know, or if they don't care, they'll
+00:34:29.440 just like they'll not do it or whatever. And then that's really going to damage your results, right? So, what you rather
+00:34:34.960 do is have them leave. then you don't include them in the measurements and then it doesn't pollute your data or
+00:34:40.560 corrupt it uh from from people that don't want to be there. Yeah. So that's usually what we do. So we pay them for
+00:34:46.159 time. Um yeah, it's usually like it's not
+00:34:51.599 contingent on you uh on anything that happens during the study itself unless
+00:34:58.079 if you're trying to measure economics. So we're in a business school now. So in business school like kind of like
+00:35:03.599 marketing studies and things like that, they might set up little games and then if you're good at the game, you actually
+00:35:09.599 keep what you win and if you lose at the game, you usually always walk out with something, but you could actually make more. But usually in security, we're not
+00:35:16.800 playing games. We're not measuring people's like response to incentives. Uh so we just pay them the set amount. And
+00:35:23.520 then sometimes if if people don't have a lot of money and they don't have enough to pay everyone then what they'll do
+00:35:30.000 instead is they'll be like we'll put your name in a raffle and we have one iPad and the winner will get it. So you
+00:35:35.760 probably have gotten like those kinds of surveys maybe from Concordia or other things like you know take the survey you
+00:35:41.359 know the the we'll pick three names that took it and and give them an iPad or something.
+00:35:48.079 And then uh payments should not be contingent on completing the study or it could bias the results.
+00:35:55.200 Okay, now we're finally ready to do the actual study. Um, so with a user study, it takes a lot
+00:36:02.240 of work. It sounds like something that's pretty easy. Uh, but it's actually quite hard to do. Uh, every detail of the
+00:36:08.480 study needs to be designed. Uh, usually people will do like sort of trial studies first where they bring a few in,
+00:36:15.119 they'll see how it goes, and then they'll adjust it and things like that. One thing you want to have happen is
+00:36:22.000 because you're measuring how the differences between users that are are participating in the study, the
+00:36:28.000 differences and participants I should say. Um you want every participant to have like sort of the equal experience.
+00:36:35.359 So what you say to participant A, you need to say the same thing to participant B because if you tell
+00:36:41.040 participant B more than you told A, then that might be the explanation for why B did better than A. it has nothing to do
+00:36:46.720 with the software, right? So, a lot of times you you'll write down exactly what you're going to say to the user. You'll
+00:36:53.280 like read it off a paper. It makes you sound like a robot, but it's it's just about controlling that and taking that
+00:36:59.119 as a variable out of it. Now, users may ask questions and what question a user asks will be different. So, different
+00:37:05.839 users will ask different things. So, you will have to answer different things to different users based on what they ask.
+00:37:11.280 So no like no run of the user study is going to look exactly the same, but you try and make it as sort of equal as
+00:37:18.160 possible. And so yeah, you'll do small pilots first
+00:37:24.560 and then there's two kinds of studies that you can do. Uh one study would be I
+00:37:30.240 have my usability software. So I bring everyone in and and they use my usability software. Okay. Uh and then I
+00:37:37.200 try and measure how how well it went. So that's like really hard to do in the sense that later when you have your
+00:37:43.440 results it's like you can say things like oh the time to completion was this
+00:37:48.800 or users liked using the software or whatever but it doesn't really like prove that it's usable or not. Okay.
+00:37:55.680 What we like to do instead is it's a lot easier to do a comparative study. So you might have the version of the software
+00:38:01.200 before your changes and then the version after or you might have your software and a competitor's software. Now you're
+00:38:07.440 doing a comparison and it's a lot easier to make statements like this is it's faster to use this one than to use this
+00:38:14.240 one. We're not saying it's usable. We're saying it's more usable than this other software. Maybe both of them are
+00:38:20.800 unusable, right? Or maybe they're both highly usable, but this is at least more usable than the other. Okay? So it's
+00:38:27.040 it's better to make like kind of comparative statements rather than just absolute statements. Okay? So uh usually
+00:38:33.760 we compare two options or more than two options. Um then what we do is you might
+00:38:39.920 say okay well let's say I have two software. So I have my old version and my new version. So I'm going to bring
+00:38:45.760 users in. I'm going to make them use the old version. I'll measure a bunch of stuff and then I'm going to make them use the new version and then I'll
+00:38:51.680 measure a bunch of stuff and see if it got better with the new version. Right? Is there any like flaw with what I just
+00:38:57.680 proposed that you can think of? So, I bring someone in, they use one version, and then they use the second version,
+00:39:04.560 and let's say it looks like the second version's better because they're able to to do it faster the second time.
+00:39:21.040 Exactly. Yeah. Okay. So, we have this effect, we call it the learnability effect where when you when you use it
+00:39:26.160 for the first time, you learn something about it, right? So the second time you use it, it might be a new software, so
+00:39:32.240 you didn't learn all the specifics, but you've at least used that general kind of software before and so you're going
+00:39:37.280 to be a little bit better the second time, even if there aren't changes uh across the software. Okay. So what we
+00:39:43.680 want to do is we want to not have that learnability effect. Uh is there how can
+00:39:49.280 we get rid of it? Bring new people, I guess. New people to do what?
+00:39:54.720 To test the second version. Okay. Okay. So, uh, yeah. Okay. So, there's there's two things we can do.
+00:40:01.280 The the cheapest thing to do, which isn't the best, but I'll say it first, is you can randomize the order in which
+00:40:06.720 people see it. So, some people use A before B, some people use B before A, and then you hope that that those
+00:40:12.560 differences kind of average out across the group. But the better approach, the one that's like like purely, you know,
+00:40:18.560 sanitary, is some people only use A, some people only use B, and nobody uses
+00:40:23.680 both. Okay. Now the problem with that is you need twice as many people. So if you want 20 people to use A and 20 people to
+00:40:30.079 use B, you need 40 people now instead of 20. Uh because everyone's just using one and not the other. So those that's the
+00:40:37.280 sort of trade-off. But um yeah, so we call this between subjects. So between
+00:40:42.800 subjects is uh when you split into two groups, uh one group uses A, one group
+00:40:48.480 uses B only. And then uh when we have our
+00:40:54.480 participants, now we have two groups. How do we figure out who's in both groups, right? What if all the experts
+00:41:01.359 end up in group A and all the non-experts end up in group B? Then maybe group A looks stronger than group
+00:41:07.440 B, but it has nothing to do with the differences in software. It's just because the demographics were stronger in that group. Okay. So what we like to
+00:41:14.560 do is if we have enough participants is we just randomly assign it and then hope that that any differences sort of take
+00:41:20.800 care of themselves. Sometimes the groups are smaller and so we might manually
+00:41:26.160 assign them in groups so that we try to like kind of equalize the two groups along certain dimensions. Um so those
+00:41:33.040 are the two ways of doing it. But if you have enough participants you can just use randomness and then randomness will
+00:41:38.160 take care of it with high probability.
+00:41:44.480 Okay. So we did our study uh we measured a whole bunch of things. Now we want to say something about the software. Okay.
+00:41:51.760 So let's say that I have some software and I want you to use it. I want to figure out whether it's usable or not.
+00:41:57.119 What are the kinds of things that I could measure in a study?
+00:42:04.880 So let's say it's like uh encrypted email. Okay. Can you use encrypted
+00:42:10.000 email? Okay. What are like concretely what like what am I doing? I'm watching I'm standing over your shoulder. I'm
+00:42:15.119 watching you use my encrypted email software. What am I actually like looking for?
+00:42:21.200 What are some examples? Okay, but like what what does that mean?
+00:42:26.400 Like what can I write down on my clipboard that would reflect whether it's simple or not?
+00:42:33.599 Sorry. So that's sort of the opposite. But what I my point isn't coming across. I want to write something on my clipboard,
+00:42:39.920 right? Like what is it that I'm writing down? User understood easily what you what he
+00:42:45.440 Okay, so that is what I would love to state, right? I want to know that the user understood it. user, but I can't write that down because I
+00:42:51.680 don't I can't see the user's brain, right? So, I don't know whether they understood it. So, I want to get there, but by getting there, I have to write
+00:42:58.160 something concrete down. Speed. Okay, so speed is one. Okay, so like
+00:43:03.280 time to completion. So, I might have a stopwatch and I might be like, okay, they they opened the window at this time
+00:43:09.520 and it took them five minutes before the email was sent. Okay. Your experience in general. Uh so it
+00:43:15.520 could be experience but then again it's a little vague like what I'm writing down exactly whereas a time is it's
+00:43:21.839 concrete right you can understand okay did he have to read like documentation or to help
+00:43:28.240 okay so you can look at like did they have to like say you have to click on something to read more did they do that
+00:43:33.440 click or not that could be one thing frequency of use okay yeah or errors is a good thing too
+00:43:38.800 frequency so like how often do they make errors like one error five errors 12
+00:43:43.839 errors Right? That's something else that's concrete that you can measure. Um, okay. So, all of those things are
+00:43:49.760 they're concrete. They're things that you can measure. They're also quantitative because they uh are
+00:43:55.839 numbers, right? It's 5 seconds or it's four errors. Uh, so those that's the
+00:44:00.880 first thing that you can do. The other thing you want to collect is qualitative information. So, qualitative
+00:44:07.599 would be more like I found this easy to use or I understood it or things like that. Okay. But how do we collect
+00:44:15.040 qualitative information? Asking questions after. Okay. So we can ask questions after. Uh
+00:44:22.079 can we turn qualitative data into quantitative data? Ratings.
+00:44:27.440 Okay. So ratings or there's a thing that we all know. It has a fancy name for it.
+00:44:33.359 Um actually I'll get to there in a sec. Just example. So quantitative would be like 7 seconds faster. Uh error rate
+00:44:40.640 went from 18% to 4%. that type of thing. Qualitative would be like I like system A better than B. So how do you convert
+00:44:47.920 qualitative into quantitative? Yeah. So like a survey and specifically what we do is we give this thing called
+00:44:54.800 a liyker scale. Okay. So you every time you take a survey it always looks kind of the same where there's like some
+00:45:00.880 statement. It's like I strongly agree, I strong agree, I'm neutral, I disagree, I
+00:45:07.040 strongly disagree. Right? Why is it always like that? It's because what we're doing is we're taking your
+00:45:12.079 attitudes and we're turning them into a number. Okay? So neutral could be a zero. You could have a plus one, a plus
+00:45:18.560 two, a negative 1, a negative -2. Now I have numbers. And because I have numbers, I can say something
+00:45:24.000 mathematically. I can say it's hard to say that like people like A better than they like B. But I can say that like the
+00:45:31.440 statement I like this software, you know, the the agreement level is like a 1.7 on this, but it's, you know,
+00:45:38.160 something less. It's 0.5 on this other one, you know, and so it's a number
+00:45:43.359 between it between them. Okay, so Lyker scales are used a lot.
+00:45:50.000 Um, they convert qualitative to quantitative. Now, is there any problem with these kinds of things that you can
+00:45:57.280 think of things that could go wrong if if you decide to like rest your user study on this type of questionnaire?
+00:46:06.720 Okay, so user doesn't understand. Do they understand or not? So that's one. Yeah. User responded randomly.
+00:46:12.560 Okay. So the user and why do they do that? They don't want
+00:46:18.640 Okay. Okay. They're bored or they're tired of doing it. They just they don't want to do it anymore. Yeah. Okay. All
+00:46:24.560 right. You have to cover like try through the questions to cover all the main areas.
+00:46:30.640 So that's true too. Yeah. So you're going to have comprehensive things about it. Now, one thing that's a little
+00:46:35.760 easier actually answering randomly is kind of hard. What you could do instead is just like I agree, I agree or like
+00:46:40.880 strongly agree, strongly agree all the way down kind of thing. Yeah. Okay. Is there any what can we do to prevent that
+00:46:46.400 type of thing? So, user fatigue or users not understanding the question.
+00:46:52.880 The question just review them with other parties to make sure they understand. Okay. So, we could like we could like uh
+00:47:00.079 test them after they answer. We could like have some further dialogue. So that's one way. It's more expensive
+00:47:05.599 though. Questions oppose each other. So if someone chooses to randomly answer all
+00:47:11.200 of them the same way, they would cancel out something like this. Yeah. Yeah. Exactly. Yeah. So what we'll
+00:47:16.319 do is uh one trick is that we'll ask the same question more than once. And you might notice this when you take surveys.
+00:47:22.240 You're like, "Oh, I felt like I already answered that question." Uh but that's deliberate. And so what they're doing is
+00:47:27.760 they're measuring two things. One is are you paying attention? Well, they're actually just measuring one thing, which
+00:47:33.040 is are you paying attention? And uh they want to see that you answer the same. If
+00:47:38.800 they ask you the same question, it's usually phrased slightly different, but it's more or less the same. If you strongly agree with one, you should
+00:47:43.920 strongly agree on the other. And then what they'll do is they'll take the question, they'll flip it around, right? Like, I I think this software is very
+00:47:51.680 usable. Strongly agree. I think this software is like terrible. It's it's barely usable at all. Then if you
+00:47:58.560 strongly agree with the first statement, you should strongly disagree with the second. Okay? So if you're just answering randomly or if you're like uh
+00:48:05.119 strongly agree all the way down, then they're going to your answers aren't going to be internally consistent. When
+00:48:10.560 the when the person reviewing it sees that, then they'll throw the survey out. They'll just say, "Okay, this user
+00:48:16.000 stopped paying attention. We're not going to use their data anymore."
+00:48:23.119 Uh you can also shorten it. So obviously like like I there's lots of surveys. I get sent a lot of stuff and you know
+00:48:29.760 I'll spend two minutes on it but then when it's the 30th page and there's like you know or you go to a page and there's
+00:48:35.200 like 50 of these I just like I close my browser window. Um, another thing too is
+00:48:40.800 that uh users sometimes they'll pay a lot of attention to the first couple questions,
+00:48:46.960 right? But then, you know, you get fatigued naturally over time, right? So, the quality of your answers might be
+00:48:52.640 really good for your first five questions and they might be really bad for your last five questions because people are just like they just want to
+00:48:58.640 get over get it over with, right? So another thing you can do is randomize the question so that everyone who gets
+00:49:04.559 it sometimes you know their first question is someone else's fifth question or whatever and then it again it tries to average out uh the fact that
+00:49:11.920 people are paying attention and then consistency checks is that idea of asking the same question maybe phrased
+00:49:17.760 positively and negatively multiple times. The problem with consistency checks, by
+00:49:23.920 the way, is that uh is that it it's sort of it kind of
+00:49:30.000 conflicts with the first one. So, we want short surveys, but if you're asking every question three times, right, then
+00:49:36.559 it's going to be a longer survey by definition, right? So, you have to try and find balance. Usually, consistency
+00:49:41.839 checks will they're not going to be used on every question. It'll just be like the key. They'll identify like these are
+00:49:46.960 the three questions we really care the most about and then those are the ones that will will have consistency checks.
+00:49:57.040 Okay. Then uh when you're done you'll do some statistical analysis on it. Uh now
+00:50:03.119 that you have numbers whether it's quantitative or qualitative you've turned your qualitative into numbers. And so now you have a bunch of numbers
+00:50:09.760 that reflect group A. You have a bunch of numbers that reflect group B. and you're trying to notice is there a
+00:50:15.920 difference between A and B or are they exactly the same? Okay, if there's a difference, what direction is the
+00:50:21.680 difference? Is it towards it sort of being better or is it towards it being worse?
+00:50:28.319 So, normally the way you do it, I'm not going to go through the details of statistics. Very complicated. You almost
+00:50:33.440 need a PhD to do this stuff, right? at least some courses uh in this. Um but
+00:50:39.280 what you do roughly speaking is you start with a hypothesis which isn't actually your guess of what's being
+00:50:44.800 right. It's just a statement about like what could be a possible outcome. Um so
+00:50:50.160 you might say system A is better than system B. That's the hypothesis. And don't worry if B is better than A then
+00:50:55.839 you'll you'll disprove your hypothesis. So it doesn't really matter what way you state it. But you just to make it
+00:51:01.200 concrete you say okay this is my hypothesis. system A is better than system B.
+00:51:06.800 You run your statistical analysis and it's basically going to spit out three results. There's three things that are
+00:51:13.280 going to come out. It's going to come out in the form of a number. Uh you probably heard of P values maybe. So
+00:51:18.559 it's it's related to that. Um but anyways, it's going to come out as a value. And uh the three outcomes are
+00:51:25.680 basically this. The first is the hypothesis. It looks like it's true. So my hypothesis is that A is better than
+00:51:32.319 B. It looks like A is better than B. And it looks like that's it's more likely
+00:51:37.920 that A is better than B then just by random chance A happened to measure
+00:51:44.160 better than random B for whatever reason. Uh like for example all the
+00:51:49.520 experts ended up in group A as opposed to group B. Right? Right? So assuming that you did everything randomly, you
+00:51:54.640 assigned things randomly, you randomize the order of questions and all that type of stuff, it's still possible that A and
+00:52:00.640 B are exactly the same. But it's just that that due to random variation, all
+00:52:06.000 the people who are going to like rate A a little bit better than B happen to be in the A group and vice versa for B.
+00:52:13.119 Okay? So you can always have fake signals where the the numbers are telling you A is better than B, but it's
+00:52:18.800 just noise in your in uh all the measurements that you took. Okay. So what this does is it compares what
+00:52:25.359 you're seeing with noise and it basically says the signal is stronger than the noise and it's stronger in the
+00:52:31.520 sense that this looks like it's true. Then the opposite, it looks false. False meaning that the opposite has actually
+00:52:37.839 happened. So my hypothesis is that A is better than B. this outcome's telling me no, B is better than A. And again, that
+00:52:44.319 signal is stronger than the noise in the in the survey. Yeah. And then uh yeah,
+00:52:49.920 so you can flip it. And then uh the final thing is that it looks true, it looks false, it's
+00:52:56.400 leaning in one direction or another, but it's not leaning enough that it you can say for sure it's not just due to noise.
+00:53:03.839 Okay? It's equally likely or even more likely that it's due to noise than in terms of which direction it's leading.
+00:53:10.240 Okay, so that's the the final thing. And if you get this kind of error, then you
+00:53:15.520 uh basically have to restart your study like you you you failed in terms of your user study. Now, it might be the case
+00:53:21.920 that there's no difference between A and B. So, you're just wasting your time, right? But anyway, so this is it's not
+00:53:28.160 it's not saying that A is equal to B. It's just inconclusive. We don't know anything more than we knew before about
+00:53:34.160 whether A is better than B. Okay. And the first two, if we if we get
+00:53:41.040 it, we say they're s statistically significant. Okay, so that's the term that you'll see. And that's more or less
+00:53:46.800 what it means. It's significant if uh it's more likely true than than just random variation.
+00:53:54.640 Now h how do you get significance? So let's say that you want to you want to say
+00:54:02.480 that that A is truly better than B. Okay? And you want to prove significance. The one thing, the one
+00:54:09.280 parameter that you can change that will influence is how many participants you you run through your study. Okay? If you
+00:54:14.960 run three participants through, there's going to be a lot of noise because it's only three people. If you run 300 people
+00:54:20.800 through, there's not as much noise or variation because things are really well balanced. Then you're more likely to
+00:54:26.240 measure like the true differences uh between it. Okay? And so, uh, generally
+00:54:32.079 speaking, as a kind of like rough a rough idea, uh, if you run about 20
+00:54:37.839 participants through, you can get statistical significance, but it has to be a pretty strong result. Like A has to
+00:54:44.640 be very clearly better than B in the data. Then with 20 participants, you'll be able to get statistical significance.
+00:54:51.440 Maybe A is better than B, but it's very subtle or it's like a very minor difference. then you may not get stat
+00:54:57.200 statistical significance with 20. But if you go up to like say 200, then you should be able to measure even like
+00:55:02.880 small effects. If there are small differences and they're true, then you should start seeing them show up as
+00:55:08.240 significant results with around 200 people. Okay? And then going beyond 200,
+00:55:13.359 you know, it would have to be like some super subtle effect or something. There's usually not a lot of benefit uh
+00:55:18.400 to going beyond 200. Now, if you go to 200 and you, you know, you're still in the third category, then probably it's
+00:55:26.240 there's no difference between A and B or it's so subtle that that yeah, it it you
+00:55:33.200 know, it maybe isn't worth proving that there's a difference because the difference is so subtle anyways.
+00:55:40.160 So, this type of stuff anyways, it requires expertise. Uh so, yeah, usually like when I've worked on this in the
+00:55:46.400 past, I've brought in other people who are experts in this area. I don't try and do it myself.
+00:55:54.160 Okay. So, user study, uh, the pros of it are you get to test with normal people.
+00:55:59.760 Okay? They're not experts anymore. We're testing with the general public. So, that's good. But normal people still
+00:56:07.119 might not be your target user, right? So, like say I'm writing software for software developers and I'm doing my
+00:56:12.960 study with students. Students aren't software developers. Some of them are, some of them aren't. And so the demographic might still be different.
+00:56:19.760 Um, so that's one thing to consider. Uh, the next thing is that if you bring a user in, uh, you usually get 30 minutes
+00:56:27.839 to 60 minutes with them. Otherwise, they get tired and fatigued and it's kind of worthless. Okay? Now, you can't do a lot
+00:56:34.000 in 60 minutes necessarily. Okay? You might not be able to like fully use software in 60 minutes, especially if
+00:56:40.720 it's the user's very first time using that software. Okay? So you only get to test a small bit of the software. All
+00:56:48.559 right. And so um yeah, and sometimes uh actually I'll get
+00:56:54.720 to it in a second. Um the next thing is you are bringing them into a university lab. There's someone with a clipboard.
+00:57:00.559 You're watching their every move. They're going to be on their best behavior, right? Users aren't necessarily going to behave the same way
+00:57:06.799 that they would behave if they're comfortable at home. They have five things going on and they're just trying to get this one task done. Okay? So we
+00:57:14.079 talk about ec ecological validity which is where the stud is taking place the
+00:57:19.359 the ecology of where it's taking place is that the same as like where they'll be using the software in real life.
+00:57:25.280 Okay. And if there's a big difference there then you might notice differences in a user study that uh or you might
+00:57:31.440 miss differences in a user study that show up in in in the real world. Uh they're expensive and timeconuming. So
+00:57:38.160 you have to like plan it and do pilots and you have to pay your users and someone has to sit for an hour and
+00:57:43.599 actually do the study and things like that. So compared to a cognitive walkthrough where just one person takes the day off to to do do the evaluation
+00:57:50.799 uh it's it's ex a huge expenditure in terms of time and money as well. And uh
+00:57:58.640 because you're only measuring 30 or 60 minutes of using the software, uh you
+00:58:04.000 can miss things uh like fatigue and habituation. So like users get tired of
+00:58:09.839 using it, they start taking shortcuts, uh they get used to things. Uh those are things that you're not going to pick up
+00:58:15.599 in a user study because they didn't use it long enough uh to see those effects.
+00:58:23.280 Okay, I have a video. I'm going to try and play it. The sound is like completely inconsequential, but
+00:58:32.079 if we can get the sound to work, we might as well.
+00:59:02.000 Okay. So, I think the the way these rooms are set up when you're projecting the sound doesn't work. Uh but anyways,
+00:59:09.040 okay. So, this is just a story. Uh it's an analogy. It's not about security. It's about uh Pepsi as you can see. Uh
+00:59:15.760 but it sort of illustrates one of the principles that we had in the previous slide. Um so I'm going to show you a
+00:59:21.359 commercial. Uh this is for Pepsi. It was maybe in the I forget when it was 90s I want to say a long time ago. And uh
+00:59:30.160 watch it and then I'll I'll say something about it first.
+00:59:48.400 Okay. So, a bunch of dancing and people enjoying the fine taste of Pepsi. Uh, but there was something earlier that I
+00:59:55.200 don't know if you noticed it. It was called the Pepsi Challenge. Uh, so just watch it one more time. I'll try and
+01:00:01.680 pause it at a good location. Okay. So, you can see there's this thing called Take the Pepsi Challenge.
+01:00:07.280 Someone's drinking presumably Pepsi. And there, what do you see in this
+01:00:14.400 picture? Which one is Pepsi? Okay. Okay. Between Okay. Okay. So, you can see there's a
+01:00:19.920 screen there. There's a bottle of Coke. There's a bottle of Pepsi behind the screen, right? This person's drinking
+01:00:26.079 one of the two and they're going to tell you which one's better. Okay. So, the Pepsi challenge was something that was
+01:00:31.359 real that Pepsi did do in grocery stores. And so you could actually go and
+01:00:36.559 like there's a good chance that when you were at the grocery store in a particular day, there would be someone there from Pepsi doing it. And uh yeah,
+01:00:43.440 they would give you two samples. So they give you a sample of Pepsi, they give you a sample of Coke. They look the same
+01:00:49.760 and they won't tell you which is which. Okay? So you get two cups, you take a sip of one, you take a sip of the other,
+01:00:56.000 and then you say, "I like A better than B." They lift up the cardboard, and then
+01:01:01.040 they show you which one was Pepsi and which one was Coke. All right. Now, why is Pepsi doing this? What if lots of
+01:01:07.359 people like Coke better than Pepsi? Marketing.
+01:01:12.400 So, it's good marketing. So, it it is the Pepsi challenge. But if they went into grocery stores and everyone's like,
+01:01:17.760 I like Coke better, they're probably going to get bad reputation, right?
+01:01:23.440 Okay. Okay. So, what they realize is that in this kind of setting, people tend to prefer Pepsi better, but they
+01:01:30.000 might not know it. They might think I'm a Coke drinker, but Pepsi knew and they they could see it because they ran it
+01:01:35.760 and it was successful that this was like completely boosting sales for Pepsi. Okay, Pepsi went from like like not do
+01:01:42.720 Coke went from a dominant position and Pepsi went to the dominant position just basically on on uh on the curtails of
+01:01:50.160 this marketing campaign. Okay, so it really really worked for real. Now the question is why did it work? Why do
+01:01:56.880 people think Pepsi tastes better than Coke? because they know they're testing for
+01:02:03.119 Pepsi. So, they know they're testing for Pepsi, but there's it's still a blind taste test. So, they don't know which one's
+01:02:09.680 which. So, it could be that they want to say Pepsi because they want to make the person But I didn't emphasize that
+01:02:15.119 enough that they look the same. So, you're given two cups and you don't know which one's which. So, you're truly saying which one is better.
+01:02:21.200 Very surprised in the video. They seemed surprised. Yeah. Yeah. So, like Coke was dominant.
+01:02:26.319 So probably a lot of people were Coke drinkers and then but they did this test and they actually like Pepsi better.
+01:02:33.760 It's kind of psychological to deal with the psychological Sure. But but but explain to me why
+01:02:39.920 there again it's a blind taste test. I don't know which is which. So it doesn't matter what I want to do. I want to like
+01:02:46.079 Coke better. I want to like Pepsi better. It doesn't m like I don't know the difference. It's blind. But when I
+01:02:52.720 taste them I do like Pepsi better. Even if I think I'm a Coke drinker.
+01:02:58.400 No, because people used to drink Coke and Pepsi tastes tastes a little bit different. So maybe
+01:03:04.880 Okay. Okay. So the Coke went away and they said, "Okay, we got to figure out what's going on here." And that was their conclusion is that Pepsi tastes
+01:03:11.280 different than Coke. And specifically, Pepsi is a lot sweeter than Coke. Okay? So when you drink it, especially if you
+01:03:17.920 take a sip of it, you take a sip of it, it's sweeter, it it tastes better. And then you drink Coke and it tastes kind
+01:03:24.079 of flat and not not as sweet uh compared to Pepsi. And so people were liking Pepsi better as a result of it. Okay. So
+01:03:31.520 then what Coke said is we're we're actually losing market share because of this. So we have to do something. So
+01:03:36.559 they did something that was very controversial. Uh which is that they completely changed the recipe for Coke.
+01:03:43.359 Okay. Before it was called Coca-Cola. Now it's called Coke. And because it has new on the can, this is what what the
+01:03:49.839 can look like. People call it New Coke. Um, but it it's a completely new formulation. Okay. And you better
+01:03:57.839 believe that when they came up with this formulation, they did the Pepsi challenge, you know, in private with
+01:04:03.680 lots of people uh in order to make sure that people are going to like this even better than Pepsi. So, it was even
+01:04:09.760 sweeter than Pepsi and it had a kind of light citrus flavor to it. Okay. And so
+01:04:15.680 then what Coke did is they did the opposite or sorry, they did the same thing as Pepsi did. They launched this.
+01:04:21.039 The most controversial part was they didn't launch it in addition to Coca-Cola. They replaced Coca-Cola. So,
+01:04:27.039 you couldn't get the old Coca-Cola again. You could only get new Coke. Okay? So, one day you wake up, there's no more Coca-Cola in the stores. There's
+01:04:33.839 new Coke. And Coke is the one now in the grocery stores. And they're doing these taste tests and people are saying, "Yeah, I like this. I like new Coke
+01:04:40.640 better than I like Pepsi. Let me buy a case. I'll take it home and drink it." But then the problem, the reason this is
+01:04:46.799 sort of infamous is that once people drank a can of it or a couple cans of it, they realized that even though they
+01:04:53.599 liked it in the taste test when it was just a small amount, it's kind of it
+01:04:58.640 gets kind of gross. Like it's too sweet, it's kind of syrupy, kind of tastes like medicine, and once you drink a whole can
+01:05:04.400 of it, you realize it's way too sweet, I don't like it. So then what people stopped doing is buying Coke, right? And
+01:05:10.720 everyone went back to buying Pepsi. you can buy the original Coca-Cola anymore, right? And so it just reinforced Pepsi's
+01:05:17.200 position uh in the market and uh it was a big embarrassment for Coke and eventually they realized that everyone
+01:05:23.280 hated it and then they had to roll it back and bring back the original Coca-Cola. So that's what happened. Now
+01:05:29.119 what's the lesson? What does this have to do with security? So the difference is that uh so this
+01:05:35.359 comes from this book uh is uh he calls it like a sip test. So like if you take
+01:05:40.880 a sip of something, your opinion about it, right, is one thing, but when you
+01:05:46.240 drink a whole can of it, it's different, right? And so software, when you do user studies, it's kind of like you're giving
+01:05:52.079 them a sip of the software, right? They only use it for 30 minutes or 60 minutes. They they haven't used it for a
+01:05:58.960 week or a month. And so there are things in the software that they might respond really well to in a user study, but then
+01:06:06.400 in a month or a week, they might get really annoying. Okay, so like an example again not from software but just
+01:06:12.640 from security in general is uh this is Microsoft Word and for a while they had this thing called Clippy which was this
+01:06:19.200 like little it was animated. It would kind of dance around and it would ask the user you know it looks like you're
+01:06:25.200 writing a letter. Do you want help writing your letter or whatever? Okay, now this is something else that people
+01:06:30.319 hate. Absolutely hate it. People make fun of it to this day. Lots of memes about it. But you can see why this would
+01:06:37.039 do good on a user study. Let's say you're sitting down. Your task is to write a letter. This thing jumps up and
+01:06:42.880 says, "I'm going to help you write the letter, right? You you like it. It gets it done easier, right? The only problem
+01:06:49.200 with it is it gets really annoying. You know, when you're writing your 20th letter and it's bouncing around and for
+01:06:55.119 the longest time, you couldn't like get rid of it. Like it would just it was sort of permanently there and so it started to annoy users." Okay, so that's
+01:07:02.240 the kind of thing a long-term effect that you wouldn't notice in a user study because in fact you might notice the
+01:07:07.520 opposite because they're only using it for a small period of time. Okay, so you
+01:07:12.880 have this mi you miss long-term issues like fatigue and habituation uh and you have small coverage only what you can
+01:07:19.119 cover in 30 or 60 minutes. All right, so we needed some other approach uh that we
+01:07:25.039 can do to sort of combat this particular issue and that approach will be a field
+01:07:30.079 study. So, it's the third thing. Uh, but we're sort of at a good time for a break. So, why don't we take 10 minutes
+01:07:36.480 and then uh we'll come back in 10 minutes and I'll I'll go through the field study.
+01:07:46.079 Okay, we'll start again. Yeah. So, the question was uh next week, can we stay here permanently? I would love it, but I
+01:07:51.839 don't I don't choose the classrooms and I don't even know who does. It's something that the university kind of does behind the scenes. So as far as I
+01:07:59.359 understand whatever is going on there today is today only and uh it will be fixed by next week. So maybe the
+01:08:06.160 classroom will be a little better next week but but we we'll go back to that one.
+01:08:11.680 Okay. Uh field study is the next thing. Okay. So the idea of a field study is
+01:08:17.839 what we want to do is we want to give the system and get usability feedback over a longer period of time. Um and so
+01:08:24.880 the idea is we want to give it to the people who are actually going to use it.
+01:08:31.198 And so what we'll do is we'll take the software uh that we want to deploy and we'll make it so that it does the uh the
+01:08:38.880 collection like the time to complete and things like that automatically. So we'll instrument the software so it does the
+01:08:44.799 uh data collection automatically. We may still send surveys and things like that and try and get some like more
+01:08:50.399 quantitative data uh from user sorry qualitative users data but in general we're just going to sit back we're going
+01:08:56.479 to give them the software we're just going to let people start using it and then we'll try and measure whether it's
+01:09:01.759 usable or not uh based on what we're seeing. So an example I like uh that that shows
+01:09:07.920 this is from uh poly techchnique. It was a research paper in conjunction with Carlton and uh what they did was they uh
+01:09:16.479 they wanted to understand like how users got malware like what were they doing in order to get malware in the first place
+01:09:23.198 and then how what do they do when they get malware? Do they find it? If they find it, you know, how did they find it
+01:09:28.560 because of software? What do they do to remove it? How do they use software? They just wanted to understand that whole life cycle. The problem is it's
+01:09:35.198 hard to bring a user in for 60 minutes and make them get malware even if it's on your computer. Like they're not it's
+01:09:41.198 probably just not going to happen, right? Uh and so what they did is they decided we're going to do a study and
+01:09:46.719 we're just going to give people computers. We're going to buy a bunch of computers and we're going to give them
+01:09:51.839 to them and say this is your computer. But because it's part of the study, we are like measuring things. And I don't
+01:09:57.199 know how much deception was used. So, I don't know. I they didn't tell them exactly the parameters, but I think they
+01:10:02.239 had it set up so that if they had technical problems, they could bring the laptop in and uh they had different uh
+01:10:07.280 things in place, but it's just like here's a computer, go do it, you know, go use it. And so, people would take it
+01:10:12.400 home, they would have it for a couple months and they would just use it anyway that they were going to use it. A bunch
+01:10:17.840 of them got malware, right? And then they were able to study, you know, how that happened and how users responded to
+01:10:23.760 it and and things like that. Okay. So that's an example of a field study.
+01:10:29.520 Usually what we do is in a business uh you might have like say a new version of the software or it might be a whole
+01:10:35.360 complete different platform. Uh what you'll do is you'll roll it out to your users. Uh typically what you'll do is
+01:10:43.360 you'll give half of the users the new software and half of them not. Uh so this is called AB testing. Uh so you
+01:10:49.440 have two versions of it. Half of them see A, half of them see B. you randomly assigned your users into groups and then
+01:10:56.960 uh what can happen to is you can make changes uh if you see things uh between
+01:11:02.159 A and B or you can just randomize aspects like you're not sure like what's going to work better for the new
+01:11:07.840 software. So you try one thing and then the next week you change it to something else and then you just see what the
+01:11:12.960 difference is uh between the two of them. Um so AB this is called AB
+01:11:18.400 testing. Uh AB testing is used a lot in marketing. Uh so like if you take out Google Adwords uh Google will do this
+01:11:26.320 automatically for you. So they'll say give me two versions of your ad. You give them two versions of your ad. They
+01:11:32.239 run both of them randomly and then you log into the dashboard 2 days later and you see that oh like 52% are clicking on
+01:11:39.199 this ad but 72% are clicking on this ad. The only difference is like this is green instead of blue and there's like a
+01:11:45.199 little arrow icon but that seems to be working. I don't know what it is about that but it's working. And so then you
+01:11:50.719 can do it again. You can start with that and you might change the wording a little bit and things like that and you
+01:11:56.000 can try and zero in on like the perfect ad that that gets the most engagement.
+01:12:03.840 Okay. So field studies uh the pros are ecolog e ecological validity is perfect
+01:12:10.640 because you're giving it to users and they're using it you know the same way that they would be using it you know in
+01:12:17.440 real because you're giving it to them you know for real then the ecological validity is is is fine. Um if you give
+01:12:24.880 it like say you go into a company and you give the users the updated software you're giving it to the people who are
+01:12:30.560 going to use the software right the employees are the people who are supposed to be using the software and they're the people that are in your your
+01:12:36.719 user study. Okay so again it's onetoone it's not that you're taking a bunch of uh people in a user study 20 people and
+01:12:45.760 they're saying it's good but then you're giving it to a completely different set of people to use. Okay. In this in this
+01:12:51.199 sense, the people you're testing usability on, the people that are using it are the same because you're giving it directly to them. Uh if you instrument
+01:12:58.640 your software and it's all automatic, it doesn't matter if you give it to one person or 100 or 10,000 people, it's the
+01:13:05.040 same, right? And so as big as your company is, you can give it to everyone, you can give it to half of everyone. And
+01:13:11.520 so you can easily get 200 participants, you can get, you know, 10,000 participants, you know, depending on how
+01:13:17.679 big the company is. Um, so you can you there's no like limit to the set of users other than the set of employees uh
+01:13:24.080 that you have because they're using it over months, you know, two months, three months. Any
+01:13:30.960 type of thing that would annoy them that maybe they like at first, the first week they like this feature, but then it starts to annoy them after a month, you
+01:13:37.679 can pick up on that. You can see that they're closing it or turning the setting off or trying to evade it and
+01:13:43.040 get around it and those types of things. um across uh across the time frame of
+01:13:50.800 say a month to three months, somebody in the organization somewhere is going to
+01:13:55.840 use even like an obscure part of the software. Like there might be some feature that not a lot of people use, but someone somewhere is going to use
+01:14:02.239 that feature. And so you're going to get a lot of coverage of all the things that the software offers. Uh you're going to
+01:14:07.600 be able to test all of it out. Again, in a user study, you have 60 minutes with someone. So you can test the most common
+01:14:13.840 things that people would do, but you're not going to be able to test all aspects of the software.
+01:14:19.920 Uh you may also uh you you know when you design the
+01:14:25.840 software, you design it from the perspective of I know what's better for users. Like I know users want to do X Y
+01:14:31.600 and Z and so uh I'm going to try and make it usable for them. Okay. But
+01:14:37.280 sometimes users figure out things for themselves. Okay. and you don't anticipate it, you know, as much as you
+01:14:43.760 try and plan and things like that, you don't see it until you see se users using it. And the opposite can happen
+01:14:49.280 too, like users, you see that, oh, users very clearly want to do, you know, task X, but the software is not letting them
+01:14:56.239 do task X. Instead, they have to do this other thing instead. Okay. So, it's kind of like this is an analogy of it, but
+01:15:03.040 you know, in a lot of university campuses, you see this uh like
+01:15:08.320 um you see grass that that has like that's died in a straight line. Why is that?
+01:15:15.199 Okay. So, people are walking across the grass. Yeah. Desire path or uh Yeah. And
+01:15:20.800 so, why why are they walking along the grass? I mean, there's probably sidewalks and things like that. It's a
+01:15:27.120 shortcut. Okay. So users, they want, you know, they want to uh they want to walk
+01:15:32.640 here because it's the easiest way to go from building A to building B. Okay. And uh and so yeah, so now if you're smart,
+01:15:40.239 what you'll do is you'll let users do that, right? And there are university campuses, I forget which one it was, but
+01:15:45.760 they basically they like just put grass everywhere. They sat back for a year and then they came back a year later and
+01:15:52.000 they put sidewalks exactly where all the paths were worn into the grass because that's where people like to watch, okay?
+01:15:58.320 Or to walk. And so you can do kind of the same thing with software. It's a bit of a stretch and an analogy, but if you
+01:16:03.520 see a lot of users are trying to go from, you know, A to B and the software is not letting them do it, then you can
+01:16:10.480 uh change the software so that you know you sort of pave it over. So you make it smooth for the user uh to do that
+01:16:16.320 particular thing. Okay, now field studies, they're they're actually like they're almost the perfect
+01:16:22.320 usability study. So why don't we use them everywhere? Why do we still do cognitive walkthroughs? Why do we still
+01:16:27.600 do user studies? So the first answer is they're expensive. You have to uh you know instrument the software. You have
+01:16:34.159 to convince a company to deploy it uh and all those types of things. um it is a little more expensive for the
+01:16:42.000 user in terms of their machine because it's also collecting data as well as doing the actual tasks but data
+01:16:47.600 collection is usually not that that heavy so it like shouldn't make a huge difference uh but it is like slightly
+01:16:52.719 more resource consuming and then the final thing is because you're giving it to people who are trying to do their job
+01:16:59.920 let's say it goes wrong like you think it's usable and it turns out it's it's worse in terms of usability you're
+01:17:05.120 hurting the productivity of the Okay. So, you're affecting the bottom line of of the company and that's going
+01:17:11.040 to be really bad. Okay. And so, you can't just go and do these as like fun experiments like, oh, tomorrow you're
+01:17:17.040 going to wake up and you're going to have a new email client and maybe it's terrible and no one can send email for a day. We'll fix it today the the next
+01:17:23.440 day. You can't do that kind of thing in a business. Okay? So, you have to make sure that everything's highly polished
+01:17:29.040 before you actually deploy it. And that usually involves a lot of user studies and cognitive review walkthrough expert
+01:17:35.440 reviews and things like that before you even get to the stage where you think about doing a field study. Okay. So that
+01:17:41.760 said, um normally you don't choose uh between the three. Uh normally what
+01:17:47.760 you'd like to do is all three of them. Uh but you'll sort of do them in order. So you'll start with some sort of cognitive walkthroughs. You'll get the
+01:17:55.280 basics of the usability down. when you think it's good or if there's something that's questionable about the usability,
+01:18:01.920 then you'll take that aspect and you'll run a user study with just that aspect and you'll work out the kinks in terms
+01:18:07.360 of that user study. Uh, and then when it's testing really well in a user study, your expert reviewers aren't
+01:18:13.920 finding anything new, then you might say it's ready for a field test if you can do one. You can't always do a field
+01:18:19.120 test, but if you're able to do it, then you would deploy the field test and then you get uh really good data.
+01:18:25.840 Okay. Questions about any of the three of these types of tests or this stuff in
+01:18:31.280 general? Yeah. Is it different with closed beta and open beta or
+01:18:38.080 they're the same in terms of the user state? So in terms of I heard closed something
+01:18:43.920 open. Uh not necessarily. It's just uh it's um Yeah. So open beta would just be like
+01:18:50.400 anybody can show up and use it. And then close is more like by invitation only or your primary. So you're affecting the
+01:18:57.199 demographics of who's going to use it. Uh you have control over it. You would know more about your users in a closed
+01:19:03.040 beta because you could ensure that you you know they fill out a questionnaire before you give them the code or
+01:19:08.400 whatever. Uh whereas in an open beta you don't know any more about your users. So that's where the the effect would be.
+01:19:15.199 Yeah. Other questions about this?
+01:19:22.000 Okay. So there's two more things I want to do. Uh so the first thing is I want to tell you that we'll do a cognitive
+01:19:27.679 walkthrough next class. So next class we'll come uh we'll do tour. I'm going to spend the first half of the class
+01:19:34.159 telling you how tour works so you become an expert in tour and then I'll show you what a usability study looks like and
+01:19:40.640 we'll sort of walk through it step by step. I'm hoping the internet works because sometimes in that room the Wi-Fi
+01:19:46.159 doesn't even work. Uh or my cell phone doesn't work. And uh you'll see that it's hard to get tour working from the
+01:19:53.280 university network. It's one of the fun things that we'll discover. But anyways, I'll uh hopefully we can make it all
+01:19:58.640 work. And uh the other thing I wanted to do before you go is I just want to talk about the assignments. So I did post
+01:20:05.360 them now officially and gave them due dates. Um so the assignment one will be due in three weeks from now. So you have
+01:20:12.080 three weeks uh to do it. What I'd like you to do is an evaluation
+01:20:17.440 framework. So evaluation framework is what we did last class with password alternatives. So you're going to come up
+01:20:23.600 with security, usability, and deployability criteria. The system that you evaluate is
+01:20:29.520 something I made up. Uh it's kind of similar to password alternatives, but it's a little bit different. Um so the
+01:20:35.840 idea is that you uh let's say you go to a concert and there's a ticket. So you have a ticket and then the person shows
+01:20:41.760 up and you want to make sure that they're actually the person that bought the ticket more or less. Okay, so that's like what a concert system would would
+01:20:48.000 try to enforce. It could be a sporting event or something else like that. Now people also like to sell tickets and
+01:20:54.000 they have the right to transfer it usually. Uh so you could sell it to someone else but then you run into some
+01:20:59.840 problems like one thing is I might sell my ticket to two of you or 10 of you, right? So all 10 of you have the same
+01:21:06.000 ticket. One person shows up, they get in, the other nine people show up, they have what they think is a ticket, but
+01:21:11.840 somebody already got in under that ticket and so they're not allowed in to it. Okay. Other times, you know, there's
+01:21:18.320 a band and they might say, um, we want to sell our tickets really cheap because we want to make it easy for people to
+01:21:24.719 come and see the show. The problem is if we sell them cheap, there's a bunch of sculpers. They're going to buy all the tickets right away using automated
+01:21:31.040 scripts and then they're going to resell it to the fans, right? So, I just want to get my tickets to the fans. I don't
+01:21:37.199 want to, you know, but I want to give it to them cheap. And so, it's sort of like you can't have it both ways. If they're
+01:21:43.040 too cheap, sculpers will will take them cheap and they'll try and sell them for a higher price. And if they're too high,
+01:21:48.480 the sculpers, you know, won't they won't there won't be enough money to be made by flipping the tickets. So, they may
+01:21:54.560 stay out of the market, but then it's really expensive, right? So, bands might have like a fan club and they might give tickets early access or there's
+01:22:01.360 different ways around it or things like that. Um, so, uh, anyways, there's a bunch of
+01:22:06.960 things that you might not think about with tickets that are a little bit subtle. So, what I propose is that
+01:22:12.400 there's three different ways you might do a ticket ticket ticketing system. Again, not mutually like it's not a
+01:22:18.080 complete set of ways of doing it. Um, but anyways, in in the physical t ticket
+01:22:23.760 system, you have like some physical ticket and you show up and there's a way to tell whether it's uh whether it's
+01:22:30.159 real or not. Instead, you might have uh some sort of electronic ticketing. So,
+01:22:35.440 this is usually what we have uh where you may have a QR code instead of a physical ticket. There's someone there.
+01:22:41.440 They're scanning the QR code and they're deciding whether to let you in uh to the venue or not. Okay? And then you might
+01:22:49.120 imagine a kind of online system where there's like kind of an internet connection or at least a database. Maybe
+01:22:54.320 you even register with your name, maybe a photo of you. And so when you show up,
+01:22:59.360 you show your ticket and then the person has like a device and it displays the picture of the person that the ticket
+01:23:04.639 belongs to and then uh then they let you in or not depending on whether you look like the person and uh in all these
+01:23:12.239 systems there should be a way to transfer tickets to other users but a physical ticket it's easy I just give it
+01:23:17.920 to you but maybe in the online thing I transfer it to you but I have to like register that in the database and then
+01:23:23.520 you have to register. So it's kind of more complicated. So you can see that like a physical system is probably a lot
+01:23:29.760 more usable, right? It's easier to do. Uh the online system though is more
+01:23:34.800 secure. It's going to cut out like some of the problems. And so you're starting to see that there's maybe trade-offs between these in terms of usability and
+01:23:41.360 security. So that's what I want you to do in the assignment is to think about what are the issues. What do people want
+01:23:46.880 from a ticketing system? What do you want in terms of security? How usable is it? A big hint is usability. You can
+01:23:54.480 think of from the person holding the ticket, right? But you can also think from the person who's standing at the
+01:24:00.159 gate checking the ticket. They also have usability considerations, right? If it's a really slow process, right? Or the
+01:24:06.639 internet goes down or something like that, they're going to have trouble uh doing it and then everyone's going to be mad because the lines are moving really
+01:24:13.040 really slowly. Okay. I've gone to sporting events that were like not prepared at all and you know eventually
+01:24:18.880 they just let everyone in like they didn't check tickets anymore because it was taking too long uh to check tickets.
+01:24:24.719 Um so so yeah so anyway so you can think about uh these three systems. So in
+01:24:31.440 terms of the assignment itself what I'd like you to do is um start with stride.
+01:24:37.520 So go through each of the six categories. So you'll start with spoofing and think about is spoofing a
+01:24:43.199 consideration for tickets. Is it a thing? Like maybe it is, maybe it's not,
+01:24:48.239 right? Spoofing people, spoofing the ticket itself, you know, like what are the actual considerations and then the
+01:24:55.120 assignment will sort of guide you in terms of what you need to answer. Um
+01:25:00.400 so you basically argue whether you think it's a concern or not. Uh
+01:25:07.360 what uh Oh yeah, sorry. Uh let me just uh clarify one thing. What you'll do is
+01:25:12.719 you'll start with the first letter of stride spoofing and you'll start with the first system physical system
+01:25:18.480 physical ticket systems. Okay. So what you're going to do is you're going to look at spoofing attacks or threats on
+01:25:25.120 physical tickets. All right. So you go through you'll say yes there are attacks. No they're not.
+01:25:31.840 If there are attacks these are what the attacks are and this is what the system does to try and prevent it. Right? like
+01:25:38.719 it prints the tickets on special paper so you can't like make a fake ticket or something like that. Yeah,
+01:25:44.239 we can make a table of both strides like the e system and the physical tickets or
+01:25:50.639 you can do it in a table but it's probably easier to just do a kind of flow through through the assignment
+01:25:56.239 itself. So you'll start with spoofing. You'll have a few sentences about uh is
+01:26:02.000 it a concern yes or no? What are the defenses against it? And if is there any
+01:26:07.520 gap is there any like attack that that the system does not adequately defend against then what you'll do is you'll
+01:26:13.760 look at the other two systems eing and online and a little more quickly you'll just say it's the same for eing it
+01:26:20.560 doesn't make a difference or now when we switch to eing there's this new spoofing threat that we have to take care of okay
+01:26:27.120 so is it sort of the same or is it different and then when you're done all of that for S then you'll do the same
+01:26:32.400 thing for T then you'll do it for R I Okay, so across you'll you'll look at
+01:26:38.000 stride basically all six of stride for all three systems uh sort of in that
+01:26:43.040 order. There's like I just want a couple sentences about each and the main thing is because the TA has to read all this
+01:26:49.199 stuff and so uh that's that's the main reason why those restrictions are in place. Okay. Then in the second half
+01:26:56.320 you'll do an evaluation framework. So uh the first thing you'll do is you'll come up with columns. So you're going to come
+01:27:02.480 up with six security columns. Now, these ones may correspond to what you came up
+01:27:07.760 with stride. Like during the stride analysis, you're going to come up with a bunch of attacks. So, stopping those attacks are security considerations. So,
+01:27:15.120 you you're allowed to use stuff that you used in question one and question two. But anyways, come up with six security
+01:27:21.840 criteria. Phrase them positively. So, this is what we want from a ticketing system uh in terms of security. Say what
+01:27:29.679 it would mean to get a a full dot or no dot for each criteria. If you want to use a half dot that's fine as well.
+01:27:36.239 Okay. And uh but I do want to say I want to see like this is the criteria. This
+01:27:42.560 is what a full dot means. This is what a half dot means. This is what an empty dot means. Okay. So each thing is very
+01:27:48.159 very explicit. Okay. Then you'll repeat it again for deployability.
+01:27:53.440 And then you'll do it again for usability. Um
+01:28:00.719 yeah sorry. Yeah. So six usability, six deployability. Uh so now you have six security, six deployability, six
+01:28:06.800 usability. And then what you'll do is you'll fill out the table. Uh but instead of filling out the whole table
+01:28:12.880 because it takes a bit of time, what I'll do is I'll just ask you to fill out one row of the table. So for the for the
+01:28:18.320 last question, you'll use uh the online system. So you'll you'll do your evaluation of the online system deciding
+01:28:25.280 whether it gets a half dot, full dot, or no dot for each. And then I do want a sentence
+01:28:31.600 um or a maximum of three sentences saying why the online system gets a full
+01:28:36.719 dot or why it gets a half dot or why it gets no dot. Okay. So you have to justify why you're giving it the dot.
+01:28:42.480 Yeah. So for each column Yeah. Yeah. So uh one by one. So you'll have
+01:28:48.480 18 uh Yeah. For each Yeah. Yeah. So you'll
+01:28:55.120 have like 18 little blurbs about why each one got a dot or not. Yeah. Now, if
+01:29:00.159 you define your dots really well, then you don't have to spend a lot of time in question four justifying it because it's
+01:29:07.040 sort of obvious, you know, and so yeah, making the dots very very crisp will help you will save some work. Uh when
+01:29:14.480 when you do question four, uh there's a bunch of other things, security evaluations from papers. you
+01:29:21.840 can look at them, you know, just to see sort of how these things look, but they probably won't help that much. Um,
+01:29:28.000 you're also free to uh use the columns from other things like the passwords
+01:29:33.920 paper, but a lot of them are not going to make sense for when you switch from passwords to concerts. They're not going
+01:29:39.520 to make sense. Some of them might though. So, some of them may uh like is there a trusted party involved or
+01:29:44.719 something like that? I don't know. Um, nothing to steal. I'm trying to think of ones, but there there's probably ones
+01:29:50.960 where like uh there is uh there are crossovers, so you're free to use them if you want. You don't have to use them.
+01:29:57.440 Um but but anyways, okay. So that's what I wanted to say
+01:30:02.719 about the assignment. Are there questions about it? Oh, another thing uh just in terms of
+01:30:07.840 logistics. Um okay, so it'll be due uh on a Wednesday. So our class is on
+01:30:13.840 Wednesday. It's going to be due at 8:00 PM. Um, so, uh, it says here,
+01:30:20.800 uh, it's just so that you don't stay up till midnight working on it if you don't have to. Uh, deadlines are kind of arbitrary anyway. So, I just I'll set it
+01:30:27.679 a little earlier. Um, now, sometimes you get busy or you get sick or things like
+01:30:33.280 that and you want an extension to the assignment. Uh, so the way I always do it is I give you what's called a slip
+01:30:40.000 day. So, a slip day you can use, you're going to have two assignments. You can use it on assignment one or you can use
+01:30:45.440 it on assignment two. Uh, and you can hand it in late. There will be no penalty for handing in late. And you
+01:30:50.960 don't have to tell me that you're using it. You just hand it in late. Moodle will still accept it and it will just
+01:30:56.400 mark that it came in late, but there won't be any penalty. The only way there would be a penalty is if you're late on both assignments, right? So, in other
+01:31:02.960 words, if you're late on assignment one, you'll have to hand in assignment two on time. If you hand in assignment one on
+01:31:09.280 time, then you might as well slip on assignment two uh because there's there's nothing else you can use your slip day for. Okay? And uh it gives you
+01:31:16.080 two days extra extension. So instead of it due on Wednesday, it would be due on the Friday instead. Okay? Uh if there's
+01:31:23.360 some other reason like a medical, say you slip on assignment one just because you choose to, but then in assignment
+01:31:29.520 two you are sick and you have a doctor's zone and all that type of stuff, I'll still give you an extension like for any
+01:31:35.280 circumstance like that. Uh, so that's that's fine too. But just for casual extensions, this is a way that you can
+01:31:41.360 do it. You don't have to tell me. Like I said, you just hand it in late and Moodle will will track it for us. Okay.
+01:31:47.600 Uh, it will be a PDF and uh, you'll just you when you click on assignment one,
+01:31:53.440 there'll be a a button to upload it and you're logged in so it knows you're you know who you are and things like that.
+01:31:59.120 Uh, your mark you'll get back through Moodle as well. Uh, it usually takes at least two weeks. You have to appreciate
+01:32:04.800 when you finish writing this even though it's it's I hope it's easy like it's not like it is a little difficult to come up
+01:32:11.760 with the columns especially like you'll get four columns security will be easy there's probably like 20 security
+01:32:18.000 attacks that you can think of but you'll be stuck you'll have four deployability columns and you can't think of another
+01:32:23.760 two or usability or something like that so there is a bit of work that goes in so don't leave it to like the day that
+01:32:29.440 it's due um but hopefully it's it's relatively straightforward Uh, and um,
+01:32:36.560 but uh, the point I was going to make is when you're done, you'll see that even though I'm like you can only spend two
+01:32:41.600 sentences on this and three sentences on this because you're talking about like 18 different columns and things like
+01:32:46.880 that, it ends up being four pages, five pages, six pages. Yeah. And the TA has to read all of it and they have to read
+01:32:53.360 it. Now our class is actually a lot smaller than it used to be. Uh, but still it's like 30 assignments times,
+01:32:59.040 you know, five pages or something like that. Hundreds of pages. It's like reading a textbook. So, uh, it takes a
+01:33:04.880 while to to mark things, so be patient. I try and get the marks back within two weeks, uh, but sometimes it just takes
+01:33:11.199 longer because it's it's more work, uh, in order to read it. Okay, questions about the assignment.
+01:33:20.320 Okay, good. All right, so I'll see you all next week back in the other building, unfortunately.
