@@ -1,0 +1,5 @@
+﻿status_category,total_requests,percentage
+Client Error (4xx),33,1.98
+Other,3,0.18
+Redirection (3xx),23,1.38
+Success (2xx),1605,96.45

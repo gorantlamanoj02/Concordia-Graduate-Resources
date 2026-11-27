@@ -1,0 +1,20 @@
+﻿tool_browser,status_group,request_count
+ChatGPT for Google,2xx,47
+ChatGPT for Google,3xx,2
+HARPA AI,2xx,202
+HARPA AI,3xx,1
+MaxAI,2xx,150
+MaxAI,3xx,2
+MaxAI,Unknown,1
+Merlin,2xx,49
+Merlin,3xx,2
+Monica,2xx,64
+Monica,3xx,3
+Normal browsing,2xx,125
+Normal browsing,3xx,4
+Opera Neon (filename inferred),2xx,50
+Opera Neon (filename inferred),Unknown,2
+Perplexity Comet,2xx,48
+Sider,2xx,48
+TinaMind,2xx,181
+TinaMind,3xx,2

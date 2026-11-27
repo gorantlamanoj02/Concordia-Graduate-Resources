@@ -1,0 +1,8 @@
+﻿status,status_category,request_count,percentage
+0,Other,3,0.31
+200,Success (2xx),890,90.54
+204,Success (2xx),74,7.53
+301,Redirection (3xx),2,0.2
+302,Redirection (3xx),3,0.31
+304,Redirection (3xx),1,0.1
+307,Redirection (3xx),10,1.02

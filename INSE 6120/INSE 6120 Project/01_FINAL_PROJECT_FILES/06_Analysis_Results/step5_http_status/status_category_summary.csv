@@ -1,0 +1,4 @@
+﻿status_category,total_requests,percentage
+Other,3,0.31
+Redirection (3xx),16,1.63
+Success (2xx),964,98.07

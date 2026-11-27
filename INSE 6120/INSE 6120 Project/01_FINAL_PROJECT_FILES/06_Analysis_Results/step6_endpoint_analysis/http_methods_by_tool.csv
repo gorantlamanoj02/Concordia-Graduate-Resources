@@ -1,0 +1,18 @@
+﻿tool_browser,method,request_count
+ChatGPT for Google,GET,49
+HARPA AI,GET,176
+HARPA AI,POST,27
+MaxAI,GET,135
+MaxAI,OPTIONS,2
+MaxAI,POST,16
+Merlin,GET,51
+Monica,GET,67
+Normal browsing,GET,120
+Normal browsing,OPTIONS,3
+Normal browsing,POST,6
+Opera Neon (filename inferred),GET,50
+Opera Neon (filename inferred),POST,2
+Perplexity Comet,GET,48
+Sider,GET,48
+TinaMind,GET,160
+TinaMind,POST,23

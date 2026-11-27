@@ -1,0 +1,37 @@
+﻿tool_browser,host,request_count
+ChatGPT for Google,api.openai.com,18
+ChatGPT for Google,chatgpt.com,13
+ChatGPT for Google,ab.chatgpt.com,10
+HARPA AI,chatgpt.com,8
+MaxAI,api.maxai.me,50
+MaxAI,www.concordia.ca,1
+Merlin,www.getmerlin.in,12
+Merlin,www.google-analytics.com,5
+Merlin,cdn.jsdelivr.net,2
+Merlin,fonts.googleapis.com,1
+Merlin,lh3.googleusercontent.com,1
+Merlin,t3.gstatic.com,1
+Merlin,www.concordia.ca,1
+Merlin,www.google.com,1
+Monica,api.monica.im,37
+Monica,edge.microsoft.com,1
+Perplexity Comet,pplx-next-static-public.perplexity.ai,368
+Perplexity Comet,www.perplexity.ai,67
+Perplexity Comet,browser-intake-datadoghq.com,21
+Perplexity Comet,count.perplexity.ai,5
+Perplexity Comet,frontend-cdn.perplexity.ai,4
+Perplexity Comet,sdk-api-v1.singular.net,4
+Perplexity Comet,www.google.com,3
+Perplexity Comet,static.cloudflareinsights.com,2
+Perplexity Comet,t3.gstatic.com,2
+Perplexity Comet,edge.perplexity.ai,1
+Perplexity Comet,experimentation-cdn.perplexity.ai,1
+Perplexity Comet,fscdn.eppo.cloud,1
+Perplexity Comet,r2cdn.perplexity.ai,1
+Perplexity Comet,t0.gstatic.com,1
+Sider,event.sider.ai,11
+Sider,sider.ai,5
+Sider,whatsnew-static.sidercontent.com,2
+TinaMind,api.tinamind.com,39
+TinaMind,www.google-analytics.com,12
+TinaMind,chatgpt.com,11

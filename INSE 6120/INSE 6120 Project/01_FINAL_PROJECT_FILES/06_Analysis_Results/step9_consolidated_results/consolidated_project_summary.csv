@@ -1,0 +1,8 @@
+﻿metric,value,notes
+Primary captures,12,AI-assisted webpage and baseline captures
+Primary requests,983,Used for main webpage/domain/status/endpoint analysis
+Supplementary captures,13,12 service-worker captures plus one broader Comet assistant/browser capture
+Supplementary requests,723,Analyzed separately from primary captures
+Total requests across selected primary and supplementary captures,1706,Do not interpret as a controlled same-scope comparison
+Unique hosts in primary captures,40,Hostname count only
+Exact suggested prompt request-body matches,5,Across 23 inspected HAR captures; matches in 3 captures

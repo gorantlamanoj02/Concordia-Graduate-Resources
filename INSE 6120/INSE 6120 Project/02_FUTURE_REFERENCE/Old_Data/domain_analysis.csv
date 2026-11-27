@@ -1,0 +1,64 @@
+﻿domain,total_requests,unique_tools,tools
+pplx-next-static-public.perplexity.ai,368,1,comet
+www.concordia.ca,325,10,"Normal browsing, chatgpt_google, comet, harpa, maxai, merlin, monica, opera_neon, sider, tinamind"
+www.google.com,224,5,"comet, harpa, maxai, merlin, tinamind"
+cscript-cdn-use.cassiecloud.com,70,9,"Normal browsing, chatgpt_google, comet, harpa, maxai, merlin, monica, sider, tinamind"
+www.perplexity.ai,67,1,comet
+use.typekit.net,66,10,"Normal browsing, chatgpt_google, comet, harpa, maxai, merlin, monica, opera_neon, sider, tinamind"
+api.maxai.me,54,1,maxai
+fonts.gstatic.com,50,10,"Normal browsing, chatgpt_google, comet, harpa, maxai, merlin, monica, opera_neon, sider, tinamind"
+www.gstatic.com,42,5,"Normal browsing, harpa, maxai, monica, tinamind"
+api.monica.im,37,1,monica
+fonts.googleapis.com,28,9,"Normal browsing, chatgpt_google, comet, harpa, maxai, merlin, monica, sider, tinamind"
+browser-intake-datadoghq.com,21,1,comet
+chatgpt.com,20,3,"chatgpt_google, harpa, tinamind"
+api.openai.com,18,1,chatgpt_google
+www.youtube.com,17,2,"harpa, tinamind"
+cdn.jsdelivr.net,16,4,"harpa, maxai, merlin, tinamind"
+api.tinamind.com,15,1,tinamind
+csp.withgoogle.com,13,3,"harpa, maxai, tinamind"
+lh3.googleusercontent.com,12,7,"Normal browsing, harpa, maxai, merlin, monica, opera_neon, tinamind"
+www.getmerlin.in,12,1,merlin
+ogs.google.com,12,4,"Normal browsing, harpa, monica, tinamind"
+p.typekit.net,11,10,"Normal browsing, chatgpt_google, comet, harpa, maxai, merlin, monica, opera_neon, sider, tinamind"
+www.google-analytics.com,11,2,"merlin, tinamind"
+event.sider.ai,11,1,sider
+cscript-cdn-use.concordia.ca,11,10,"Normal browsing, chatgpt_google, comet, harpa, maxai, merlin, monica, opera_neon, sider, tinamind"
+ab.chatgpt.com,10,1,chatgpt_google
+play.google.com,10,4,"Normal browsing, harpa, maxai, tinamind"
+concordia.ca,10,4,"Normal browsing, chatgpt_google, merlin, monica"
+ep2.adtrafficquality.google,8,3,"harpa, maxai, tinamind"
+ssl.gstatic.com,8,5,"Normal browsing, harpa, maxai, monica, tinamind"
+www.googletagmanager.com,7,4,"comet, harpa, maxai, tinamind"
+composer.opera-api.com,6,1,opera_neon
+count.perplexity.ai,5,1,comet
+ep1.adtrafficquality.google,5,3,"harpa, maxai, tinamind"
+sider.ai,5,1,sider
+sdk-api-v1.singular.net,4,1,comet
+t3.gstatic.com,4,3,"comet, merlin, monica"
+www.googleadservices.com,4,3,"harpa, maxai, tinamind"
+accounts.google.com,4,4,"Normal browsing, harpa, maxai, tinamind"
+api.neon.opera.com,4,1,opera_neon
+frontend-cdn.perplexity.ai,4,1,comet
+encrypted-tbn2.gstatic.com,3,3,"harpa, maxai, tinamind"
+lh3.google.com,3,3,"harpa, maxai, tinamind"
+ogads-pa.clients6.google.com,3,3,"harpa, maxai, tinamind"
+ids-use.concordia.ca,2,1,Normal browsing
+googleads.g.doubleclick.net,2,2,"harpa, tinamind"
+cscript-use.cassiecloud.com,2,1,Normal browsing
+whatsnew-static.sidercontent.com,2,1,sider
+static.doubleclick.net,2,2,"harpa, tinamind"
+pagead2.googlesyndication.com,2,2,"harpa, tinamind"
+static.cloudflareinsights.com,2,1,comet
+edge.perplexity.ai,1,1,comet
+edge.microsoft.com,1,1,monica
+files.monica-cdn.im,1,1,monica
+experimentation-cdn.perplexity.ai,1,1,comet
+harpa.ai,1,1,harpa
+fscdn.eppo.cloud,1,1,comet
+r2cdn.perplexity.ai,1,1,comet
+ipapi.co,1,1,Normal browsing
+static-web.maxai.photos,1,1,maxai
+s2.googleusercontent.com,1,1,monica
+t0.gstatic.com,1,1,comet
+t1.gstatic.com,1,1,maxai

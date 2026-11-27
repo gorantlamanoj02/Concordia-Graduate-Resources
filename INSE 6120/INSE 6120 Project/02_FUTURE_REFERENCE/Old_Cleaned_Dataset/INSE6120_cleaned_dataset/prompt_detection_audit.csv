@@ -1,0 +1,26 @@
+file,tool,capture_context,request_count,request_body_prompt_match_count,response_body_prompt_match_count,prompt_match_hosts
+tinamind_ai_browsing(1).har,TinaMind,AI-assisted webpage browsing,183,0,0,
+chatgpt_google_ai_browsing.har,ChatGPT for Google,AI-assisted webpage browsing,49,0,0,
+sider_ai_browsing.har,Sider,AI-assisted webpage browsing,48,0,0,
+chatgpt_google_service_worker.har,ChatGPT for Google,Service worker,10,0,0,
+maxai_service_worker(1).har,MaxAI,Service worker,16,0,0,
+tinamind_service_worker(2).har,TinaMind,Service worker,24,0,0,
+normal_browsing(1).har,Normal browsing,Baseline browsing,74,0,0,
+harpa_service_workerv2.har,HARPA AI,Service worker,4,0,0,
+harpa_service_worker(1).har,HARPA AI,Service worker,4,0,0,
+monica_service_worker(1).har,Monica,Service worker,38,1,1,api.monica.im
+merlin_ai_browsing(2).har,Merlin,AI-assisted webpage browsing,51,0,0,
+merlin_service_worker(1).har,Merlin,Service worker,3,0,0,
+sider_service_worker.har,Sider,Service worker,18,1,0,sider.ai
+merlin_service_worker v2(1).har,Merlin,Service worker,21,0,0,
+tinamind_service_workerv2.har,TinaMind,Service worker,38,1,1,api.tinamind.com
+opera_neon_webpage.har,Unclassified,AI-assisted webpage browsing,41,0,0,
+x1.har,Opera Neon (filename inferred),Needs review,11,0,0,
+maxai_ai_browsing(2).har,MaxAI,AI-assisted webpage browsing,153,0,0,
+comet_ai_browsing.har,Perplexity Comet,AI-assisted webpage browsing,48,0,0,
+comet_assistant(2).har,Perplexity Comet,Assistant/browser activity,481,0,1,
+harpa_ai_browsing(1).har,HARPA AI,AI-assisted webpage browsing,203,0,0,
+chatgpt_google_service_worker_verified(1).har,ChatGPT for Google,Service worker,31,0,0,
+monica_ai_browsing.har,Monica,AI-assisted webpage browsing,67,0,0,
+baseline_test(1).har,Normal browsing,Baseline browsing,55,0,0,
+maxai_service_worker_verified.har,MaxAI,Service worker,35,0,0,

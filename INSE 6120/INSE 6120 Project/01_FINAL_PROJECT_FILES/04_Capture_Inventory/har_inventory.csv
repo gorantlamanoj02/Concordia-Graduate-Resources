@@ -1,0 +1,26 @@
+filename,file_size_kb,total_requests,unique_domains,validation
+baseline_test.har,10309.04,55,11,Valid
+chatgpt_google_ai_browsing.har,10280.43,49,8,Valid
+chatgpt_google_service_worker.har,199.04,10,3,Valid
+chatgpt_google_service_worker_verified.har,20694.95,31,3,Valid
+comet_ai_browsing.har,9840.32,48,8,Valid
+comet_assistant.har,14411.54,481,14,Valid
+harpa_ai_browsing.har,48475.66,203,28,Valid
+harpa_service_worker.har,262.21,4,1,Valid
+harpa_service_workerv2.har,1086.54,4,1,Valid
+maxai_ai_browsing.har,35622.39,153,25,Valid
+maxai_service_worker.har,82.49,16,1,Valid
+maxai_service_worker_verified.har,187.05,35,2,Valid
+merlin_ai_browsing.har,9995.8,51,9,Valid
+merlin_service_worker v2.har,498.45,21,8,Valid
+merlin_service_worker.har,11.88,3,1,Valid
+monica_ai_browsing.har,10337.64,67,15,Valid
+monica_service_worker.har,935.8,38,2,Valid
+normal_browsing.har,10347.06,74,14,Valid
+opera_neon_ai.har,811.86,11,3,Valid
+opera_neon_webpage.har,10475.08,41,5,Valid
+sider_ai_browsing.har,9745.97,48,7,Valid
+sider_service_worker.har,96.86,18,3,Valid
+tinamind_ai_browsing.har,45503.61,183,27,Valid
+tinamind_service_worker.har,332.73,24,3,Valid
+tinamind_service_workerv2.har,561.82,38,3,Valid

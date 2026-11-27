@@ -1,0 +1,24 @@
+﻿browser_extension,domain_classification,request_count
+Normal browsing,Unclassified / Review,62
+Normal browsing,Website (Concordia),67
+chatgpt_google,Unclassified / Review,17
+chatgpt_google,Website (Concordia),32
+comet,Unclassified / Review,18
+comet,Website (Concordia),30
+harpa,Provider-associated,1
+harpa,Unclassified / Review,172
+harpa,Website (Concordia),30
+maxai,Provider-associated,4
+maxai,Unclassified / Review,119
+maxai,Website (Concordia),30
+merlin,Unclassified / Review,19
+merlin,Website (Concordia),32
+monica,Unclassified / Review,35
+monica,Website (Concordia),32
+opera_neon,Provider-associated,4
+opera_neon,Unclassified / Review,16
+opera_neon,Website (Concordia),32
+sider,Unclassified / Review,17
+sider,Website (Concordia),31
+tinamind,Unclassified / Review,153
+tinamind,Website (Concordia),30

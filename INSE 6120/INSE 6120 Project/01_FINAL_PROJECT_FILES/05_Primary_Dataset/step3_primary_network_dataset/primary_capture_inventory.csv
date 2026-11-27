@@ -1,0 +1,13 @@
+﻿canonical_filename,included,tool_browser,capture_type,request_count_in_har,prompt_used,identity_note,sha256
+INSE6120_Project/captures/chatgpt_google_ai_browsing.har,True,ChatGPT for Google,AI-assisted webpage browsing,49,Unknown,,31bc377d3166bc55cacbeb745cb0474125ae956f1defb76095553bdfe460c44b
+INSE6120_Project/captures/harpa_ai_browsing.har,True,HARPA AI,AI-assisted webpage browsing,203,Unknown,,1d6d64fd1533727de2747e1455008a3541256699ce6cda05eddf203bbdab2b89
+INSE6120_Project/captures/maxai_ai_browsing.har,True,MaxAI,AI-assisted webpage browsing,153,Unknown,,b3aa48d6230ae70f9e0fa363a029cfd1627029f60442b2b6f5d5904422b45190
+INSE6120_Project/captures/merlin_ai_browsing.har,True,Merlin,AI-assisted webpage browsing,51,Unknown,,23ab47823dfe4f56927c2d49889f853cd7d8db655d3e921e829ffd2d8ddc9394
+INSE6120_Project/captures/monica_ai_browsing.har,True,Monica,AI-assisted webpage browsing,67,Unknown,,5276fd9654588bae836cd8aa58b1e575527836cc72165b6695264f025ea4f45f
+INSE6120_Project/captures/baseline_test.har,True,Normal browsing,Baseline browsing,55,Unknown,,87d0df3f2304f84583dae4bed5b1ea812a331d17403b716ebecf7a7798bebb42
+INSE6120_Project/captures/normal_browsing.har,True,Normal browsing,Baseline browsing,74,Unknown,,347749cc4b83751561afb81d8d8df9c9d292c7c400427af389550165ccd10aee
+INSE6120_Project/captures/opera_neon_ai.har,True,Opera Neon (filename inferred),AI-assisted webpage browsing,11,Unknown,Tool identity inferred from filename; verify before making Opera Neon-specific claims.,b30400a32e7c3eb549ebb3892c9557491bce6452b9b17e7a8e1e73730a692e04
+INSE6120_Project/captures/opera_neon_webpage.har,True,Opera Neon (filename inferred),AI-assisted webpage browsing,41,Unknown,Tool identity inferred from filename; verify before making Opera Neon-specific claims.,fc6570258cb1a5f20456717aacef1f5ea32a78fdfc8b5f0ccd64f88867f52717
+INSE6120_Project/captures/comet_ai_browsing.har,True,Perplexity Comet,AI-assisted webpage browsing,48,Unknown,,24027dcc293f0e6fae25d39a18d537c66c58ca032a2ecab3a8320ea462c152b9
+INSE6120_Project/captures/sider_ai_browsing.har,True,Sider,AI-assisted webpage browsing,48,Unknown,,f1c18cfb39946154f4a7cb649c57e584e77f2cdba0c9fa864b6a78282a3de611
+INSE6120_Project/captures/tinamind_ai_browsing.har,True,TinaMind,AI-assisted webpage browsing,183,Unknown,,81ed967b365518def42dfaa541d90e3cc8ed3d764276428f7f3b160a9bde7800

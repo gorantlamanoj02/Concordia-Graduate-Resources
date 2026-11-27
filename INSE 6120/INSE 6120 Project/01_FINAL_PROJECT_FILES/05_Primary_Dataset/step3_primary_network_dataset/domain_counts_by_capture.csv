@@ -1,0 +1,161 @@
+﻿tool_browser,capture_file,host,request_count
+ChatGPT for Google,chatgpt_google_ai_browsing.har,www.concordia.ca,29
+ChatGPT for Google,chatgpt_google_ai_browsing.har,cscript-cdn-use.cassiecloud.com,7
+ChatGPT for Google,chatgpt_google_ai_browsing.har,use.typekit.net,6
+ChatGPT for Google,chatgpt_google_ai_browsing.har,concordia.ca,2
+ChatGPT for Google,chatgpt_google_ai_browsing.har,fonts.googleapis.com,2
+ChatGPT for Google,chatgpt_google_ai_browsing.har,cscript-cdn-use.concordia.ca,1
+ChatGPT for Google,chatgpt_google_ai_browsing.har,fonts.gstatic.com,1
+ChatGPT for Google,chatgpt_google_ai_browsing.har,p.typekit.net,1
+HARPA AI,harpa_ai_browsing.har,www.google.com,81
+HARPA AI,harpa_ai_browsing.har,www.concordia.ca,29
+HARPA AI,harpa_ai_browsing.har,fonts.gstatic.com,13
+HARPA AI,harpa_ai_browsing.har,www.gstatic.com,13
+HARPA AI,harpa_ai_browsing.har,www.youtube.com,9
+HARPA AI,harpa_ai_browsing.har,cscript-cdn-use.cassiecloud.com,7
+HARPA AI,harpa_ai_browsing.har,csp.withgoogle.com,6
+HARPA AI,harpa_ai_browsing.har,use.typekit.net,6
+HARPA AI,harpa_ai_browsing.har,fonts.googleapis.com,5
+HARPA AI,harpa_ai_browsing.har,cdn.jsdelivr.net,4
+HARPA AI,harpa_ai_browsing.har,ogs.google.com,4
+HARPA AI,harpa_ai_browsing.har,play.google.com,4
+HARPA AI,harpa_ai_browsing.har,ep2.adtrafficquality.google,3
+HARPA AI,harpa_ai_browsing.har,ep1.adtrafficquality.google,2
+HARPA AI,harpa_ai_browsing.har,lh3.googleusercontent.com,2
+HARPA AI,harpa_ai_browsing.har,ssl.gstatic.com,2
+HARPA AI,harpa_ai_browsing.har,www.googletagmanager.com,2
+HARPA AI,harpa_ai_browsing.har,accounts.google.com,1
+HARPA AI,harpa_ai_browsing.har,cscript-cdn-use.concordia.ca,1
+HARPA AI,harpa_ai_browsing.har,encrypted-tbn2.gstatic.com,1
+HARPA AI,harpa_ai_browsing.har,googleads.g.doubleclick.net,1
+HARPA AI,harpa_ai_browsing.har,harpa.ai,1
+HARPA AI,harpa_ai_browsing.har,lh3.google.com,1
+HARPA AI,harpa_ai_browsing.har,ogads-pa.clients6.google.com,1
+HARPA AI,harpa_ai_browsing.har,p.typekit.net,1
+HARPA AI,harpa_ai_browsing.har,pagead2.googlesyndication.com,1
+HARPA AI,harpa_ai_browsing.har,static.doubleclick.net,1
+HARPA AI,harpa_ai_browsing.har,www.googleadservices.com,1
+MaxAI,maxai_ai_browsing.har,www.google.com,66
+MaxAI,maxai_ai_browsing.har,www.concordia.ca,29
+MaxAI,maxai_ai_browsing.har,fonts.gstatic.com,9
+MaxAI,maxai_ai_browsing.har,cscript-cdn-use.cassiecloud.com,7
+MaxAI,maxai_ai_browsing.har,use.typekit.net,7
+MaxAI,maxai_ai_browsing.har,www.gstatic.com,5
+MaxAI,maxai_ai_browsing.har,api.maxai.me,4
+MaxAI,maxai_ai_browsing.har,cdn.jsdelivr.net,4
+MaxAI,maxai_ai_browsing.har,fonts.googleapis.com,4
+MaxAI,maxai_ai_browsing.har,ep2.adtrafficquality.google,2
+MaxAI,maxai_ai_browsing.har,www.googletagmanager.com,2
+MaxAI,maxai_ai_browsing.har,accounts.google.com,1
+MaxAI,maxai_ai_browsing.har,cscript-cdn-use.concordia.ca,1
+MaxAI,maxai_ai_browsing.har,csp.withgoogle.com,1
+MaxAI,maxai_ai_browsing.har,encrypted-tbn2.gstatic.com,1
+MaxAI,maxai_ai_browsing.har,ep1.adtrafficquality.google,1
+MaxAI,maxai_ai_browsing.har,lh3.google.com,1
+MaxAI,maxai_ai_browsing.har,lh3.googleusercontent.com,1
+MaxAI,maxai_ai_browsing.har,ogads-pa.clients6.google.com,1
+MaxAI,maxai_ai_browsing.har,p.typekit.net,1
+MaxAI,maxai_ai_browsing.har,play.google.com,1
+MaxAI,maxai_ai_browsing.har,ssl.gstatic.com,1
+MaxAI,maxai_ai_browsing.har,static-web.maxai.photos,1
+MaxAI,maxai_ai_browsing.har,t1.gstatic.com,1
+MaxAI,maxai_ai_browsing.har,www.googleadservices.com,1
+Merlin,merlin_ai_browsing.har,www.concordia.ca,29
+Merlin,merlin_ai_browsing.har,cscript-cdn-use.cassiecloud.com,7
+Merlin,merlin_ai_browsing.har,use.typekit.net,6
+Merlin,merlin_ai_browsing.har,cdn.jsdelivr.net,2
+Merlin,merlin_ai_browsing.har,concordia.ca,2
+Merlin,merlin_ai_browsing.har,fonts.googleapis.com,2
+Merlin,merlin_ai_browsing.har,cscript-cdn-use.concordia.ca,1
+Merlin,merlin_ai_browsing.har,fonts.gstatic.com,1
+Merlin,merlin_ai_browsing.har,p.typekit.net,1
+Monica,monica_ai_browsing.har,www.concordia.ca,29
+Monica,monica_ai_browsing.har,www.gstatic.com,8
+Monica,monica_ai_browsing.har,cscript-cdn-use.cassiecloud.com,7
+Monica,monica_ai_browsing.har,use.typekit.net,6
+Monica,monica_ai_browsing.har,fonts.gstatic.com,4
+Monica,monica_ai_browsing.har,concordia.ca,2
+Monica,monica_ai_browsing.har,fonts.googleapis.com,2
+Monica,monica_ai_browsing.har,lh3.googleusercontent.com,2
+Monica,monica_ai_browsing.har,cscript-cdn-use.concordia.ca,1
+Monica,monica_ai_browsing.har,files.monica-cdn.im,1
+Monica,monica_ai_browsing.har,ogs.google.com,1
+Monica,monica_ai_browsing.har,p.typekit.net,1
+Monica,monica_ai_browsing.har,s2.googleusercontent.com,1
+Monica,monica_ai_browsing.har,ssl.gstatic.com,1
+Monica,monica_ai_browsing.har,t3.gstatic.com,1
+Normal browsing,baseline_test.har,www.concordia.ca,30
+Normal browsing,normal_browsing.har,www.concordia.ca,29
+Normal browsing,normal_browsing.har,www.gstatic.com,10
+Normal browsing,baseline_test.har,cscript-cdn-use.cassiecloud.com,7
+Normal browsing,normal_browsing.har,cscript-cdn-use.cassiecloud.com,7
+Normal browsing,baseline_test.har,use.typekit.net,6
+Normal browsing,normal_browsing.har,use.typekit.net,6
+Normal browsing,normal_browsing.har,fonts.gstatic.com,5
+Normal browsing,normal_browsing.har,play.google.com,4
+Normal browsing,normal_browsing.har,ogs.google.com,3
+Normal browsing,baseline_test.har,concordia.ca,2
+Normal browsing,baseline_test.har,cscript-use.cassiecloud.com,2
+Normal browsing,baseline_test.har,fonts.googleapis.com,2
+Normal browsing,baseline_test.har,ids-use.concordia.ca,2
+Normal browsing,normal_browsing.har,concordia.ca,2
+Normal browsing,normal_browsing.har,fonts.googleapis.com,2
+Normal browsing,normal_browsing.har,ssl.gstatic.com,2
+Normal browsing,baseline_test.har,cscript-cdn-use.concordia.ca,1
+Normal browsing,baseline_test.har,fonts.gstatic.com,1
+Normal browsing,baseline_test.har,ipapi.co,1
+Normal browsing,baseline_test.har,p.typekit.net,1
+Normal browsing,normal_browsing.har,accounts.google.com,1
+Normal browsing,normal_browsing.har,cscript-cdn-use.concordia.ca,1
+Normal browsing,normal_browsing.har,lh3.googleusercontent.com,1
+Normal browsing,normal_browsing.har,p.typekit.net,1
+Opera Neon (filename inferred),opera_neon_webpage.har,www.concordia.ca,31
+Opera Neon (filename inferred),opera_neon_ai.har,composer.opera-api.com,6
+Opera Neon (filename inferred),opera_neon_webpage.har,use.typekit.net,5
+Opera Neon (filename inferred),opera_neon_ai.har,api.neon.opera.com,4
+Opera Neon (filename inferred),opera_neon_webpage.har,fonts.gstatic.com,3
+Opera Neon (filename inferred),opera_neon_ai.har,lh3.googleusercontent.com,1
+Opera Neon (filename inferred),opera_neon_webpage.har,cscript-cdn-use.concordia.ca,1
+Opera Neon (filename inferred),opera_neon_webpage.har,p.typekit.net,1
+Perplexity Comet,comet_ai_browsing.har,www.concordia.ca,29
+Perplexity Comet,comet_ai_browsing.har,cscript-cdn-use.cassiecloud.com,7
+Perplexity Comet,comet_ai_browsing.har,use.typekit.net,6
+Perplexity Comet,comet_ai_browsing.har,fonts.googleapis.com,2
+Perplexity Comet,comet_ai_browsing.har,cscript-cdn-use.concordia.ca,1
+Perplexity Comet,comet_ai_browsing.har,fonts.gstatic.com,1
+Perplexity Comet,comet_ai_browsing.har,p.typekit.net,1
+Perplexity Comet,comet_ai_browsing.har,www.googletagmanager.com,1
+Sider,sider_ai_browsing.har,www.concordia.ca,30
+Sider,sider_ai_browsing.har,cscript-cdn-use.cassiecloud.com,7
+Sider,sider_ai_browsing.har,use.typekit.net,6
+Sider,sider_ai_browsing.har,fonts.googleapis.com,2
+Sider,sider_ai_browsing.har,cscript-cdn-use.concordia.ca,1
+Sider,sider_ai_browsing.har,fonts.gstatic.com,1
+Sider,sider_ai_browsing.har,p.typekit.net,1
+TinaMind,tinamind_ai_browsing.har,www.google.com,73
+TinaMind,tinamind_ai_browsing.har,www.concordia.ca,29
+TinaMind,tinamind_ai_browsing.har,fonts.gstatic.com,11
+TinaMind,tinamind_ai_browsing.har,www.youtube.com,8
+TinaMind,tinamind_ai_browsing.har,cscript-cdn-use.cassiecloud.com,7
+TinaMind,tinamind_ai_browsing.har,csp.withgoogle.com,6
+TinaMind,tinamind_ai_browsing.har,use.typekit.net,6
+TinaMind,tinamind_ai_browsing.har,www.gstatic.com,6
+TinaMind,tinamind_ai_browsing.har,cdn.jsdelivr.net,4
+TinaMind,tinamind_ai_browsing.har,fonts.googleapis.com,4
+TinaMind,tinamind_ai_browsing.har,lh3.googleusercontent.com,4
+TinaMind,tinamind_ai_browsing.har,ogs.google.com,4
+TinaMind,tinamind_ai_browsing.har,ep2.adtrafficquality.google,3
+TinaMind,tinamind_ai_browsing.har,ep1.adtrafficquality.google,2
+TinaMind,tinamind_ai_browsing.har,ssl.gstatic.com,2
+TinaMind,tinamind_ai_browsing.har,www.googleadservices.com,2
+TinaMind,tinamind_ai_browsing.har,www.googletagmanager.com,2
+TinaMind,tinamind_ai_browsing.har,accounts.google.com,1
+TinaMind,tinamind_ai_browsing.har,cscript-cdn-use.concordia.ca,1
+TinaMind,tinamind_ai_browsing.har,encrypted-tbn2.gstatic.com,1
+TinaMind,tinamind_ai_browsing.har,googleads.g.doubleclick.net,1
+TinaMind,tinamind_ai_browsing.har,lh3.google.com,1
+TinaMind,tinamind_ai_browsing.har,ogads-pa.clients6.google.com,1
+TinaMind,tinamind_ai_browsing.har,p.typekit.net,1
+TinaMind,tinamind_ai_browsing.har,pagead2.googlesyndication.com,1
+TinaMind,tinamind_ai_browsing.har,play.google.com,1
+TinaMind,tinamind_ai_browsing.har,static.doubleclick.net,1

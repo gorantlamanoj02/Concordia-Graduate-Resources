@@ -1,0 +1,20 @@
+﻿browser_extension,status_category,request_count
+Normal browsing,Redirection (3xx),4
+Normal browsing,Success (2xx),125
+chatgpt_google,Redirection (3xx),2
+chatgpt_google,Success (2xx),47
+comet,Success (2xx),48
+harpa,Redirection (3xx),1
+harpa,Success (2xx),202
+maxai,Other,1
+maxai,Redirection (3xx),2
+maxai,Success (2xx),150
+merlin,Redirection (3xx),2
+merlin,Success (2xx),49
+monica,Redirection (3xx),3
+monica,Success (2xx),64
+opera_neon,Other,2
+opera_neon,Success (2xx),50
+sider,Success (2xx),48
+tinamind,Redirection (3xx),2
+tinamind,Success (2xx),181

@@ -1,0 +1,91 @@
+﻿tool_browser,host,url_path,method,request_count
+MaxAI,api.maxai.me,/conversation/add_messages,POST,23
+MaxAI,api.maxai.me,/conversation/upsert_conversation,POST,6
+MaxAI,api.maxai.me,/conversation/get_conversation_last_updated_time,POST,5
+MaxAI,api.maxai.me,/app/check_document_by_id,POST,4
+MaxAI,api.maxai.me,/user/get_user_quota_usage,GET,4
+MaxAI,api.maxai.me,/user/prompt/get_children_nodes,POST,2
+MaxAI,api.maxai.me,/conversation/get_conversation_list,POST,1
+MaxAI,api.maxai.me,/conversation/get_messages_by_cursor,POST,1
+MaxAI,api.maxai.me,/models/get_config_version,POST,1
+MaxAI,api.maxai.me,/user/get_user_info,GET,1
+MaxAI,api.maxai.me,/user/get_user_settings_last_modified,GET,1
+MaxAI,api.maxai.me,/user/prompt/check_update,POST,1
+Merlin,www.getmerlin.in,/arcane/api/v2/extension/chat/completions,POST,3
+Merlin,www.getmerlin.in,/arcane/api/v2/extension/telemetry,POST,3
+Merlin,www.getmerlin.in,/arcane/api/v2/extension/chat,POST,2
+Merlin,www.getmerlin.in,/arcane/api/v1/public/health,GET,1
+Merlin,www.getmerlin.in,/arcane/api/v1/user/status,GET,1
+Merlin,www.getmerlin.in,/arcane/api/v2/extension/sync-session,POST,1
+Merlin,www.getmerlin.in,/arcane/api/v2/mcp/toolkits,GET,1
+Monica,api.monica.im,/api/user_behavior/batch_create_event_v2,POST,4
+Monica,api.monica.im,/api/data_backup/config,GET,3
+Monica,api.monica.im,/api/user/get_preferences,POST,3
+Monica,api.monica.im,/api/user/update_preferences,POST,3
+Monica,api.monica.im,/api/custom_bot/list_artist_bot,POST,2
+Monica,api.monica.im,/api/custom_bot/list_my_pined_bot,POST,2
+Monica,api.monica.im,/api/usagev2/get_quotas,POST,2
+Monica,api.monica.im,/agent_v1/session.v1.SessionService/ListSessions,POST,1
+Monica,api.monica.im,/api/agent/search_agent_discover_feeds,GET,1
+Monica,api.monica.im,/api/app_config/get_app_configs,POST,1
+Monica,api.monica.im,/api/artifact_snapshots/list,POST,1
+Monica,api.monica.im,/api/chat_template/list,POST,1
+Monica,api.monica.im,/api/custom_bot/chat,POST,1
+Monica,api.monica.im,/api/custom_bot/get_chat_item_list_v2,POST,1
+Monica,api.monica.im,/api/custom_bot/list_compare_bot,POST,1
+Monica,api.monica.im,/api/custom_bot/update_conversation,POST,1
+Monica,api.monica.im,/api/image_tools/get_image_gallery,POST,1
+Monica,api.monica.im,/api/memory/get_memory_suggestions,POST,1
+Monica,api.monica.im,/api/team/get_workspace_list,POST,1
+Monica,api.monica.im,/api/user/get_locale,GET,1
+Monica,api.monica.im,/api/user/get_user_job_title,POST,1
+Monica,api.monica.im,/api/user/get_vip_status,GET,1
+Monica,api.monica.im,/api/user/me,GET,1
+Monica,api.monica.im,/api/user_client_config/get_monica_config,POST,1
+Monica,api.monica.im,/api/web_page_mark/list,POST,1
+Perplexity Comet,www.perplexity.ai,/rest/event/analytics,POST,9
+Perplexity Comet,www.perplexity.ai,/api/auth/session,GET,6
+Perplexity Comet,www.perplexity.ai,/rest/sources/box,GET,5
+Perplexity Comet,www.perplexity.ai,/rest/sources/dropbox,GET,5
+Perplexity Comet,www.perplexity.ai,/rest/sources/google_drive,GET,5
+Perplexity Comet,www.perplexity.ai,/rest/sources/onedrive,GET,5
+Perplexity Comet,www.perplexity.ai,/rest/sources/sharepoint,GET,5
+Perplexity Comet,www.perplexity.ai,/rest/sse/recent_thread_updates,GET,4
+Perplexity Comet,www.perplexity.ai,/rest/sources,GET,3
+Perplexity Comet,count.perplexity.ai,/cdn-cgi/rum,POST,2
+Perplexity Comet,www.perplexity.ai,/cdn-cgi/rum,POST,2
+Perplexity Comet,www.perplexity.ai,/rest/homepage-widgets/upsell,GET,2
+Perplexity Comet,www.perplexity.ai,/search/{id},GET,2
+Perplexity Comet,count.perplexity.ai,/api/v1/bs,POST,1
+Perplexity Comet,count.perplexity.ai,/api/v1/bs/618b666a7a0ecf98337180c96a2fbbdfa2eb8e04754144bbb6311d6620fc62f0,GET,1
+Perplexity Comet,count.perplexity.ai,/bs,GET,1
+Perplexity Comet,edge.perplexity.ai,/image,GET,1
+Perplexity Comet,experimentation-cdn.perplexity.ai,/_feature-flags/web/v2/2f2fc7f2e9ce13b09b84f63d54d0b4a5/63049ba1b9ba27e51fe4c01c0291faba/latest.json,GET,1
+Perplexity Comet,www.perplexity.ai,/api/bot-assessment,GET,1
+Perplexity Comet,www.perplexity.ai,/cdn-cgi/trace,GET,1
+Perplexity Comet,www.perplexity.ai,/favicon.ico,GET,1
+Perplexity Comet,www.perplexity.ai,/rest/academic/check-edu-institution,GET,1
+Perplexity Comet,www.perplexity.ai,/rest/billing/asi-access-decision,GET,1
+Perplexity Comet,www.perplexity.ai,/rest/billing/ubb-config,GET,1
+Perplexity Comet,www.perplexity.ai,/rest/computer/menu,GET,1
+Perplexity Comet,www.perplexity.ai,/rest/models/config/v2,GET,1
+Perplexity Comet,www.perplexity.ai,/rest/thread/{id},GET,1
+Perplexity Comet,www.perplexity.ai,/rest/user/info,GET,1
+Perplexity Comet,www.perplexity.ai,/rest/visitor/consent-requirement,GET,1
+Perplexity Comet,www.perplexity.ai,/rest/visitor/information,GET,1
+Sider,event.sider.ai,/collect,POST,11
+Sider,sider.ai,/api/chat/v1/completions,POST,1
+Sider,sider.ai,/api/chat/v1/local_agent/scripts,GET,1
+Sider,sider.ai,/api/events/v1/track_event,POST,1
+Sider,sider.ai,/api/library/v1/highlights/sync-batch,POST,1
+Sider,sider.ai,/api/v1/invite/finish,POST,1
+TinaMind,api.tinamind.com,/chatbot/completion,POST,6
+TinaMind,api.tinamind.com,/config/user/get,GET,6
+TinaMind,api.tinamind.com,/passport/user/get,GET,6
+TinaMind,api.tinamind.com,/chat_history/get_latest,GET,4
+TinaMind,api.tinamind.com,/chat_history/update,POST,4
+TinaMind,api.tinamind.com,/config/system/get,GET,4
+TinaMind,api.tinamind.com,/user_prompt/list,GET,3
+TinaMind,api.tinamind.com,/chat_docs/search_docs,POST,2
+TinaMind,api.tinamind.com,/chat_docs/upload_docs,POST,2
+TinaMind,api.tinamind.com,/chat_history/add_messages,POST,2

@@ -1,0 +1,24 @@
+﻿browser_extension,status_category,request_count
+Normal browsing,Redirection (3xx),4
+Normal browsing,Success (2xx),125
+chatgpt_google,Redirection (3xx),2
+chatgpt_google,Success (2xx),88
+comet,Client Error (4xx),31
+comet,Redirection (3xx),3
+comet,Success (2xx),495
+harpa,Redirection (3xx),1
+harpa,Success (2xx),206
+maxai,Other,1
+maxai,Redirection (3xx),2
+maxai,Success (2xx),201
+merlin,Redirection (3xx),6
+merlin,Success (2xx),69
+monica,Client Error (4xx),1
+monica,Redirection (3xx),3
+monica,Success (2xx),101
+opera_neon,Other,2
+opera_neon,Success (2xx),50
+sider,Client Error (4xx),1
+sider,Success (2xx),65
+tinamind,Redirection (3xx),2
+tinamind,Success (2xx),205

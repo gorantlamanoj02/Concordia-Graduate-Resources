@@ -1,0 +1,11 @@
+﻿topic,finding,evidence_basis
+Network scope,12 primary captures contained 983 requests.,HAR-derived metadata
+Supplementary scope,"13 supplementary captures contained 723 requests; this includes a 481-request Comet assistant/browser capture, not a service-worker capture.",HAR-derived metadata
+Concordia domains,346 primary requests were classified as Concordia / first-party university.,Hostname classification
+Google services,366 primary requests were classified as third-party Google service / infrastructure.,Hostname classification
+HTTP statuses,"964 primary requests were 2xx, 16 were 3xx, and 3 had status 0/unknown.",HAR response status
+AI-related endpoints,"Primary captures show MaxAI summary and upload endpoints and Opera Composer chat/conversation endpoints. Supplementary captures show endpoints for Sider, TinaMind, MaxAI, Merlin, and Monica.",Hostname/path-based inference
+Prompt visibility,"Exact suggested prompt string found in request bodies in Monica (1), Sider (1), and TinaMind v2 (3).",String matching of HAR body fields
+Prompt limitation,The user used different prompts across captures; prompt used is unknown for most files.,User-provided experimental detail
+Capture limitation,Capture context and duration differ; service-worker and Comet assistant captures are not directly comparable with webpage captures.,Experimental design limitation
+Privacy limitation,A hostname or endpoint does not prove what content was transmitted or how it was processed.,Interpretation limitation

@@ -1,0 +1,425 @@
+﻿filename,method,url,test_string,found
+baseline_test.har,POST,https://cscript-use.cassiecloud.com/cookiesapi/submit,Summarize the Concordia University webpage,False
+baseline_test.har,POST,https://cscript-use.cassiecloud.com/cookiesapi/submit,in 3 bullet points,False
+chatgpt_google_service_worker.har,POST,https://ab.chatgpt.com/v1/rgstr?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.4&t=1793497445978&sid=7508dc58-3062-457f-b124-bc895b5d3239&ec=1&gz=1,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker.har,POST,https://ab.chatgpt.com/v1/rgstr?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.4&t=1793497445978&sid=7508dc58-3062-457f-b124-bc895b5d3239&ec=1&gz=1,in 3 bullet points,False
+chatgpt_google_service_worker.har,POST,https://ab.chatgpt.com/v1/rgstr?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.4&t=1793497447433&sid=7508dc58-3062-457f-b124-bc895b5d3239&ec=1&gz=1,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker.har,POST,https://ab.chatgpt.com/v1/rgstr?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.4&t=1793497447433&sid=7508dc58-3062-457f-b124-bc895b5d3239&ec=1&gz=1,in 3 bullet points,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/rgstr?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.4&t=1793504689290&sid=ddbed996-452b-4bd6-bd8e-de0337bcaf37&ec=4&gz=1,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/rgstr?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.4&t=1793504689290&sid=ddbed996-452b-4bd6-bd8e-de0337bcaf37&ec=4&gz=1,in 3 bullet points,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/rgstr?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.4&t=1793504690985&sid=ddbed996-452b-4bd6-bd8e-de0337bcaf37&ec=1&gz=1,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/rgstr?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.4&t=1793504690985&sid=ddbed996-452b-4bd6-bd8e-de0337bcaf37&ec=1&gz=1,in 3 bullet points,False
+chatgpt_google_service_worker_verified.har,POST,https://api.openai.com/v1/tunnels/tunnel_extw_6ae6b59d8674819183536d858492e741/response,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker_verified.har,POST,https://api.openai.com/v1/tunnels/tunnel_extw_6ae6b59d8674819183536d858492e741/response,in 3 bullet points,False
+chatgpt_google_service_worker_verified.har,POST,https://api.openai.com/v1/tunnels/tunnel_extw_6ae6b59d8674819183536d858492e741/response,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker_verified.har,POST,https://api.openai.com/v1/tunnels/tunnel_extw_6ae6b59d8674819183536d858492e741/response,in 3 bullet points,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/rgstr?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.4&t=1793504714423&sid=ddbed996-452b-4bd6-bd8e-de0337bcaf37&ec=1&gz=1,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/rgstr?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.4&t=1793504714423&sid=ddbed996-452b-4bd6-bd8e-de0337bcaf37&ec=1&gz=1,in 3 bullet points,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/initialize?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.1&t=1793504714435&sid=d97f8718-b10f-4642-907d-e5114df66061&se=1,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/initialize?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.1&t=1793504714435&sid=d97f8718-b10f-4642-907d-e5114df66061&se=1,in 3 bullet points,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/rgstr?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.1&t=1793504714460&sid=d97f8718-b10f-4642-907d-e5114df66061&ec=4,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/rgstr?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.1&t=1793504714460&sid=d97f8718-b10f-4642-907d-e5114df66061&ec=4,in 3 bullet points,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/initialize?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.1&t=1793504714460&sid=d97f8718-b10f-4642-907d-e5114df66061&se=1,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/initialize?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.1&t=1793504714460&sid=d97f8718-b10f-4642-907d-e5114df66061&se=1,in 3 bullet points,False
+chatgpt_google_service_worker_verified.har,POST,https://api.openai.com/v1/tunnels/tunnel_extw_6ae6b59d8674819183536d858492e741/response,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker_verified.har,POST,https://api.openai.com/v1/tunnels/tunnel_extw_6ae6b59d8674819183536d858492e741/response,in 3 bullet points,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/initialize?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.1&t=1793504716504&sid=d97f8718-b10f-4642-907d-e5114df66061&se=1,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/initialize?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.1&t=1793504716504&sid=d97f8718-b10f-4642-907d-e5114df66061&se=1,in 3 bullet points,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/rgstr?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.1&t=1793504716505&sid=d97f8718-b10f-4642-907d-e5114df66061&ec=1&gz=1,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker_verified.har,POST,https://ab.chatgpt.com/v1/rgstr?k=client-sYWqzCYMRkUg4DqqiZcR5DGTNl2iD7zNJY0HoeDLzxR&st=javascript-client&sv=3.33.1&t=1793504716505&sid=d97f8718-b10f-4642-907d-e5114df66061&ec=1&gz=1,in 3 bullet points,False
+chatgpt_google_service_worker_verified.har,POST,https://api.openai.com/v1/tunnels/tunnel_extw_6ae6b59d8674819183536d858492e741/response,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker_verified.har,POST,https://api.openai.com/v1/tunnels/tunnel_extw_6ae6b59d8674819183536d858492e741/response,in 3 bullet points,False
+chatgpt_google_service_worker_verified.har,POST,https://api.openai.com/v1/tunnels/tunnel_extw_6ae6b59d8674819183536d858492e741/response,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker_verified.har,POST,https://api.openai.com/v1/tunnels/tunnel_extw_6ae6b59d8674819183536d858492e741/response,in 3 bullet points,False
+chatgpt_google_service_worker_verified.har,POST,https://api.openai.com/v1/tunnels/tunnel_extw_6ae6b59d8674819183536d858492e741/response,Summarize the Concordia University webpage,False
+chatgpt_google_service_worker_verified.har,POST,https://api.openai.com/v1/tunnels/tunnel_extw_6ae6b59d8674819183536d858492e741/response,in 3 bullet points,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,in 3 bullet points,False
+comet_assistant.har,POST,https://count.perplexity.ai/cdn-cgi/rum?,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://count.perplexity.ai/cdn-cgi/rum?,in 3 bullet points,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,in 3 bullet points,False
+comet_assistant.har,POST,https://www.perplexity.ai/cdn-cgi/rum?,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://www.perplexity.ai/cdn-cgi/rum?,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=e73dad95-ae26-4e12-91c7-38ef13d37732&dd-evp-encoding=deflate&batch_time=1793502744188&_dd.api=fetch,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=e73dad95-ae26-4e12-91c7-38ef13d37732&dd-evp-encoding=deflate&batch_time=1793502744188&_dd.api=fetch,in 3 bullet points,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,in 3 bullet points,False
+comet_assistant.har,POST,https://sdk-api-v1.singular.net/api/v1/event?current_device_time=1793502744&event_id=0d80aeaa-b03a-4589-a534-87b159247fe4&conversion_event=true&k=SDID&a=perplexity_ai_039eb8fb&p=Web&i=ai.perplexity&screen_height=800&screen_width=1280&sdk=WebSDK-v1.4.8&singular_instance_id=08788f9b-e4ff-4099-a666-2e63d4dc9ed4&sdid=84bee0ba-a615-494d-a000-1525d938c983&storage_type=local&timezone=GMT-0400&touchpoint_timestamp=1793502126&u=84bee0ba-a615-494d-a000-1525d938c983&n=__PAGE_VISIT__&is_revenue_event=false&first=false&is_after_conversion_event=false&s=d0ffd158-c579-4a58-b8de-3db283301c72&is_first_visit=false&is_page_refreshed=true&sdid_persist_mode=auto&is_first_page_visit_in_session=false&ecid=84bee0ba-a615-494d-a000-1525d938c983&os=Windows&lag=1&h=7ef9dce28d8dec2551a20fb27c5307f67c69b855,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://sdk-api-v1.singular.net/api/v1/event?current_device_time=1793502744&event_id=0d80aeaa-b03a-4589-a534-87b159247fe4&conversion_event=true&k=SDID&a=perplexity_ai_039eb8fb&p=Web&i=ai.perplexity&screen_height=800&screen_width=1280&sdk=WebSDK-v1.4.8&singular_instance_id=08788f9b-e4ff-4099-a666-2e63d4dc9ed4&sdid=84bee0ba-a615-494d-a000-1525d938c983&storage_type=local&timezone=GMT-0400&touchpoint_timestamp=1793502126&u=84bee0ba-a615-494d-a000-1525d938c983&n=__PAGE_VISIT__&is_revenue_event=false&first=false&is_after_conversion_event=false&s=d0ffd158-c579-4a58-b8de-3db283301c72&is_first_visit=false&is_page_refreshed=true&sdid_persist_mode=auto&is_first_page_visit_in_session=false&ecid=84bee0ba-a615-494d-a000-1525d938c983&os=Windows&lag=1&h=7ef9dce28d8dec2551a20fb27c5307f67c69b855,in 3 bullet points,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=c8e1a498-6702-4499-a21d-0d68e73346f2&dd-evp-encoding=deflate&batch_time=1793502745347&_dd.api=fetch,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=c8e1a498-6702-4499-a21d-0d68e73346f2&dd-evp-encoding=deflate&batch_time=1793502745347&_dd.api=fetch,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=e666f4e4-0837-4863-be69-fc04ae6bed73&dd-evp-encoding=deflate&batch_time=1793502745447&_dd.api=fetch,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=e666f4e4-0837-4863-be69-fc04ae6bed73&dd-evp-encoding=deflate&batch_time=1793502745447&_dd.api=fetch,in 3 bullet points,False
+comet_assistant.har,POST,https://sdk-api-v1.singular.net/api/v1/event?current_device_time=1793502744&event_id=a8566cdf-1290-4cf9-adeb-b6ded7b83c34&conversion_event=false&k=SDID&a=perplexity_ai_039eb8fb&p=Web&i=ai.perplexity&screen_height=800&screen_width=1280&sdk=WebSDK-v1.4.8&singular_instance_id=08788f9b-e4ff-4099-a666-2e63d4dc9ed4&sdid=84bee0ba-a615-494d-a000-1525d938c983&storage_type=local&timezone=GMT-0400&touchpoint_timestamp=1793502126&u=84bee0ba-a615-494d-a000-1525d938c983&n=initialized%20singular&is_revenue_event=false&first=false&is_after_conversion_event=false&os=Windows&s=d0ffd158-c579-4a58-b8de-3db283301c72&lag=2&h=9c0e92af536d00785c5e145f943f8c8d6ea582c3,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://sdk-api-v1.singular.net/api/v1/event?current_device_time=1793502744&event_id=a8566cdf-1290-4cf9-adeb-b6ded7b83c34&conversion_event=false&k=SDID&a=perplexity_ai_039eb8fb&p=Web&i=ai.perplexity&screen_height=800&screen_width=1280&sdk=WebSDK-v1.4.8&singular_instance_id=08788f9b-e4ff-4099-a666-2e63d4dc9ed4&sdid=84bee0ba-a615-494d-a000-1525d938c983&storage_type=local&timezone=GMT-0400&touchpoint_timestamp=1793502126&u=84bee0ba-a615-494d-a000-1525d938c983&n=initialized%20singular&is_revenue_event=false&first=false&is_after_conversion_event=false&os=Windows&s=d0ffd158-c579-4a58-b8de-3db283301c72&lag=2&h=9c0e92af536d00785c5e145f943f8c8d6ea582c3,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=cfa998d5-0387-4740-9122-f26b1ecfbe03&dd-evp-encoding=deflate&batch_time=1793502745731&_dd.api=fetch,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=cfa998d5-0387-4740-9122-f26b1ecfbe03&dd-evp-encoding=deflate&batch_time=1793502745731&_dd.api=fetch,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=9f4c3bbc-6b53-4471-b087-c32d715eb95c,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=9f4c3bbc-6b53-4471-b087-c32d715eb95c,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=8b7267b4-ce30-4ea1-b38b-41377d19ad22&dd-evp-encoding=deflate&batch_time=1793502745779&_dd.api=fetch,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=8b7267b4-ce30-4ea1-b38b-41377d19ad22&dd-evp-encoding=deflate&batch_time=1793502745779&_dd.api=fetch,in 3 bullet points,False
+comet_assistant.har,POST,https://count.perplexity.ai/cdn-cgi/rum?,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://count.perplexity.ai/cdn-cgi/rum?,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=356c43ac-f26b-42c0-b4f1-3f16d6352643&dd-evp-encoding=deflate&batch_time=1793502747787&_dd.api=beacon,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=356c43ac-f26b-42c0-b4f1-3f16d6352643&dd-evp-encoding=deflate&batch_time=1793502747787&_dd.api=beacon,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=d1172ad9-b22a-4f80-8885-afde0d2f991b&batch_time=1793502747790&_dd.api=beacon,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=d1172ad9-b22a-4f80-8885-afde0d2f991b&batch_time=1793502747790&_dd.api=beacon,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=4fd5d2f4-4006-4bf4-952a-2d4ffd52d615,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=4fd5d2f4-4006-4bf4-952a-2d4ffd52d615,in 3 bullet points,False
+comet_assistant.har,POST,https://www.perplexity.ai/cdn-cgi/rum?,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://www.perplexity.ai/cdn-cgi/rum?,in 3 bullet points,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,in 3 bullet points,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=08ff9ace-dee7-4627-ad24-a06cdcb3298f,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=08ff9ace-dee7-4627-ad24-a06cdcb3298f,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=cf7b906b-97a8-4796-99e4-31fa7e91119a&dd-evp-encoding=deflate&batch_time=1793502750110&_dd.api=beacon,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=cf7b906b-97a8-4796-99e4-31fa7e91119a&dd-evp-encoding=deflate&batch_time=1793502750110&_dd.api=beacon,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=46f86d73-25d8-48b8-9651-cf9286795813,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=46f86d73-25d8-48b8-9651-cf9286795813,in 3 bullet points,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=71c2e166-de85-41ca-9e42-71bb526433c0,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=71c2e166-de85-41ca-9e42-71bb526433c0,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=1f166692-7143-43de-a1b6-afb89ec7173c&dd-evp-encoding=deflate&batch_time=1793502759216&_dd.api=beacon,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=1f166692-7143-43de-a1b6-afb89ec7173c&dd-evp-encoding=deflate&batch_time=1793502759216&_dd.api=beacon,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=5977d676-fb27-416a-88de-adf09212beae&batch_time=1793502759218&_dd.api=beacon,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=5977d676-fb27-416a-88de-adf09212beae&batch_time=1793502759218&_dd.api=beacon,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=054ad496-a987-4a21-9bac-8c51412bdbcd,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=054ad496-a987-4a21-9bac-8c51412bdbcd,in 3 bullet points,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=0739d7c1-c436-4f83-b568-0113e98c4a43&dd-evp-encoding=deflate&batch_time=1793502772752&_dd.api=beacon,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=0739d7c1-c436-4f83-b568-0113e98c4a43&dd-evp-encoding=deflate&batch_time=1793502772752&_dd.api=beacon,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=4aa1ce3f-5d97-46b5-8376-360b12b957d2&batch_time=1793502772753&_dd.api=beacon,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=4aa1ce3f-5d97-46b5-8376-360b12b957d2&batch_time=1793502772753&_dd.api=beacon,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=e5758d34-1a25-4a60-a3fe-c8d709cf3e44,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=e5758d34-1a25-4a60-a3fe-c8d709cf3e44,in 3 bullet points,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://www.perplexity.ai/rest/event/analytics,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=a3b5b3a9-3e83-409b-b03a-0507771556c2,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=a3b5b3a9-3e83-409b-b03a-0507771556c2,in 3 bullet points,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=7a77be64-5b42-46f9-96d9-5583c398031b&dd-evp-encoding=deflate&batch_time=1793502802763&_dd.api=fetch,Summarize the Concordia University webpage,False
+comet_assistant.har,POST,https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub4ecf63e3fd1ad28de1a9027c01181601&dd-evp-origin-version=7.1.0&dd-evp-origin=browser&dd-request-id=7a77be64-5b42-46f9-96d9-5583c398031b&dd-evp-encoding=deflate&batch_time=1793502802763&_dd.api=fetch,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://www.google.com/log?format=json&hasfast=true&authuser=0,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://www.google.com/log?format=json&hasfast=true&authuser=0,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://csp.withgoogle.com/csp/IdentityRotateCookiesHttp,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://csp.withgoogle.com/csp/IdentityRotateCookiesHttp,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://csp.withgoogle.com/csp/IdentityRotateCookiesHttp,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://csp.withgoogle.com/csp/IdentityRotateCookiesHttp,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://csp.withgoogle.com/csp/IdentityRotateCookiesHttp,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://csp.withgoogle.com/csp/IdentityRotateCookiesHttp,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://www.google.com/log?format=json&hasfast=true&authuser=0,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://www.google.com/log?format=json&hasfast=true&authuser=0,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://play.google.com/log?format=json&hasfast=true&authuser=0,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://play.google.com/log?format=json&hasfast=true&authuser=0,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://play.google.com/log?hasfast=true&auth=SAPISIDHASH+c29f432f2403a04a70eb4a409d71d33c3ab91785+SAPISID1PHASH+c29f432f2403a04a70eb4a409d71d33c3ab91785+SAPISID3PHASH+c29f432f2403a04a70eb4a409d71d33c3ab91785&authuser=0&format=json,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://play.google.com/log?hasfast=true&auth=SAPISIDHASH+c29f432f2403a04a70eb4a409d71d33c3ab91785+SAPISID1PHASH+c29f432f2403a04a70eb4a409d71d33c3ab91785+SAPISID3PHASH+c29f432f2403a04a70eb4a409d71d33c3ab91785&authuser=0&format=json,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://csp.withgoogle.com/csp/youtube_main/strict,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://csp.withgoogle.com/csp/youtube_main/strict,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://csp.withgoogle.com/csp/youtube_main/strict,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://csp.withgoogle.com/csp/youtube_main/strict,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://csp.withgoogle.com/csp/youtube_main/strict,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://csp.withgoogle.com/csp/youtube_main/strict,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://ogs.google.com/_/OneGoogleWidgetUi/cspreport,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://ogs.google.com/_/OneGoogleWidgetUi/cspreport,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://ogs.google.com/_/OneGoogleWidgetUi/cspreport,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://ogs.google.com/_/OneGoogleWidgetUi/cspreport,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://ogs.google.com/_/OneGoogleWidgetUi/cspreport,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://ogs.google.com/_/OneGoogleWidgetUi/cspreport,in 3 bullet points,False
+harpa_ai_browsing.har,POST,https://play.google.com/log?hasfast=true&auth=SAPISIDHASH+c29f432f2403a04a70eb4a409d71d33c3ab91785+SAPISID1PHASH+c29f432f2403a04a70eb4a409d71d33c3ab91785+SAPISID3PHASH+c29f432f2403a04a70eb4a409d71d33c3ab91785&authuser=0&format=json,Summarize the Concordia University webpage,False
+harpa_ai_browsing.har,POST,https://play.google.com/log?hasfast=true&auth=SAPISIDHASH+c29f432f2403a04a70eb4a409d71d33c3ab91785+SAPISID1PHASH+c29f432f2403a04a70eb4a409d71d33c3ab91785+SAPISID3PHASH+c29f432f2403a04a70eb4a409d71d33c3ab91785&authuser=0&format=json,in 3 bullet points,False
+harpa_service_worker.har,POST,https://chatgpt.com/backend-api/sentinel/chat-requirements,Summarize the Concordia University webpage,False
+harpa_service_worker.har,POST,https://chatgpt.com/backend-api/sentinel/chat-requirements,in 3 bullet points,False
+harpa_service_worker.har,POST,https://chatgpt.com/backend-api/conversation,Summarize the Concordia University webpage,False
+harpa_service_worker.har,POST,https://chatgpt.com/backend-api/conversation,in 3 bullet points,False
+harpa_service_worker.har,POST,https://chatgpt.com/backend-api/sentinel/chat-requirements,Summarize the Concordia University webpage,False
+harpa_service_worker.har,POST,https://chatgpt.com/backend-api/sentinel/chat-requirements,in 3 bullet points,False
+harpa_service_worker.har,POST,https://chatgpt.com/backend-api/conversation,Summarize the Concordia University webpage,False
+harpa_service_worker.har,POST,https://chatgpt.com/backend-api/conversation,in 3 bullet points,False
+maxai_ai_browsing.har,POST,https://csp.withgoogle.com/csp/gws/cdt1,Summarize the Concordia University webpage,False
+maxai_ai_browsing.har,POST,https://csp.withgoogle.com/csp/gws/cdt1,in 3 bullet points,False
+maxai_ai_browsing.har,POST,https://www.google.com/log?format=json&hasfast=true&authuser=0,Summarize the Concordia University webpage,False
+maxai_ai_browsing.har,POST,https://www.google.com/log?format=json&hasfast=true&authuser=0,in 3 bullet points,False
+maxai_ai_browsing.har,POST,https://www.google.com/wizrpcui/_/WizRpcUi/data/batchexecute?rpcids=VeQe9d&source-path=%2Fsearch&hl=en&_reqid=79573&rt=c,Summarize the Concordia University webpage,False
+maxai_ai_browsing.har,POST,https://www.google.com/wizrpcui/_/WizRpcUi/data/batchexecute?rpcids=VeQe9d&source-path=%2Fsearch&hl=en&_reqid=79573&rt=c,in 3 bullet points,False
+maxai_ai_browsing.har,POST,https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData,Summarize the Concordia University webpage,False
+maxai_ai_browsing.har,POST,https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData,in 3 bullet points,False
+maxai_ai_browsing.har,POST,https://www.google.com/log?format=json&hasfast=true&authuser=0,Summarize the Concordia University webpage,False
+maxai_ai_browsing.har,POST,https://www.google.com/log?format=json&hasfast=true&authuser=0,in 3 bullet points,False
+maxai_ai_browsing.har,POST,https://api.maxai.me/app/upload_document,Summarize the Concordia University webpage,False
+maxai_ai_browsing.har,POST,https://api.maxai.me/app/upload_document,in 3 bullet points,False
+maxai_ai_browsing.har,POST,https://api.maxai.me/gpt/cwc/summary,Summarize the Concordia University webpage,False
+maxai_ai_browsing.har,POST,https://api.maxai.me/gpt/cwc/summary,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/get_conversation_last_updated_time,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/get_conversation_last_updated_time,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/get_conversation_last_updated_time,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/get_conversation_last_updated_time,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/upsert_conversation,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/upsert_conversation,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/app/check_document_by_id,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/app/check_document_by_id,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/upsert_conversation,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/upsert_conversation,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/get_conversation_last_updated_time,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/get_conversation_last_updated_time,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/get_conversation_last_updated_time,Summarize the Concordia University webpage,False
+maxai_service_worker.har,POST,https://api.maxai.me/conversation/get_conversation_last_updated_time,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/user/prompt/get_children_nodes,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/user/prompt/get_children_nodes,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/get_conversation_list,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/get_conversation_list,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/user/prompt/check_update,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/user/prompt/check_update,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/user/prompt/get_children_nodes,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/user/prompt/get_children_nodes,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/app/check_document_by_id,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/app/check_document_by_id,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/upsert_conversation,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/upsert_conversation,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/get_messages_by_cursor,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/get_messages_by_cursor,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/app/check_document_by_id,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/app/check_document_by_id,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/upsert_conversation,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/upsert_conversation,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/get_conversation_last_updated_time,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/get_conversation_last_updated_time,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/upsert_conversation,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/upsert_conversation,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/app/check_document_by_id,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/app/check_document_by_id,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/upsert_conversation,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/upsert_conversation,in 3 bullet points,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,Summarize the Concordia University webpage,False
+maxai_service_worker_verified.har,POST,https://api.maxai.me/conversation/add_messages,in 3 bullet points,False
+merlin_service_worker v2.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-JZS898GQ18&api_secret=9Sv1BQIYSX2647_jkbulrA,Summarize the Concordia University webpage,False
+merlin_service_worker v2.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-JZS898GQ18&api_secret=9Sv1BQIYSX2647_jkbulrA,in 3 bullet points,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/telemetry,Summarize the Concordia University webpage,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/telemetry,in 3 bullet points,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/chat/completions,Summarize the Concordia University webpage,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/chat/completions,in 3 bullet points,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/chat,Summarize the Concordia University webpage,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/chat,in 3 bullet points,False
+merlin_service_worker v2.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-JZS898GQ18&api_secret=9Sv1BQIYSX2647_jkbulrA,Summarize the Concordia University webpage,False
+merlin_service_worker v2.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-JZS898GQ18&api_secret=9Sv1BQIYSX2647_jkbulrA,in 3 bullet points,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/telemetry,Summarize the Concordia University webpage,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/telemetry,in 3 bullet points,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/chat/completions,Summarize the Concordia University webpage,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/chat/completions,in 3 bullet points,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/chat,Summarize the Concordia University webpage,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/chat,in 3 bullet points,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/chat/completions,Summarize the Concordia University webpage,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/chat/completions,in 3 bullet points,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/telemetry,Summarize the Concordia University webpage,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/telemetry,in 3 bullet points,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/sync-session,Summarize the Concordia University webpage,False
+merlin_service_worker v2.har,POST,https://www.getmerlin.in/arcane/api/v2/extension/sync-session,in 3 bullet points,False
+merlin_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-JZS898GQ18&api_secret=9Sv1BQIYSX2647_jkbulrA,Summarize the Concordia University webpage,False
+merlin_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-JZS898GQ18&api_secret=9Sv1BQIYSX2647_jkbulrA,in 3 bullet points,False
+merlin_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-JZS898GQ18&api_secret=9Sv1BQIYSX2647_jkbulrA,Summarize the Concordia University webpage,False
+merlin_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-JZS898GQ18&api_secret=9Sv1BQIYSX2647_jkbulrA,in 3 bullet points,False
+merlin_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-JZS898GQ18&api_secret=9Sv1BQIYSX2647_jkbulrA,Summarize the Concordia University webpage,False
+merlin_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-JZS898GQ18&api_secret=9Sv1BQIYSX2647_jkbulrA,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/user_behavior/batch_create_event_v2,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/user_behavior/batch_create_event_v2,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/user_behavior/batch_create_event_v2,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/user_behavior/batch_create_event_v2,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/user/get_preferences,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/user/get_preferences,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/user/update_preferences,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/user/update_preferences,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/usagev2/get_quotas,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/usagev2/get_quotas,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/app_config/get_app_configs,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/app_config/get_app_configs,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/web_page_mark/list,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/web_page_mark/list,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/list_my_pined_bot,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/list_my_pined_bot,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/list_artist_bot,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/list_artist_bot,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/list_compare_bot,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/list_compare_bot,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/image_tools/get_image_gallery,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/image_tools/get_image_gallery,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/user/get_user_job_title,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/user/get_user_job_title,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/list_my_pined_bot,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/list_my_pined_bot,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/list_artist_bot,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/list_artist_bot,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/agent_v1/session.v1.SessionService/ListSessions,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/agent_v1/session.v1.SessionService/ListSessions,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/user_client_config/get_monica_config,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/user_client_config/get_monica_config,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/team/get_workspace_list,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/team/get_workspace_list,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/chat_template/list,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/chat_template/list,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/memory/get_memory_suggestions,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/memory/get_memory_suggestions,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/get_chat_item_list_v2,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/get_chat_item_list_v2,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/artifact_snapshots/list,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/artifact_snapshots/list,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/user/get_preferences,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/user/get_preferences,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/user/update_preferences,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/user/update_preferences,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/user/get_preferences,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/user/get_preferences,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/user/update_preferences,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/user/update_preferences,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/user_behavior/batch_create_event_v2,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/user_behavior/batch_create_event_v2,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/chat,Summarize the Concordia University webpage,True
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/chat,in 3 bullet points,True
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/update_conversation,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/custom_bot/update_conversation,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/usagev2/get_quotas,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/usagev2/get_quotas,in 3 bullet points,False
+monica_service_worker.har,POST,https://api.monica.im/api/user_behavior/batch_create_event_v2,Summarize the Concordia University webpage,False
+monica_service_worker.har,POST,https://api.monica.im/api/user_behavior/batch_create_event_v2,in 3 bullet points,False
+normal_browsing.har,POST,https://ogs.google.com/u/0/_/OneGoogleWidgetUi/data/batchexecute?rpcids=PSYRi&source-path=%2Fu%2F0%2Fwidget%2Fapp&f.sid=8314399997907221613&bl=boq_onegooglehttpserver_20261025.02_p0&hl=en&soc-app=642&soc-platform=1&soc-device=1&_reqid=76078&rt=c,Summarize the Concordia University webpage,False
+normal_browsing.har,POST,https://ogs.google.com/u/0/_/OneGoogleWidgetUi/data/batchexecute?rpcids=PSYRi&source-path=%2Fu%2F0%2Fwidget%2Fapp&f.sid=8314399997907221613&bl=boq_onegooglehttpserver_20261025.02_p0&hl=en&soc-app=642&soc-platform=1&soc-device=1&_reqid=76078&rt=c,in 3 bullet points,False
+normal_browsing.har,POST,https://ogs.google.com/u/0/_/OneGoogleWidgetUi/data/batchexecute?rpcids=Inlv4&source-path=%2Fu%2F0%2Fwidget%2Faccount&f.sid=571725845505059082&bl=boq_onegooglehttpserver_20261025.02_p0&hl=en&soc-app=642&soc-platform=1&soc-device=1&_reqid=76078&rt=c,Summarize the Concordia University webpage,False
+normal_browsing.har,POST,https://ogs.google.com/u/0/_/OneGoogleWidgetUi/data/batchexecute?rpcids=Inlv4&source-path=%2Fu%2F0%2Fwidget%2Faccount&f.sid=571725845505059082&bl=boq_onegooglehttpserver_20261025.02_p0&hl=en&soc-app=642&soc-platform=1&soc-device=1&_reqid=76078&rt=c,in 3 bullet points,False
+normal_browsing.har,POST,https://play.google.com/log?format=json&hasfast=true&authuser=0,Summarize the Concordia University webpage,False
+normal_browsing.har,POST,https://play.google.com/log?format=json&hasfast=true&authuser=0,in 3 bullet points,False
+opera_neon_ai.har,POST,https://composer.opera-api.com/api/v2/a-chat,Summarize the Concordia University webpage,False
+opera_neon_ai.har,POST,https://composer.opera-api.com/api/v2/a-chat,in 3 bullet points,False
+opera_neon_ai.har,POST,https://composer.opera-api.com/api/v2/a-chat,Summarize the Concordia University webpage,False
+opera_neon_ai.har,POST,https://composer.opera-api.com/api/v2/a-chat,in 3 bullet points,False
+sider_service_worker.har,POST,https://sider.ai/api/v1/invite/finish,Summarize the Concordia University webpage,False
+sider_service_worker.har,POST,https://sider.ai/api/v1/invite/finish,in 3 bullet points,False
+sider_service_worker.har,POST,https://sider.ai/api/events/v1/track_event,Summarize the Concordia University webpage,False
+sider_service_worker.har,POST,https://sider.ai/api/events/v1/track_event,in 3 bullet points,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496454493,Summarize the Concordia University webpage,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496454493,in 3 bullet points,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496454659,Summarize the Concordia University webpage,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496454659,in 3 bullet points,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496454662,Summarize the Concordia University webpage,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496454662,in 3 bullet points,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496454662,Summarize the Concordia University webpage,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496454662,in 3 bullet points,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496454813,Summarize the Concordia University webpage,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496454813,in 3 bullet points,False
+sider_service_worker.har,POST,https://sider.ai/api/library/v1/highlights/sync-batch?app_name=ChitChat_Chrome_Ext&app_version=5.35.3&tz_name=America/Toronto,Summarize the Concordia University webpage,False
+sider_service_worker.har,POST,https://sider.ai/api/library/v1/highlights/sync-batch?app_name=ChitChat_Chrome_Ext&app_version=5.35.3&tz_name=America/Toronto,in 3 bullet points,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496469089,Summarize the Concordia University webpage,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496469089,in 3 bullet points,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496471873,Summarize the Concordia University webpage,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496471873,in 3 bullet points,False
+sider_service_worker.har,POST,https://sider.ai/api/chat/v1/completions,Summarize the Concordia University webpage,True
+sider_service_worker.har,POST,https://sider.ai/api/chat/v1/completions,in 3 bullet points,True
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496476980,Summarize the Concordia University webpage,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496476980,in 3 bullet points,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496477008,Summarize the Concordia University webpage,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496477008,in 3 bullet points,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496489553,Summarize the Concordia University webpage,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496489553,in 3 bullet points,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496494693,Summarize the Concordia University webpage,False
+sider_service_worker.har,POST,https://event.sider.ai/collect?appId=sider_extension&platform=Ext&event_bundle_sequence_id=1&upload_timestamp=1793496494693,in 3 bullet points,False
+tinamind_ai_browsing.har,POST,https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData,Summarize the Concordia University webpage,False
+tinamind_ai_browsing.har,POST,https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData,in 3 bullet points,False
+tinamind_ai_browsing.har,POST,https://www.google.com/log?format=json&hasfast=true&authuser=0,Summarize the Concordia University webpage,False
+tinamind_ai_browsing.har,POST,https://www.google.com/log?format=json&hasfast=true&authuser=0,in 3 bullet points,False
+tinamind_ai_browsing.har,POST,https://csp.withgoogle.com/csp/IdentityRotateCookiesHttp,Summarize the Concordia University webpage,False
+tinamind_ai_browsing.har,POST,https://csp.withgoogle.com/csp/IdentityRotateCookiesHttp,in 3 bullet points,False
+tinamind_ai_browsing.har,POST,https://csp.withgoogle.com/csp/IdentityRotateCookiesHttp,Summarize the Concordia University webpage,False
+tinamind_ai_browsing.har,POST,https://csp.withgoogle.com/csp/IdentityRotateCookiesHttp,in 3 bullet points,False
+tinamind_ai_browsing.har,POST,https://csp.withgoogle.com/csp/IdentityRotateCookiesHttp,Summarize the Concordia University webpage,False
+tinamind_ai_browsing.har,POST,https://csp.withgoogle.com/csp/IdentityRotateCookiesHttp,in 3 bullet points,False
+tinamind_ai_browsing.har,POST,https://www.google.com/log?format=json&hasfast=true&authuser=0,Summarize the Concordia University webpage,False
+tinamind_ai_browsing.har,POST,https://www.google.com/log?format=json&hasfast=true&authuser=0,in 3 bullet points,False
+tinamind_ai_browsing.har,POST,https://csp.withgoogle.com/csp/youtube_main/strict,Summarize the Concordia University webpage,False
+tinamind_ai_browsing.har,POST,https://csp.withgoogle.com/csp/youtube_main/strict,in 3 bullet points,False
+tinamind_ai_browsing.har,POST,https://csp.withgoogle.com/csp/youtube_main/strict,Summarize the Concordia University webpage,False
+tinamind_ai_browsing.har,POST,https://csp.withgoogle.com/csp/youtube_main/strict,in 3 bullet points,False
+tinamind_ai_browsing.har,POST,https://csp.withgoogle.com/csp/youtube_main/strict,Summarize the Concordia University webpage,False
+tinamind_ai_browsing.har,POST,https://csp.withgoogle.com/csp/youtube_main/strict,in 3 bullet points,False
+tinamind_ai_browsing.har,POST,https://ogs.google.com/_/OneGoogleWidgetUi/cspreport,Summarize the Concordia University webpage,False
+tinamind_ai_browsing.har,POST,https://ogs.google.com/_/OneGoogleWidgetUi/cspreport,in 3 bullet points,False
+tinamind_ai_browsing.har,POST,https://ogs.google.com/_/OneGoogleWidgetUi/cspreport,Summarize the Concordia University webpage,False
+tinamind_ai_browsing.har,POST,https://ogs.google.com/_/OneGoogleWidgetUi/cspreport,in 3 bullet points,False
+tinamind_ai_browsing.har,POST,https://ogs.google.com/_/OneGoogleWidgetUi/cspreport,Summarize the Concordia University webpage,False
+tinamind_ai_browsing.har,POST,https://ogs.google.com/_/OneGoogleWidgetUi/cspreport,in 3 bullet points,False
+tinamind_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-7LEEVLS08Y&api_secret=9zTZ7MtAQSKxMFuCgOOQ2Q,Summarize the Concordia University webpage,False
+tinamind_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-7LEEVLS08Y&api_secret=9zTZ7MtAQSKxMFuCgOOQ2Q,in 3 bullet points,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chatbot/completion,Summarize the Concordia University webpage,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chatbot/completion,in 3 bullet points,False
+tinamind_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-7LEEVLS08Y&api_secret=9zTZ7MtAQSKxMFuCgOOQ2Q,Summarize the Concordia University webpage,False
+tinamind_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-7LEEVLS08Y&api_secret=9zTZ7MtAQSKxMFuCgOOQ2Q,in 3 bullet points,False
+tinamind_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-7LEEVLS08Y&api_secret=9zTZ7MtAQSKxMFuCgOOQ2Q,Summarize the Concordia University webpage,False
+tinamind_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-7LEEVLS08Y&api_secret=9zTZ7MtAQSKxMFuCgOOQ2Q,in 3 bullet points,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chat_docs/upload_docs?v=2.26.0,Summarize the Concordia University webpage,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chat_docs/upload_docs?v=2.26.0,in 3 bullet points,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chatbot/completion,Summarize the Concordia University webpage,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chatbot/completion,in 3 bullet points,False
+tinamind_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-7LEEVLS08Y&api_secret=9zTZ7MtAQSKxMFuCgOOQ2Q,Summarize the Concordia University webpage,False
+tinamind_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-7LEEVLS08Y&api_secret=9zTZ7MtAQSKxMFuCgOOQ2Q,in 3 bullet points,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chat_history/update?v=2.26.0,Summarize the Concordia University webpage,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chat_history/update?v=2.26.0,in 3 bullet points,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chat_docs/search_docs?v=2.26.0,Summarize the Concordia University webpage,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chat_docs/search_docs?v=2.26.0,in 3 bullet points,False
+tinamind_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-7LEEVLS08Y&api_secret=9zTZ7MtAQSKxMFuCgOOQ2Q,Summarize the Concordia University webpage,False
+tinamind_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-7LEEVLS08Y&api_secret=9zTZ7MtAQSKxMFuCgOOQ2Q,in 3 bullet points,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chatbot/completion,Summarize the Concordia University webpage,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chatbot/completion,in 3 bullet points,False
+tinamind_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-7LEEVLS08Y&api_secret=9zTZ7MtAQSKxMFuCgOOQ2Q,Summarize the Concordia University webpage,False
+tinamind_service_worker.har,POST,https://www.google-analytics.com/mp/collect?measurement_id=G-7LEEVLS08Y&api_secret=9zTZ7MtAQSKxMFuCgOOQ2Q,in 3 bullet points,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chat_history/add_messages?v=2.26.0,Summarize the Concordia University webpage,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chat_history/add_messages?v=2.26.0,in 3 bullet points,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chat_history/update?v=2.26.0,Summarize the Concordia University webpage,False
+tinamind_service_worker.har,POST,https://api.tinamind.com/chat_history/update?v=2.26.0,in 3 bullet points,False

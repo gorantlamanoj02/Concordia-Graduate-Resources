@@ -1,0 +1,206 @@
+capture_id,source_file,tool,capture_context,host,request_count
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,www.google.com,73
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,fonts.gstatic.com,11
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,lh3.google.com,1
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,lh3.googleusercontent.com,4
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,www.gstatic.com,6
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,www.googleadservices.com,2
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,www.googletagmanager.com,2
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,encrypted-tbn2.gstatic.com,1
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,cdn.jsdelivr.net,4
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,ogads-pa.clients6.google.com,1
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,ssl.gstatic.com,2
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,accounts.google.com,1
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,csp.withgoogle.com,6
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,play.google.com,1
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,fonts.googleapis.com,4
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,ep1.adtrafficquality.google,2
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,ep2.adtrafficquality.google,3
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,pagead2.googlesyndication.com,1
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,www.youtube.com,8
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,googleads.g.doubleclick.net,1
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,static.doubleclick.net,1
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,ogs.google.com,4
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,www.concordia.ca,29
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,use.typekit.net,6
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,cscript-cdn-use.concordia.ca,1
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,p.typekit.net,1
+81ed967b3655,tinamind_ai_browsing.har,TinaMind,AI-assisted webpage browsing,cscript-cdn-use.cassiecloud.com,7
+31bc377d3166,chatgpt_google_ai_browsing.har,ChatGPT for Google,AI-assisted webpage browsing,concordia.ca,2
+31bc377d3166,chatgpt_google_ai_browsing.har,ChatGPT for Google,AI-assisted webpage browsing,www.concordia.ca,29
+31bc377d3166,chatgpt_google_ai_browsing.har,ChatGPT for Google,AI-assisted webpage browsing,use.typekit.net,6
+31bc377d3166,chatgpt_google_ai_browsing.har,ChatGPT for Google,AI-assisted webpage browsing,fonts.googleapis.com,2
+31bc377d3166,chatgpt_google_ai_browsing.har,ChatGPT for Google,AI-assisted webpage browsing,cscript-cdn-use.concordia.ca,1
+31bc377d3166,chatgpt_google_ai_browsing.har,ChatGPT for Google,AI-assisted webpage browsing,p.typekit.net,1
+31bc377d3166,chatgpt_google_ai_browsing.har,ChatGPT for Google,AI-assisted webpage browsing,cscript-cdn-use.cassiecloud.com,7
+31bc377d3166,chatgpt_google_ai_browsing.har,ChatGPT for Google,AI-assisted webpage browsing,fonts.gstatic.com,1
+f1c18cfb3994,sider_ai_browsing.har,Sider,AI-assisted webpage browsing,www.concordia.ca,30
+f1c18cfb3994,sider_ai_browsing.har,Sider,AI-assisted webpage browsing,use.typekit.net,6
+f1c18cfb3994,sider_ai_browsing.har,Sider,AI-assisted webpage browsing,fonts.googleapis.com,2
+f1c18cfb3994,sider_ai_browsing.har,Sider,AI-assisted webpage browsing,cscript-cdn-use.concordia.ca,1
+f1c18cfb3994,sider_ai_browsing.har,Sider,AI-assisted webpage browsing,p.typekit.net,1
+f1c18cfb3994,sider_ai_browsing.har,Sider,AI-assisted webpage browsing,cscript-cdn-use.cassiecloud.com,7
+f1c18cfb3994,sider_ai_browsing.har,Sider,AI-assisted webpage browsing,fonts.gstatic.com,1
+bfb0a6876131,chatgpt_google_service_worker.har,ChatGPT for Google,Service worker,api.openai.com,4
+bfb0a6876131,chatgpt_google_service_worker.har,ChatGPT for Google,Service worker,chatgpt.com,4
+bfb0a6876131,chatgpt_google_service_worker.har,ChatGPT for Google,Service worker,ab.chatgpt.com,2
+c48de7a3da08,maxai_service_worker.har,MaxAI,Service worker,api.maxai.me,16
+d9c6d18e6809,tinamind_service_worker.har,TinaMind,Service worker,api.tinamind.com,15
+d9c6d18e6809,tinamind_service_worker.har,TinaMind,Service worker,chatgpt.com,3
+d9c6d18e6809,tinamind_service_worker.har,TinaMind,Service worker,www.google-analytics.com,6
+347749cc4b83,normal_browsing.har,Normal browsing,Baseline browsing,ogs.google.com,3
+347749cc4b83,normal_browsing.har,Normal browsing,Baseline browsing,www.gstatic.com,10
+347749cc4b83,normal_browsing.har,Normal browsing,Baseline browsing,ssl.gstatic.com,2
+347749cc4b83,normal_browsing.har,Normal browsing,Baseline browsing,lh3.googleusercontent.com,1
+347749cc4b83,normal_browsing.har,Normal browsing,Baseline browsing,fonts.gstatic.com,5
+347749cc4b83,normal_browsing.har,Normal browsing,Baseline browsing,accounts.google.com,1
+347749cc4b83,normal_browsing.har,Normal browsing,Baseline browsing,play.google.com,4
+347749cc4b83,normal_browsing.har,Normal browsing,Baseline browsing,concordia.ca,2
+347749cc4b83,normal_browsing.har,Normal browsing,Baseline browsing,www.concordia.ca,29
+347749cc4b83,normal_browsing.har,Normal browsing,Baseline browsing,use.typekit.net,6
+347749cc4b83,normal_browsing.har,Normal browsing,Baseline browsing,fonts.googleapis.com,2
+347749cc4b83,normal_browsing.har,Normal browsing,Baseline browsing,cscript-cdn-use.concordia.ca,1
+347749cc4b83,normal_browsing.har,Normal browsing,Baseline browsing,p.typekit.net,1
+347749cc4b83,normal_browsing.har,Normal browsing,Baseline browsing,cscript-cdn-use.cassiecloud.com,7
+4d2bb6d180ce,harpa_service_workerv2.har,HARPA AI,Service worker,chatgpt.com,4
+272667f06f41,harpa_service_worker.har,HARPA AI,Service worker,chatgpt.com,4
+4d345551b719,monica_service_worker.har,Monica,Service worker,api.monica.im,37
+4d345551b719,monica_service_worker.har,Monica,Service worker,edge.microsoft.com,1
+23ab47823dfe,merlin_ai_browsing.har,Merlin,AI-assisted webpage browsing,concordia.ca,2
+23ab47823dfe,merlin_ai_browsing.har,Merlin,AI-assisted webpage browsing,www.concordia.ca,29
+23ab47823dfe,merlin_ai_browsing.har,Merlin,AI-assisted webpage browsing,use.typekit.net,6
+23ab47823dfe,merlin_ai_browsing.har,Merlin,AI-assisted webpage browsing,fonts.googleapis.com,2
+23ab47823dfe,merlin_ai_browsing.har,Merlin,AI-assisted webpage browsing,cscript-cdn-use.concordia.ca,1
+23ab47823dfe,merlin_ai_browsing.har,Merlin,AI-assisted webpage browsing,p.typekit.net,1
+23ab47823dfe,merlin_ai_browsing.har,Merlin,AI-assisted webpage browsing,cscript-cdn-use.cassiecloud.com,7
+23ab47823dfe,merlin_ai_browsing.har,Merlin,AI-assisted webpage browsing,fonts.gstatic.com,1
+23ab47823dfe,merlin_ai_browsing.har,Merlin,AI-assisted webpage browsing,cdn.jsdelivr.net,2
+869c14594971,merlin_service_worker.har,Merlin,Service worker,www.google-analytics.com,3
+a00079cf24f4,sider_service_worker.har,Sider,Service worker,sider.ai,5
+a00079cf24f4,sider_service_worker.har,Sider,Service worker,event.sider.ai,11
+a00079cf24f4,sider_service_worker.har,Sider,Service worker,whatsnew-static.sidercontent.com,2
+8ed46c4eddbf,merlin_service_worker v2.har,Merlin,Service worker,fonts.googleapis.com,1
+8ed46c4eddbf,merlin_service_worker v2.har,Merlin,Service worker,www.getmerlin.in,12
+8ed46c4eddbf,merlin_service_worker v2.har,Merlin,Service worker,cdn.jsdelivr.net,2
+8ed46c4eddbf,merlin_service_worker v2.har,Merlin,Service worker,lh3.googleusercontent.com,1
+8ed46c4eddbf,merlin_service_worker v2.har,Merlin,Service worker,www.concordia.ca,1
+8ed46c4eddbf,merlin_service_worker v2.har,Merlin,Service worker,www.google-analytics.com,2
+8ed46c4eddbf,merlin_service_worker v2.har,Merlin,Service worker,www.google.com,1
+8ed46c4eddbf,merlin_service_worker v2.har,Merlin,Service worker,t3.gstatic.com,1
+32af4387365c,tinamind_service_workerv2.har,TinaMind,Service worker,api.tinamind.com,24
+32af4387365c,tinamind_service_workerv2.har,TinaMind,Service worker,chatgpt.com,8
+32af4387365c,tinamind_service_workerv2.har,TinaMind,Service worker,www.google-analytics.com,6
+fc6570258cb1,x.har,Opera Neon / ambiguous filename,Needs review,www.concordia.ca,31
+fc6570258cb1,x.har,Opera Neon / ambiguous filename,Needs review,cscript-cdn-use.concordia.ca,1
+fc6570258cb1,x.har,Opera Neon / ambiguous filename,Needs review,p.typekit.net,1
+fc6570258cb1,x.har,Opera Neon / ambiguous filename,Needs review,fonts.gstatic.com,3
+fc6570258cb1,x.har,Opera Neon / ambiguous filename,Needs review,use.typekit.net,5
+b30400a32e7c,x1.har,Opera Neon / ambiguous filename,Needs review,composer.opera-api.com,6
+b30400a32e7c,x1.har,Opera Neon / ambiguous filename,Needs review,lh3.googleusercontent.com,1
+b30400a32e7c,x1.har,Opera Neon / ambiguous filename,Needs review,api.neon.opera.com,4
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,www.google.com,66
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,fonts.gstatic.com,9
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,lh3.google.com,1
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,lh3.googleusercontent.com,1
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,www.gstatic.com,5
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,www.googleadservices.com,1
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,csp.withgoogle.com,1
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,www.googletagmanager.com,2
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,encrypted-tbn2.gstatic.com,1
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,cdn.jsdelivr.net,4
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,ogads-pa.clients6.google.com,1
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,ssl.gstatic.com,1
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,accounts.google.com,1
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,fonts.googleapis.com,4
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,ep1.adtrafficquality.google,1
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,play.google.com,1
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,ep2.adtrafficquality.google,2
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,www.concordia.ca,29
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,use.typekit.net,7
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,cscript-cdn-use.concordia.ca,1
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,p.typekit.net,1
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,cscript-cdn-use.cassiecloud.com,7
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,t1.gstatic.com,1
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,api.maxai.me,4
+b3aa48d6230a,maxai_ai_browsing.har,MaxAI,AI-assisted webpage browsing,static-web.maxai.photos,1
+24027dcc293f,comet_ai_browsing.har,Perplexity Comet,AI-assisted webpage browsing,www.concordia.ca,29
+24027dcc293f,comet_ai_browsing.har,Perplexity Comet,AI-assisted webpage browsing,use.typekit.net,6
+24027dcc293f,comet_ai_browsing.har,Perplexity Comet,AI-assisted webpage browsing,fonts.googleapis.com,2
+24027dcc293f,comet_ai_browsing.har,Perplexity Comet,AI-assisted webpage browsing,cscript-cdn-use.concordia.ca,1
+24027dcc293f,comet_ai_browsing.har,Perplexity Comet,AI-assisted webpage browsing,p.typekit.net,1
+24027dcc293f,comet_ai_browsing.har,Perplexity Comet,AI-assisted webpage browsing,cscript-cdn-use.cassiecloud.com,7
+24027dcc293f,comet_ai_browsing.har,Perplexity Comet,AI-assisted webpage browsing,www.googletagmanager.com,1
+24027dcc293f,comet_ai_browsing.har,Perplexity Comet,AI-assisted webpage browsing,fonts.gstatic.com,1
+821fe34a0fb2,comet_assistant.har,Perplexity Comet,Assistant/browser activity,www.perplexity.ai,67
+821fe34a0fb2,comet_assistant.har,Perplexity Comet,Assistant/browser activity,frontend-cdn.perplexity.ai,4
+821fe34a0fb2,comet_assistant.har,Perplexity Comet,Assistant/browser activity,pplx-next-static-public.perplexity.ai,368
+821fe34a0fb2,comet_assistant.har,Perplexity Comet,Assistant/browser activity,edge.perplexity.ai,1
+821fe34a0fb2,comet_assistant.har,Perplexity Comet,Assistant/browser activity,static.cloudflareinsights.com,2
+821fe34a0fb2,comet_assistant.har,Perplexity Comet,Assistant/browser activity,r2cdn.perplexity.ai,1
+821fe34a0fb2,comet_assistant.har,Perplexity Comet,Assistant/browser activity,count.perplexity.ai,5
+821fe34a0fb2,comet_assistant.har,Perplexity Comet,Assistant/browser activity,experimentation-cdn.perplexity.ai,1
+821fe34a0fb2,comet_assistant.har,Perplexity Comet,Assistant/browser activity,fscdn.eppo.cloud,1
+821fe34a0fb2,comet_assistant.har,Perplexity Comet,Assistant/browser activity,browser-intake-datadoghq.com,21
+821fe34a0fb2,comet_assistant.har,Perplexity Comet,Assistant/browser activity,www.google.com,3
+821fe34a0fb2,comet_assistant.har,Perplexity Comet,Assistant/browser activity,t3.gstatic.com,2
+821fe34a0fb2,comet_assistant.har,Perplexity Comet,Assistant/browser activity,t0.gstatic.com,1
+821fe34a0fb2,comet_assistant.har,Perplexity Comet,Assistant/browser activity,sdk-api-v1.singular.net,4
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,www.google.com,81
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,fonts.gstatic.com,13
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,lh3.google.com,1
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,lh3.googleusercontent.com,2
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,www.gstatic.com,13
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,www.googleadservices.com,1
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,www.googletagmanager.com,2
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,encrypted-tbn2.gstatic.com,1
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,cdn.jsdelivr.net,4
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,ogads-pa.clients6.google.com,1
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,ssl.gstatic.com,2
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,accounts.google.com,1
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,csp.withgoogle.com,6
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,fonts.googleapis.com,5
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,ep1.adtrafficquality.google,2
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,play.google.com,4
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,ep2.adtrafficquality.google,3
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,pagead2.googlesyndication.com,1
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,www.youtube.com,9
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,ogs.google.com,4
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,googleads.g.doubleclick.net,1
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,static.doubleclick.net,1
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,www.concordia.ca,29
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,use.typekit.net,6
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,cscript-cdn-use.concordia.ca,1
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,p.typekit.net,1
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,cscript-cdn-use.cassiecloud.com,7
+1d6d64fd1533,harpa_ai_browsing.har,HARPA AI,AI-assisted webpage browsing,harpa.ai,1
+4939789bb06a,chatgpt_google_service_worker_verified.har,ChatGPT for Google,Service worker,api.openai.com,14
+4939789bb06a,chatgpt_google_service_worker_verified.har,ChatGPT for Google,Service worker,chatgpt.com,9
+4939789bb06a,chatgpt_google_service_worker_verified.har,ChatGPT for Google,Service worker,ab.chatgpt.com,8
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,ogs.google.com,1
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,www.gstatic.com,8
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,fonts.gstatic.com,4
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,lh3.googleusercontent.com,2
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,ssl.gstatic.com,1
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,concordia.ca,2
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,www.concordia.ca,29
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,use.typekit.net,6
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,fonts.googleapis.com,2
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,cscript-cdn-use.concordia.ca,1
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,p.typekit.net,1
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,cscript-cdn-use.cassiecloud.com,7
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,s2.googleusercontent.com,1
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,files.monica-cdn.im,1
+5276fd965458,monica_ai_browsing.har,Monica,AI-assisted webpage browsing,t3.gstatic.com,1
+87d0df3f2304,baseline_test.har,Normal browsing,Baseline browsing,concordia.ca,2
+87d0df3f2304,baseline_test.har,Normal browsing,Baseline browsing,www.concordia.ca,30
+87d0df3f2304,baseline_test.har,Normal browsing,Baseline browsing,use.typekit.net,6
+87d0df3f2304,baseline_test.har,Normal browsing,Baseline browsing,fonts.googleapis.com,2
+87d0df3f2304,baseline_test.har,Normal browsing,Baseline browsing,cscript-cdn-use.concordia.ca,1
+87d0df3f2304,baseline_test.har,Normal browsing,Baseline browsing,p.typekit.net,1
+87d0df3f2304,baseline_test.har,Normal browsing,Baseline browsing,cscript-cdn-use.cassiecloud.com,7
+87d0df3f2304,baseline_test.har,Normal browsing,Baseline browsing,fonts.gstatic.com,1
+87d0df3f2304,baseline_test.har,Normal browsing,Baseline browsing,ids-use.concordia.ca,2
+87d0df3f2304,baseline_test.har,Normal browsing,Baseline browsing,ipapi.co,1
+87d0df3f2304,baseline_test.har,Normal browsing,Baseline browsing,cscript-use.cassiecloud.com,2
+a97956bdbd21,maxai_service_worker_verified.har,MaxAI,Service worker,api.maxai.me,34
+a97956bdbd21,maxai_service_worker_verified.har,MaxAI,Service worker,www.concordia.ca,1

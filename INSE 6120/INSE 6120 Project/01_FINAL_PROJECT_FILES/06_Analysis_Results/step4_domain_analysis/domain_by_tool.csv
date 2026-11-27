@@ -1,0 +1,153 @@
+﻿browser_extension,domain,request_count
+Normal browsing,www.concordia.ca,59
+Normal browsing,cscript-cdn-use.cassiecloud.com,14
+Normal browsing,use.typekit.net,12
+Normal browsing,www.gstatic.com,10
+Normal browsing,fonts.gstatic.com,6
+Normal browsing,concordia.ca,4
+Normal browsing,fonts.googleapis.com,4
+Normal browsing,play.google.com,4
+Normal browsing,ogs.google.com,3
+Normal browsing,cscript-cdn-use.concordia.ca,2
+Normal browsing,cscript-use.cassiecloud.com,2
+Normal browsing,ids-use.concordia.ca,2
+Normal browsing,p.typekit.net,2
+Normal browsing,ssl.gstatic.com,2
+Normal browsing,accounts.google.com,1
+Normal browsing,ipapi.co,1
+Normal browsing,lh3.googleusercontent.com,1
+chatgpt_google,www.concordia.ca,29
+chatgpt_google,cscript-cdn-use.cassiecloud.com,7
+chatgpt_google,use.typekit.net,6
+chatgpt_google,concordia.ca,2
+chatgpt_google,fonts.googleapis.com,2
+chatgpt_google,cscript-cdn-use.concordia.ca,1
+chatgpt_google,fonts.gstatic.com,1
+chatgpt_google,p.typekit.net,1
+comet,www.concordia.ca,29
+comet,cscript-cdn-use.cassiecloud.com,7
+comet,use.typekit.net,6
+comet,fonts.googleapis.com,2
+comet,cscript-cdn-use.concordia.ca,1
+comet,fonts.gstatic.com,1
+comet,p.typekit.net,1
+comet,www.googletagmanager.com,1
+harpa,www.google.com,81
+harpa,www.concordia.ca,29
+harpa,fonts.gstatic.com,13
+harpa,www.gstatic.com,13
+harpa,www.youtube.com,9
+harpa,cscript-cdn-use.cassiecloud.com,7
+harpa,csp.withgoogle.com,6
+harpa,use.typekit.net,6
+harpa,fonts.googleapis.com,5
+harpa,cdn.jsdelivr.net,4
+harpa,ogs.google.com,4
+harpa,play.google.com,4
+harpa,ep2.adtrafficquality.google,3
+harpa,ep1.adtrafficquality.google,2
+harpa,lh3.googleusercontent.com,2
+harpa,ssl.gstatic.com,2
+harpa,www.googletagmanager.com,2
+harpa,accounts.google.com,1
+harpa,cscript-cdn-use.concordia.ca,1
+harpa,encrypted-tbn2.gstatic.com,1
+harpa,googleads.g.doubleclick.net,1
+harpa,harpa.ai,1
+harpa,lh3.google.com,1
+harpa,ogads-pa.clients6.google.com,1
+harpa,p.typekit.net,1
+harpa,pagead2.googlesyndication.com,1
+harpa,static.doubleclick.net,1
+harpa,www.googleadservices.com,1
+maxai,www.google.com,66
+maxai,www.concordia.ca,29
+maxai,fonts.gstatic.com,9
+maxai,cscript-cdn-use.cassiecloud.com,7
+maxai,use.typekit.net,7
+maxai,www.gstatic.com,5
+maxai,api.maxai.me,4
+maxai,cdn.jsdelivr.net,4
+maxai,fonts.googleapis.com,4
+maxai,ep2.adtrafficquality.google,2
+maxai,www.googletagmanager.com,2
+maxai,accounts.google.com,1
+maxai,cscript-cdn-use.concordia.ca,1
+maxai,csp.withgoogle.com,1
+maxai,encrypted-tbn2.gstatic.com,1
+maxai,ep1.adtrafficquality.google,1
+maxai,lh3.google.com,1
+maxai,lh3.googleusercontent.com,1
+maxai,ogads-pa.clients6.google.com,1
+maxai,p.typekit.net,1
+maxai,play.google.com,1
+maxai,ssl.gstatic.com,1
+maxai,static-web.maxai.photos,1
+maxai,t1.gstatic.com,1
+maxai,www.googleadservices.com,1
+merlin,www.concordia.ca,29
+merlin,cscript-cdn-use.cassiecloud.com,7
+merlin,use.typekit.net,6
+merlin,cdn.jsdelivr.net,2
+merlin,concordia.ca,2
+merlin,fonts.googleapis.com,2
+merlin,cscript-cdn-use.concordia.ca,1
+merlin,fonts.gstatic.com,1
+merlin,p.typekit.net,1
+monica,www.concordia.ca,29
+monica,www.gstatic.com,8
+monica,cscript-cdn-use.cassiecloud.com,7
+monica,use.typekit.net,6
+monica,fonts.gstatic.com,4
+monica,concordia.ca,2
+monica,fonts.googleapis.com,2
+monica,lh3.googleusercontent.com,2
+monica,cscript-cdn-use.concordia.ca,1
+monica,files.monica-cdn.im,1
+monica,ogs.google.com,1
+monica,p.typekit.net,1
+monica,s2.googleusercontent.com,1
+monica,ssl.gstatic.com,1
+monica,t3.gstatic.com,1
+opera_neon,www.concordia.ca,31
+opera_neon,composer.opera-api.com,6
+opera_neon,use.typekit.net,5
+opera_neon,api.neon.opera.com,4
+opera_neon,fonts.gstatic.com,3
+opera_neon,cscript-cdn-use.concordia.ca,1
+opera_neon,lh3.googleusercontent.com,1
+opera_neon,p.typekit.net,1
+sider,www.concordia.ca,30
+sider,cscript-cdn-use.cassiecloud.com,7
+sider,use.typekit.net,6
+sider,fonts.googleapis.com,2
+sider,cscript-cdn-use.concordia.ca,1
+sider,fonts.gstatic.com,1
+sider,p.typekit.net,1
+tinamind,www.google.com,73
+tinamind,www.concordia.ca,29
+tinamind,fonts.gstatic.com,11
+tinamind,www.youtube.com,8
+tinamind,cscript-cdn-use.cassiecloud.com,7
+tinamind,csp.withgoogle.com,6
+tinamind,use.typekit.net,6
+tinamind,www.gstatic.com,6
+tinamind,cdn.jsdelivr.net,4
+tinamind,fonts.googleapis.com,4
+tinamind,lh3.googleusercontent.com,4
+tinamind,ogs.google.com,4
+tinamind,ep2.adtrafficquality.google,3
+tinamind,ep1.adtrafficquality.google,2
+tinamind,ssl.gstatic.com,2
+tinamind,www.googleadservices.com,2
+tinamind,www.googletagmanager.com,2
+tinamind,accounts.google.com,1
+tinamind,cscript-cdn-use.concordia.ca,1
+tinamind,encrypted-tbn2.gstatic.com,1
+tinamind,googleads.g.doubleclick.net,1
+tinamind,lh3.google.com,1
+tinamind,ogads-pa.clients6.google.com,1
+tinamind,p.typekit.net,1
+tinamind,pagead2.googlesyndication.com,1
+tinamind,play.google.com,1
+tinamind,static.doubleclick.net,1

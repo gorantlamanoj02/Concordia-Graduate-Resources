@@ -1,0 +1,8 @@
+﻿status_code,status_group,request_count
+0,Unknown,3
+200,2xx,890
+204,2xx,74
+301,3xx,2
+302,3xx,3
+304,3xx,1
+307,3xx,10

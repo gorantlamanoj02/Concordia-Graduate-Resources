@@ -1,0 +1,10 @@
+﻿endpoint_type,request_count
+Static asset,508
+Webpage or supporting service request,400
+Telemetry / reporting / browser service,59
+Browser extension/configuration endpoint (Opera),4
+CORS preflight request,3
+Conversation retrieval (Opera Composer),3
+AI chat request (Opera Composer),2
+AI webpage summarization endpoint (MaxAI),2
+Document upload endpoint (MaxAI),2

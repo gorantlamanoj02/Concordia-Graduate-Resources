@@ -1,0 +1,16 @@
+﻿domain,total_requests,unique_tools,tools
+pplx-next-static-public.perplexity.ai,368,1,comet
+www.concordia.ca,325,10,"Normal browsing, chatgpt_google, comet, harpa, maxai, merlin, monica, opera_neon, sider, tinamind"
+www.google.com,224,5,"comet, harpa, maxai, merlin, tinamind"
+cscript-cdn-use.cassiecloud.com,70,9,"Normal browsing, chatgpt_google, comet, harpa, maxai, merlin, monica, sider, tinamind"
+www.perplexity.ai,67,1,comet
+use.typekit.net,66,10,"Normal browsing, chatgpt_google, comet, harpa, maxai, merlin, monica, opera_neon, sider, tinamind"
+api.maxai.me,54,1,maxai
+fonts.gstatic.com,50,10,"Normal browsing, chatgpt_google, comet, harpa, maxai, merlin, monica, opera_neon, sider, tinamind"
+www.gstatic.com,42,5,"Normal browsing, harpa, maxai, monica, tinamind"
+api.monica.im,37,1,monica
+fonts.googleapis.com,28,9,"Normal browsing, chatgpt_google, comet, harpa, maxai, merlin, monica, sider, tinamind"
+browser-intake-datadoghq.com,21,1,comet
+chatgpt.com,20,3,"chatgpt_google, harpa, tinamind"
+api.openai.com,18,1,chatgpt_google
+www.youtube.com,17,2,"harpa, tinamind"

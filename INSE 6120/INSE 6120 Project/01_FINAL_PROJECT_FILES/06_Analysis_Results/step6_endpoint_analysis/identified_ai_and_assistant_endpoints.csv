@@ -1,0 +1,9 @@
+﻿tool_browser,host,normalized_path,method,endpoint_type,request_count
+MaxAI,api.maxai.me,/app/upload_document,OPTIONS,Document upload endpoint (MaxAI),1
+MaxAI,api.maxai.me,/app/upload_document,POST,Document upload endpoint (MaxAI),1
+MaxAI,api.maxai.me,/gpt/cwc/summary,OPTIONS,AI webpage summarization endpoint (MaxAI),1
+MaxAI,api.maxai.me,/gpt/cwc/summary,POST,AI webpage summarization endpoint (MaxAI),1
+Opera Neon (filename inferred),api.neon.opera.com,/v0/neon/browser/extensions,GET,Browser extension/configuration endpoint (Opera),4
+Opera Neon (filename inferred),composer.opera-api.com,/api/v1/conversation/,GET,Conversation retrieval (Opera Composer),2
+Opera Neon (filename inferred),composer.opera-api.com,/api/v2/a-chat,POST,AI chat request (Opera Composer),2
+Opera Neon (filename inferred),composer.opera-api.com,/api/v1/conversation/{id},GET,Conversation retrieval (Opera Composer),1

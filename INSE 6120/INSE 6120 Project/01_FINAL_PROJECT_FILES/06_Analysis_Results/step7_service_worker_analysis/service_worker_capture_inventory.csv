@@ -1,0 +1,14 @@
+﻿capture_file,tool_browser,capture_type,request_count,prompt_used,included
+chatgpt_google_service_worker.har,ChatGPT for Google,Service worker,10,Unknown,True
+chatgpt_google_service_worker_verified.har,ChatGPT for Google,Service worker,31,Unknown,True
+harpa_service_worker.har,HARPA AI,Service worker,4,Unknown,True
+harpa_service_workerv2.har,HARPA AI,Service worker,4,Unknown,True
+maxai_service_worker.har,MaxAI,Service worker,16,Unknown,True
+maxai_service_worker_verified.har,MaxAI,Service worker,35,Unknown,True
+merlin_service_worker v2.har,Merlin,Service worker,21,Unknown,True
+merlin_service_worker.har,Merlin,Service worker,3,Unknown,True
+monica_service_worker.har,Monica,Service worker,38,Exact (text detected),True
+comet_assistant.har,Perplexity Comet,Assistant/browser activity,481,Unknown,True
+sider_service_worker.har,Sider,Service worker,18,Exact (text detected),True
+tinamind_service_worker.har,TinaMind,Service worker,24,Unknown,True
+tinamind_service_workerv2.har,TinaMind,Service worker,38,Exact (text detected),True

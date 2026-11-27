@@ -1,0 +1,24 @@
+﻿capture_file,request_count,request_bodies_present,response_bodies_present,exact_prompt_request,exact_prompt_response,concordia_request,concordia_response,html_response,prompt_status,interpretation
+chatgpt_google_ai_browsing.har,49,0,47,0,0,0,5,2,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+harpa_ai_browsing.har,203,15,157,0,0,3,7,24,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+maxai_ai_browsing.har,153,7,131,0,0,3,8,16,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+merlin_ai_browsing.har,51,0,49,0,0,0,5,2,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+monica_ai_browsing.har,67,0,52,0,0,0,5,4,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+opera_neon_ai.har,11,2,9,0,0,0,1,0,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+opera_neon_webpage.har,41,0,39,0,0,0,3,1,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+comet_ai_browsing.har,48,0,48,0,0,0,5,2,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+comet_assistant.har,481,36,459,0,1,0,1,6,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+sider_ai_browsing.har,48,0,48,0,0,0,5,2,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+tinamind_ai_browsing.har,183,12,141,0,0,3,7,23,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+chatgpt_google_service_worker.har,10,2,6,0,0,0,0,0,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+chatgpt_google_service_worker_verified.har,31,14,29,0,0,2,0,0,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+harpa_service_worker.har,4,4,4,0,0,1,1,0,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+harpa_service_workerv2.har,4,2,4,0,0,1,1,1,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+maxai_service_worker.har,16,15,16,0,0,10,8,0,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+maxai_service_worker_verified.har,35,28,34,0,0,19,17,1,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+merlin_service_worker.har,3,3,0,0,0,0,0,0,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+merlin_service_worker v2.har,21,11,18,0,0,5,2,1,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+monica_service_worker.har,38,30,37,1,1,2,3,0,Exact prompt string detected,Evidence of string in HAR only; absence is inconclusive.
+sider_service_worker.har,18,15,7,1,0,2,1,0,Exact prompt string detected,Evidence of string in HAR only; absence is inconclusive.
+tinamind_service_worker.har,24,14,18,0,0,6,6,0,Not detected in inspected HAR fields,Evidence of string in HAR only; absence is inconclusive.
+tinamind_service_workerv2.har,38,14,32,3,1,7,6,0,Exact prompt string detected,Evidence of string in HAR only; absence is inconclusive.
